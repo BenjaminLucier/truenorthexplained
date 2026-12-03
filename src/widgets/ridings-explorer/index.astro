@@ -17,13 +17,8 @@
  */
 import { geoBounds, geoPath } from "d3-geo";
 import type { Feature, FeatureCollection } from "geojson";
-import CanadaMap from "../../components/map/canada-map.astro";
-import {
-	canadaProjection,
-	INSETS,
-	type MapFeature,
-	ridingFeatures,
-} from "../../components/map/geo";
+import CanadaMap from "~/components/map/canada-map.astro";
+import { canadaProjection, INSETS, type MapFeature, ridingFeatures } from "~/components/map/geo";
 import {
 	commons,
 	formatDate,
@@ -32,8 +27,8 @@ import {
 	PARTY_KEYS,
 	type PartyKey,
 	ridingsMeta,
-} from "../../lib/elections";
-import { uniqueId } from "../../lib/ids";
+} from "~/lib/elections";
+import { uniqueId } from "~/lib/ids";
 import {
 	binFor,
 	MARGIN_BINS,
@@ -43,8 +38,8 @@ import {
 	results,
 	TURNOUT_BINS,
 } from "./data";
-import "../../styles/segmented.css";
-import "../../styles/portrait.css";
+import "~/styles/segmented.css";
+import "~/styles/portrait.css";
 
 interface Props {
 	/** Unique id prefix, if the page has more than one explorer. */
@@ -926,7 +921,7 @@ const rowsHtml = sorted
 
 <script>
   import type { Photo, RidingResult } from "./data";
-  import { SILHOUETTE_SVG } from "../../lib/portrait-fallback";
+  import { SILHOUETTE_SVG } from "~/lib/portrait-fallback";
 
   type Source = "map" | "search" | "locate" | "table" | "hash";
   interface ResultsFile {

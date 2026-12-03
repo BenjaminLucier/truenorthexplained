@@ -11,7 +11,7 @@ import {
 	FEDERAL_PARTY_KEYS,
 	PROVINCIAL,
 	PROVINCIAL_FAMILIES,
-} from "../../src/lib/party-families";
+} from "~/lib/party-families";
 
 const css = readFileSync(new URL("../../src/styles/global.css", import.meta.url), "utf8").replace(
 	/\/\*[\s\S]*?\*\//g,

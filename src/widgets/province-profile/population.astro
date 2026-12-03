@@ -1,12 +1,12 @@
 ---
 /** Share of people vs share of House seats and people per MP; then the population since 1951 (1991 for the NWT and Nunavut). */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import SeriesChart from "../../components/charts/series-chart.astro";
-import { compact, niceMax, niceTicks, tipRows } from "../../lib/charts";
-import { formatDate, population as quarterly, seatAllocation } from "../../lib/elections";
-import { num, pct, possessive, withArticle } from "../../lib/province-profile";
-import { datasets } from "../../lib/reference";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import SeriesChart from "~/components/charts/series-chart.astro";
+import { compact, niceMax, niceTicks, tipRows } from "~/lib/charts";
+import { formatDate, population as quarterly, seatAllocation } from "~/lib/elections";
+import { num, pct, possessive, withArticle } from "~/lib/province-profile";
+import { datasets } from "~/lib/reference";
 import type { ProvinceProfile } from "./data";
 
 interface Props {

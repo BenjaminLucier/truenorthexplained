@@ -10,9 +10,9 @@
  * territory), so the widget can leave them out.
  */
 
-import { provinceFeatures, type TreatyProps, treatyFeatures } from "../../components/map/geo";
-import languageData from "../../data/demographics/language.json";
-import { provinceGovernments } from "../../lib/election-history";
+import { provinceFeatures, type TreatyProps, treatyFeatures } from "~/components/map/geo";
+import languageData from "~/data/demographics/language.json";
+import { provinceGovernments } from "~/lib/election-history";
 import {
 	PROVINCES,
 	type ProvinceCode,
@@ -21,8 +21,8 @@ import {
 	ridings,
 	seatAllocation,
 	winners,
-} from "../../lib/elections";
-import { BASE_YEAR, provincePopulation, toReal, transfers } from "../../lib/money";
+} from "~/lib/elections";
+import { BASE_YEAR, provincePopulation, toReal, transfers } from "~/lib/money";
 import {
 	averagePerPerson,
 	codeForSlug,
@@ -44,8 +44,8 @@ import {
 	treatyOverlaps,
 	trendTakeaway,
 	voteShare,
-} from "../../lib/province-profile";
-import { buildDate, population as statcan } from "../../lib/reference";
+} from "~/lib/province-profile";
+import { buildDate, population as statcan } from "~/lib/reference";
 
 export function provinceProfile(slug: string) {
 	const code = codeForSlug(slug);

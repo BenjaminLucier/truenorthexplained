@@ -12,9 +12,9 @@
  * dashed halfway line. Smaller families sit between them. The compact
  * variant drops the annotations and is shorter, for embedding in lessons.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
 import {
 	type Election,
 	ecTurnoutUrl,
@@ -28,8 +28,8 @@ import {
 	pct,
 	STACK,
 	wikiListUrl,
-} from "../../lib/election-history";
-import { uniqueId } from "../../lib/ids";
+} from "~/lib/election-history";
+import { uniqueId } from "~/lib/ids";
 
 interface Props {
 	compact?: boolean | string;

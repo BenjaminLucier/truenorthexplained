@@ -2,7 +2,7 @@
  * Shared settings for the federal finance charts: the eras shaded behind them
  * and the fiscal-year axis. A fiscal year is plotted at the year it starts in.
  */
-import { finances } from "../../lib/money";
+import { finances } from "~/lib/money";
 
 export const years = finances.years;
 export const first = years[0]!;

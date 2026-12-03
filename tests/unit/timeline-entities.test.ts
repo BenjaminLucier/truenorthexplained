@@ -1,14 +1,7 @@
 import { describe, expect, it } from "vitest";
-import {
-	allEntities,
-	type Case,
-	type Entity,
-	type Event,
-	eras,
-	getEntity,
-} from "../../src/lib/entities";
-import { inlineMarkdown } from "../../src/lib/inline-markdown";
-import { eventsMentioning } from "../../src/lib/related";
+import { allEntities, type Case, type Entity, type Event, eras, getEntity } from "~/lib/entities";
+import { inlineMarkdown } from "~/lib/inline-markdown";
+import { eventsMentioning } from "~/lib/related";
 import {
 	caseEras,
 	casesOnPage,
@@ -18,7 +11,7 @@ import {
 	type Lookup,
 	legacyEraId,
 	parseDate,
-} from "../../src/widgets/timeline/entities";
+} from "~/widgets/timeline/entities";
 import legacyAnchors from "./fixtures/timeline-legacy-anchors.json";
 
 /** A minimal event entity; fields as the registry fills them in. */

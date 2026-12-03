@@ -1,6 +1,6 @@
 ---
-import { t } from "../../i18n/en";
-import type { Question } from "../../lib/site";
+import { t } from "~/i18n/en";
+import type { Question } from "~/lib/site";
 import Icon from "../icon.astro";
 import QuizQuestion from "./quiz-question.astro";
 import QuizSummary from "./quiz-summary.astro";
@@ -34,5 +34,5 @@ const { questions } = Astro.props;
 }
 
 <script>
-  import "../../scripts/quiz";
+  import "~/scripts/quiz";
 </script>

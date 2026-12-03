@@ -3,11 +3,11 @@
  * Share of Canadians living in urban areas, census by census, 1871–1971 and
  * 2021. Data: src/data/demographics/urban-rural.json.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import data from "../../data/demographics/urban-rural.json";
-import { areaPath, linePath, PLOT_W, pct, scale, tipRows } from "../../lib/charts";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import data from "~/data/demographics/urban-rural.json";
+import { areaPath, linePath, PLOT_W, pct, scale, tipRows } from "~/lib/charts";
 
 const pts = data.points;
 const hist = pts.filter((p) => p.year <= 1971);

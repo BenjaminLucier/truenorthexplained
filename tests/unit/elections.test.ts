@@ -18,7 +18,7 @@ import {
 	xOf,
 	xPct,
 	years,
-} from "../../src/lib/election-history";
+} from "~/lib/election-history";
 import {
 	commons,
 	formatDate,
@@ -28,8 +28,8 @@ import {
 	PROVINCE_CODES,
 	PROVINCES,
 	ridings,
-} from "../../src/lib/elections";
-import { provinceByName } from "../../src/lib/elections-constants";
+} from "~/lib/elections";
+import { provinceByName } from "~/lib/elections-constants";
 
 describe("majorityOf", () => {
 	it("is the smallest number of seats that is more than half", () => {

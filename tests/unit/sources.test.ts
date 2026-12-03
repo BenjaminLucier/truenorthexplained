@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { classify, cleanUrl, collectSources, linksInText } from "../../src/lib/sources.ts";
+import { classify, cleanUrl, collectSources, linksInText } from "~/lib/sources.ts";
 
 describe("linksInText", () => {
 	it("finds markdown links with line numbers and the unverified marker", () => {

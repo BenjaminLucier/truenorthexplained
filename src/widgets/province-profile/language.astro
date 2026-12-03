@@ -4,11 +4,11 @@
  * dataset covers (Quebec, New Brunswick and Ontario). The profile leaves this
  * section out elsewhere.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import Legend from "../../components/charts/legend.astro";
-import SeriesChart from "../../components/charts/series-chart.astro";
-import languageData from "../../data/demographics/language.json";
-import { LANGUAGES, num, withArticle } from "../../lib/province-profile";
+import ChartCard from "~/components/charts/chart-card.astro";
+import Legend from "~/components/charts/legend.astro";
+import SeriesChart from "~/components/charts/series-chart.astro";
+import languageData from "~/data/demographics/language.json";
+import { LANGUAGES, num, withArticle } from "~/lib/province-profile";
 import type { ProvinceProfile } from "./data";
 
 interface Props {

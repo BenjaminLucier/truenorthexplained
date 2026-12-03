@@ -13,15 +13,15 @@
  * slider and play button need JavaScript; without it every treaty shows.
  */
 import { geoArea } from "d3-geo";
-import ChartCard from "../../components/charts/chart-card.astro";
-import CanadaMap from "../../components/map/canada-map.astro";
+import ChartCard from "~/components/charts/chart-card.astro";
+import CanadaMap from "~/components/map/canada-map.astro";
 import {
 	outsideHistoricTreaties,
 	provinceFeatures,
 	type TreatyProps,
 	treatyFeatures,
-} from "../../components/map/geo";
-import meta from "../../data/geo/treaties.topo.meta.json";
+} from "~/components/map/geo";
+import meta from "~/data/geo/treaties.topo.meta.json";
 
 const id = "tm";
 const treaties = treatyFeatures();

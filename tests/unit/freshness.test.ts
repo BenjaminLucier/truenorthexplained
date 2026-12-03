@@ -15,7 +15,7 @@ import {
 	parseDate,
 	ruleFor,
 	watchStatus,
-} from "../../src/lib/freshness";
+} from "~/lib/freshness";
 
 const d = (s: string) => parseDate(s);
 

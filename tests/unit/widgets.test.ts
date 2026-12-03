@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { splitWidgets } from "../../src/lib/widgets";
+import { splitWidgets } from "~/lib/widgets";
 
 describe("splitWidgets", () => {
 	it("returns plain HTML as one chunk, and nothing for blank input", () => {

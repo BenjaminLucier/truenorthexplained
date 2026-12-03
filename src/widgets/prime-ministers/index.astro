@@ -15,8 +15,8 @@
  * Portraits come from public/portraits (`pnpm data:portraits`); anyone
  * without a free photo gets the empty-portrait silhouette.
  */
-import Portrait from "../../components/portrait.astro";
-import TermTimeline, { type Segment } from "../../components/reference/term-timeline.astro";
+import Portrait from "~/components/portrait.astro";
+import TermTimeline, { type Segment } from "~/components/reference/term-timeline.astro";
 import {
 	buildDate,
 	formatDate,
@@ -27,7 +27,7 @@ import {
 	primeMinisters,
 	termDays,
 	totalDays,
-} from "../../lib/reference";
+} from "~/lib/reference";
 
 interface Props {
 	part?: "timeline" | "table" | "stats" | "gallery";

@@ -25,7 +25,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { parse } from "csv-parse/sync";
 import { strFromU8, unzipSync } from "fflate";
-import { PROVINCE_CODES, type ProvinceCode } from "../../src/lib/elections-constants.ts";
+import { PROVINCE_CODES, type ProvinceCode } from "~/lib/elections-constants.ts";
 import { getJson, politeFetch } from "../grounding/http.ts";
 import { type Cell, readXlsx } from "./xlsx.ts";
 

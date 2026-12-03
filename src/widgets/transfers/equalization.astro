@@ -5,12 +5,12 @@
  * On wide screens provinces are rows and years are columns; on phones the grid
  * turns on its side (years down, provinces across) from the same markup.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import SeriesChart from "../../components/charts/series-chart.astro";
-import { tipRows } from "../../lib/charts";
-import { PROVINCE_CODES, PROVINCES } from "../../lib/elections-constants";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import SeriesChart from "~/components/charts/series-chart.astro";
+import { tipRows } from "~/lib/charts";
+import { PROVINCE_CODES, PROVINCES } from "~/lib/elections-constants";
 import {
 	BASE_YEAR,
 	formatDollars,
@@ -18,7 +18,7 @@ import {
 	provincePopulation,
 	toReal,
 	transfers,
-} from "../../lib/money";
+} from "~/lib/money";
 
 const E = transfers.equalization;
 const years = E.years.map((l) => Number(l.slice(0, 4)));

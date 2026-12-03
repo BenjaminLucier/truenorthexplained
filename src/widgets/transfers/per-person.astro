@@ -1,11 +1,11 @@
 ---
 /** The latest year's Canada Health Transfer, Canada Social Transfer and equalization per person, by province. */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import { niceMax, niceTicks, tipRows } from "../../lib/charts";
-import { PROVINCES } from "../../lib/elections-constants";
-import { formatDollars, formatMillions, transfers } from "../../lib/money";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import { niceMax, niceTicks, tipRows } from "~/lib/charts";
+import { PROVINCES } from "~/lib/elections-constants";
+import { formatDollars, formatMillions, transfers } from "~/lib/money";
 
 const L = transfers.latest;
 const PARTS = [

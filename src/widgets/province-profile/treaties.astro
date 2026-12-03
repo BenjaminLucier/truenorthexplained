@@ -7,20 +7,20 @@
  * areas that only touch the border are left out (and named).
  */
 import { geoBounds } from "d3-geo";
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import CanadaMap from "../../components/map/canada-map.astro";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import CanadaMap from "~/components/map/canada-map.astro";
 import {
 	type Bounds,
 	provinceFeatures,
 	type TreatyProps,
 	treatyFeatures,
-} from "../../components/map/geo";
-import provincesMeta from "../../data/geo/provinces.topo.meta.json";
-import meta from "../../data/geo/treaties.topo.meta.json";
-import { tipRows } from "../../lib/charts";
-import { joinList, num, possessive, shareWords, withArticle } from "../../lib/province-profile";
+} from "~/components/map/geo";
+import provincesMeta from "~/data/geo/provinces.topo.meta.json";
+import meta from "~/data/geo/treaties.topo.meta.json";
+import { tipRows } from "~/lib/charts";
+import { joinList, num, possessive, shareWords, withArticle } from "~/lib/province-profile";
 import type { ProvinceProfile } from "./data";
 
 interface Props {

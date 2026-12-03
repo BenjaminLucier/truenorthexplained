@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { fillSeats, hemicycle, r2 } from "../../src/lib/hemicycle";
+import { fillSeats, hemicycle, r2 } from "~/lib/hemicycle";
 
 describe("hemicycle", () => {
 	const cases: [total: number, rows: number][] = [

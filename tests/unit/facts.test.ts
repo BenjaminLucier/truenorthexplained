@@ -4,17 +4,17 @@
  * added all the time, so no totals are pinned.
  */
 import { describe, expect, it } from "vitest";
-import indigenous from "../../src/data/demographics/indigenous.json";
-import ridings from "../../src/data/elections/2025/ridings.json";
-import commons from "../../src/data/parliament/commons.json";
-import seatAllocation from "../../src/data/parliament/seat-allocation.json";
-import senate from "../../src/data/parliament/senate.json";
-import population from "../../src/data/population/provinces.json";
-import chiefJustices from "../../src/data/wikidata/chief-justices.json";
-import governorsGeneral from "../../src/data/wikidata/governors-general.json";
-import monarchs from "../../src/data/wikidata/monarchs.json";
-import premiers from "../../src/data/wikidata/premiers.json";
-import primeMinisters from "../../src/data/wikidata/prime-ministers.json";
+import indigenous from "~/data/demographics/indigenous.json";
+import ridings from "~/data/elections/2025/ridings.json";
+import commons from "~/data/parliament/commons.json";
+import seatAllocation from "~/data/parliament/seat-allocation.json";
+import senate from "~/data/parliament/senate.json";
+import population from "~/data/population/provinces.json";
+import chiefJustices from "~/data/wikidata/chief-justices.json";
+import governorsGeneral from "~/data/wikidata/governors-general.json";
+import monarchs from "~/data/wikidata/monarchs.json";
+import premiers from "~/data/wikidata/premiers.json";
+import primeMinisters from "~/data/wikidata/prime-ministers.json";
 import {
 	allFacts,
 	FACT_RE,
@@ -24,7 +24,7 @@ import {
 	hasFact,
 	ordinal,
 	resolveFacts,
-} from "../../src/lib/facts";
+} from "~/lib/facts";
 
 const SLUGS = [
 	"newfoundland-and-labrador",

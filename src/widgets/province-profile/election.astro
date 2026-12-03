@@ -6,22 +6,15 @@
  * territory gets no map: its riding is the whole territory, so the party
  * chart already shows the result.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import CanadaMap from "../../components/map/canada-map.astro";
-import { ridingFeatures } from "../../components/map/geo";
-import ridingsGeoMeta from "../../data/geo/ridings.topo.meta.json";
-import { tipRows } from "../../lib/charts";
-import { PARTIES, type PartyKey, resultsMeta, winnersMeta } from "../../lib/elections";
-import {
-	num,
-	numberWord,
-	pct,
-	possessive,
-	winnerPct,
-	withArticle,
-} from "../../lib/province-profile";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import CanadaMap from "~/components/map/canada-map.astro";
+import { ridingFeatures } from "~/components/map/geo";
+import ridingsGeoMeta from "~/data/geo/ridings.topo.meta.json";
+import { tipRows } from "~/lib/charts";
+import { PARTIES, type PartyKey, resultsMeta, winnersMeta } from "~/lib/elections";
+import { num, numberWord, pct, possessive, winnerPct, withArticle } from "~/lib/province-profile";
 import type { ProvinceProfile } from "./data";
 
 interface Props {

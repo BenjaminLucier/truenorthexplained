@@ -11,9 +11,9 @@
  * election-history charts share); the axis always runs to the end of this year.
  * The table alternative is ribbon-table.astro.
  */
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import { niceTicks } from "../../lib/charts";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import { niceTicks } from "~/lib/charts";
 import {
 	formatDate,
 	PROVINCIAL,
@@ -22,8 +22,8 @@ import {
 	X_TICKS,
 	X0,
 	X1,
-} from "../../lib/election-history";
-import { formatDuration } from "../../lib/reference";
+} from "~/lib/election-history";
+import { formatDuration } from "~/lib/reference";
 import { daysBetween, RIBBON_ORDER, ribbonRow, termEnd } from "./rows";
 
 interface Props {

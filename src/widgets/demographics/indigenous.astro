@@ -4,11 +4,11 @@
  * censuses, and each province's and territory's share in 2021. Data:
  * src/data/demographics/indigenous.json.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import data from "../../data/demographics/indigenous.json";
-import { tipRows } from "../../lib/charts";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import data from "~/data/demographics/indigenous.json";
+import { tipRows } from "~/lib/charts";
 
 const GROUPS = [
 	{ key: "firstNations", label: "First Nations", color: "var(--tn-data-cat-1)" },

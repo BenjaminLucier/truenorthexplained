@@ -5,7 +5,7 @@ import {
 	type MentioningEvent,
 	RELATED_WEIGHTS,
 	rankRelated,
-} from "../../src/lib/related";
+} from "~/lib/related";
 
 const m = (o: Record<string, string[]>) => new Map(Object.entries(o));
 

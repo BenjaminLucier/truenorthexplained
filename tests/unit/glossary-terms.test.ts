@@ -10,7 +10,7 @@ import {
 	readTermFiles,
 	splitFrontMatter,
 	type TermFile,
-} from "../../src/lib/glossary-terms";
+} from "~/lib/glossary-terms";
 
 const file = (front: string, body = "") => `---\n${front}\n---\n${body ? `\n${body}\n` : ""}`;
 

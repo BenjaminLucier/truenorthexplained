@@ -7,11 +7,11 @@
  *
  *   <tn-widget name="election-turnout"></tn-widget>
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import TimePlot from "../../components/charts/time-plot.astro";
-import { linePath } from "../../lib/charts";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import TimePlot from "~/components/charts/time-plot.astro";
+import { linePath } from "~/lib/charts";
 import {
 	ecTurnoutUrl,
 	electionBands,
@@ -23,9 +23,9 @@ import {
 	voteHistoryUrl,
 	xOf,
 	xPct,
-} from "../../lib/election-history";
-import { uniqueId } from "../../lib/ids";
-import { formatNumber } from "../../lib/reference";
+} from "~/lib/election-history";
+import { uniqueId } from "~/lib/ids";
+import { formatNumber } from "~/lib/reference";
 
 const id = uniqueId(Astro, "turnout", "history");
 const H = 220;

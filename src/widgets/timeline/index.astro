@@ -28,11 +28,11 @@
  * groups distinct. Eras use the sequential data scale, lighter for older eras.
  */
 import { createHash } from "node:crypto";
-import Icon from "../../components/icon.astro";
-import Portrait from "../../components/portrait.astro";
-import { allEntities, eras as allEras, type Case, type Event, getEntity } from "../../lib/entities";
-import { inlineMarkdown } from "../../lib/inline-markdown";
-import { allPages, href, modules } from "../../lib/site";
+import Icon from "~/components/icon.astro";
+import Portrait from "~/components/portrait.astro";
+import { allEntities, eras as allEras, type Case, type Event, getEntity } from "~/lib/entities";
+import { inlineMarkdown } from "~/lib/inline-markdown";
+import { allPages, href, modules } from "~/lib/site";
 import { caseEras, casesOnPage, eventEras, type Lookup } from "./entities";
 import {
 	charterGroups,

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { slugify, uniqueId } from "../../src/lib/ids";
-import { sitePathFromEntry } from "../../src/lib/paths";
+import { slugify, uniqueId } from "~/lib/ids";
+import { sitePathFromEntry } from "~/lib/paths";
 
 describe("slugify", () => {
 	it("makes lowercase ASCII words joined by hyphens", () => {

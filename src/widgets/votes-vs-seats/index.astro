@@ -3,7 +3,7 @@
  * Each party's share of the national vote against its share of seats in the
  * 2025 general election: the first-past-the-post effect.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
+import ChartCard from "~/components/charts/chart-card.astro";
 import {
 	formatNumber,
 	formatPct,
@@ -13,7 +13,7 @@ import {
 	PROVINCES,
 	provinceResults,
 	ridingsMeta,
-} from "../../lib/elections";
+} from "~/lib/elections";
 
 const rows = nationalResult.parties
 	.filter((p) => p.votes > 0)

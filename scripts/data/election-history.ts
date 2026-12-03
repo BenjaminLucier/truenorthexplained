@@ -35,11 +35,7 @@
  */
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
-import {
-	FEDERAL_FAMILIES,
-	FEDERAL_PARTY_KEYS,
-	type FederalFamily,
-} from "../../src/lib/party-families.ts";
+import { FEDERAL_FAMILIES, FEDERAL_PARTY_KEYS, type FederalFamily } from "~/lib/party-families.ts";
 import { politeFetch } from "../grounding/http.ts";
 import {
 	DATA,

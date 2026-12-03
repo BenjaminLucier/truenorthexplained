@@ -12,7 +12,7 @@ import {
 	prices,
 	provincePopulation,
 	toReal,
-} from "../../src/lib/money";
+} from "~/lib/money";
 import {
 	buildDate,
 	formatDate,
@@ -25,7 +25,7 @@ import {
 	termDays,
 	totalDays,
 	yearFraction,
-} from "../../src/lib/reference";
+} from "~/lib/reference";
 
 describe("money formatting", () => {
 	it("formatMillions follows the documented examples", () => {

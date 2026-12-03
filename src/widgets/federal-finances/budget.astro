@@ -1,9 +1,9 @@
 ---
 /** Where the money comes from and where it goes, in the latest fiscal year. */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import { tipRows } from "../../lib/charts";
-import { finances, formatDollars, formatMillions } from "../../lib/money";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import { tipRows } from "~/lib/charts";
+import { finances, formatDollars, formatMillions } from "~/lib/money";
 
 const L = finances.latest;
 const people = L.population;

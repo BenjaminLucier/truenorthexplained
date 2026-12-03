@@ -8,7 +8,7 @@
  * Pure functions: the registry lookups, page titles and the inline-markdown
  * renderer come in through `Lookup`, so tests can run them directly.
  */
-import type { Case, Entity, Era, Event } from "../../lib/entities";
+import type { Case, Entity, Era, Event } from "~/lib/entities";
 import {
 	anchorBase,
 	charterGroups,

@@ -8,7 +8,7 @@ import {
 	sortEras,
 	textOf,
 	uniqueIds,
-} from "../../src/widgets/timeline/parse";
+} from "~/widgets/timeline/parse";
 
 describe("textOf and slugify", () => {
 	it("textOf strips tags, decodes entities and collapses spaces", () => {

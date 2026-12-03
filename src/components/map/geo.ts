@@ -19,11 +19,11 @@ import {
 } from "d3-geo";
 import type { Feature, FeatureCollection, GeoJsonProperties, MultiPolygon, Polygon } from "geojson";
 import { feature } from "topojson-client";
-import provincesTopo from "../../data/geo/provinces.topo.json";
-import ridingsTopo from "../../data/geo/ridings.topo.json";
-import treatiesTopo from "../../data/geo/treaties.topo.json";
-import populationData from "../../data/population/provinces.json";
-import { PROVINCES, type ProvinceCode } from "../../lib/elections-constants";
+import provincesTopo from "~/data/geo/provinces.topo.json";
+import ridingsTopo from "~/data/geo/ridings.topo.json";
+import treatiesTopo from "~/data/geo/treaties.topo.json";
+import populationData from "~/data/population/provinces.json";
+import { PROVINCES, type ProvinceCode } from "~/lib/elections-constants";
 
 export type ProvinceProps = {
 	/** PRUID, e.g. "35". */

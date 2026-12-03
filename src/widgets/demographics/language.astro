@@ -4,11 +4,11 @@
  * census, for Canada, Quebec, New Brunswick and Ontario: four small line
  * charts on one 0–100% scale. Data: src/data/demographics/language.json.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import data from "../../data/demographics/language.json";
-import { linePath, scale, tipRows } from "../../lib/charts";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import data from "~/data/demographics/language.json";
+import { linePath, scale, tipRows } from "~/lib/charts";
 
 const SERIES = [
 	{ key: "englishPct", label: "English", color: "var(--tn-data-cat-1)" },

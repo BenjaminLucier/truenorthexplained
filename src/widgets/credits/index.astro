@@ -6,9 +6,9 @@
  *   <tn-widget name="credits" data-part="datasets"></tn-widget>
  *   <tn-widget name="credits" data-part="flags"></tn-widget>
  */
-import Portrait from "../../components/portrait.astro";
-import { portraits, portraitsMeta } from "../../lib/portraits";
-import { datasets, flags, formatDate } from "../../lib/reference";
+import Portrait from "~/components/portrait.astro";
+import { portraits, portraitsMeta } from "~/lib/portraits";
+import { datasets, flags, formatDate } from "~/lib/reference";
 
 interface Props {
 	part: "datasets" | "flags" | "portraits";

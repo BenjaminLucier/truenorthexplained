@@ -5,11 +5,11 @@
  * works without JavaScript) shows either year or both, with the earlier year
  * as an outline over the later one. Data: src/data/demographics/age-pyramid.json.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import Legend from "../../components/charts/legend.astro";
-import data from "../../data/demographics/age-pyramid.json";
-import { niceMax, tipRows } from "../../lib/charts";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
+import data from "~/data/demographics/age-pyramid.json";
+import { niceMax, tipRows } from "~/lib/charts";
 
 const [then, now] = data.years as [(typeof data.years)[number], (typeof data.years)[number]];
 const share = (n: number, total: number) => (100 * n) / total;

@@ -28,7 +28,7 @@
  */
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
-import type { ProvincialFamily } from "../../src/lib/party-families.ts";
+import type { ProvincialFamily } from "~/lib/party-families.ts";
 import { mediawiki } from "../grounding/http.ts";
 import { DATA, ROOT, writeDataset } from "../grounding/util.ts";
 import { PROVINCES, sparql } from "../grounding/wikidata.ts";

@@ -5,9 +5,9 @@
  *
  *   <tn-widget name="election-house-size"></tn-widget>
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import ChartTip from "../../components/charts/chart-tip.astro";
-import TimePlot from "../../components/charts/time-plot.astro";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import TimePlot from "~/components/charts/time-plot.astro";
 import {
 	electionBands,
 	elections,
@@ -15,8 +15,8 @@ import {
 	historyMeta,
 	wikiListUrl,
 	xPct,
-} from "../../lib/election-history";
-import { uniqueId } from "../../lib/ids";
+} from "~/lib/election-history";
+import { uniqueId } from "~/lib/ids";
 
 const id = uniqueId(Astro, "house", "history");
 const H = 180;

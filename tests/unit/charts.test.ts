@@ -10,7 +10,7 @@ import {
 	pct,
 	scale,
 	tipRows,
-} from "../../src/lib/charts";
+} from "~/lib/charts";
 
 describe("scale", () => {
 	it("maps a domain linearly onto a range, including reversed ranges", () => {

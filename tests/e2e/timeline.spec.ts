@@ -5,7 +5,7 @@
  * also fails on console errors and bad requests.
  */
 import { expect, type Page, test } from "@playwright/test";
-import { getEntity } from "../../src/lib/entities";
+import { getEntity } from "~/lib/entities";
 import { watchPage } from "./helpers";
 
 let problems: string[] = [];

@@ -1,9 +1,9 @@
 ---
 /** Federal revenue and spending as a share of GDP, the gap between them, and the deficit or surplus. */
-import ChartCard from "../../components/charts/chart-card.astro";
-import Legend from "../../components/charts/legend.astro";
-import SeriesChart from "../../components/charts/series-chart.astro";
-import { finances, formatMillions } from "../../lib/money";
+import ChartCard from "~/components/charts/chart-card.astro";
+import Legend from "~/components/charts/legend.astro";
+import SeriesChart from "~/components/charts/series-chart.astro";
+import { finances, formatMillions } from "~/lib/money";
 import { ERAS, first, last, pct1, SOURCE_NOTE, X_MAX, X_MIN, X_TICKS, years } from "./eras";
 
 const REV = "var(--tn-data-cat-1)";

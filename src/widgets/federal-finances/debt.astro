@@ -1,9 +1,9 @@
 ---
 /** Federal debt as a share of GDP: gross debt before 1966-67, the accumulated deficit after. */
-import ChartCard from "../../components/charts/chart-card.astro";
-import Legend from "../../components/charts/legend.astro";
-import SeriesChart from "../../components/charts/series-chart.astro";
-import { finances, formatMillions } from "../../lib/money";
+import ChartCard from "~/components/charts/chart-card.astro";
+import Legend from "~/components/charts/legend.astro";
+import SeriesChart from "~/components/charts/series-chart.astro";
+import { finances, formatMillions } from "~/lib/money";
 import { ERAS, last, pct1, X_MAX, X_MIN, X_TICKS, years } from "./eras";
 
 const DEBT = "var(--tn-data-cat-7)";

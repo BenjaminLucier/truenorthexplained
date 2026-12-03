@@ -11,8 +11,8 @@ import {
 	type ProvinceCode,
 	ridings,
 	winners,
-} from "../../lib/elections";
-import { elected2025Qids, memberQids, photoCredit, portraitFor } from "../../lib/portraits";
+} from "~/lib/elections";
+import { elected2025Qids, memberQids, photoCredit, portraitFor } from "~/lib/portraits";
 
 export const ELECTION_DATE = "2025-04-28";
 

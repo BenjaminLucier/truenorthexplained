@@ -19,10 +19,10 @@
  * non-partisan or consensus government. Hatching marks years with no
  * premier or government leader.
  */
-import ChartCard from "../../components/charts/chart-card.astro";
-import { buildDate, PROVINCIAL, type ProvincialFamily } from "../../lib/election-history";
-import { uniqueId } from "../../lib/ids";
-import { governmentRuns, longestRun, runYears } from "../../lib/province-profile";
+import ChartCard from "~/components/charts/chart-card.astro";
+import { buildDate, PROVINCIAL, type ProvincialFamily } from "~/lib/election-history";
+import { uniqueId } from "~/lib/ids";
+import { governmentRuns, longestRun, runYears } from "~/lib/province-profile";
 import Ribbon from "./ribbon.astro";
 import RibbonTable from "./ribbon-table.astro";
 import { governmentsFor, RIBBON_ORDER } from "./rows";

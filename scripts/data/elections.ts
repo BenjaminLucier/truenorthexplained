@@ -30,7 +30,7 @@ import {
 	PROVINCES,
 	type ProvinceCode,
 	provinceByName,
-} from "../../src/lib/elections-constants.ts";
+} from "~/lib/elections-constants.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
 const UA = "tne-data-scripts/1.0 (educational static site build script)";

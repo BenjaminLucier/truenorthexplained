@@ -6,10 +6,10 @@
  */
 import { markdownToHtml } from "satteri";
 import { describe, expect, it } from "vitest";
-import { getFact } from "../../src/lib/facts";
-import { inlineMarkdown } from "../../src/lib/inline-markdown";
-import { entityLinks } from "../../src/plugins/entities";
-import { facts } from "../../src/plugins/facts";
+import { getFact } from "~/lib/facts";
+import { inlineMarkdown } from "~/lib/inline-markdown";
+import { entityLinks } from "~/plugins/entities";
+import { facts } from "~/plugins/facts";
 
 const render = (md: string) =>
 	markdownToHtml(md, {

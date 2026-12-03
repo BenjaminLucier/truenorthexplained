@@ -1,12 +1,12 @@
 ---
-import { uniqueId } from "../../lib/ids";
+import { uniqueId } from "~/lib/ids";
 /**
  * "What is a dollar from year X worth today?" Pick a year and an amount; the
  * consumer price index converts it to the latest month's dollars. The page
  * renders a worked example at build time, and the script recalculates as the
  * reader types, entirely in the browser.
  */
-import { formatMonth, prices } from "../../lib/money";
+import { formatMonth, prices } from "~/lib/money";
 
 const annual = prices.cpi.annual;
 const now = prices.cpi.latestMonth;

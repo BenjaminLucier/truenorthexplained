@@ -6,7 +6,7 @@
  * Only the district number is kept per riding; names come from the results.
  */
 import type { APIRoute } from "astro";
-import topo from "../../data/geo/ridings.topo.json";
+import topo from "~/data/geo/ridings.topo.json";
 
 type Geometry = { properties?: { fed: number } & Record<string, unknown> };
 

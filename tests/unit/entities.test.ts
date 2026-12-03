@@ -25,8 +25,8 @@ import {
 	labelFor,
 	type Person,
 	resetEntities,
-} from "../../src/lib/entities";
-import { setProjectRoot } from "../../src/lib/project-root";
+} from "~/lib/entities";
+import { setProjectRoot } from "~/lib/project-root";
 
 // ---------------------------------------------------------------------------
 // Fixture trees

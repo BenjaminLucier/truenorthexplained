@@ -9,7 +9,8 @@
 		"esModuleInterop": true,
 		// Scripts and tests import siblings by their real `.ts` names.
 		"allowImportingTsExtensions": true,
-		"types": ["node"]
+		"types": ["node"],
+		"paths": { "~/*": ["./src/*"] }
 	},
 	// Type-checks .astro files under TypeScript 7.1 (replaces `astro check`).
 	"contentMappers": [{ "package": "@astrojs/ts-content-mapper", "extensions": [".astro"] }]

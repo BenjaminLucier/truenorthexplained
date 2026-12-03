@@ -6,7 +6,7 @@
  * The rule under test: a takeaway says only what its inputs show.
  */
 import { describe, expect, it } from "vitest";
-import { PROVINCE_CODES, PROVINCES } from "../../src/lib/elections-constants";
+import { PROVINCE_CODES, PROVINCES } from "~/lib/elections-constants";
 import {
 	averagePerPerson,
 	electionTakeaway,
@@ -43,8 +43,8 @@ import {
 	voteShare,
 	winnerPct,
 	withArticle,
-} from "../../src/lib/province-profile";
-import { provinceProfile } from "../../src/widgets/province-profile/data";
+} from "~/lib/province-profile";
+import { provinceProfile } from "~/widgets/province-profile/data";
 
 // ---------------------------------------------------------------------------
 // Wording helpers

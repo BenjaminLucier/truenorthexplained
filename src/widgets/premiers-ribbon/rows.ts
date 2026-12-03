@@ -8,8 +8,8 @@ import {
 	type ProvinceGovernments,
 	provinceGovernments,
 	when,
-} from "../../lib/election-history";
-import { PROVINCE_CODES, PROVINCES, type ProvinceCode } from "../../lib/elections-constants";
+} from "~/lib/election-history";
+import { PROVINCE_CODES, PROVINCES, type ProvinceCode } from "~/lib/elections-constants";
 
 /** East to west, then the territories: Statistics Canada's order. */
 export const RIBBON_ORDER: { slug: string; code: ProvinceCode }[] = PROVINCE_CODES.map((code) => ({
