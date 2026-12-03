@@ -9,11 +9,11 @@
  * data-chart: balance (revenue, spending and the deficit) | debt | budget (where the money goes)
  */
 import Balance from "./Balance.astro";
-import Debt from "./Debt.astro";
 import Budget from "./Budget.astro";
+import Debt from "./Debt.astro";
 
 interface Props {
-  chart: "balance" | "debt" | "budget";
+	chart: "balance" | "debt" | "budget";
 }
 const { chart } = Astro.props;
 ---

@@ -12,153 +12,153 @@ type Procedure = "general" | "unanimity" | "some" | "parliament" | "province";
 
 const LAWS = "https://laws-lois.justice.gc.ca/eng/const/page-13.html";
 const procedures: Record<Procedure, { name: string; who: string }> = {
-  general: {
-    name: "The general procedure (7/50)",
-    who: "The Senate and the House of Commons, plus at least 7 provinces with at least 50% of the population of all the provinces.",
-  },
-  unanimity: {
-    name: "Unanimity",
-    who: "The Senate, the House of Commons and all ten provincial legislatures.",
-  },
-  some: {
-    name: "Some but not all provinces",
-    who: "The Senate, the House of Commons and the legislature of each province affected.",
-  },
-  parliament: {
-    name: "Parliament alone",
-    who: "Parliament, by an ordinary Act.",
-  },
-  province: {
-    name: "A province alone",
-    who: "That province's legislature, by an ordinary Act.",
-  },
+	general: {
+		name: "The general procedure (7/50)",
+		who: "The Senate and the House of Commons, plus at least 7 provinces with at least 50% of the population of all the provinces.",
+	},
+	unanimity: {
+		name: "Unanimity",
+		who: "The Senate, the House of Commons and all ten provincial legislatures.",
+	},
+	some: {
+		name: "Some but not all provinces",
+		who: "The Senate, the House of Commons and the legislature of each province affected.",
+	},
+	parliament: {
+		name: "Parliament alone",
+		who: "Parliament, by an ordinary Act.",
+	},
+	province: {
+		name: "A province alone",
+		who: "That province's legislature, by an ordinary Act.",
+	},
 };
 
 interface Change {
-  id: string;
-  label: string;
-  procedure: Procedure;
-  section: string;
-  anchor: string;
-  why: string;
-  /** For "some" and "province": which provinces to light up (an illustration). */
-  affected?: string[];
-  affectedNote?: string;
+	id: string;
+	label: string;
+	procedure: Procedure;
+	section: string;
+	anchor: string;
+	why: string;
+	/** For "some" and "province": which provinces to light up (an illustration). */
+	affected?: string[];
+	affectedNote?: string;
 }
 
 const changes: Change[] = [
-  {
-    id: "monarchy",
-    label: "Abolish the monarchy",
-    procedure: "unanimity",
-    section: "s. 41(a)",
-    anchor: "s-41",
-    why: "Anything affecting the office of the King, the Governor General or a Lieutenant Governor needs every province to agree.",
-  },
-  {
-    id: "senate-abolish",
-    label: "Abolish the Senate",
-    procedure: "unanimity",
-    section: "s. 41(e)",
-    anchor: "s-41",
-    why: "In 2014 the Supreme Court said abolishing the Senate would change how the amending formula itself works, so it needs unanimity.",
-  },
-  {
-    id: "scc",
-    label: "Change the Supreme Court's makeup",
-    procedure: "unanimity",
-    section: "s. 41(d)",
-    anchor: "s-41",
-    why: "The composition of the Supreme Court, including the rule that at least three of the nine judges come from Quebec, is protected by unanimity (confirmed by the Supreme Court in 2014).",
-  },
-  {
-    id: "formula",
-    label: "Change the amending formula",
-    procedure: "unanimity",
-    section: "s. 41(e)",
-    anchor: "s-41",
-    why: "Changing the rules for changing the Constitution needs every province.",
-  },
-  {
-    id: "senate-powers",
-    label: "Change the Senate's powers",
-    procedure: "general",
-    section: "s. 42(1)(b)",
-    anchor: "s-42",
-    why: "Section 42 lists the Senate's powers among the matters that always use the 7/50 procedure. No province can opt out.",
-  },
-  {
-    id: "senate-elections",
-    label: "Elect senators",
-    procedure: "general",
-    section: "s. 42(1)(b)",
-    anchor: "s-42",
-    why: "How senators are selected is protected by s. 42. In 2014 the Supreme Court said Parliament can't create Senate elections on its own.",
-  },
-  {
-    id: "new-province",
-    label: "Create a new province",
-    procedure: "general",
-    section: "s. 42(1)(f)",
-    anchor: "s-42",
-    why: "Creating new provinces, for example from a territory, is on the s. 42 list, so it needs 7/50.",
-  },
-  {
-    id: "charter",
-    label: "Add a new right to the Charter",
-    procedure: "general",
-    section: "s. 38",
-    anchor: "s-38",
-    why: "Anything not covered by another procedure uses the general one.",
-  },
-  {
-    id: "boundary",
-    label: "Move the boundary between two provinces",
-    procedure: "some",
-    section: "s. 43(a)",
-    anchor: "s-43",
-    why: "A boundary change only concerns the provinces on either side of it.",
-    affected: ["saskatchewan", "manitoba"],
-    affectedNote: "For example, Saskatchewan and Manitoba.",
-  },
-  {
-    id: "rename",
-    label: "Rename a province",
-    procedure: "some",
-    section: "s. 43",
-    anchor: "s-43",
-    why: "A provision that applies to only one province. Newfoundland became Newfoundland and Labrador this way in 2001.",
-    affected: ["newfoundland-and-labrador"],
-    affectedNote: "In 2001, Newfoundland and Labrador.",
-  },
-  {
-    id: "nb-language",
-    label: "Change language rights in one province",
-    procedure: "some",
-    section: "s. 43(b)",
-    anchor: "s-43",
-    why: "Language rules that apply within one province need only that province. In 1993, s. 16.1 on New Brunswick's English and French communities was added this way.",
-    affected: ["new-brunswick"],
-    affectedNote: "In 1993, New Brunswick.",
-  },
-  {
-    id: "commons-seats",
-    label: "Change how Commons seats are shared out",
-    procedure: "parliament",
-    section: "s. 44",
-    anchor: "s-44",
-    why: "Parliament can change the federal institutions itself, within limits: each province's guaranteed minimum number of MPs (s. 41(b)) and proportionate representation (s. 42(1)(a)) are protected.",
-  },
-  {
-    id: "provincial-constitution",
-    label: "Change a province's own constitution",
-    procedure: "province",
-    section: "s. 45",
-    anchor: "s-45",
-    why: "A province can change its own constitution by an ordinary law, except the office of the Lieutenant Governor (s. 41). Quebec in 2022 and Saskatchewan in 2023 added sections about themselves this way.",
-    affected: ["quebec"],
-    affectedNote: "For example, Quebec in 2022.",
-  },
+	{
+		id: "monarchy",
+		label: "Abolish the monarchy",
+		procedure: "unanimity",
+		section: "s. 41(a)",
+		anchor: "s-41",
+		why: "Anything affecting the office of the King, the Governor General or a Lieutenant Governor needs every province to agree.",
+	},
+	{
+		id: "senate-abolish",
+		label: "Abolish the Senate",
+		procedure: "unanimity",
+		section: "s. 41(e)",
+		anchor: "s-41",
+		why: "In 2014 the Supreme Court said abolishing the Senate would change how the amending formula itself works, so it needs unanimity.",
+	},
+	{
+		id: "scc",
+		label: "Change the Supreme Court's makeup",
+		procedure: "unanimity",
+		section: "s. 41(d)",
+		anchor: "s-41",
+		why: "The composition of the Supreme Court, including the rule that at least three of the nine judges come from Quebec, is protected by unanimity (confirmed by the Supreme Court in 2014).",
+	},
+	{
+		id: "formula",
+		label: "Change the amending formula",
+		procedure: "unanimity",
+		section: "s. 41(e)",
+		anchor: "s-41",
+		why: "Changing the rules for changing the Constitution needs every province.",
+	},
+	{
+		id: "senate-powers",
+		label: "Change the Senate's powers",
+		procedure: "general",
+		section: "s. 42(1)(b)",
+		anchor: "s-42",
+		why: "Section 42 lists the Senate's powers among the matters that always use the 7/50 procedure. No province can opt out.",
+	},
+	{
+		id: "senate-elections",
+		label: "Elect senators",
+		procedure: "general",
+		section: "s. 42(1)(b)",
+		anchor: "s-42",
+		why: "How senators are selected is protected by s. 42. In 2014 the Supreme Court said Parliament can't create Senate elections on its own.",
+	},
+	{
+		id: "new-province",
+		label: "Create a new province",
+		procedure: "general",
+		section: "s. 42(1)(f)",
+		anchor: "s-42",
+		why: "Creating new provinces, for example from a territory, is on the s. 42 list, so it needs 7/50.",
+	},
+	{
+		id: "charter",
+		label: "Add a new right to the Charter",
+		procedure: "general",
+		section: "s. 38",
+		anchor: "s-38",
+		why: "Anything not covered by another procedure uses the general one.",
+	},
+	{
+		id: "boundary",
+		label: "Move the boundary between two provinces",
+		procedure: "some",
+		section: "s. 43(a)",
+		anchor: "s-43",
+		why: "A boundary change only concerns the provinces on either side of it.",
+		affected: ["saskatchewan", "manitoba"],
+		affectedNote: "For example, Saskatchewan and Manitoba.",
+	},
+	{
+		id: "rename",
+		label: "Rename a province",
+		procedure: "some",
+		section: "s. 43",
+		anchor: "s-43",
+		why: "A provision that applies to only one province. Newfoundland became Newfoundland and Labrador this way in 2001.",
+		affected: ["newfoundland-and-labrador"],
+		affectedNote: "In 2001, Newfoundland and Labrador.",
+	},
+	{
+		id: "nb-language",
+		label: "Change language rights in one province",
+		procedure: "some",
+		section: "s. 43(b)",
+		anchor: "s-43",
+		why: "Language rules that apply within one province need only that province. In 1993, s. 16.1 on New Brunswick's English and French communities was added this way.",
+		affected: ["new-brunswick"],
+		affectedNote: "In 1993, New Brunswick.",
+	},
+	{
+		id: "commons-seats",
+		label: "Change how Commons seats are shared out",
+		procedure: "parliament",
+		section: "s. 44",
+		anchor: "s-44",
+		why: "Parliament can change the federal institutions itself, within limits: each province's guaranteed minimum number of MPs (s. 41(b)) and proportionate representation (s. 42(1)(a)) are protected.",
+	},
+	{
+		id: "provincial-constitution",
+		label: "Change a province's own constitution",
+		procedure: "province",
+		section: "s. 45",
+		anchor: "s-45",
+		why: "A province can change its own constitution by an ordinary law, except the office of the Lieutenant Governor (s. 41). Quebec in 2022 and Saskatchewan in 2023 added sections about themselves this way.",
+		affected: ["quebec"],
+		affectedNote: "For example, Quebec in 2022.",
+	},
 ];
 
 const provinces = population.provinces;

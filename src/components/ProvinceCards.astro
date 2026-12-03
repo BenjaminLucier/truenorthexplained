@@ -3,8 +3,8 @@ import { href, provinces } from "../lib/site";
 
 const list = await provinces();
 const groups = [
-  { title: "Provinces", items: list.filter((p) => p.data.type === "province") },
-  { title: "Territories", items: list.filter((p) => p.data.type === "territory") },
+	{ title: "Provinces", items: list.filter((p) => p.data.type === "province") },
+	{ title: "Territories", items: list.filter((p) => p.data.type === "territory") },
 ];
 ---
 

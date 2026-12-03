@@ -1,4 +1,7 @@
 ---
+import { geoPath } from "d3-geo";
+import type { Feature } from "geojson";
+import { uniqueId } from "../../lib/ids";
 /**
  * A map of Canada (and only Canada), rendered to SVG at build time.
  *
@@ -35,177 +38,180 @@
  * strings: use Tailwind utilities (fill-accent, stroke-primary) or :global()
  * selectors, since Astro's scoped styles from the parent won't reach them.
  */
-import type { MapFeature, Bounds } from "./geo";
+import type { Bounds, MapFeature } from "./geo";
 import { boundsOutline, canadaProjection, featuresInBounds, pathData } from "./geo";
-import type { Feature } from "geojson";
-import { geoPath } from "d3-geo";
-import { uniqueId } from "../../lib/ids";
 
 export interface MapItem {
-  /** Makes the feature a link. */
-  href?: string;
-  /** Accessible name: aria-label on the link, or a <title> tooltip when there's no link. */
-  label?: string;
-  /** Extra classes on the <path> (or on the <a> wrapping it, see `linkClass`). */
-  class?: string;
-  /** Classes on the <a>, when there's a link. */
-  linkClass?: string;
-  /** A CSS colour, normally a token: "var(--tn-data-seq-3)". Sets --map-fill on the path. */
-  fill?: string;
-  /** Drawn last, with the `is-highlighted` class. */
-  highlight?: boolean;
-  /** data-* attributes for the path (or the link), without the "data-" prefix. */
-  data?: Record<string, string | number | undefined>;
-  /** Extra attributes for the link (e.g. aria-describedby). */
-  linkAttrs?: Record<string, string | undefined>;
-  /**
-   * Draw a ring around the feature so it can be found at small sizes: true
-   * always, "auto" only when it's under 12 viewBox units across.
-   */
-  marker?: boolean | "auto";
-  /** Skip this feature entirely. */
-  hidden?: boolean;
+	/** Makes the feature a link. */
+	href?: string;
+	/** Accessible name: aria-label on the link, or a <title> tooltip when there's no link. */
+	label?: string;
+	/** Extra classes on the <path> (or on the <a> wrapping it, see `linkClass`). */
+	class?: string;
+	/** Classes on the <a>, when there's a link. */
+	linkClass?: string;
+	/** A CSS colour, normally a token: "var(--tn-data-seq-3)". Sets --map-fill on the path. */
+	fill?: string;
+	/** Drawn last, with the `is-highlighted` class. */
+	highlight?: boolean;
+	/** data-* attributes for the path (or the link), without the "data-" prefix. */
+	data?: Record<string, string | number | undefined>;
+	/** Extra attributes for the link (e.g. aria-describedby). */
+	linkAttrs?: Record<string, string | undefined>;
+	/**
+	 * Draw a ring around the feature so it can be found at small sizes: true
+	 * always, "auto" only when it's under 12 viewBox units across.
+	 */
+	marker?: boolean | "auto";
+	/** Skip this feature entirely. */
+	hidden?: boolean;
 }
 
 interface Props {
-  features: MapFeature<any>[];
-  /** How to draw each feature. Defaults to a plain, unlabelled path. */
-  item?: (feature: MapFeature<any>, index: number) => MapItem;
-  /** Accessible title. Required: every map needs a name. */
-  title: string;
-  /**
-   * Show the title as the browser's hover tooltip (an SVG <title>). Default true.
-   * Set false for small decorative maps: the name goes in aria-label instead.
-   */
-  tooltip?: boolean;
-  /** Longer description for screen readers. */
-  desc?: string;
-  /** viewBox width. */
-  width?: number;
-  /** viewBox height. Omit to take the natural height of the fitted map at `width`. */
-  height?: number;
-  /** Space around the map, in viewBox units. */
-  padding?: number;
-  /** Fit to these features instead of all of `features`. */
-  fitTo?: MapFeature[];
-  /**
-   * An inset: [west, south, east, north] in degrees. The map is fitted to this
-   * box, features outside it are skipped and the rest are clipped to the view.
-   */
-  bounds?: Bounds;
-  /** Decimal places in path data, in viewBox units. 0 is plenty for small or dense maps. */
-  precision?: number;
-  /**
-   * Skip rings (islands, lakes) smaller than this many square viewBox units.
-   * Every feature keeps its largest ring regardless. Default 1.
-   */
-  minArea?: number;
-  /** Drop points closer than this to the previous point, in viewBox units. Default 1 (about a pixel). */
-  tolerance?: number;
-  /** Features drawn underneath without links or labels (e.g. province outlines under an inset). */
-  context?: MapFeature[];
-  /** Class for each context path. */
-  contextClass?: string;
-  /** Features drawn on top without links or labels (e.g. province borders over thematic areas). */
-  overlay?: MapFeature[];
-  /** Extra class for each overlay path (they always have `map-overlay`). */
-  overlayClass?: string;
-  /** "img" for a purely decorative or locator map with no links. Defaults to a group when any feature links. */
-  role?: "img" | "group";
-  /** Unique prefix for ids (title, desc). Needed when two maps share a page. */
-  id?: string;
-  class?: string;
-  /** Attributes for the <svg>. */
-  [attr: `data-${string}`]: string | undefined;
+	features: MapFeature<any>[];
+	/** How to draw each feature. Defaults to a plain, unlabelled path. */
+	item?: (feature: MapFeature<any>, index: number) => MapItem;
+	/** Accessible title. Required: every map needs a name. */
+	title: string;
+	/**
+	 * Show the title as the browser's hover tooltip (an SVG <title>). Default true.
+	 * Set false for small decorative maps: the name goes in aria-label instead.
+	 */
+	tooltip?: boolean;
+	/** Longer description for screen readers. */
+	desc?: string;
+	/** viewBox width. */
+	width?: number;
+	/** viewBox height. Omit to take the natural height of the fitted map at `width`. */
+	height?: number;
+	/** Space around the map, in viewBox units. */
+	padding?: number;
+	/** Fit to these features instead of all of `features`. */
+	fitTo?: MapFeature[];
+	/**
+	 * An inset: [west, south, east, north] in degrees. The map is fitted to this
+	 * box, features outside it are skipped and the rest are clipped to the view.
+	 */
+	bounds?: Bounds;
+	/** Decimal places in path data, in viewBox units. 0 is plenty for small or dense maps. */
+	precision?: number;
+	/**
+	 * Skip rings (islands, lakes) smaller than this many square viewBox units.
+	 * Every feature keeps its largest ring regardless. Default 1.
+	 */
+	minArea?: number;
+	/** Drop points closer than this to the previous point, in viewBox units. Default 1 (about a pixel). */
+	tolerance?: number;
+	/** Features drawn underneath without links or labels (e.g. province outlines under an inset). */
+	context?: MapFeature[];
+	/** Class for each context path. */
+	contextClass?: string;
+	/** Features drawn on top without links or labels (e.g. province borders over thematic areas). */
+	overlay?: MapFeature[];
+	/** Extra class for each overlay path (they always have `map-overlay`). */
+	overlayClass?: string;
+	/** "img" for a purely decorative or locator map with no links. Defaults to a group when any feature links. */
+	role?: "img" | "group";
+	/** Unique prefix for ids (title, desc). Needed when two maps share a page. */
+	id?: string;
+	class?: string;
+	/** Attributes for the <svg>. */
+	[attr: `data-${string}`]: string | undefined;
 }
 
 const {
-  features,
-  item = (): MapItem => ({}),
-  title,
-  tooltip = true,
-  desc,
-  width = 800,
-  height: givenHeight,
-  padding = 4,
-  fitTo,
-  bounds,
-  precision = 1,
-  minArea = 1,
-  tolerance = 1,
-  context = [],
-  contextClass = "map-context",
-  overlay = [],
-  overlayClass,
-  role,
-  id = uniqueId(Astro, "map", Astro.props.title),
-  class: className,
-  ...rest
+	features,
+	item = (): MapItem => ({}),
+	title,
+	tooltip = true,
+	desc,
+	width = 800,
+	height: givenHeight,
+	padding = 4,
+	fitTo,
+	bounds,
+	precision = 1,
+	minArea = 1,
+	tolerance = 1,
+	context = [],
+	contextClass = "map-context",
+	overlay = [],
+	overlayClass,
+	role,
+	id = uniqueId(Astro, "map", Astro.props.title),
+	class: className,
+	...rest
 } = Astro.props;
 
 const projection = canadaProjection();
 const fitObject = {
-  type: "FeatureCollection" as const,
-  features: (bounds ? [boundsOutline(bounds)] : (fitTo ?? features)) as Feature[],
+	type: "FeatureCollection" as const,
+	features: (bounds ? [boundsOutline(bounds)] : (fitTo ?? features)) as Feature[],
 };
 let height = givenHeight;
 if (height === undefined) {
-  // Natural height: fit to the width, then measure the projected extent.
-  projection.fitWidth(width - padding * 2, fitObject);
-  const [[, top], [, bottom]] = geoPath(projection).bounds(fitObject);
-  height = Math.ceil(bottom - top + padding * 2);
+	// Natural height: fit to the width, then measure the projected extent.
+	projection.fitWidth(width - padding * 2, fitObject);
+	const [[, top], [, bottom]] = geoPath(projection).bounds(fitObject);
+	height = Math.ceil(bottom - top + padding * 2);
 }
 projection.fitExtent(
-  [
-    [padding, padding],
-    [width - padding, height - padding],
-  ],
-  fitObject,
+	[
+		[padding, padding],
+		[width - padding, height - padding],
+	],
+	fitObject,
 );
-if (bounds) projection.clipExtent([[-2, -2], [width + 2, height + 2]]);
+if (bounds)
+	projection.clipExtent([
+		[-2, -2],
+		[width + 2, height + 2],
+	]);
 
 // A feature too small to survive rounding (a downtown riding on a national
 // map) is retried with more decimals, so every feature still gets a path.
 const paths = [0, 1, 2].map((extra) =>
-  pathData(projection, precision + extra, minArea / 4 ** extra, tolerance / 4 ** extra),
+	pathData(projection, precision + extra, minArea / 4 ** extra, tolerance / 4 ** extra),
 );
 const path = (f: MapFeature) => paths.reduce((d, p) => d || p(f), "");
 // For an inset, a cheap pre-filter on a generously widened box (the view is a
 // projected rectangle, so it shows a little more than the lon/lat box near the
 // corners). The clip extent then drops anything that's still off-screen.
 const widened = (b: Bounds): Bounds => {
-  const dx = (b[2] - b[0]) / 2;
-  const dy = (b[3] - b[1]) / 2;
-  return [b[0] - dx, b[1] - dy, b[2] + dx, b[3] + dy];
+	const dx = (b[2] - b[0]) / 2;
+	const dy = (b[3] - b[1]) / 2;
+	return [b[0] - dx, b[1] - dy, b[2] + dx, b[3] + dy];
 };
 const visible = bounds ? featuresInBounds(features, widened(bounds)) : features;
 const visibleContext = bounds ? featuresInBounds(context, widened(bounds)) : context;
 const visibleOverlay = bounds ? featuresInBounds(overlay, widened(bounds)) : overlay;
 
 const drawn = visible
-  .map((f) => ({ f, it: item(f, features.indexOf(f)) }))
-  .filter(({ it }) => !it.hidden)
-  .map(({ f, it }) => ({ f, it, d: path(f) }))
-  .filter(({ d }) => d !== "");
+	.map((f) => ({ f, it: item(f, features.indexOf(f)) }))
+	.filter(({ it }) => !it.hidden)
+	.map(({ f, it }) => ({ f, it, d: path(f) }))
+	.filter(({ d }) => d !== "");
 // Highlighted features last, so their strokes aren't covered by neighbours.
 drawn.sort((a, b) => Number(Boolean(a.it.highlight)) - Number(Boolean(b.it.highlight)));
 
 const measure = geoPath(projection);
 const round1 = (n: number) => Math.round(n * 10) / 10;
 const markers = drawn.flatMap(({ f, it }) => {
-  if (!it.marker) return [];
-  const [[x0, y0], [x1, y1]] = measure.bounds(f);
-  const size = Math.max(x1 - x0, y1 - y0);
-  if (it.marker === "auto" && size >= 12) return [];
-  return [{ cx: round1((x0 + x1) / 2), cy: round1((y0 + y1) / 2), r: round1(Math.max(size / 2 + 4, 6)) }];
+	if (!it.marker) return [];
+	const [[x0, y0], [x1, y1]] = measure.bounds(f);
+	const size = Math.max(x1 - x0, y1 - y0);
+	if (it.marker === "auto" && size >= 12) return [];
+	return [
+		{ cx: round1((x0 + x1) / 2), cy: round1((y0 + y1) / 2), r: round1(Math.max(size / 2 + 4, 6)) },
+	];
 });
 
 const dataAttrs = (data: MapItem["data"]) =>
-  Object.fromEntries(
-    Object.entries(data ?? {})
-      .filter(([, v]) => v !== undefined)
-      .map(([k, v]) => [`data-${k}`, String(v)]),
-  );
+	Object.fromEntries(
+		Object.entries(data ?? {})
+			.filter(([, v]) => v !== undefined)
+			.map(([k, v]) => [`data-${k}`, String(v)]),
+	);
 const anyLinks = drawn.some(({ it }) => it.href);
 const svgRole = role ?? (anyLinks ? "group" : "img");
 const titleId = `${id}-title`;

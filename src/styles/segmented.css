@@ -16,20 +16,20 @@
 @reference "./global.css";
 
 .tn-segmented {
-  @apply grid auto-cols-fr grid-flow-col gap-1 rounded-full border border-strong bg-surface-muted p-1;
+	@apply grid auto-cols-fr grid-flow-col gap-1 rounded-full border border-strong bg-surface-muted p-1;
 }
 .tn-segmented label {
-  @apply relative flex cursor-pointer items-center justify-center rounded-full px-3 py-2 text-center text-sm font-medium text-secondary transition-colors hover:text-primary;
+	@apply relative flex cursor-pointer items-center justify-center rounded-full px-3 py-2 text-center text-sm font-medium text-secondary transition-colors hover:text-primary;
 }
 .tn-segmented input {
-  @apply absolute inset-0 m-0 cursor-pointer appearance-none rounded-full;
+	@apply absolute inset-0 m-0 cursor-pointer appearance-none rounded-full;
 }
 .tn-segmented input:focus-visible {
-  @apply outline-2 outline-offset-2 outline-focus;
+	@apply outline-2 outline-offset-2 outline-focus;
 }
 .tn-segmented label:has(:checked) {
-  @apply bg-accent text-accent-contrast shadow-card hover:text-accent-contrast;
+	@apply bg-accent text-accent-contrast shadow-card hover:text-accent-contrast;
 }
 .tn-segmented label > span {
-  @apply pointer-events-none relative;
+	@apply pointer-events-none relative;
 }

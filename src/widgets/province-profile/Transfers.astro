@@ -18,23 +18,49 @@ import { dollars, num, possessive, withArticle } from "../../lib/province-profil
 import type { ProvinceProfile } from "./data";
 
 interface Props {
-  p: ProvinceProfile;
+	p: ProvinceProfile;
 }
 const { p } = Astro.props;
 const T = p.transfers;
 const PARTS = [
-  { key: "cht", label: "Canada Health Transfer", short: "Health", color: "var(--tn-data-cat-1)" },
-  { key: "cst", label: "Canada Social Transfer", short: "Social", color: "var(--tn-data-cat-3)" },
-  { key: "equalization", label: "Equalization", short: "Equalization", color: "var(--tn-data-cat-2)" },
-  { key: "tff", label: "Territorial Formula Financing", short: "TFF", color: "var(--tn-data-cat-4)" },
+	{ key: "cht", label: "Canada Health Transfer", short: "Health", color: "var(--tn-data-cat-1)" },
+	{ key: "cst", label: "Canada Social Transfer", short: "Social", color: "var(--tn-data-cat-3)" },
+	{
+		key: "equalization",
+		label: "Equalization",
+		short: "Equalization",
+		color: "var(--tn-data-cat-2)",
+	},
+	{
+		key: "tff",
+		label: "Territorial Formula Financing",
+		short: "TFF",
+		color: "var(--tn-data-cat-4)",
+	},
 ] as const;
 type Key = (typeof PARTS)[number]["key"];
 
 // Peers: provinces with provinces, territories with territories; then the provincial average.
-const peers = T.all.filter((r) => PROVINCES[r.province].territory === p.territory).sort((a, b) => b.total - a.total);
+const peers = T.all
+	.filter((r) => PROVINCES[r.province].territory === p.territory)
+	.sort((a, b) => b.total - a.total);
 const rows = [
-  ...peers.map((r) => ({ key: r.province, label: PROVINCES[r.province].en, short: PROVINCES[r.province].short, pp: r as Record<Key, number> & { total: number }, mine: r.province === p.code, avg: false })),
-  { key: "avg", label: "Average, all provinces", short: "Avg.", pp: T.provinceAvg as Record<Key, number> & { total: number }, mine: false, avg: true },
+	...peers.map((r) => ({
+		key: r.province,
+		label: PROVINCES[r.province].en,
+		short: PROVINCES[r.province].short,
+		pp: r as Record<Key, number> & { total: number },
+		mine: r.province === p.code,
+		avg: false,
+	})),
+	{
+		key: "avg",
+		label: "Average, all provinces",
+		short: "Avg.",
+		pp: T.provinceAvg as Record<Key, number> & { total: number },
+		mine: false,
+		avg: true,
+	},
 ];
 const used = PARTS.filter((part) => rows.some((r) => r.pp[part.key] > 0));
 const max = Math.max(...rows.map((r) => r.pp.total));

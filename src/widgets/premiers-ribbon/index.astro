@@ -20,12 +20,12 @@
  * premier or government leader.
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
+import { buildDate, PROVINCIAL, type ProvincialFamily } from "../../lib/election-history";
 import { uniqueId } from "../../lib/ids";
-import { PROVINCIAL, buildDate, type ProvincialFamily } from "../../lib/election-history";
 import { governmentRuns, longestRun, runYears } from "../../lib/province-profile";
 import Ribbon from "./Ribbon.astro";
 import RibbonTable from "./RibbonTable.astro";
-import { RIBBON_ORDER, governmentsFor } from "./rows";
+import { governmentsFor, RIBBON_ORDER } from "./rows";
 
 const id = uniqueId(Astro, "premiers", "ribbon");
 const govs = RIBBON_ORDER.map((r) => governmentsFor(r.slug));
@@ -35,15 +35,23 @@ const runs = govs.flatMap((p) => governmentRuns(p.terms, buildDate).map((r) => (
 const longest = longestRun(runs, buildDate) as (typeof runs)[number] | undefined;
 if (!longest) throw new Error("premiers-ribbon: no party governments in the data");
 const current = govs.map((p) => ({ p, t: p.terms.at(-1)! })).filter(({ t }) => t.end === null);
-const NOW: Partial<Record<ProvincialFamily, string>> = { ndp: "NDP", coalition: "centre-right coalition", autonomist: "Quebec autonomist" };
+const NOW: Partial<Record<ProvincialFamily, string>> = {
+	ndp: "NDP",
+	coalition: "centre-right coalition",
+	autonomist: "Quebec autonomist",
+};
 const partisan = new Map<ProvincialFamily, number>();
-for (const { t } of current) if (t.family !== "nonpartisan") partisan.set(t.family, (partisan.get(t.family) ?? 0) + 1);
-const consensus = current.filter(({ t }) => t.family === "nonpartisan").map(({ p }) => (p.name.startsWith("Northwest") ? `the ${p.name}` : p.name));
+for (const { t } of current)
+	if (t.family !== "nonpartisan") partisan.set(t.family, (partisan.get(t.family) ?? 0) + 1);
+const consensus = current
+	.filter(({ t }) => t.family === "nonpartisan")
+	.map(({ p }) => (p.name.startsWith("Northwest") ? `the ${p.name}` : p.name));
 const currentText =
-  [...partisan]
-    .sort((a, b) => b[1] - a[1])
-    .map(([f, n]) => `${n} ${NOW[f] ?? PROVINCIAL[f].label}`)
-    .join(", ") + (consensus.length ? `, and consensus government in ${consensus.join(" and ")}` : "");
+	[...partisan]
+		.sort((a, b) => b[1] - a[1])
+		.map(([f, n]) => `${n} ${NOW[f] ?? PROVINCIAL[f].label}`)
+		.join(", ") +
+	(consensus.length ? `, and consensus government in ${consensus.join(" and ")}` : "");
 const lede = `The longest unbroken run belongs to ${longest.p.name}'s ${longest.party}s: ${runYears(longest, buildDate)} years and ${longest.n} premiers, from ${longest.start.slice(0, 4)} to ${longest.end ? longest.end.slice(0, 4) : "today"}. Today's governments: ${currentText}.`;
 ---
 

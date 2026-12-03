@@ -6,9 +6,9 @@
 import * as icons from "lucide-static";
 
 interface Props {
-  name: keyof typeof icons;
-  class?: string | undefined;
-  label?: string | undefined;
+	name: keyof typeof icons;
+	class?: string | undefined;
+	label?: string | undefined;
 }
 
 const { name, class: className = "size-5", label } = Astro.props;
@@ -17,9 +17,10 @@ if (typeof raw !== "string") throw new Error(`Unknown icon "${String(name)}"`);
 
 const a11y = label ? `role="img" aria-label="${label}"` : `aria-hidden="true" focusable="false"`;
 // Only rewrite the root <svg> tag: inner shapes such as <rect> need their own width/height.
-const svg = raw.replace(
-  /<svg\b[^>]*>/,
-  (tag) => tag.replace(/\s(width|height|class)="[^"]*"/g, "").replace("<svg", `<svg class="${className} shrink-0" ${a11y}`),
+const svg = raw.replace(/<svg\b[^>]*>/, (tag) =>
+	tag
+		.replace(/\s(width|height|class)="[^"]*"/g, "")
+		.replace("<svg", `<svg class="${className} shrink-0" ${a11y}`),
 );
 ---
 

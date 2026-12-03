@@ -15,17 +15,25 @@
 import { X_TICKS, xOf, xPct } from "../../lib/election-history";
 
 interface Props {
-  height: number;
-  yMin: number;
-  yMax: number;
-  yTicks: number[];
-  yFormat?: (v: number) => string;
-  /** Name for the group of stops, read by screen readers. */
-  label: string;
-  /** Show only these year labels (narrow small multiples). */
-  xTicks?: number[];
+	height: number;
+	yMin: number;
+	yMax: number;
+	yTicks: number[];
+	yFormat?: (v: number) => string;
+	/** Name for the group of stops, read by screen readers. */
+	label: string;
+	/** Show only these year labels (narrow small multiples). */
+	xTicks?: number[];
 }
-const { height: H, yMin, yMax, yTicks, yFormat = (v: number) => String(v), label, xTicks = X_TICKS } = Astro.props;
+const {
+	height: H,
+	yMin,
+	yMax,
+	yTicks,
+	yFormat = (v: number) => String(v),
+	label,
+	xTicks = X_TICKS,
+} = Astro.props;
 const y = (v: number) => H - ((v - yMin) / (yMax - yMin)) * H;
 ---
 

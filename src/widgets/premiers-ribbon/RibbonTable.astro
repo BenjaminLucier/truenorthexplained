@@ -4,17 +4,26 @@
  * provinces and territories (all 13 by default), with party and dates.
  * Goes in a ChartCard's `table` slot.
  */
-import { PROVINCIAL, formatDate, premiersMeta, type ProvincialFamily } from "../../lib/election-history";
-import { RIBBON_ORDER, governmentsFor } from "./rows";
+import {
+	formatDate,
+	PROVINCIAL,
+	type ProvincialFamily,
+	premiersMeta,
+} from "../../lib/election-history";
+import { governmentsFor, RIBBON_ORDER } from "./rows";
 
 interface Props {
-  slugs?: string[];
+	slugs?: string[];
 }
 
 const { slugs } = Astro.props;
-const govs = (slugs ? RIBBON_ORDER.filter((r) => slugs.includes(r.slug)) : RIBBON_ORDER).map((r) => governmentsFor(r.slug));
+const govs = (slugs ? RIBBON_ORDER.filter((r) => slugs.includes(r.slug)) : RIBBON_ORDER).map((r) =>
+	governmentsFor(r.slug),
+);
 const single = govs.length === 1;
-const families = (Object.keys(PROVINCIAL) as ProvincialFamily[]).filter((f) => govs.some((p) => p.terms.some((t) => t.family === f)));
+const families = (Object.keys(PROVINCIAL) as ProvincialFamily[]).filter((f) =>
+	govs.some((p) => p.terms.some((t) => t.family === f)),
+);
 ---
 
 <table>

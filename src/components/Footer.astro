@@ -1,34 +1,34 @@
 ---
-import MapleLeaf from "./MapleLeaf.astro";
 import { t } from "../i18n/en";
+import MapleLeaf from "./MapleLeaf.astro";
 
 const groups = [
-  {
-    title: t.nav.learn,
-    links: [
-      { href: "/learn", label: "All modules" },
-      { href: "/tour", label: t.nav.tour },
-      { href: "/explore", label: "Maps and interactives" },
-      { href: "/ridings", label: "Ridings map" },
-      { href: "/provinces", label: t.nav.provinces },
-      { href: "/quizzes", label: t.nav.quizzes },
-    ],
-  },
-  {
-    title: t.footer.reference,
-    links: [
-      { href: "/glossary", label: t.nav.glossary },
-      { href: "/timeline", label: t.footer.timeline },
-      { href: "/myths", label: t.footer.myths },
-      { href: "/sources", label: t.footer.sources },
-      { href: "/prime-ministers", label: t.footer.primeMinisters },
-      { href: "/elections-history", label: t.footer.electionsHistory },
-      { href: "/governors-general", label: t.footer.governorsGeneral },
-      { href: "/demographics", label: t.footer.demographics },
-      { href: "/credits", label: t.footer.credits },
-      { href: "/about", label: t.footer.about },
-    ],
-  },
+	{
+		title: t.nav.learn,
+		links: [
+			{ href: "/learn", label: "All modules" },
+			{ href: "/tour", label: t.nav.tour },
+			{ href: "/explore", label: "Maps and interactives" },
+			{ href: "/ridings", label: "Ridings map" },
+			{ href: "/provinces", label: t.nav.provinces },
+			{ href: "/quizzes", label: t.nav.quizzes },
+		],
+	},
+	{
+		title: t.footer.reference,
+		links: [
+			{ href: "/glossary", label: t.nav.glossary },
+			{ href: "/timeline", label: t.footer.timeline },
+			{ href: "/myths", label: t.footer.myths },
+			{ href: "/sources", label: t.footer.sources },
+			{ href: "/prime-ministers", label: t.footer.primeMinisters },
+			{ href: "/elections-history", label: t.footer.electionsHistory },
+			{ href: "/governors-general", label: t.footer.governorsGeneral },
+			{ href: "/demographics", label: t.footer.demographics },
+			{ href: "/credits", label: t.footer.credits },
+			{ href: "/about", label: t.footer.about },
+		],
+	},
 ];
 const year = new Date().getFullYear();
 ---

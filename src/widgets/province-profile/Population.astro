@@ -5,12 +5,12 @@ import ChartTip from "../../components/charts/ChartTip.astro";
 import SeriesChart from "../../components/charts/SeriesChart.astro";
 import { compact, niceMax, niceTicks, tipRows } from "../../lib/charts";
 import { formatDate, population as quarterly, seatAllocation } from "../../lib/elections";
-import { datasets } from "../../lib/reference";
 import { num, pct, possessive, withArticle } from "../../lib/province-profile";
+import { datasets } from "../../lib/reference";
 import type { ProvinceProfile } from "./data";
 
 interface Props {
-  p: ProvinceProfile;
+	p: ProvinceProfile;
 }
 const { p } = Astro.props;
 const s = p.population;
@@ -21,34 +21,48 @@ const Name = withArticle(name).replace(/^the/, "The");
 const shareMax = Math.max(s.popShare, s.seatShare);
 const perMax = Math.max(s.perSeat, s.avgPerSeat);
 const groups = [
-  {
-    title: "Share of Canada",
-    bars: [
-      { label: "People", value: s.popShare, text: pct(s.popShare), w: s.popShare / shareMax, color: "var(--tn-data-cat-1)", note: `${num(s.population)} people, ${formatDate(s.refDate)}` },
-      {
-        label: "House seats",
-        value: s.seatShare,
-        text: pct(s.seatShare),
-        w: s.seatShare / shareMax,
-        color: "var(--tn-data-cat-2)",
-        note: `${s.seats} of ${s.totalSeats} seats`,
-      },
-    ],
-  },
-  {
-    title: "People per MP",
-    bars: [
-      { label: name, value: s.perSeat, text: num(s.perSeat), w: s.perSeat / perMax, color: "var(--tn-data-cat-1)", note: `${num(s.population)} people ÷ ${s.seats} ${s.seats === 1 ? "seat" : "seats"}` },
-      {
-        label: "Canada",
-        value: s.avgPerSeat,
-        text: num(s.avgPerSeat),
-        w: s.avgPerSeat / perMax,
-        color: "var(--tn-text-muted)",
-        note: `${num(s.canadaPopulation)} people ÷ ${s.totalSeats} seats`,
-      },
-    ],
-  },
+	{
+		title: "Share of Canada",
+		bars: [
+			{
+				label: "People",
+				value: s.popShare,
+				text: pct(s.popShare),
+				w: s.popShare / shareMax,
+				color: "var(--tn-data-cat-1)",
+				note: `${num(s.population)} people, ${formatDate(s.refDate)}`,
+			},
+			{
+				label: "House seats",
+				value: s.seatShare,
+				text: pct(s.seatShare),
+				w: s.seatShare / shareMax,
+				color: "var(--tn-data-cat-2)",
+				note: `${s.seats} of ${s.totalSeats} seats`,
+			},
+		],
+	},
+	{
+		title: "People per MP",
+		bars: [
+			{
+				label: name,
+				value: s.perSeat,
+				text: num(s.perSeat),
+				w: s.perSeat / perMax,
+				color: "var(--tn-data-cat-1)",
+				note: `${num(s.population)} people ÷ ${s.seats} ${s.seats === 1 ? "seat" : "seats"}`,
+			},
+			{
+				label: "Canada",
+				value: s.avgPerSeat,
+				text: num(s.avgPerSeat),
+				w: s.avgPerSeat / perMax,
+				color: "var(--tn-text-muted)",
+				note: `${num(s.canadaPopulation)} people ÷ ${s.totalSeats} seats`,
+			},
+		],
+	},
 ];
 
 // Population over time.
@@ -58,7 +72,12 @@ const last = series.at(-1);
 const yMax = last ? niceMax(Math.max(...series.map((d) => d.value)), 4) : 1;
 const yTicks = niceTicks(0, yMax, 4);
 const span = first && last ? last.year - first.year : 0;
-const xTicks = first && last ? niceTicks(first.year, last.year, span > 50 ? 4 : 3).filter((t) => t >= first.year && t <= last.year) : [];
+const xTicks =
+	first && last
+		? niceTicks(first.year, last.year, span > 50 ? 4 : 3).filter(
+				(t) => t >= first.year && t <= last.year,
+			)
+		: [];
 // Tooltips every five years (and at both ends), to keep the page light; the table has every year.
 const sampled = series.filter((d, i) => d.year % 5 === 0 || i === 0 || i === series.length - 1);
 const popMeta = datasets.find((d) => d.id === "population")!.meta;

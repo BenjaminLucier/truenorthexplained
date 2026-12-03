@@ -12,20 +12,20 @@ import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
 import TimePlot from "../../components/charts/TimePlot.astro";
 import { linePath } from "../../lib/charts";
+import {
+	ecTurnoutUrl,
+	electionBands,
+	elections,
+	formatDate,
+	historyMeta,
+	milestones,
+	pct,
+	voteHistoryUrl,
+	xOf,
+	xPct,
+} from "../../lib/election-history";
 import { uniqueId } from "../../lib/ids";
 import { formatNumber } from "../../lib/reference";
-import {
-  ecTurnoutUrl,
-  electionBands,
-  elections,
-  formatDate,
-  historyMeta,
-  milestones,
-  pct,
-  voteHistoryUrl,
-  xOf,
-  xPct,
-} from "../../lib/election-history";
 
 const id = uniqueId(Astro, "turnout", "history");
 const H = 220;
@@ -43,8 +43,8 @@ const lede = `Turnout peaked at ${pct(peak.turnout)} in ${peak.year} and fell to
 
 // A milestone in an election year sits on that election; otherwise mid-year.
 const marks = milestones.map((m, k) => {
-  const i = elections.findIndex((e) => e.year === m.year);
-  return { ...m, n: k + 1, x: i >= 0 ? electionBands[i]!.xc : xOf(m.year + 0.5) };
+	const i = elections.findIndex((e) => e.year === m.year);
+	return { ...m, n: k + 1, x: i >= 0 ? electionBands[i]!.xc : xOf(m.year + 0.5) };
 });
 ---
 

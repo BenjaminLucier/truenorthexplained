@@ -30,46 +30,82 @@
 import { createHash } from "node:crypto";
 import Icon from "../../components/Icon.astro";
 import Portrait from "../../components/Portrait.astro";
-import { allEntities, eras as allEras, getEntity, type Case, type Event } from "../../lib/entities";
+import { allEntities, eras as allEras, type Case, type Event, getEntity } from "../../lib/entities";
 import { inlineMarkdown } from "../../lib/inline-markdown";
 import { allPages, href, modules } from "../../lib/site";
 import { caseEras, casesOnPage, eventEras, type Lookup } from "./entities";
-import { charterGroups, charterParts, parseTable, slugify, textOf, type TimelineEra, type TimelineEvent } from "./parse";
+import {
+	charterGroups,
+	charterParts,
+	parseTable,
+	slugify,
+	type TimelineEra,
+	type TimelineEvent,
+	textOf,
+} from "./parse";
 
 interface Props {
-  content?: string;
-  /** "events" or "cases" to build from the entity registry; otherwise the wrapped table. */
-  source?: string;
-  /** "module" (default for events), "charter", or "column" (the group column's own values). */
-  groupBy?: string;
-  title?: string;
-  text?: string;
-  group?: string;
-  /** Accessible name for the whole timeline. */
-  label?: string;
-  /** Legend for the filter chips. */
-  filterLabel?: string;
+	content?: string;
+	/** "events" or "cases" to build from the entity registry; otherwise the wrapped table. */
+	source?: string;
+	/** "module" (default for events), "charter", or "column" (the group column's own values). */
+	groupBy?: string;
+	title?: string;
+	text?: string;
+	group?: string;
+	/** Accessible name for the whole timeline. */
+	label?: string;
+	/** Legend for the filter chips. */
+	filterLabel?: string;
 }
 
-const { content = "", source, groupBy, title, text, group, label = "Timeline", filterLabel } = Astro.props;
-if (source !== undefined && source !== "events" && source !== "cases") throw new Error(`Timeline widget: unknown data-source "${source}" (use "events" or "cases")`);
+const {
+	content = "",
+	source,
+	groupBy,
+	title,
+	text,
+	group,
+	label = "Timeline",
+	filterLabel,
+} = Astro.props;
+if (source !== undefined && source !== "events" && source !== "cases")
+	throw new Error(`Timeline widget: unknown data-source "${source}" (use "events" or "cases")`);
 if (!source && !/<table\b/.test(content)) {
-  throw new Error('Timeline widget needs data-source="events" or "cases", or a markdown table inside <tn-widget name="timeline">…</tn-widget>');
+	throw new Error(
+		'Timeline widget needs data-source="events" or "cases", or a markdown table inside <tn-widget name="timeline">…</tn-widget>',
+	);
 }
 
 const titles = new Map((await allPages()).map((p) => [href(p.id), p.data.title]));
-const look: Lookup = { entity: getEntity, pageTitle: (path) => titles.get(path), render: inlineMarkdown };
+const look: Lookup = {
+	entity: getEntity,
+	pageTitle: (path) => titles.get(path),
+	render: inlineMarkdown,
+};
 const mode = groupBy ?? (source === "events" ? "module" : "column");
 
 let eras: TimelineEra[];
 if (source === "events") {
-  eras = eventEras(allEntities().filter((e): e is Event => e.type === "event"), allEras(), look);
+	eras = eventEras(
+		allEntities().filter((e): e is Event => e.type === "event"),
+		allEras(),
+		look,
+	);
 } else if (source === "cases") {
-  const cases = casesOnPage(allEntities().filter((e): e is Case => e.type === "case"), Astro.url.pathname);
-  if (!cases.length) throw new Error(`Timeline widget: no case in cases.yaml has its home on ${Astro.url.pathname}`);
-  eras = caseEras(cases, look, Astro.url.pathname);
+	const cases = casesOnPage(
+		allEntities().filter((e): e is Case => e.type === "case"),
+		Astro.url.pathname,
+	);
+	if (!cases.length)
+		throw new Error(`Timeline widget: no case in cases.yaml has its home on ${Astro.url.pathname}`);
+	eras = caseEras(cases, look, Astro.url.pathname);
 } else {
-  eras = parseTable(content, { title, text, group }, mode === "charter" ? charterGroups : (cell) => [slugify(cell)]);
+	eras = parseTable(
+		content,
+		{ title, text, group },
+		mode === "charter" ? charterGroups : (cell) => [slugify(cell)],
+	);
 }
 const isTable = source !== "events";
 const events = eras.flatMap((e) => e.events);
@@ -77,41 +113,59 @@ const hasEras = eras.some((e) => e.title);
 
 // ---- Groups: key → label and colour -------------------------------------------------
 interface Group {
-  key: string;
-  label: string;
-  /** Module key whose hue colours this group; undefined = neutral. */
-  hue?: string | undefined;
+	key: string;
+	label: string;
+	/** Module key whose hue colours this group; undefined = neutral. */
+	hue?: string | undefined;
 }
-const palette = ["government", "federalism", "charter", "crown", "constitution", "elections", "law", "indigenous", "parliament", "big-picture"];
+const palette = [
+	"government",
+	"federalism",
+	"charter",
+	"crown",
+	"constitution",
+	"elections",
+	"law",
+	"indigenous",
+	"parliament",
+	"big-picture",
+];
 const shortModule: Record<string, string> = {
-  "big-picture": "Big picture",
-  constitution: "Constitution",
-  crown: "The Crown",
-  parliament: "Parliament",
-  elections: "Elections",
-  federalism: "Federalism",
-  government: "Government",
-  law: "Law and courts",
-  charter: "Charter",
-  indigenous: "Indigenous peoples",
+	"big-picture": "Big picture",
+	constitution: "Constitution",
+	crown: "The Crown",
+	parliament: "Parliament",
+	elections: "Elections",
+	federalism: "Federalism",
+	government: "Government",
+	law: "Law and courts",
+	charter: "Charter",
+	indigenous: "Indigenous peoples",
 };
 
 let groups: Group[];
 if (mode === "module") {
-  const mods = await modules();
-  groups = [
-    ...mods.map(({ page }) => {
-      const key = page.id.replace(/^learn\//, "");
-      return { key, label: shortModule[key] ?? page.data.title, hue: key };
-    }),
-    { key: "provinces", label: "Provinces and territories" },
-  ];
+	const mods = await modules();
+	groups = [
+		...mods.map(({ page }) => {
+			const key = page.id.replace(/^learn\//, "");
+			return { key, label: shortModule[key] ?? page.data.title, hue: key };
+		}),
+		{ key: "provinces", label: "Provinces and territories" },
+	];
 } else if (mode === "charter") {
-  groups = [...charterParts.map((p, i) => ({ key: p.key, label: p.label, hue: palette[i] })), { key: "other", label: "Not a Charter case" }];
+	groups = [
+		...charterParts.map((p, i) => ({ key: p.key, label: p.label, hue: palette[i] })),
+		{ key: "other", label: "Not a Charter case" },
+	];
 } else {
-  const seen = new Map<string, string>();
-  for (const e of events) if (e.tag && !seen.has(slugify(e.tag))) seen.set(slugify(e.tag), e.tag);
-  groups = [...seen].map(([key, lbl], i) => ({ key, label: lbl, hue: palette[i % palette.length] }));
+	const seen = new Map<string, string>();
+	for (const e of events) if (e.tag && !seen.has(slugify(e.tag))) seen.set(slugify(e.tag), e.tag);
+	groups = [...seen].map(([key, lbl], i) => ({
+		key,
+		label: lbl,
+		hue: palette[i % palette.length],
+	}));
 }
 const used = new Set(events.flatMap((e) => e.groups));
 groups = groups.filter((g) => used.has(g.key));
@@ -119,11 +173,15 @@ const groupOf = new Map(groups.map((g) => [g.key, g]));
 const countFor = (key: string) => events.filter((e) => e.groups.includes(key)).length;
 const hueOf = (e: TimelineEvent) => groupOf.get(e.groups[0] ?? "")?.hue;
 /** Module mode names the category on the card, so colour is never the only cue. */
-const kindOf = (e: TimelineEvent) => (mode === "module" ? groupOf.get(e.groups[0] ?? "")?.label : undefined);
+const kindOf = (e: TimelineEvent) =>
+	mode === "module" ? groupOf.get(e.groups[0] ?? "")?.label : undefined;
 
 const minYear = Math.min(...events.map((e) => e.year));
 const maxYear = Math.max(...events.map((e) => e.endYear ?? e.year));
-const uid = `tl-${createHash("sha1").update(source ?? content).digest("hex").slice(0, 6)}`;
+const uid = `tl-${createHash("sha1")
+	.update(source ?? content)
+	.digest("hex")
+	.slice(0, 6)}`;
 const noun = isTable && mode === "charter" ? "cases" : "events";
 ---
 

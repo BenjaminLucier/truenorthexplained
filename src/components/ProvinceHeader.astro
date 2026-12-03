@@ -9,14 +9,14 @@
  */
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import CanadaMap from "./map/CanadaMap.astro";
-import Portrait from "./Portrait.astro";
 import { provinceBySlug } from "../lib/reference";
-import { provinceFeatures } from "./map/geo";
 import type { Page } from "../lib/site";
+import CanadaMap from "./map/CanadaMap.astro";
+import { provinceFeatures } from "./map/geo";
+import Portrait from "./Portrait.astro";
 
 interface Props {
-  page: Page;
+	page: Page;
 }
 
 const { page } = Astro.props;
@@ -26,21 +26,28 @@ const name = page.data.title;
 const withArticle = /^Northwest Territories$/.test(name) ? `the ${name}` : name;
 
 const features = provinceFeatures();
-if (!features.some((f) => f.properties.slug === slug)) throw new Error(`ProvinceHeader: no map feature for "${slug}"`);
+if (!features.some((f) => f.properties.slug === slug))
+	throw new Error(`ProvinceHeader: no map feature for "${slug}"`);
 
 /** Reads the flag's proportions from its viewBox (or width/height) so the <img> reserves the right space. */
 function flag(): { src: string; width: number; height: number } | undefined {
-  const file = join(process.cwd(), "public", "flags", `${slug}.svg`);
-  if (!existsSync(file)) return undefined;
-  const head = readFileSync(file, "utf8").slice(0, 4000);
-  const svgTag = head.match(/<svg\b[^>]*>/)?.[0] ?? "";
-  const viewBox = svgTag.match(/viewBox\s*=\s*["']([^"']+)["']/)?.[1]?.trim().split(/[\s,]+/).map(Number);
-  const attr = (n: string) => Number.parseFloat(svgTag.match(new RegExp(`\\b${n}\\s*=\\s*["']([\\d.]+)`))?.[1] ?? "");
-  let ratio = 2;
-  if (viewBox && viewBox.length === 4 && viewBox[2]! > 0 && viewBox[3]! > 0) ratio = viewBox[2]! / viewBox[3]!;
-  else if (attr("width") > 0 && attr("height") > 0) ratio = attr("width") / attr("height");
-  const width = 144;
-  return { src: `/flags/${slug}.svg`, width, height: Math.round(width / ratio) };
+	const file = join(process.cwd(), "public", "flags", `${slug}.svg`);
+	if (!existsSync(file)) return undefined;
+	const head = readFileSync(file, "utf8").slice(0, 4000);
+	const svgTag = head.match(/<svg\b[^>]*>/)?.[0] ?? "";
+	const viewBox = svgTag
+		.match(/viewBox\s*=\s*["']([^"']+)["']/)?.[1]
+		?.trim()
+		.split(/[\s,]+/)
+		.map(Number);
+	const attr = (n: string) =>
+		Number.parseFloat(svgTag.match(new RegExp(`\\b${n}\\s*=\\s*["']([\\d.]+)`))?.[1] ?? "");
+	let ratio = 2;
+	if (viewBox && viewBox.length === 4 && viewBox[2]! > 0 && viewBox[3]! > 0)
+		ratio = viewBox[2]! / viewBox[3]!;
+	else if (attr("width") > 0 && attr("height") > 0) ratio = attr("width") / attr("height");
+	const width = 144;
+	return { src: `/flags/${slug}.svg`, width, height: Math.round(width / ratio) };
 }
 
 const flagImg = flag();

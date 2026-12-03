@@ -3,18 +3,20 @@
 import type { AstroComponentFactory } from "astro/runtime/server/index.js";
 
 interface Props {
-  name: string;
-  props?: Record<string, string>;
-  /** In-page anchor for links from the Explore page, e.g. "bill-steps". */
-  anchor?: string;
+	name: string;
+	props?: Record<string, string>;
+	/** In-page anchor for links from the Explore page, e.g. "bill-steps". */
+	anchor?: string;
 }
 
-const widgets = import.meta.glob<{ default: AstroComponentFactory }>("../widgets/*/index.astro", { eager: true });
+const widgets = import.meta.glob<{ default: AstroComponentFactory }>("../widgets/*/index.astro", {
+	eager: true,
+});
 const { name, props = {}, anchor } = Astro.props;
 const Component = widgets[`../widgets/${name}/index.astro`]?.default;
 if (!Component) {
-  const known = Object.keys(widgets).map((k) => k.split("/")[2]);
-  throw new Error(`Unknown widget "${name}". Known widgets: ${known.join(", ")}`);
+	const known = Object.keys(widgets).map((k) => k.split("/")[2]);
+	throw new Error(`Unknown widget "${name}". Known widgets: ${known.join(", ")}`);
 }
 ---
 

@@ -13,82 +13,82 @@ const MAJORITY = Math.floor(SEATS / 2) + 1; // 172
 
 type Path = "majority" | "minority";
 interface Step {
-  short: string;
-  title: string;
-  /** Same text on both paths. */
-  body?: string;
-  /** Different text on each path. */
-  paths?: Record<Path, string>;
-  branch?: boolean;
+	short: string;
+	title: string;
+	/** Same text on both paths. */
+	body?: string;
+	/** Different text on each path. */
+	paths?: Record<Path, string>;
+	branch?: boolean;
 }
 
 const steps: Step[] = [
-  {
-    short: "Writ",
-    title: "The election is called",
-    body: "The Prime Minister asks the Governor General to dissolve Parliament, and by convention the Governor General normally agrees. Every seat in the House becomes vacant. The cabinet issues a proclamation, and the Chief Electoral Officer issues a writ of election for each riding. The law sets a fixed date (the third Monday in October of the fourth calendar year after the last election), but it keeps the Governor General's power to dissolve Parliament earlier, and several elections have been called early.",
-  },
-  {
-    short: "Campaign",
-    title: "The campaign",
-    body: "Election day must fall between the 36th and 50th day after the writs are issued. Parties nominate candidates and campaign under the spending and advertising rules in the Canada Elections Act. The sitting government stays in office but, by the caretaker convention, avoids major new decisions.",
-  },
-  {
-    short: "Vote",
-    title: `Voting in ${SEATS} ridings`,
-    body: `Citizens aged 18 or over vote at advance polls, by special ballot or on election day. Every ballot lists only the candidates in the voter's own riding: there are ${SEATS} separate contests, and no vote for Prime Minister.`,
-  },
-  {
-    short: "MPs",
-    title: "MPs are elected",
-    body: "In each riding, the candidate with the most votes wins, even without a majority (first-past-the-post). If the gap between the top two is less than 1/1,000 of the votes cast, a judge holds an automatic recount.",
-  },
-  {
-    short: "Seats",
-    title: "The seat count decides",
-    body: `What matters now is seats, not the national vote. A party with at least ${MAJORITY} of the ${SEATS} seats has a majority.`,
-    branch: true,
-  },
-  {
-    short: "PM",
-    title: "Who becomes Prime Minister",
-    paths: {
-      majority:
-        "The majority party's leader will clearly have the House's confidence. If they're already Prime Minister, they simply carry on. If not, the outgoing Prime Minister resigns and the Governor General appoints the winner.",
-      minority:
-        "No party can win votes alone. The sitting Prime Minister has the right, by convention, to stay and test the new House, but usually resigns if another party has clearly won more seats. The Governor General appoints whoever is most likely to hold the House's confidence, normally the leader of the largest party.",
-    },
-  },
-  {
-    short: "Sworn in",
-    title: "The PM and cabinet are sworn in",
-    paths: {
-      majority:
-        "A new Prime Minister and cabinet are sworn in by the Governor General, usually at Rideau Hall. A returning government may simply carry on, often with a cabinet shuffle. Ministers come from the governing party's MPs.",
-      minority:
-        "The Prime Minister and cabinet are sworn in the same way. The government usually still takes all the cabinet seats from its own party, and looks for support from other parties vote by vote or through a formal agreement. Federal coalitions, where parties share cabinet seats, have been very rare.",
-    },
-  },
-  {
-    short: "Throne",
-    title: "Parliament opens",
-    body: "The new MPs are sworn in and elect a Speaker by secret ballot. Then the Governor General reads the Speech from the Throne in the Senate chamber. The government writes it, and it sets out the government's plans for the session.",
-  },
-  {
-    short: "Confidence",
-    title: "The first confidence vote",
-    paths: {
-      majority:
-        "The House votes on the Speech from the Throne, one of the votes treated as a test of confidence. With a majority, the government wins as long as its MPs vote together. It can usually govern for close to four years.",
-      minority:
-        "The House votes on the Speech from the Throne, a test of confidence. The government needs at least one other party, or enough independents, to vote with it or abstain. If it loses, the Prime Minister must resign or ask for a new election. Soon after an election, the Governor General might instead invite another leader who can hold the House's confidence.",
-    },
-  },
+	{
+		short: "Writ",
+		title: "The election is called",
+		body: "The Prime Minister asks the Governor General to dissolve Parliament, and by convention the Governor General normally agrees. Every seat in the House becomes vacant. The cabinet issues a proclamation, and the Chief Electoral Officer issues a writ of election for each riding. The law sets a fixed date (the third Monday in October of the fourth calendar year after the last election), but it keeps the Governor General's power to dissolve Parliament earlier, and several elections have been called early.",
+	},
+	{
+		short: "Campaign",
+		title: "The campaign",
+		body: "Election day must fall between the 36th and 50th day after the writs are issued. Parties nominate candidates and campaign under the spending and advertising rules in the Canada Elections Act. The sitting government stays in office but, by the caretaker convention, avoids major new decisions.",
+	},
+	{
+		short: "Vote",
+		title: `Voting in ${SEATS} ridings`,
+		body: `Citizens aged 18 or over vote at advance polls, by special ballot or on election day. Every ballot lists only the candidates in the voter's own riding: there are ${SEATS} separate contests, and no vote for Prime Minister.`,
+	},
+	{
+		short: "MPs",
+		title: "MPs are elected",
+		body: "In each riding, the candidate with the most votes wins, even without a majority (first-past-the-post). If the gap between the top two is less than 1/1,000 of the votes cast, a judge holds an automatic recount.",
+	},
+	{
+		short: "Seats",
+		title: "The seat count decides",
+		body: `What matters now is seats, not the national vote. A party with at least ${MAJORITY} of the ${SEATS} seats has a majority.`,
+		branch: true,
+	},
+	{
+		short: "PM",
+		title: "Who becomes Prime Minister",
+		paths: {
+			majority:
+				"The majority party's leader will clearly have the House's confidence. If they're already Prime Minister, they simply carry on. If not, the outgoing Prime Minister resigns and the Governor General appoints the winner.",
+			minority:
+				"No party can win votes alone. The sitting Prime Minister has the right, by convention, to stay and test the new House, but usually resigns if another party has clearly won more seats. The Governor General appoints whoever is most likely to hold the House's confidence, normally the leader of the largest party.",
+		},
+	},
+	{
+		short: "Sworn in",
+		title: "The PM and cabinet are sworn in",
+		paths: {
+			majority:
+				"A new Prime Minister and cabinet are sworn in by the Governor General, usually at Rideau Hall. A returning government may simply carry on, often with a cabinet shuffle. Ministers come from the governing party's MPs.",
+			minority:
+				"The Prime Minister and cabinet are sworn in the same way. The government usually still takes all the cabinet seats from its own party, and looks for support from other parties vote by vote or through a formal agreement. Federal coalitions, where parties share cabinet seats, have been very rare.",
+		},
+	},
+	{
+		short: "Throne",
+		title: "Parliament opens",
+		body: "The new MPs are sworn in and elect a Speaker by secret ballot. Then the Governor General reads the Speech from the Throne in the Senate chamber. The government writes it, and it sets out the government's plans for the session.",
+	},
+	{
+		short: "Confidence",
+		title: "The first confidence vote",
+		paths: {
+			majority:
+				"The House votes on the Speech from the Throne, one of the votes treated as a test of confidence. With a majority, the government wins as long as its MPs vote together. It can usually govern for close to four years.",
+			minority:
+				"The House votes on the Speech from the Throne, a test of confidence. The government needs at least one other party, or enough independents, to vote with it or abstain. If it loses, the Prime Minister must resign or ask for a new election. Soon after an election, the Governor General might instead invite another leader who can hold the House's confidence.",
+		},
+	},
 ];
 
 const pathLabel: Record<Path, { name: string; seats: string }> = {
-  majority: { name: "Majority", seats: `${MAJORITY} seats or more` },
-  minority: { name: "Minority", seats: `No party reaches ${MAJORITY}` },
+	majority: { name: "Majority", seats: `${MAJORITY} seats or more` },
+	minority: { name: "Minority", seats: `No party reaches ${MAJORITY}` },
 };
 const branchIndex = steps.findIndex((s) => s.branch);
 const titleId = "election-steps-title";

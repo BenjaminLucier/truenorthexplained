@@ -1,12 +1,12 @@
 ---
-import QuizQuestion from "./QuizQuestion.astro";
-import QuizSummary from "./QuizSummary.astro";
-import Icon from "../Icon.astro";
 import { t } from "../../i18n/en";
 import type { Question } from "../../lib/site";
+import Icon from "../Icon.astro";
+import QuizQuestion from "./QuizQuestion.astro";
+import QuizSummary from "./QuizSummary.astro";
 
 interface Props {
-  questions: Question[];
+	questions: Question[];
 }
 const { questions } = Astro.props;
 ---

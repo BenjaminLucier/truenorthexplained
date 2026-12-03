@@ -5,18 +5,25 @@
  * parties, so they're drawn in neutral tones rather than party colours.
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import { PROVINCES, formatDate, senate, type ProvinceCode } from "../../lib/elections";
+import { formatDate, PROVINCES, type ProvinceCode, senate } from "../../lib/elections";
 
-const DIVISIONS = ["Ontario", "Quebec", "Maritimes", "Western", "Newfoundland and Labrador", "Territories"];
+const DIVISIONS = [
+	"Ontario",
+	"Quebec",
+	"Maritimes",
+	"Western",
+	"Newfoundland and Labrador",
+	"Territories",
+];
 const divisionLabel: Record<string, string> = { Western: "Western provinces" };
 const divisions = DIVISIONS.map((name) => {
-  const provinces = senate.byProvince.filter((p) => p.division === name);
-  return {
-    name: divisionLabel[name] ?? name,
-    provinces,
-    seats: provinces.reduce((s, p) => s + p.seats, 0),
-    senators: provinces.reduce((s, p) => s + p.senators, 0),
-  };
+	const provinces = senate.byProvince.filter((p) => p.division === name);
+	return {
+		name: divisionLabel[name] ?? name,
+		provinces,
+		seats: provinces.reduce((s, p) => s + p.seats, 0),
+		senators: provinces.reduce((s, p) => s + p.senators, 0),
+	};
 });
 const showProvinces = (d: (typeof divisions)[number]) => d.provinces.length > 1;
 const affiliations = [...senate.affiliations].sort((a, b) => b.senators - a.senators);
@@ -27,14 +34,18 @@ const fetched = formatDate(senate._meta.fetched);
 const SIZE = 10;
 const GAP = 3;
 function grid(sitting: number, vacant: number, perRow = 12) {
-  const n = sitting + vacant;
-  const cols = Math.min(n, perRow);
-  const rowsN = Math.ceil(n / perRow);
-  return {
-    width: cols * (SIZE + GAP) - GAP + 2,
-    height: rowsN * (SIZE + GAP) - GAP + 2,
-    cells: Array.from({ length: n }, (_, i) => ({ x: 1 + (i % perRow) * (SIZE + GAP), y: 1 + Math.floor(i / perRow) * (SIZE + GAP), vacant: i >= sitting })),
-  };
+	const n = sitting + vacant;
+	const cols = Math.min(n, perRow);
+	const rowsN = Math.ceil(n / perRow);
+	return {
+		width: cols * (SIZE + GAP) - GAP + 2,
+		height: rowsN * (SIZE + GAP) - GAP + 2,
+		cells: Array.from({ length: n }, (_, i) => ({
+			x: 1 + (i % perRow) * (SIZE + GAP),
+			y: 1 + Math.floor(i / perRow) * (SIZE + GAP),
+			vacant: i >= sitting,
+		})),
+	};
 }
 const name = (code: ProvinceCode) => PROVINCES[code].en;
 ---

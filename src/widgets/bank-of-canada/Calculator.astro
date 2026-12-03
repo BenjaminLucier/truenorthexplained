@@ -1,4 +1,5 @@
 ---
+import { uniqueId } from "../../lib/ids";
 /**
  * "What is a dollar from year X worth today?" Pick a year and an amount; the
  * consumer price index converts it to the latest month's dollars. The page
@@ -6,7 +7,6 @@
  * reader types, entirely in the browser.
  */
 import { formatMonth, prices } from "../../lib/money";
-import { uniqueId } from "../../lib/ids";
 
 const annual = prices.cpi.annual;
 const now = prices.cpi.latestMonth;
@@ -16,17 +16,23 @@ const QUICK = [1914, 1945, 1970, 1990, 2010].filter((y) => annual.some((p) => p.
 
 /** The same arithmetic the script uses, for the build-time example. */
 function convert(amount: number, year: number) {
-  const then = annual.find((p) => p.year === year)!.index;
-  const value = (amount * now.index) / then;
-  const years = Number(now.month.slice(0, 4)) + (Number(now.month.slice(5, 7)) - 0.5) / 12 - (year + 0.5);
-  const rate = (Math.pow(now.index / then, 1 / years) - 1) * 100;
-  return { value, ratio: now.index / then, rate };
+	const then = annual.find((p) => p.year === year)!.index;
+	const value = (amount * now.index) / then;
+	const years =
+		Number(now.month.slice(0, 4)) + (Number(now.month.slice(5, 7)) - 0.5) / 12 - (year + 0.5);
+	const rate = ((now.index / then) ** (1 / years) - 1) * 100;
+	return { value, ratio: now.index / then, rate };
 }
 const money = (v: number) =>
-  `$${v.toLocaleString("en-CA", { minimumFractionDigits: v < 1000 ? 2 : 0, maximumFractionDigits: v < 1000 ? 2 : 0 })}`;
+	`$${v.toLocaleString("en-CA", { minimumFractionDigits: v < 1000 ? 2 : 0, maximumFractionDigits: v < 1000 ? 2 : 0 })}`;
 const ex = convert(DEFAULT_AMOUNT, DEFAULT_YEAR);
 const id = uniqueId(Astro, "calc");
-const cfg = { years: annual.map((p) => p.year), index: annual.map((p) => p.index), now: now.index, nowMonth: now.month };
+const cfg = {
+	years: annual.map((p) => p.year),
+	index: annual.map((p) => p.index),
+	now: now.index,
+	nowMonth: now.month,
+};
 ---
 
 <figure class="not-prose my-10 rounded-card border border-subtle bg-surface p-4 shadow-card sm:p-6" aria-labelledby={`${id}-title`}>

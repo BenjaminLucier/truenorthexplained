@@ -5,26 +5,35 @@
  * representation by population would give, and why.
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import { PROVINCES, PROVINCE_CODES, formatDate, formatNumber, formatPct, population, seatAllocation, type ProvinceCode } from "../../lib/elections";
+import {
+	formatDate,
+	formatNumber,
+	formatPct,
+	PROVINCE_CODES,
+	PROVINCES,
+	type ProvinceCode,
+	population,
+	seatAllocation,
+} from "../../lib/elections";
 
 const totalSeats = seatAllocation.total;
 const rows = PROVINCE_CODES.map((code) => {
-  const alloc = seatAllocation.provinces.find((a) => a.province === code)!;
-  const pop = population.provinces.find((p) => p.province === code)!;
-  const seatShare = (100 * alloc.total) / totalSeats;
-  const fair = (pop.population / population.canada) * totalSeats;
-  return {
-    code,
-    info: PROVINCES[code],
-    seats: alloc.total,
-    alloc,
-    population: pop.population,
-    popShare: (100 * pop.population) / population.canada,
-    seatShare,
-    fair,
-    diff: alloc.total - fair,
-    perMp: Math.round(pop.population / alloc.total),
-  };
+	const alloc = seatAllocation.provinces.find((a) => a.province === code)!;
+	const pop = population.provinces.find((p) => p.province === code)!;
+	const seatShare = (100 * alloc.total) / totalSeats;
+	const fair = (pop.population / population.canada) * totalSeats;
+	return {
+		code,
+		info: PROVINCES[code],
+		seats: alloc.total,
+		alloc,
+		population: pop.population,
+		popShare: (100 * pop.population) / population.canada,
+		seatShare,
+		fair,
+		diff: alloc.total - fair,
+		perMp: Math.round(pop.population / alloc.total),
+	};
 });
 const average = Math.round(population.canada / totalSeats);
 const extent = Math.ceil(Math.max(...rows.map((r) => Math.abs(r.diff))) / 2) * 2;
@@ -37,14 +46,15 @@ const senatorial = rows.filter((r) => r.alloc.senatorialClause > 0);
 const grandfather = rows.filter((r) => r.alloc.grandfatherClause > 0);
 const under = rows.filter((r) => r.diff < 0).sort((a, b) => a.diff - b.diff);
 const pei = rows.find((r) => r.code === "PE")!;
-const list = (items: string[]) => (items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`);
+const list = (items: string[]) =>
+	items.length < 2 ? items.join("") : `${items.slice(0, -1).join(", ")} and ${items.at(-1)}`;
 const tag = (code: ProvinceCode) => {
-  const r = rows.find((row) => row.code === code)!;
-  return [
-    r.alloc.senatorialClause > 0 && "Senatorial clause",
-    r.alloc.grandfatherClause > 0 && "Grandfather clause",
-    r.info.territory && "One seat per territory",
-  ].filter(Boolean) as string[];
+	const r = rows.find((row) => row.code === code)!;
+	return [
+		r.alloc.senatorialClause > 0 && "Senatorial clause",
+		r.alloc.grandfatherClause > 0 && "Grandfather clause",
+		r.info.territory && "One seat per territory",
+	].filter(Boolean) as string[];
 };
 ---
 

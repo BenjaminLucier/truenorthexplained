@@ -12,7 +12,7 @@ import ChartCard from "../../components/charts/ChartCard.astro";
 import CanadaMap from "../../components/map/CanadaMap.astro";
 import { ridingFeatures } from "../../components/map/geo";
 import { PROVINCE_CODES, PROVINCES, ridingsMeta } from "../../lib/elections";
-import { SHARE_BINS, binFor, resultByFed, results } from "../ridings-explorer/data";
+import { binFor, resultByFed, results, SHARE_BINS } from "../ridings-explorer/data";
 
 const total = results.length;
 const under = (limit: number) => results.filter((r) => r.winnerShare < limit).length;
@@ -20,15 +20,18 @@ const under50 = under(50);
 const under40 = under(40);
 const pct = (n: number) => `${Math.round((100 * n) / total)}%`;
 const lowest = results.reduce((a, b) => (b.winnerShare < a.winnerShare ? b : a));
-const legend = SHARE_BINS.map((b) => ({ ...b, n: results.filter((r) => b.test(r.winnerShare)).length }));
+const legend = SHARE_BINS.map((b) => ({
+	...b,
+	n: results.filter((r) => b.test(r.winnerShare)).length,
+}));
 const rows = PROVINCE_CODES.map((code) => {
-  const list = results.filter((r) => r.province === code);
-  return {
-    name: PROVINCES[code].en,
-    n: list.length,
-    under50: list.filter((r) => r.winnerShare < 50).length,
-    under40: list.filter((r) => r.winnerShare < 40).length,
-  };
+	const list = results.filter((r) => r.province === code);
+	return {
+		name: PROVINCES[code].en,
+		n: list.length,
+		under50: list.filter((r) => r.winnerShare < 50).length,
+		under40: list.filter((r) => r.winnerShare < 40).length,
+	};
 });
 // The provinces where plurality wins were most and least common (with enough ridings to compare).
 const ranked = rows.filter((r) => r.n >= 10).sort((a, b) => b.under50 / b.n - a.under50 / a.n);

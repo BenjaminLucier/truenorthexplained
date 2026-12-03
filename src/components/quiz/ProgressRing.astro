@@ -10,12 +10,12 @@
 import { t } from "../../i18n/en";
 
 interface Props {
-  ids: string[];
-  module?: string;
-  /** Text beside the ring: "short" is "2/5", "long" is "2 of 5 answered correctly". */
-  count?: "short" | "long" | "none";
-  size?: "sm" | "md";
-  class?: string;
+	ids: string[];
+	module?: string;
+	/** Text beside the ring: "short" is "2/5", "long" is "2 of 5 answered correctly". */
+	count?: "short" | "long" | "none";
+	size?: "sm" | "md";
+	class?: string;
 }
 
 const { ids, module, count = "short", size = "sm", class: className = "" } = Astro.props;

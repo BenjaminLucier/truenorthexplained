@@ -15,24 +15,24 @@
 import ChartCard from "../../components/charts/ChartCard.astro";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
-import { uniqueId } from "../../lib/ids";
 import {
-  FEDERAL,
-  STACK,
-  ecTurnoutUrl,
-  elections,
-  formatDate,
-  governmentLabel,
-  historyMeta,
-  ordinal,
-  pct,
-  wikiListUrl,
-  type Election,
-  type FederalFamily,
+	type Election,
+	ecTurnoutUrl,
+	elections,
+	FEDERAL,
+	type FederalFamily,
+	formatDate,
+	governmentLabel,
+	historyMeta,
+	ordinal,
+	pct,
+	STACK,
+	wikiListUrl,
 } from "../../lib/election-history";
+import { uniqueId } from "../../lib/ids";
 
 interface Props {
-  compact?: boolean | string;
+	compact?: boolean | string;
 }
 const compact = Astro.props.compact === true || Astro.props.compact === "true";
 const id = uniqueId(Astro, "seats", compact ? "compact" : "full");
@@ -44,18 +44,25 @@ const share = (e: Election, f: FederalFamily) => e.seats[f] / e.houseSize;
 
 // Families that ever won a seat, in stacking order, for the legend and table.
 const families = STACK.filter((f) => elections.some((e) => e.seats[f] > 0));
-const legendOrder: FederalFamily[] = ["lpc", "cpc", "progressive", "socred", "ndp", "bq", "gpc", "other"].filter((f) =>
-  families.includes(f as FederalFamily),
-) as FederalFamily[];
+const legendOrder: FederalFamily[] = [
+	"lpc",
+	"cpc",
+	"progressive",
+	"socred",
+	"ndp",
+	"bq",
+	"gpc",
+	"other",
+].filter((f) => families.includes(f as FederalFamily)) as FederalFamily[];
 
 const columns = elections.map((e, i) => {
-  let y = H;
-  const segs = STACK.filter((f) => e.seats[f] > 0).map((f) => {
-    const h = share(e, f) * H;
-    y -= h;
-    return { f, y, h };
-  });
-  return { e, i, x: i * slot, segs };
+	let y = H;
+	const segs = STACK.filter((f) => e.seats[f] > 0).map((f) => {
+		const h = share(e, f) * H;
+		y -= h;
+		return { f, y, h };
+	});
+	return { e, i, x: i * slot, segs };
 });
 
 // Data-driven takeaway.
@@ -65,56 +72,67 @@ const recentMin = recent.filter((e) => e.government.type === "minority").length;
 const lede = `Only the Liberals and Conservatives have ever formed a government. ${minorities.length} of ${n} elections left the winner short of a majority, and ${recentMin} of the ${recent.length} since 2004 did.`;
 
 // Annotations: the biggest majority, and each smaller family's best result where it took 15% of the seats or more.
-const biggest = elections.reduce((a, b) => (b.government.seats / b.houseSize > a.government.seats / a.houseSize ? b : a));
+const biggest = elections.reduce((a, b) =>
+	b.government.seats / b.houseSize > a.government.seats / a.houseSize ? b : a,
+);
 /** "the Progressives win", "the NDP wins". */
-const theWin = (party: string) => (/(ive|al)$/.test(party) ? `the ${party}s win` : `the ${party} wins`);
+const theWin = (party: string) =>
+	/(ive|al)$/.test(party) ? `the ${party}s win` : `the ${party} wins`;
 const notes = [
-  {
-    e: biggest,
-    text: `${biggest.year}: ${biggest.government.primeMinister}'s ${biggest.government.party}s win ${biggest.government.seats} of ${biggest.houseSize} seats, the biggest share any party has won`,
-  },
-  ...(["progressive", "ndp", "bq"] as FederalFamily[])
-    .map((f) => {
-      const best = elections.reduce((a, b) => (share(b, f) > share(a, f) ? b : a));
-      if (share(best, f) < 0.15) return null;
-      // The family's own party that year: "Progressive", "NDP", "Bloc Québécois".
-      const party = best.parties.filter((p) => p.family === f).sort((a, b) => b.seats - a.seats)[0]?.name ?? FEDERAL[f].label;
-      return { e: best, text: `${best.year}: ${theWin(party)} ${best.seats[f]} seats, its biggest share of the House` };
-    })
-    .filter((x) => x !== null),
+	{
+		e: biggest,
+		text: `${biggest.year}: ${biggest.government.primeMinister}'s ${biggest.government.party}s win ${biggest.government.seats} of ${biggest.houseSize} seats, the biggest share any party has won`,
+	},
+	...(["progressive", "ndp", "bq"] as FederalFamily[])
+		.map((f) => {
+			const best = elections.reduce((a, b) => (share(b, f) > share(a, f) ? b : a));
+			if (share(best, f) < 0.15) return null;
+			// The family's own party that year: "Progressive", "NDP", "Bloc Québécois".
+			const party =
+				best.parties.filter((p) => p.family === f).sort((a, b) => b.seats - a.seats)[0]?.name ??
+				FEDERAL[f].label;
+			return {
+				e: best,
+				text: `${best.year}: ${theWin(party)} ${best.seats[f]} seats, its biggest share of the House`,
+			};
+		})
+		.filter((x) => x !== null),
 ]
-  .sort((a, b) => a.e.year - b.e.year)
-  .map((a) => ({ ...a, x: (elections.indexOf(a.e) + 0.5) * slot }));
+	.sort((a, b) => a.e.year - b.e.year)
+	.map((a) => ({ ...a, x: (elections.indexOf(a.e) + 0.5) * slot }));
 
 // x-axis: the election nearest each quarter century.
 const xLabels = [1867, 1900, 1925, 1950, 1975, 2000, 2025].map((y) => {
-  const i = elections.reduce((best, e, k) => (Math.abs(e.year - y) < Math.abs(elections[best]!.year - y) ? k : best), 0);
-  return { i, year: elections[i]!.year };
+	const i = elections.reduce(
+		(best, e, k) => (Math.abs(e.year - y) < Math.abs(elections[best]!.year - y) ? k : best),
+		0,
+	);
+	return { i, year: elections[i]!.year };
 });
 
 const rowsFor = (e: Election) => {
-  const fams = (Object.keys(e.seats) as FederalFamily[])
-    .filter((f) => e.seats[f] > 0 || e.vote[f] >= 1)
-    .sort((a, b) => e.seats[b] - e.seats[a] || e.vote[b] - e.vote[a]);
-  return fams.map((f) => {
-    const parts = e.parties.filter((p) => p.family === f && p.seats > 0);
-    const split = parts.length > 1 && parts.reduce((s, p) => s + p.seats, 0) === e.seats[f];
-    return {
-      f,
-      label: FEDERAL[f].label,
-      seats: e.seats[f],
-      vote: f === "other" && e.year < 1900 ? null : e.vote[f],
-      detail: split ? parts.map((p) => `${p.name} ${p.seats}`).join(" · ") : null,
-    };
-  });
+	const fams = (Object.keys(e.seats) as FederalFamily[])
+		.filter((f) => e.seats[f] > 0 || e.vote[f] >= 1)
+		.sort((a, b) => e.seats[b] - e.seats[a] || e.vote[b] - e.vote[a]);
+	return fams.map((f) => {
+		const parts = e.parties.filter((p) => p.family === f && p.seats > 0);
+		const split = parts.length > 1 && parts.reduce((s, p) => s + p.seats, 0) === e.seats[f];
+		return {
+			f,
+			label: FEDERAL[f].label,
+			seats: e.seats[f],
+			vote: f === "other" && e.year < 1900 ? null : e.vote[f],
+			detail: split ? parts.map((p) => `${p.name} ${p.seats}`).join(" · ") : null,
+		};
+	});
 };
 const aria = (e: Election) =>
-  `${e.year}: ${governmentLabel(e)}, ${e.government.primeMinister}. ` +
-  rowsFor(e)
-    .filter((r) => r.seats > 0)
-    .map((r) => `${r.label} ${r.seats}`)
-    .join(", ") +
-  ` of ${e.houseSize} seats.`;
+	`${e.year}: ${governmentLabel(e)}, ${e.government.primeMinister}. ` +
+	rowsFor(e)
+		.filter((r) => r.seats > 0)
+		.map((r) => `${r.label} ${r.seats}`)
+		.join(", ") +
+	` of ${e.houseSize} seats.`;
 ---
 
 <ChartCard

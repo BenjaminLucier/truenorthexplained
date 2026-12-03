@@ -5,15 +5,15 @@
  * charts on one 0–100% scale. Data: src/data/demographics/language.json.
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import { linePath, scale, tipRows } from "../../lib/charts";
-import data from "../../data/demographics/language.json";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
+import data from "../../data/demographics/language.json";
+import { linePath, scale, tipRows } from "../../lib/charts";
 
 const SERIES = [
-  { key: "englishPct", label: "English", color: "var(--tn-data-cat-1)" },
-  { key: "frenchPct", label: "French", color: "var(--tn-data-cat-2)" },
-  { key: "otherPct", label: "Other languages", color: "var(--tn-data-cat-3)" },
+	{ key: "englishPct", label: "English", color: "var(--tn-data-cat-1)" },
+	{ key: "frenchPct", label: "French", color: "var(--tn-data-cat-2)" },
+	{ key: "otherPct", label: "Other languages", color: "var(--tn-data-cat-3)" },
 ] as const;
 type Pt = (typeof data.series)[number]["points"][number];
 
@@ -49,9 +49,12 @@ const val = (p: Pt, key: (typeof SERIES)[number]["key"]) => p[key];
 
 /** End labels, nudged apart so they never overlap. */
 function endLabels(p: Pt) {
-  const items = SERIES.map((s) => ({ ...s, v: val(p, s.key), ly: y(val(p, s.key)) })).sort((a, b) => a.ly - b.ly);
-  for (let i = 1; i < items.length; i++) if (items[i]!.ly - items[i - 1]!.ly < 12) items[i]!.ly = items[i - 1]!.ly + 12;
-  return items;
+	const items = SERIES.map((s) => ({ ...s, v: val(p, s.key), ly: y(val(p, s.key)) })).sort(
+		(a, b) => a.ly - b.ly,
+	);
+	for (let i = 1; i < items.length; i++)
+		if (items[i]!.ly - items[i - 1]!.ly < 12) items[i]!.ly = items[i - 1]!.ly + 12;
+	return items;
 }
 const tipFor = (p: Pt) => tipRows(SERIES.map((s) => [s.label, fmt(val(p, s.key)), s.color]));
 ---

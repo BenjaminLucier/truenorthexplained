@@ -11,16 +11,19 @@
  * Props: set="federalism" (default, fuller) or set="1867" (s. 91/92 focus).
  */
 import Icon from "../../components/Icon.astro";
-import { cardsFor, columns, type Answer } from "./cards";
+import { type Answer, cardsFor, columns } from "./cards";
 
 interface Props {
-  set?: string;
+	set?: string;
 }
 const { set = "federalism" } = Astro.props;
 const deck = cardsFor(set);
 const LAWS = "https://laws-lois.justice.gc.ca/eng/const/page-3.html";
 const uid = `sorter-${set}`;
-const answerLabel = Object.fromEntries(columns.map((c) => [c.id, c.label])) as Record<Answer, string>;
+const answerLabel = Object.fromEntries(columns.map((c) => [c.id, c.label])) as Record<
+	Answer,
+	string
+>;
 const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handshake" } as const;
 ---
 

@@ -4,10 +4,10 @@
  * 2021. Data: src/data/demographics/urban-rural.json.
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import { PLOT_W, areaPath, linePath, pct, scale, tipRows } from "../../lib/charts";
-import data from "../../data/demographics/urban-rural.json";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
+import data from "../../data/demographics/urban-rural.json";
+import { areaPath, linePath, PLOT_W, pct, scale, tipRows } from "../../lib/charts";
 
 const pts = data.points;
 const hist = pts.filter((p) => p.year <= 1971);
@@ -17,8 +17,10 @@ const half = pts.find((p) => p.urbanPct > 50)!;
 const num = new Intl.NumberFormat("en-CA");
 const fmt = (v: number) => `${v.toFixed(1)}%`;
 const inN = (v: number) => {
-  const n = Math.round(100 / v);
-  return n <= 1 ? "most" : `about one in ${n === 2 ? "two" : n === 3 ? "three" : n === 4 ? "four" : n === 5 ? "five" : n}`;
+	const n = Math.round(100 / v);
+	return n <= 1
+		? "most"
+		: `about one in ${n === 2 ? "two" : n === 3 ? "three" : n === 4 ? "four" : n === 5 ? "five" : n}`;
 };
 
 // The chart stretches to any width while its text stays at real size (see
@@ -29,20 +31,21 @@ const B = 24;
 const plotH = H - T - B;
 const x = scale(first.year, now.year, 0, PLOT_W);
 const y = scale(0, 100, plotH, 0);
-const label = (p: (typeof pts)[number]) => (p.definition === "population-centre" ? "population centres" : "urban areas");
+const label = (p: (typeof pts)[number]) =>
+	p.definition === "population-centre" ? "population centres" : "urban areas";
 const tip = (p: (typeof pts)[number]) =>
-  tipRows([
-    ["Urban", `${fmt(p.urbanPct)} (${num.format(p.urban)})`],
-    ["Rural", `${fmt(100 - p.urbanPct)} (${num.format(p.rural)})`],
-    ["Counted as urban", label(p)],
-  ]);
+	tipRows([
+		["Urban", `${fmt(p.urbanPct)} (${num.format(p.urban)})`],
+		["Rural", `${fmt(100 - p.urbanPct)} (${num.format(p.rural)})`],
+		["Counted as urban", label(p)],
+	]);
 const xTicks = [1871, 1901, 1931, 1961, 2021];
 const lastHist = hist.at(-1)!;
 /** Hit areas: from halfway to the previous census to halfway to the next. */
 const hit = pts.map((p, i) => {
-  const prev = i > 0 ? (x(pts[i - 1]!.year) + x(p.year)) / 2 : x(p.year) - 15;
-  const next = i < pts.length - 1 ? (x(pts[i + 1]!.year) + x(p.year)) / 2 : x(p.year) + 15;
-  return { from: prev, width: next - prev };
+	const prev = i > 0 ? (x(pts[i - 1]!.year) + x(p.year)) / 2 : x(p.year) - 15;
+	const next = i < pts.length - 1 ? (x(pts[i + 1]!.year) + x(p.year)) / 2 : x(p.year) + 15;
+	return { from: prev, width: next - prev };
 });
 ---
 

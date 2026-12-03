@@ -3,8 +3,8 @@ import { t } from "../../i18n/en";
 import type { Question } from "../../lib/site";
 
 interface Props {
-  question: Question;
-  number?: number;
+	question: Question;
+	number?: number;
 }
 
 const { question, number } = Astro.props;
@@ -12,10 +12,10 @@ const q = question.data;
 const isTF = q.type === "true-false";
 const options = isTF ? [t.quiz.trueLabel, t.quiz.falseLabel] : (q.options ?? []);
 const correctIndexes: number[] = isTF
-  ? [q.answer === true ? 0 : 1]
-  : Array.isArray(q.answer)
-    ? q.answer
-    : [q.answer as number];
+	? [q.answer === true ? 0 : 1]
+	: Array.isArray(q.answer)
+		? q.answer
+		: [q.answer as number];
 const answerText = correctIndexes.map((i) => options[i]).join("; ");
 const inputType = q.type === "multi" ? "checkbox" : "radio";
 const name = `q-${q.id}`;

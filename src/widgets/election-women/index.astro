@@ -9,14 +9,16 @@
 import ChartCard from "../../components/charts/ChartCard.astro";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
-import { uniqueId } from "../../lib/ids";
 import { elections, formatDate, historyMeta, pct } from "../../lib/election-history";
+import { uniqueId } from "../../lib/ids";
 
 const id = uniqueId(Astro, "women", "history");
 const url = "https://en.wikipedia.org/wiki/List_of_women_elected_to_Canadian_Parliament";
 const H = 200;
 const Y_MAX = 50;
-const rows = elections.filter((e) => e.year >= 1921).map((e) => ({ e, share: (100 * e.women) / e.houseSize }));
+const rows = elections
+	.filter((e) => e.year >= 1921)
+	.map((e) => ({ e, share: (100 * e.women) / e.houseSize }));
 const slot = 1000 / rows.length;
 const y = (v: number) => H - (v / Y_MAX) * H;
 
@@ -25,7 +27,10 @@ const last = rows.at(-1)!;
 const lede = `It took until ${firstOver(10)} for women to win one seat in ten, and until ${firstOver(25)} to win one in four. In ${last.e.year}, ${last.e.women} of the ${last.e.houseSize} MPs elected were women: ${pct(last.share)}.`;
 // The election nearest each of these years.
 const xLabels = [1921, 1950, 1980, 2000, 2025].map((yr) =>
-  rows.reduce((best, r, i) => (Math.abs(r.e.year - yr) < Math.abs(rows[best]!.e.year - yr) ? i : best), 0),
+	rows.reduce(
+		(best, r, i) => (Math.abs(r.e.year - yr) < Math.abs(rows[best]!.e.year - yr) ? i : best),
+		0,
+	),
 );
 ---
 

@@ -14,34 +14,62 @@
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
 import { niceTicks } from "../../lib/charts";
+import {
+	formatDate,
+	PROVINCIAL,
+	type PremierTerm,
+	type ProvincialFamily,
+	X_TICKS,
+	X0,
+	X1,
+} from "../../lib/election-history";
 import { formatDuration } from "../../lib/reference";
-import { PROVINCIAL, X0, X1, X_TICKS, formatDate, type PremierTerm, type ProvincialFamily } from "../../lib/election-history";
-import { RIBBON_ORDER, daysBetween, ribbonRow, termEnd } from "./rows";
+import { daysBetween, RIBBON_ORDER, ribbonRow, termEnd } from "./rows";
 
 interface Props {
-  /** Unique id prefix for the tooltip templates. */
-  id: string;
-  /** Province and territory slugs to draw; all 13 by default, in Statistics Canada's order. */
-  slugs?: string[];
-  /** First year on the axis. */
-  from?: number;
-  /** Accessible name of the chart. */
-  label?: string;
-  class?: string;
+	/** Unique id prefix for the tooltip templates. */
+	id: string;
+	/** Province and territory slugs to draw; all 13 by default, in Statistics Canada's order. */
+	slugs?: string[];
+	/** First year on the axis. */
+	from?: number;
+	/** Accessible name of the chart. */
+	label?: string;
+	class?: string;
 }
 
-const { id, slugs, from = X0, label = "Premiers by province and territory; use the arrow keys to move between premiers", class: className } = Astro.props;
+const {
+	id,
+	slugs,
+	from = X0,
+	label = "Premiers by province and territory; use the arrow keys to move between premiers",
+	class: className,
+} = Astro.props;
 const order = slugs ? RIBBON_ORDER.filter((r) => slugs.includes(r.slug)) : RIBBON_ORDER;
-if (slugs && order.length !== slugs.length) throw new Error(`premiers-ribbon: unknown slug in ${slugs.join(", ")}`);
+if (slugs && order.length !== slugs.length)
+	throw new Error(`premiers-ribbon: unknown slug in ${slugs.join(", ")}`);
 const single = order.length === 1;
 const rows = order.map(({ slug, code }, row) => ribbonRow(slug, code, row, from, X1));
 const xPct = (x: number) => `${(x / 10).toFixed(2)}%`;
 const xOfYear = (y: number) => ((y - from) / (X1 - from)) * 1000;
-const ticks = from === X0 ? X_TICKS : [...new Set([from, ...niceTicks(from, X1, single ? 4 : 6).filter((t) => t > from + (X1 - from) * 0.08 && t <= X1)])];
+const ticks =
+	from === X0
+		? X_TICKS
+		: [
+				...new Set([
+					from,
+					...niceTicks(from, X1, single ? 4 : 6).filter(
+						(t) => t > from + (X1 - from) * 0.08 && t <= X1,
+					),
+				]),
+			];
 
-const families = (Object.keys(PROVINCIAL) as ProvincialFamily[]).filter((f) => rows.some((r) => r.p.terms.some((t) => t.family === f)));
+const families = (Object.keys(PROVINCIAL) as ProvincialFamily[]).filter((f) =>
+	rows.some((r) => r.p.terms.some((t) => t.family === f)),
+);
 const anyGaps = rows.some((r) => r.gaps.length > 0);
-const range = (t: PremierTerm) => `${formatDate(t.start, "short")} – ${t.end ? formatDate(t.end, "short") : "today"}`;
+const range = (t: PremierTerm) =>
+	`${formatDate(t.start, "short")} – ${t.end ? formatDate(t.end, "short") : "today"}`;
 ---
 
 <Legend items={[...families.map((f) => ({ label: PROVINCIAL[f].label, color: PROVINCIAL[f].color }))]} />

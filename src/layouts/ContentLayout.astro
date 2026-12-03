@@ -1,29 +1,29 @@
 ---
-import BaseLayout from "./BaseLayout.astro";
+import GlossaryPopovers from "../components/GlossaryPopovers.astro";
 import Icon from "../components/Icon.astro";
 import ModuleIcon from "../components/ModuleIcon.astro";
+import ModuleNav from "../components/ModuleNav.astro";
 import ProvinceHeader from "../components/ProvinceHeader.astro";
 import QuizBlock from "../components/quiz/QuizBlock.astro";
-import ModuleNav from "../components/ModuleNav.astro";
 import WidthToggle from "../components/WidthToggle.astro";
-import GlossaryPopovers from "../components/GlossaryPopovers.astro";
-import { t } from "../i18n/en";
 import { visualsForModule } from "../data/visuals";
-import {
-  breadcrumbsFor,
-  href,
-  moduleFor,
-  moduleKey,
-  moduleQuestionIds,
-  questionsFor,
-  sequenceFor,
-  type Page,
-} from "../lib/site";
+import { t } from "../i18n/en";
 import { eventsFor, relatedPages } from "../lib/semantic";
+import {
+	breadcrumbsFor,
+	href,
+	moduleFor,
+	moduleKey,
+	moduleQuestionIds,
+	type Page,
+	questionsFor,
+	sequenceFor,
+} from "../lib/site";
+import BaseLayout from "./BaseLayout.astro";
 
 interface Props {
-  page: Page;
-  eyebrow?: string | undefined;
+	page: Page;
+	eyebrow?: string | undefined;
 }
 
 const { page, eyebrow } = Astro.props;

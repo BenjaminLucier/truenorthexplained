@@ -1,10 +1,10 @@
 ---
 /** Federal revenue and spending as a share of GDP, the gap between them, and the deficit or surplus. */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import SeriesChart from "../../components/charts/SeriesChart.astro";
 import Legend from "../../components/charts/Legend.astro";
+import SeriesChart from "../../components/charts/SeriesChart.astro";
 import { finances, formatMillions } from "../../lib/money";
-import { ERAS, SOURCE_NOTE, X_MAX, X_MIN, X_TICKS, first, last, pct1, years } from "./eras";
+import { ERAS, first, last, pct1, SOURCE_NOTE, X_MAX, X_MIN, X_TICKS, years } from "./eras";
 
 const REV = "var(--tn-data-cat-1)";
 const SPEND = "var(--tn-data-cat-2)";
@@ -18,7 +18,8 @@ const covid = years.find((y) => y.year === 2020);
 const surplusYears = years.filter((y) => y.balance > 0 && y.source === "frt");
 const runEnd = surplusYears.at(-1);
 let runStart = runEnd;
-while (runStart && surplusYears.some((y) => y.year === runStart!.year - 1)) runStart = surplusYears.find((y) => y.year === runStart!.year - 1);
+while (runStart && surplusYears.some((y) => y.year === runStart!.year - 1))
+	runStart = surplusYears.find((y) => y.year === runStart!.year - 1);
 const deficitOrSurplus = (v: number) => (v < 0 ? "deficit" : "surplus");
 
 const yMax = Math.ceil(Math.max(...years.map((y) => Math.max(y.revenue, y.expenses))) / 10) * 10;
@@ -26,8 +27,14 @@ const yMinBal = Math.floor(Math.min(...years.map((y) => y.balance)) / 10) * 10;
 const yMaxBal = Math.max(10, Math.ceil(Math.max(...years.map((y) => y.balance)) / 5) * 5);
 
 const sources = [
-  { label: `Finance Canada, Fiscal Reference Tables (${finances.edition}), tables 1 and 2`, url: finances._meta.url },
-  { label: "Statistics Canada, Historical Statistics of Canada, series H1-18, H19-34 and F14-32", url: finances._meta.urls![2]! },
+	{
+		label: `Finance Canada, Fiscal Reference Tables (${finances.edition}), tables 1 and 2`,
+		url: finances._meta.url,
+	},
+	{
+		label: "Statistics Canada, Historical Statistics of Canada, series H1-18, H19-34 and F14-32",
+		url: finances._meta.urls![2]!,
+	},
 ];
 ---
 

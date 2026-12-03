@@ -1,14 +1,18 @@
 ---
 /** Consumer price inflation, year over year, from 1915, with the inflation-control target range. */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import SeriesChart from "../../components/charts/SeriesChart.astro";
 import Legend from "../../components/charts/Legend.astro";
+import SeriesChart from "../../components/charts/SeriesChart.astro";
 import { BASE_YEAR, formatMonth, formatPct, monthX, prices, rates } from "../../lib/money";
 
 const RISE = "var(--tn-data-cat-2)";
 const FALL = "var(--tn-data-cat-1)";
 const cpi = prices.cpi.annual;
-const rows = cpi.slice(1).map((p, i) => ({ year: p.year, index: p.index, change: Number(((100 * (p.index - cpi[i]!.index)) / cpi[i]!.index).toFixed(1)) }));
+const rows = cpi.slice(1).map((p, i) => ({
+	year: p.year,
+	index: p.index,
+	change: Number(((100 * (p.index - cpi[i]!.index)) / cpi[i]!.index).toFixed(1)),
+}));
 const first = rows[0]!;
 const last = rows.at(-1)!;
 
@@ -16,22 +20,25 @@ const by = (pred: (r: (typeof rows)[number]) => boolean) => rows.filter(pred);
 const maxOf = (rs: typeof rows) => rs.reduce((a, b) => (b.change > a.change ? b : a));
 const ww1 = maxOf(by((r) => r.year <= 1920));
 const seventies = maxOf(by((r) => r.year >= 1970 && r.year <= 1990));
-const depression = by((r) => r.year >= 1929 && r.year <= 1939).reduce((a, b) => (b.change < a.change ? b : a));
+const depression = by((r) => r.year >= 1929 && r.year <= 1939).reduce((a, b) =>
+	b.change < a.change ? b : a,
+);
 const y2022 = rows.find((r) => r.year === 2022);
 const sinceTargets = by((r) => r.year >= 1992);
-const avgSince = (Math.pow(last.index / cpi.find((p) => p.year === 1991)!.index, 1 / sinceTargets.length) - 1) * 100;
-const avgAll = (Math.pow(last.index / cpi[0]!.index, 1 / rows.length) - 1) * 100;
+const avgSince =
+	((last.index / cpi.find((p) => p.year === 1991)!.index) ** (1 / sinceTargets.length) - 1) * 100;
+const avgAll = ((last.index / cpi[0]!.index) ** (1 / rows.length) - 1) * 100;
 const lastHigher = y2022 && by((r) => r.year < 2022 && r.change >= y2022.change).at(-1);
 
 const xEnd = last.year + 0.5;
 const yMin = Math.floor(Math.min(...rows.map((r) => r.change)) / 10) * 10;
 const yMax = Math.ceil(Math.max(...rows.map((r) => r.change)) / 10) * 10;
 const bands = rates.targetBand.map((b, i, all) => ({
-  x0: Math.max(monthX(b.from), first.year - 0.5),
-  x1: i + 1 < all.length ? monthX(all[i + 1]!.from) : xEnd,
-  y0: b.low,
-  y1: b.high,
-  color: "var(--tn-data-band)",
+	x0: Math.max(monthX(b.from), first.year - 0.5),
+	x1: i + 1 < all.length ? monthX(all[i + 1]!.from) : xEnd,
+	y0: b.low,
+	y1: b.high,
+	color: "var(--tn-data-band)",
 }));
 ---
 

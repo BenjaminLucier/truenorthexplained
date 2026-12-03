@@ -13,15 +13,16 @@ import { glossaryTerms, linkedGlossarySlugs } from "../lib/glossary";
 import type { Page } from "../lib/site";
 
 interface Props {
-  page: Page;
+	page: Page;
 }
 
 const { page } = Astro.props;
 const all = page.id === "glossary" ? new Map() : await glossaryTerms();
 const terms = linkedGlossarySlugs(page).flatMap((slug) => {
-  const term = all.get(slug);
-  if (!term && page.id !== "glossary") console.warn(`[glossary] ${page.id} links to unknown term "#${slug}"`);
-  return term ? [term] : [];
+	const term = all.get(slug);
+	if (!term && page.id !== "glossary")
+		console.warn(`[glossary] ${page.id} links to unknown term "#${slug}"`);
+	return term ? [term] : [];
 });
 ---
 

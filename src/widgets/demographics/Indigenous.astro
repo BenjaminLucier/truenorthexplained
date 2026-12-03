@@ -5,19 +5,20 @@
  * src/data/demographics/indigenous.json.
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import data from "../../data/demographics/indigenous.json";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
+import data from "../../data/demographics/indigenous.json";
 import { tipRows } from "../../lib/charts";
 
 const GROUPS = [
-  { key: "firstNations", label: "First Nations", color: "var(--tn-data-cat-1)" },
-  { key: "metis", label: "Métis", color: "var(--tn-data-cat-2)" },
-  { key: "inuit", label: "Inuit", color: "var(--tn-data-cat-3)" },
-  { key: "rest", label: "More than one, or other", color: "var(--tn-data-cat-4)" },
+	{ key: "firstNations", label: "First Nations", color: "var(--tn-data-cat-1)" },
+	{ key: "metis", label: "Métis", color: "var(--tn-data-cat-2)" },
+	{ key: "inuit", label: "Inuit", color: "var(--tn-data-cat-3)" },
+	{ key: "rest", label: "More than one, or other", color: "var(--tn-data-cat-4)" },
 ] as const;
 type Census = (typeof data.places)[number]["censuses"][number];
-const part = (c: Census, key: (typeof GROUPS)[number]["key"]) => (key === "rest" ? c.multiple + c.otherIndigenous : c[key]);
+const part = (c: Census, key: (typeof GROUPS)[number]["key"]) =>
+	key === "rest" ? c.multiple + c.otherIndigenous : c[key];
 
 const num = new Intl.NumberFormat("en-CA");
 const millions = (n: number) => `${(n / 1e6).toFixed(2).replace(/0$/, "")} million`;
@@ -28,22 +29,34 @@ const cN = byYear.at(-1)!;
 const growth = Math.round((100 * (cN.indigenous - c0.indigenous)) / c0.indigenous);
 const maxTotal = Math.max(...byYear.map((c) => c.indigenous));
 const places = data.places
-  .filter((p) => p.slug !== "canada")
-  .map((p) => ({ ...p, now: p.censuses.find((c) => c.year === cN.year)! }))
-  .sort((a, b) => b.now.sharePct - a.now.sharePct);
+	.filter((p) => p.slug !== "canada")
+	.map((p) => ({ ...p, now: p.censuses.find((c) => c.year === cN.year)! }))
+	.sort((a, b) => b.now.sharePct - a.now.sharePct);
 const shareMax = Math.ceil(places[0]!.now.sharePct / 10) * 10;
-const provincesOnly = places.filter((p) => !["yukon", "northwest-territories", "nunavut"].includes(p.slug));
+const provincesOnly = places.filter(
+	(p) => !["yukon", "northwest-territories", "nunavut"].includes(p.slug),
+);
 const topProvince = provincesOnly[0]!;
 // The note under the second chart names the top two; make sure they're still the territories it describes.
-if (places[0]!.slug !== "nunavut" || places[1]!.slug !== "northwest-territories" || places[0]!.now.inuit < places[0]!.now.indigenous / 2) throw new Error("demographics: Indigenous share ranking changed; update the note");
+if (
+	places[0]!.slug !== "nunavut" ||
+	places[1]!.slug !== "northwest-territories" ||
+	places[0]!.now.inuit < places[0]!.now.indigenous / 2
+)
+	throw new Error("demographics: Indigenous share ranking changed; update the note");
 
 const ages = data.ageGroups2021;
 const sum = (k: "indigenous" | "nonIndigenous") => ages.reduce((n, a) => n + a[k], 0);
-const under15 = (k: "indigenous" | "nonIndigenous") => (100 * ages.find((a) => a.age === "0 to 14")![k]) / sum(k);
-const over65 = (k: "indigenous" | "nonIndigenous") => (100 * ages.find((a) => a.age === "65 and older")![k]) / sum(k);
+const under15 = (k: "indigenous" | "nonIndigenous") =>
+	(100 * ages.find((a) => a.age === "0 to 14")![k]) / sum(k);
+const over65 = (k: "indigenous" | "nonIndigenous") =>
+	(100 * ages.find((a) => a.age === "65 and older")![k]) / sum(k);
 const pc = (v: number) => `${v.toFixed(1)}%`;
 const tip = (c: Census, g: (typeof GROUPS)[number], denom: number, of: string) =>
-  tipRows([[`${num.format(part(c, g.key))} people`], [`${pc((100 * part(c, g.key)) / denom)} of ${of}`]]);
+	tipRows([
+		[`${num.format(part(c, g.key))} people`],
+		[`${pc((100 * part(c, g.key)) / denom)} of ${of}`],
+	]);
 ---
 
 <ChartCard

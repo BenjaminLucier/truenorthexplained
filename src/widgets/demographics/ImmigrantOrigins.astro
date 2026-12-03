@@ -5,23 +5,25 @@
  * src/data/demographics/immigrant-origins.json (2021 Census).
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import data from "../../data/demographics/immigrant-origins.json";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
+import data from "../../data/demographics/immigrant-origins.json";
 import { tipRows } from "../../lib/charts";
 
 type Key = "europe" | "asia" | "americas" | "africa" | "other";
 const COLORS: Record<Key, string> = {
-  europe: "var(--tn-data-cat-1)",
-  asia: "var(--tn-data-cat-2)",
-  americas: "var(--tn-data-cat-3)",
-  africa: "var(--tn-data-cat-4)",
-  other: "var(--tn-data-cat-5)",
+	europe: "var(--tn-data-cat-1)",
+	asia: "var(--tn-data-cat-2)",
+	americas: "var(--tn-data-cat-3)",
+	africa: "var(--tn-data-cat-4)",
+	other: "var(--tn-data-cat-5)",
 };
 const regions = data.regions as { key: Key; name: string }[];
 const periods = data.periods.map((p) => ({
-  ...p,
-  shares: Object.fromEntries(regions.map((r) => [r.key, (100 * (p[r.key] as number)) / p.total])) as Record<Key, number>,
+	...p,
+	shares: Object.fromEntries(
+		regions.map((r) => [r.key, (100 * (p[r.key] as number)) / p.total]),
+	) as Record<Key, number>,
 }));
 const num = new Intl.NumberFormat("en-CA");
 const pct = (v: number) => `${Math.round(v)}%`;

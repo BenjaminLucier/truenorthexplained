@@ -13,9 +13,11 @@ if (!rel.startsWith("content/") || !/\.(md|ya?ml)$/.test(rel)) process.exit(0);
 const r = pnpm("validate");
 if (r.status === 0) process.exit(0);
 const out = `${r.stdout ?? ""}${r.stderr ?? ""}`
-  .split("\n")
-  .filter((l) => /error|ERROR|✗|not found|unknown|missing/i.test(l))
-  .slice(0, 40)
-  .join("\n");
-console.error(`pnpm validate failed after editing ${rel}:\n${out || (r.stdout ?? "").slice(-3000)}`);
+	.split("\n")
+	.filter((l) => /error|ERROR|✗|not found|unknown|missing/i.test(l))
+	.slice(0, 40)
+	.join("\n");
+console.error(
+	`pnpm validate failed after editing ${rel}:\n${out || (r.stdout ?? "").slice(-3000)}`,
+);
 process.exit(2);

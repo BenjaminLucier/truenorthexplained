@@ -8,7 +8,7 @@ import RibbonTable from "../premiers-ribbon/RibbonTable.astro";
 import type { ProvinceProfile } from "./data";
 
 interface Props {
-  p: ProvinceProfile;
+	p: ProvinceProfile;
 }
 const { p } = Astro.props;
 const id = uniqueId(Astro, "premiers", p.slug);

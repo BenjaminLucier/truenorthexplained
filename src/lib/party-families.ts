@@ -12,16 +12,25 @@
 // Federal
 // ---------------------------------------------------------------------------
 
-export const FEDERAL_FAMILIES = ["lpc", "cpc", "progressive", "socred", "ndp", "bq", "gpc", "other"] as const;
+export const FEDERAL_FAMILIES = [
+	"lpc",
+	"cpc",
+	"progressive",
+	"socred",
+	"ndp",
+	"bq",
+	"gpc",
+	"other",
+] as const;
 export type FederalFamily = (typeof FEDERAL_FAMILIES)[number];
 
 export interface FamilyInfo {
-  /** Short label for legends. */
-  label: string;
-  /** Longer description of what the family covers. */
-  covers: string;
-  /** CSS colour, always a token. */
-  color: string;
+	/** Short label for legends. */
+	label: string;
+	/** Longer description of what the family covers. */
+	covers: string;
+	/** CSS colour, always a token. */
+	color: string;
 }
 
 /**
@@ -49,26 +58,36 @@ export interface FamilyInfo {
  *   populaire (1945) count as "other".
  */
 export const FEDERAL: Record<FederalFamily, FamilyInfo> = {
-  lpc: { label: "Liberal", covers: "Liberal Party", color: "var(--tn-party-lpc)" },
-  cpc: {
-    label: "Conservative",
-    covers: "Conservative, Liberal-Conservative, Unionist, Progressive Conservative, Reform, Canadian Alliance",
-    color: "var(--tn-party-cpc)",
-  },
-  progressive: {
-    label: "Progressive",
-    covers: "Progressive Party, United Farmers, Liberal-Progressive",
-    color: "var(--tn-party-progressive)",
-  },
-  socred: { label: "Social Credit", covers: "Social Credit, New Democracy, Ralliement créditiste", color: "var(--tn-party-socred)" },
-  ndp: { label: "CCF / NDP", covers: "Co-operative Commonwealth Federation, New Democratic Party", color: "var(--tn-party-ndp)" },
-  bq: { label: "Bloc Québécois", covers: "Bloc Québécois", color: "var(--tn-party-bq)" },
-  gpc: { label: "Green", covers: "Green Party", color: "var(--tn-party-gpc)" },
-  other: {
-    label: "Other",
-    covers: "Independents, Labour, Anti-Confederation, Bloc populaire, Independent Liberals and smaller parties",
-    color: "var(--tn-party-other)",
-  },
+	lpc: { label: "Liberal", covers: "Liberal Party", color: "var(--tn-party-lpc)" },
+	cpc: {
+		label: "Conservative",
+		covers:
+			"Conservative, Liberal-Conservative, Unionist, Progressive Conservative, Reform, Canadian Alliance",
+		color: "var(--tn-party-cpc)",
+	},
+	progressive: {
+		label: "Progressive",
+		covers: "Progressive Party, United Farmers, Liberal-Progressive",
+		color: "var(--tn-party-progressive)",
+	},
+	socred: {
+		label: "Social Credit",
+		covers: "Social Credit, New Democracy, Ralliement créditiste",
+		color: "var(--tn-party-socred)",
+	},
+	ndp: {
+		label: "CCF / NDP",
+		covers: "Co-operative Commonwealth Federation, New Democratic Party",
+		color: "var(--tn-party-ndp)",
+	},
+	bq: { label: "Bloc Québécois", covers: "Bloc Québécois", color: "var(--tn-party-bq)" },
+	gpc: { label: "Green", covers: "Green Party", color: "var(--tn-party-gpc)" },
+	other: {
+		label: "Other",
+		covers:
+			"Independents, Labour, Anti-Confederation, Bloc populaire, Independent Liberals and smaller parties",
+		color: "var(--tn-party-other)",
+	},
 };
 
 /**
@@ -77,34 +96,34 @@ export const FEDERAL: Record<FederalFamily, FamilyInfo> = {
  * fails the data script, so a new party is always classified on purpose.
  */
 export const FEDERAL_PARTY_KEYS: Record<string, { name: string; family: FederalFamily }> = {
-  Liberal: { name: "Liberal", family: "lpc" },
-  "Laurier Liberals": { name: "Laurier Liberals", family: "lpc" },
-  "Conservative (historical)": { name: "Conservative", family: "cpc" },
-  "Liberal-Conservative": { name: "Liberal-Conservative", family: "cpc" },
-  Unionist: { name: "Unionist", family: "cpc" },
-  "National Government": { name: "National Government (Conservative)", family: "cpc" },
-  PC: { name: "Progressive Conservative", family: "cpc" },
-  Reform: { name: "Reform", family: "cpc" },
-  "Canadian Alliance": { name: "Canadian Alliance", family: "cpc" },
-  Conservative: { name: "Conservative", family: "cpc" },
-  Progressive: { name: "Progressive", family: "progressive" },
-  "United Farmers of Alberta": { name: "United Farmers of Alberta", family: "progressive" },
-  "AB United Farmers": { name: "United Farmers of Alberta", family: "progressive" },
-  "United Farmers of Ontario": { name: "United Farmers of Ontario", family: "progressive" },
-  "Social Credit": { name: "Social Credit", family: "socred" },
-  "New Democracy": { name: "New Democracy (Social Credit)", family: "socred" },
-  "Ralliement créditiste": { name: "Ralliement créditiste", family: "socred" },
-  CCF: { name: "CCF", family: "ndp" },
-  NDP: { name: "NDP", family: "ndp" },
-  BQ: { name: "Bloc Québécois", family: "bq" },
-  Green: { name: "Green", family: "gpc" },
-  PPC: { name: "People's Party", family: "other" },
-  "Anti-Confederation": { name: "Anti-Confederation", family: "other" },
-  Reconstruction: { name: "Reconstruction", family: "other" },
-  "Bloc populaire": { name: "Bloc populaire", family: "other" },
-  "Labor-Progressive": { name: "Labor-Progressive (Communist)", family: "other" },
-  Labour: { name: "Labour", family: "other" },
-  "Independent Labour": { name: "Independent Labour", family: "other" },
+	Liberal: { name: "Liberal", family: "lpc" },
+	"Laurier Liberals": { name: "Laurier Liberals", family: "lpc" },
+	"Conservative (historical)": { name: "Conservative", family: "cpc" },
+	"Liberal-Conservative": { name: "Liberal-Conservative", family: "cpc" },
+	Unionist: { name: "Unionist", family: "cpc" },
+	"National Government": { name: "National Government (Conservative)", family: "cpc" },
+	PC: { name: "Progressive Conservative", family: "cpc" },
+	Reform: { name: "Reform", family: "cpc" },
+	"Canadian Alliance": { name: "Canadian Alliance", family: "cpc" },
+	Conservative: { name: "Conservative", family: "cpc" },
+	Progressive: { name: "Progressive", family: "progressive" },
+	"United Farmers of Alberta": { name: "United Farmers of Alberta", family: "progressive" },
+	"AB United Farmers": { name: "United Farmers of Alberta", family: "progressive" },
+	"United Farmers of Ontario": { name: "United Farmers of Ontario", family: "progressive" },
+	"Social Credit": { name: "Social Credit", family: "socred" },
+	"New Democracy": { name: "New Democracy (Social Credit)", family: "socred" },
+	"Ralliement créditiste": { name: "Ralliement créditiste", family: "socred" },
+	CCF: { name: "CCF", family: "ndp" },
+	NDP: { name: "NDP", family: "ndp" },
+	BQ: { name: "Bloc Québécois", family: "bq" },
+	Green: { name: "Green", family: "gpc" },
+	PPC: { name: "People's Party", family: "other" },
+	"Anti-Confederation": { name: "Anti-Confederation", family: "other" },
+	Reconstruction: { name: "Reconstruction", family: "other" },
+	"Bloc populaire": { name: "Bloc populaire", family: "other" },
+	"Labor-Progressive": { name: "Labor-Progressive (Communist)", family: "other" },
+	Labour: { name: "Labour", family: "other" },
+	"Independent Labour": { name: "Independent Labour", family: "other" },
 };
 
 // ---------------------------------------------------------------------------
@@ -112,16 +131,16 @@ export const FEDERAL_PARTY_KEYS: Record<string, { name: string; family: FederalF
 // ---------------------------------------------------------------------------
 
 export const PROVINCIAL_FAMILIES = [
-  "lpc",
-  "cpc",
-  "coalition",
-  "progressive",
-  "socred",
-  "ndp",
-  "sovereigntist",
-  "autonomist",
-  "other",
-  "nonpartisan",
+	"lpc",
+	"cpc",
+	"coalition",
+	"progressive",
+	"socred",
+	"ndp",
+	"sovereigntist",
+	"autonomist",
+	"other",
+	"nonpartisan",
 ] as const;
 export type ProvincialFamily = (typeof PROVINCIAL_FAMILIES)[number];
 
@@ -157,38 +176,52 @@ export type ProvincialFamily = (typeof PROVINCIAL_FAMILIES)[number];
  *   Brunswick's pro-Confederation coalition and Nova Scotia's Anti-Confederates.
  */
 export const PROVINCIAL: Record<ProvincialFamily, FamilyInfo> = {
-  lpc: { label: "Liberal", covers: "Provincial Liberal parties", color: "var(--tn-party-lpc)" },
-  cpc: {
-    label: "Conservative",
-    covers: "Conservative and Progressive Conservative parties, United Conservative (Alberta), Yukon Party",
-    color: "var(--tn-party-cpc)",
-  },
-  coalition: {
-    label: "Centre-right coalition",
-    covers: "BC Liberals since 1991 (BC United), Saskatchewan Party",
-    color: "var(--tn-party-coalition)",
-  },
-  progressive: {
-    label: "Farmer / Progressive",
-    covers: "United Farmers (Ontario, Alberta), Progressives and Liberal-Progressives (Manitoba)",
-    color: "var(--tn-party-progressive)",
-  },
-  socred: { label: "Social Credit", covers: "Social Credit (Alberta, British Columbia)", color: "var(--tn-party-socred)" },
-  ndp: { label: "CCF / NDP", covers: "Co-operative Commonwealth Federation, New Democratic Party", color: "var(--tn-party-ndp)" },
-  sovereigntist: { label: "Parti Québécois", covers: "Parti Québécois", color: "var(--tn-party-bq)" },
-  autonomist: {
-    label: "Quebec autonomist",
-    covers: "Union Nationale, Coalition Avenir Québec",
-    color: "var(--tn-party-autonomist)",
-  },
-  other: {
-    label: "Other",
-    covers: "Confederation-era governments: the pro-Confederation coalition (New Brunswick) and the Anti-Confederates (Nova Scotia)",
-    color: "var(--tn-party-other)",
-  },
-  nonpartisan: {
-    label: "Non-partisan",
-    covers: "Consensus government, and the years before party lines formed",
-    color: "var(--tn-party-nonpartisan)",
-  },
+	lpc: { label: "Liberal", covers: "Provincial Liberal parties", color: "var(--tn-party-lpc)" },
+	cpc: {
+		label: "Conservative",
+		covers:
+			"Conservative and Progressive Conservative parties, United Conservative (Alberta), Yukon Party",
+		color: "var(--tn-party-cpc)",
+	},
+	coalition: {
+		label: "Centre-right coalition",
+		covers: "BC Liberals since 1991 (BC United), Saskatchewan Party",
+		color: "var(--tn-party-coalition)",
+	},
+	progressive: {
+		label: "Farmer / Progressive",
+		covers: "United Farmers (Ontario, Alberta), Progressives and Liberal-Progressives (Manitoba)",
+		color: "var(--tn-party-progressive)",
+	},
+	socred: {
+		label: "Social Credit",
+		covers: "Social Credit (Alberta, British Columbia)",
+		color: "var(--tn-party-socred)",
+	},
+	ndp: {
+		label: "CCF / NDP",
+		covers: "Co-operative Commonwealth Federation, New Democratic Party",
+		color: "var(--tn-party-ndp)",
+	},
+	sovereigntist: {
+		label: "Parti Québécois",
+		covers: "Parti Québécois",
+		color: "var(--tn-party-bq)",
+	},
+	autonomist: {
+		label: "Quebec autonomist",
+		covers: "Union Nationale, Coalition Avenir Québec",
+		color: "var(--tn-party-autonomist)",
+	},
+	other: {
+		label: "Other",
+		covers:
+			"Confederation-era governments: the pro-Confederation coalition (New Brunswick) and the Anti-Confederates (Nova Scotia)",
+		color: "var(--tn-party-other)",
+	},
+	nonpartisan: {
+		label: "Non-partisan",
+		covers: "Consensus government, and the years before party lines formed",
+		color: "var(--tn-party-nonpartisan)",
+	},
 };

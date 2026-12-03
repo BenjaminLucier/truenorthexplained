@@ -16,33 +16,37 @@ import { FACT_LIKE_RE, factsDigest, resolveFacts } from "../lib/facts";
 import { fileLabel } from "./entities";
 
 export const facts = defineHastPlugin({
-  name: "tne-facts",
-  // See entityLinks.cacheKey: drops Astro's content cache when a fact's value changes.
-  cacheKey: factsDigest(),
-  text(node, ctx) {
-    if (!node.value.includes("{{")) return;
-    const parent = ctx.parent(node);
-    let mermaid = false;
-    if (parent?.type === "element" && parent.tagName === "code") {
-      const pre = ctx.parent(parent);
-      const classes = parent.properties?.className;
-      mermaid = pre?.type === "element" && pre.tagName === "pre" && Array.isArray(classes) && classes.includes("language-mermaid");
-      if (!mermaid) return;
-    }
-    let value: string;
-    try {
-      value = resolveFacts(node.value);
-    } catch (e) {
-      const message = `${fileLabel(ctx.fileURL)}: ${(e as Error).message}`;
-      ctx.report({ message, node, severity: "error" });
-      throw new Error(message);
-    }
-    const leftover = mermaid ? null : value.match(FACT_LIKE_RE);
-    if (leftover) {
-      const message = `${fileLabel(ctx.fileURL)}: malformed fact placeholder ${leftover[0]} (write {{key}} or {{key|raw}}, key in lowercase)`;
-      ctx.report({ message, node, severity: "error" });
-      throw new Error(message);
-    }
-    if (value !== node.value) ctx.setField(node, "value", value);
-  },
+	name: "tne-facts",
+	// See entityLinks.cacheKey: drops Astro's content cache when a fact's value changes.
+	cacheKey: factsDigest(),
+	text(node, ctx) {
+		if (!node.value.includes("{{")) return;
+		const parent = ctx.parent(node);
+		let mermaid = false;
+		if (parent?.type === "element" && parent.tagName === "code") {
+			const pre = ctx.parent(parent);
+			const classes = parent.properties?.className;
+			mermaid =
+				pre?.type === "element" &&
+				pre.tagName === "pre" &&
+				Array.isArray(classes) &&
+				classes.includes("language-mermaid");
+			if (!mermaid) return;
+		}
+		let value: string;
+		try {
+			value = resolveFacts(node.value);
+		} catch (e) {
+			const message = `${fileLabel(ctx.fileURL)}: ${(e as Error).message}`;
+			ctx.report({ message, node, severity: "error" });
+			throw new Error(message);
+		}
+		const leftover = mermaid ? null : value.match(FACT_LIKE_RE);
+		if (leftover) {
+			const message = `${fileLabel(ctx.fileURL)}: malformed fact placeholder ${leftover[0]} (write {{key}} or {{key|raw}}, key in lowercase)`;
+			ctx.report({ message, node, severity: "error" });
+			throw new Error(message);
+		}
+		if (value !== node.value) ctx.setField(node, "value", value);
+	},
 });

@@ -1,17 +1,17 @@
 ---
+import { t } from "../i18n/en";
 import Icon from "./Icon.astro";
 import MapleLeaf from "./MapleLeaf.astro";
-import ThemeToggle from "./ThemeToggle.astro";
 import Search from "./Search.astro";
-import { t } from "../i18n/en";
+import ThemeToggle from "./ThemeToggle.astro";
 
 const links = [
-  { href: "/learn", label: t.nav.learn },
-  { href: "/explore", label: t.nav.explore },
-  { href: "/tour", label: t.nav.tour },
-  { href: "/provinces", label: t.nav.provinces },
-  { href: "/quizzes", label: t.nav.quizzes },
-  { href: "/glossary", label: t.nav.glossary },
+	{ href: "/learn", label: t.nav.learn },
+	{ href: "/explore", label: t.nav.explore },
+	{ href: "/tour", label: t.nav.tour },
+	{ href: "/provinces", label: t.nav.provinces },
+	{ href: "/quizzes", label: t.nav.quizzes },
+	{ href: "/glossary", label: t.nav.glossary },
 ];
 const path = Astro.url.pathname.replace(/\/$/, "") || "/";
 const isCurrent = (href: string) => path === href || path.startsWith(`${href}/`);

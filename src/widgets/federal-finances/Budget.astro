@@ -13,28 +13,35 @@ const share = (v: number, total: number) => `${((100 * v) / total).toFixed(1)}%`
 const perPerson = (v: number) => formatDollars((v * 1e6) / people);
 
 const REVENUE_COLORS: Record<string, string> = {
-  pit: "var(--tn-data-cat-1)",
-  cit: "var(--tn-data-cat-2)",
-  gst: "var(--tn-data-cat-3)",
-  ei: "var(--tn-data-cat-4)",
-  nonres: "var(--tn-data-cat-5)",
-  duties: "var(--tn-data-cat-6)",
-  other: "var(--tn-data-cat-7)",
-  pollution: "var(--tn-data-cat-8)",
+	pit: "var(--tn-data-cat-1)",
+	cit: "var(--tn-data-cat-2)",
+	gst: "var(--tn-data-cat-3)",
+	ei: "var(--tn-data-cat-4)",
+	nonres: "var(--tn-data-cat-5)",
+	duties: "var(--tn-data-cat-6)",
+	other: "var(--tn-data-cat-7)",
+	pollution: "var(--tn-data-cat-8)",
 };
-const revenue = L.revenue.items.map((i) => ({ ...i, color: REVENUE_COLORS[i.key] ?? "var(--tn-text-muted)" }));
+const revenue = L.revenue.items.map((i) => ({
+	...i,
+	color: REVENUE_COLORS[i.key] ?? "var(--tn-text-muted)",
+}));
 
 // Spending in the four groups Finance Canada uses, with their parts listed underneath.
 const GROUPS = [
-  { key: "persons", label: "Transfers to persons", color: "var(--tn-data-cat-1)" },
-  { key: "governments", label: "Transfers to provinces and territories", color: "var(--tn-data-cat-3)" },
-  { key: "direct", label: "Direct program spending", color: "var(--tn-data-cat-2)" },
-  { key: "debt", label: "Interest on the debt", color: "var(--tn-data-cat-8)" },
-  { key: "pollution", label: "Pollution pricing proceeds returned", color: "var(--tn-data-cat-4)" },
+	{ key: "persons", label: "Transfers to persons", color: "var(--tn-data-cat-1)" },
+	{
+		key: "governments",
+		label: "Transfers to provinces and territories",
+		color: "var(--tn-data-cat-3)",
+	},
+	{ key: "direct", label: "Direct program spending", color: "var(--tn-data-cat-2)" },
+	{ key: "debt", label: "Interest on the debt", color: "var(--tn-data-cat-8)" },
+	{ key: "pollution", label: "Pollution pricing proceeds returned", color: "var(--tn-data-cat-4)" },
 ];
 const groups = GROUPS.map((g) => {
-  const items = L.expenses.items.filter((i) => i.group === g.key);
-  return { ...g, items, value: items.reduce((n, i) => n + i.value, 0) };
+	const items = L.expenses.items.filter((i) => i.group === g.key);
+	return { ...g, items, value: items.reduce((n, i) => n + i.value, 0) };
 }).filter((g) => g.value > 0);
 
 const biggestRevenue = [...revenue].sort((a, b) => b.value - a.value)[0]!;
@@ -42,14 +49,24 @@ const biggestGroup = [...groups].sort((a, b) => b.value - a.value)[0]!;
 const debt = groups.find((g) => g.key === "debt");
 
 const rowsFor = (label: string, v: number, total: number, color: string) =>
-  tipRows([
-    [label, formatMillions(v), color],
-    ["Share", share(v, total)],
-    ["Per person", perPerson(v)],
-  ]);
+	tipRows([
+		[label, formatMillions(v), color],
+		["Share", share(v, total)],
+		["Per person", perPerson(v)],
+	]);
 const segments = {
-  revenue: revenue.map((r) => ({ label: r.label, value: r.value, color: r.color, rows: rowsFor("Amount", r.value, L.revenue.total, r.color) })),
-  spending: groups.map((g) => ({ label: g.label, value: g.value, color: g.color, rows: rowsFor("Amount", g.value, L.expenses.total, g.color) })),
+	revenue: revenue.map((r) => ({
+		label: r.label,
+		value: r.value,
+		color: r.color,
+		rows: rowsFor("Amount", r.value, L.revenue.total, r.color),
+	})),
+	spending: groups.map((g) => ({
+		label: g.label,
+		value: g.value,
+		color: g.color,
+		rows: rowsFor("Amount", g.value, L.expenses.total, g.color),
+	})),
 };
 ---
 

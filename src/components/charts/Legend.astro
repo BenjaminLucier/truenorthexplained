@@ -13,17 +13,17 @@
  * `size="sm"` gives larger text and keys, for legends that head a whole card.
  */
 export interface LegendItem {
-  label: string;
-  /** A CSS colour, normally a token: "var(--tn-data-cat-1)". */
-  color: string;
-  kind?: "swatch" | "light" | "outline" | "line" | "dash" | "dot" | "band" | "shade";
-  /** Extra classes for this key, e.g. to hide it with the chart's own controls. */
-  class?: string;
+	label: string;
+	/** A CSS colour, normally a token: "var(--tn-data-cat-1)". */
+	color: string;
+	kind?: "swatch" | "light" | "outline" | "line" | "dash" | "dot" | "band" | "shade";
+	/** Extra classes for this key, e.g. to hide it with the chart's own controls. */
+	class?: string;
 }
 interface Props {
-  items: LegendItem[];
-  size?: "xs" | "sm";
-  class?: string;
+	items: LegendItem[];
+	size?: "xs" | "sm";
+	class?: string;
 }
 const { items, size = "xs", class: className } = Astro.props;
 const sm = size === "sm";

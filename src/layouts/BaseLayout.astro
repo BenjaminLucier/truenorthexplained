@@ -1,13 +1,13 @@
 ---
 import "../styles/global.css";
-import ThemeScript from "../components/ThemeScript.astro";
-import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
+import ThemeScript from "../components/ThemeScript.astro";
 import { t } from "../i18n/en";
 
 interface Props {
-  title: string;
-  description?: string | undefined;
+	title: string;
+	description?: string | undefined;
 }
 
 const { title, description = t.tagline } = Astro.props;

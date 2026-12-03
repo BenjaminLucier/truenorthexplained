@@ -9,20 +9,24 @@ import { formatDollars, formatMillions, transfers } from "../../lib/money";
 
 const L = transfers.latest;
 const PARTS = [
-  { key: "cht", label: "Canada Health Transfer", color: "var(--tn-data-cat-1)" },
-  { key: "cst", label: "Canada Social Transfer", color: "var(--tn-data-cat-3)" },
-  { key: "equalization", label: "Equalization", color: "var(--tn-data-cat-2)" },
+	{ key: "cht", label: "Canada Health Transfer", color: "var(--tn-data-cat-1)" },
+	{ key: "cst", label: "Canada Social Transfer", color: "var(--tn-data-cat-3)" },
+	{ key: "equalization", label: "Equalization", color: "var(--tn-data-cat-2)" },
 ] as const;
 type Key = (typeof PARTS)[number]["key"];
 const per = (m: number, people: number) => (m * 1e6) / people;
 
 const all = L.provinces.map((p) => ({
-  ...p,
-  info: PROVINCES[p.province],
-  per: Object.fromEntries(PARTS.map((part) => [part.key, per(p[part.key], p.population)])) as Record<Key, number>,
-  tffPer: per(p.tff, p.population),
+	...p,
+	info: PROVINCES[p.province],
+	per: Object.fromEntries(
+		PARTS.map((part) => [part.key, per(p[part.key], p.population)]),
+	) as Record<Key, number>,
+	tffPer: per(p.tff, p.population),
 }));
-const provinces = all.filter((p) => !p.info.territory).map((p) => ({ ...p, total: PARTS.reduce((n, part) => n + p.per[part.key], 0) }));
+const provinces = all
+	.filter((p) => !p.info.territory)
+	.map((p) => ({ ...p, total: PARTS.reduce((n, part) => n + p.per[part.key], 0) }));
 provinces.sort((a, b) => b.total - a.total);
 const territories = all.filter((p) => p.info.territory);
 

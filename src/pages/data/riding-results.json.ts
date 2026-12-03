@@ -7,4 +7,6 @@ import type { APIRoute } from "astro";
 import { clientResults } from "../../widgets/ridings-explorer/data";
 
 export const GET: APIRoute = () =>
-  new Response(JSON.stringify(clientResults()), { headers: { "Content-Type": "application/json" } });
+	new Response(JSON.stringify(clientResults()), {
+		headers: { "Content-Type": "application/json" },
+	});

@@ -6,41 +6,67 @@
  * as an outline over the later one. Data: src/data/demographics/age-pyramid.json.
  */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import { niceMax, tipRows } from "../../lib/charts";
-import data from "../../data/demographics/age-pyramid.json";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
+import data from "../../data/demographics/age-pyramid.json";
+import { niceMax, tipRows } from "../../lib/charts";
 
 const [then, now] = data.years as [(typeof data.years)[number], (typeof data.years)[number]];
 const share = (n: number, total: number) => (100 * n) / total;
 const rows = now.groups
-  .map((g, i) => {
-    const t = then.groups[i]!;
-    if (t.age !== g.age) throw new Error("age-pyramid: age groups don't line up");
-    return {
-      age: g.age,
-      now: { men: share(g.men, now.total), women: share(g.women, now.total), menN: g.men, womenN: g.women },
-      then: { men: share(t.men, then.total), women: share(t.women, then.total), menN: t.men, womenN: t.women },
-    };
-  })
-  .reverse(); // Oldest at the top.
-const max = niceMax(Math.max(...rows.flatMap((r) => [r.now.men, r.now.women, r.then.men, r.then.women])), 4);
+	.map((g, i) => {
+		const t = then.groups[i]!;
+		if (t.age !== g.age) throw new Error("age-pyramid: age groups don't line up");
+		return {
+			age: g.age,
+			now: {
+				men: share(g.men, now.total),
+				women: share(g.women, now.total),
+				menN: g.men,
+				womenN: g.women,
+			},
+			then: {
+				men: share(t.men, then.total),
+				women: share(t.women, then.total),
+				menN: t.men,
+				womenN: t.women,
+			},
+		};
+	})
+	.reverse(); // Oldest at the top.
+const max = niceMax(
+	Math.max(...rows.flatMap((r) => [r.now.men, r.now.women, r.then.men, r.then.women])),
+	4,
+);
 const ticks = [0, max / 4, max / 2, (3 * max) / 4, max].filter((t) => Number.isInteger(t * 2));
 const w = (v: number) => `${((100 * v) / max).toFixed(2)}%`;
 
 const num = new Intl.NumberFormat("en-CA");
 const pc = (v: number) => `${v.toFixed(1)}%`;
-const biggest = (y: typeof then) => y.groups.reduce((a, b) => (b.men + b.women > a.men + a.women ? b : a)).age;
-const senior = (y: typeof then) => share(y.groups.filter((g) => /^(6[5-9]|[7-9]\d)/.test(g.age)).reduce((n, g) => n + g.men + g.women, 0), y.total);
-const children = (y: typeof then) => share(y.groups.filter((g) => ["0–4", "5–9", "10–14"].includes(g.age)).reduce((n, g) => n + g.men + g.women, 0), y.total);
+const biggest = (y: typeof then) =>
+	y.groups.reduce((a, b) => (b.men + b.women > a.men + a.women ? b : a)).age;
+const senior = (y: typeof then) =>
+	share(
+		y.groups
+			.filter((g) => /^(6[5-9]|[7-9]\d)/.test(g.age))
+			.reduce((n, g) => n + g.men + g.women, 0),
+		y.total,
+	);
+const children = (y: typeof then) =>
+	share(
+		y.groups
+			.filter((g) => ["0–4", "5–9", "10–14"].includes(g.age))
+			.reduce((n, g) => n + g.men + g.women, 0),
+		y.total,
+	);
 const millions = (n: number) => `${(n / 1e6).toFixed(1)} million`;
 const tip = (r: (typeof rows)[number]) =>
-  [
-    [`${now.year}, men`, `${pc(r.now.men)} (${num.format(r.now.menN)})`],
-    [`${now.year}, women`, `${pc(r.now.women)} (${num.format(r.now.womenN)})`],
-    [`${then.year}, men`, `${pc(r.then.men)} (${num.format(r.then.menN)})`],
-    [`${then.year}, women`, `${pc(r.then.women)} (${num.format(r.then.womenN)})`],
-  ] as [string, string][];
+	[
+		[`${now.year}, men`, `${pc(r.now.men)} (${num.format(r.now.menN)})`],
+		[`${now.year}, women`, `${pc(r.now.women)} (${num.format(r.now.womenN)})`],
+		[`${then.year}, men`, `${pc(r.then.men)} (${num.format(r.then.menN)})`],
+		[`${then.year}, women`, `${pc(r.then.women)} (${num.format(r.then.womenN)})`],
+	] as [string, string][];
 ---
 
 <ChartCard

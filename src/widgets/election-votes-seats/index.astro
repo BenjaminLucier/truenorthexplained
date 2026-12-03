@@ -11,21 +11,21 @@ import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
 import TimePlot from "../../components/charts/TimePlot.astro";
 import { linePath } from "../../lib/charts";
-import { uniqueId } from "../../lib/ids";
 import {
-  FEDERAL,
-  electionBands,
-  elections,
-  formatDate,
-  historyMeta,
-  largest,
-  pct,
-  seatShare,
-  wikiListUrl,
-  xOf,
-  xPct,
-  type Election,
+	type Election,
+	electionBands,
+	elections,
+	FEDERAL,
+	formatDate,
+	historyMeta,
+	largest,
+	pct,
+	seatShare,
+	wikiListUrl,
+	xOf,
+	xPct,
 } from "../../lib/election-history";
+import { uniqueId } from "../../lib/ids";
 
 const id = uniqueId(Astro, "vs", "history");
 const H = 170;
@@ -37,29 +37,38 @@ const name: Record<Big, string> = { lpc: "Liberal", cpc: "Conservative family" }
 const signed = (n: number) => `${n > 0 ? "+" : n < 0 ? "−" : "±"}${Math.abs(n).toFixed(1)}`;
 
 const panels = BIG.map((f) => {
-  const pts = elections.map((e, i) => ({ e, i, x: electionBands[i]!.xc, vote: e.vote[f], seats: seatShare(e, f) }));
-  const seatLine = linePath(pts.map((p) => [p.x, y(p.seats)]));
-  const voteLine = linePath(pts.map((p) => [p.x, y(p.vote)]));
-  const between = `${seatLine}${linePath(pts.toReversed().map((p) => [p.x, y(p.vote)])).replace(/^M/, "L")}Z`;
-  return { f, pts, seatLine, voteLine, between };
+	const pts = elections.map((e, i) => ({
+		e,
+		i,
+		x: electionBands[i]!.xc,
+		vote: e.vote[f],
+		seats: seatShare(e, f),
+	}));
+	const seatLine = linePath(pts.map((p) => [p.x, y(p.seats)]));
+	const voteLine = linePath(pts.map((p) => [p.x, y(p.vote)]));
+	const between = `${seatLine}${linePath(pts.toReversed().map((p) => [p.x, y(p.vote)])).replace(/^M/, "L")}Z`;
+	return { f, pts, seatLine, voteLine, between };
 });
 
 // Takeaways, from the data.
-const winnerBonus = elections.filter((e) => seatShare(e, e.government.family) > e.vote[e.government.family]);
+const winnerBonus = elections.filter(
+	(e) => seatShare(e, e.government.family) > e.vote[e.government.family],
+);
 const majorities = elections.filter((e) => e.government.type === "majority");
 const minorityVoteMajorities = majorities.filter((e) => e.vote[e.government.family] < 50);
 /** Elections where the family with the most seats won fewer votes than the other big family. */
 const inverted = elections.filter((e) => {
-  const top = largest(e);
-  if (top !== "lpc" && top !== "cpc") return false;
-  const other = top === "lpc" ? "cpc" : "lpc";
-  return e.vote[top] < e.vote[other];
+	const top = largest(e);
+	if (top !== "lpc" && top !== "cpc") return false;
+	const other = top === "lpc" ? "cpc" : "lpc";
+	return e.vote[top] < e.vote[other];
 });
-const list = (xs: number[]) => (xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}` : String(xs[0] ?? ""));
+const list = (xs: number[]) =>
+	xs.length > 1 ? `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}` : String(xs[0] ?? "");
 const lede = `${winnerBonus.length === elections.length ? `At every one of the ${elections.length} elections, the party that formed government` : `At ${winnerBonus.length} of ${elections.length} elections, the party that formed government`} won a bigger share of the seats than of the votes. ${minorityVoteMajorities.length} of ${majorities.length} majority governments won less than half the vote.`;
 
 const aria = (e: Election, f: Big) =>
-  `${e.year}, ${name[f]}: ${pct(e.vote[f])} of the vote, ${pct(seatShare(e, f))} of the seats (${e.seats[f]} of ${e.houseSize}).`;
+	`${e.year}, ${name[f]}: ${pct(e.vote[f])} of the vote, ${pct(seatShare(e, f))} of the seats (${e.seats[f]} of ${e.houseSize}).`;
 ---
 
 <ChartCard

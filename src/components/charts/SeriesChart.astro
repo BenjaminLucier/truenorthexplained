@@ -16,95 +16,111 @@
  * column shows a guide line and a dot on each series, and the tooltip lists
  * every series' value there. Keyboard focus starts on the latest value.
  */
-import { PLOT_W, formatValue, linePath, monthLabel, pct, scale, tipRows, type ValueFormat } from "../../lib/charts";
+import {
+	formatValue,
+	linePath,
+	monthLabel,
+	PLOT_W,
+	pct,
+	scale,
+	tipRows,
+	type ValueFormat,
+} from "../../lib/charts";
 import { uniqueId } from "../../lib/ids";
 import ChartTip from "./ChartTip.astro";
 
 export interface HoverSeries extends ValueFormat {
-  label: string;
-  /** Colour of the key in the tooltip and of the dot on the chart. */
-  color: string;
-  /** `false` lists the series in the tooltip without a dot on the chart. */
-  dot?: boolean;
+	label: string;
+	/** Colour of the key in the tooltip and of the dot on the chart. */
+	color: string;
+	/** `false` lists the series in the tooltip without a dot on the chart. */
+	dot?: boolean;
 }
 
 type Pt = [number, number | null];
 export interface Line {
-  points: Pt[];
-  /** A CSS colour, normally a data token: "var(--tn-data-cat-1)". */
-  color: string;
-  width?: number;
-  dashed?: boolean;
-  /** Draw as steps: each value holds until the next point. */
-  step?: boolean;
-  /** Fill down to zero with a light tint. */
-  area?: boolean;
+	points: Pt[];
+	/** A CSS colour, normally a data token: "var(--tn-data-cat-1)". */
+	color: string;
+	width?: number;
+	dashed?: boolean;
+	/** Draw as steps: each value holds until the next point. */
+	step?: boolean;
+	/** Fill down to zero with a light tint. */
+	area?: boolean;
 }
 export interface Hover {
-  /** x values, ascending, in the chart's x units. */
-  xs: number[];
-  /** Tooltip title for each x. */
-  labels: string[];
-  series: HoverSeries[];
-  /** values[series][i]; null where the series has no value. */
-  values: (number | null)[][];
-  /** Step data: the value at a point holds until the next point. */
-  step?: boolean;
-  /** Put before every label, e.g. "Fiscal year ". */
-  labelPrefix?: string;
-  /** "month": labels are "YYYY-MM", shown as "August 1981". */
-  labelFormat?: "month";
+	/** x values, ascending, in the chart's x units. */
+	xs: number[];
+	/** Tooltip title for each x. */
+	labels: string[];
+	series: HoverSeries[];
+	/** values[series][i]; null where the series has no value. */
+	values: (number | null)[][];
+	/** Step data: the value at a point holds until the next point. */
+	step?: boolean;
+	/** Put before every label, e.g. "Fiscal year ". */
+	labelPrefix?: string;
+	/** "month": labels are "YYYY-MM", shown as "August 1981". */
+	labelFormat?: "month";
 }
 
 interface Props {
-  title: string;
-  desc: string;
-  height?: number;
-  xMin: number;
-  xMax: number;
-  yMin: number;
-  yMax: number;
-  yTicks: number[];
-  yFormat?: (v: number) => string;
-  /** Appended to the top y label, e.g. "% of GDP". */
-  yUnit?: string;
-  xTicks: number[];
-  xFormat?: (v: number) => string;
-  lines?: Line[];
-  bars?: { points: [number, number][]; pos: string; neg: string; width?: number };
-  /** Shade between line a and line b: `above` where b is higher than a, `below` where it is lower. */
-  gap?: { a: [number, number][]; b: [number, number][]; above: string; below: string };
-  bands?: { x0: number; x1: number; y0: number; y1: number; color: string }[];
-  eras?: { from: number; to: number; label: string; lane?: number; anchor?: "start" | "end" }[];
-  markers?: { x: number; label: string }[];
-  notes?: { x: number; y: number; label: string; color?: string; anchor?: "start" | "end"; dy?: number }[];
-  hover?: Hover;
-  /** Accessible name for the focusable hover layer. */
-  hoverLabel?: string;
+	title: string;
+	desc: string;
+	height?: number;
+	xMin: number;
+	xMax: number;
+	yMin: number;
+	yMax: number;
+	yTicks: number[];
+	yFormat?: (v: number) => string;
+	/** Appended to the top y label, e.g. "% of GDP". */
+	yUnit?: string;
+	xTicks: number[];
+	xFormat?: (v: number) => string;
+	lines?: Line[];
+	bars?: { points: [number, number][]; pos: string; neg: string; width?: number };
+	/** Shade between line a and line b: `above` where b is higher than a, `below` where it is lower. */
+	gap?: { a: [number, number][]; b: [number, number][]; above: string; below: string };
+	bands?: { x0: number; x1: number; y0: number; y1: number; color: string }[];
+	eras?: { from: number; to: number; label: string; lane?: number; anchor?: "start" | "end" }[];
+	markers?: { x: number; label: string }[];
+	notes?: {
+		x: number;
+		y: number;
+		label: string;
+		color?: string;
+		anchor?: "start" | "end";
+		dy?: number;
+	}[];
+	hover?: Hover;
+	/** Accessible name for the focusable hover layer. */
+	hoverLabel?: string;
 }
 
 const {
-  title,
-  desc,
-  height = 260,
-  xMin,
-  xMax,
-  yMin,
-  yMax,
-  yTicks,
-  yFormat = (v: number) => String(v),
-  yUnit,
-  xTicks,
-  xFormat = (v: number) => String(v),
-  lines = [],
-  bars,
-  gap,
-  bands = [],
-  eras = [],
-  markers = [],
-  notes = [],
-  hover,
-  hoverLabel,
+	title,
+	desc,
+	height = 260,
+	xMin,
+	xMax,
+	yMin,
+	yMax,
+	yTicks,
+	yFormat = (v: number) => String(v),
+	yUnit,
+	xTicks,
+	xFormat = (v: number) => String(v),
+	lines = [],
+	bars,
+	gap,
+	bands = [],
+	eras = [],
+	markers = [],
+	notes = [],
+	hover,
+	hoverLabel,
 } = Astro.props;
 
 const id = uniqueId(Astro, "sc", title);
@@ -118,61 +134,70 @@ const yc = (v: number) => Math.max(0, Math.min(plotH, y(v)));
 
 /** Path for a line, broken at nulls, optionally stepped. */
 function pathFor(l: Line): string {
-  const parts: [number, number][][] = [[]];
-  let prev: [number, number] | null = null;
-  for (const [px, py] of l.points) {
-    if (py === null) {
-      if (parts.at(-1)!.length) parts.push([]);
-      prev = null;
-      continue;
-    }
-    const pt: [number, number] = [x(px), yc(py)];
-    if (l.step && prev) parts.at(-1)!.push([pt[0], prev[1]]);
-    parts.at(-1)!.push(pt);
-    prev = pt;
-  }
-  return parts.filter((p) => p.length > 1).map(linePath).join("");
+	const parts: [number, number][][] = [[]];
+	let prev: [number, number] | null = null;
+	for (const [px, py] of l.points) {
+		if (py === null) {
+			if (parts.at(-1)!.length) parts.push([]);
+			prev = null;
+			continue;
+		}
+		const pt: [number, number] = [x(px), yc(py)];
+		if (l.step && prev) parts.at(-1)!.push([pt[0], prev[1]]);
+		parts.at(-1)!.push(pt);
+		prev = pt;
+	}
+	return parts
+		.filter((p) => p.length > 1)
+		.map(linePath)
+		.join("");
 }
 const areaFor = (l: Line) => {
-  const pts = l.points.filter((p): p is [number, number] => p[1] !== null);
-  if (pts.length < 2) return "";
-  const base = yc(Math.max(yMin, 0));
-  return `${pathFor({ ...l, points: pts })}L${x(pts.at(-1)![0]).toFixed(1)} ${base}L${x(pts[0]![0]).toFixed(1)} ${base}Z`;
+	const pts = l.points.filter((p): p is [number, number] => p[1] !== null);
+	if (pts.length < 2) return "";
+	const base = yc(Math.max(yMin, 0));
+	return `${pathFor({ ...l, points: pts })}L${x(pts.at(-1)![0]).toFixed(1)} ${base}L${x(pts[0]![0]).toFixed(1)} ${base}Z`;
 };
 
 const gapPaths = gap && {
-  between:
-    linePath(gap.a.map(([px, py]) => [x(px), yc(py)])) +
-    gap.b
-      .toReversed()
-      .map(([px, py]) => `L${x(px).toFixed(1)} ${yc(py).toFixed(1)}`)
-      .join("") +
-    "Z",
-  aboveA: `${linePath(gap.a.map(([px, py]) => [x(px), yc(py)]))}L${x(gap.a.at(-1)![0]).toFixed(1)} 0L${x(gap.a[0]![0]).toFixed(1)} 0Z`,
-  belowA: `${linePath(gap.a.map(([px, py]) => [x(px), yc(py)]))}L${x(gap.a.at(-1)![0]).toFixed(1)} ${plotH}L${x(gap.a[0]![0]).toFixed(1)} ${plotH}Z`,
+	between:
+		linePath(gap.a.map(([px, py]) => [x(px), yc(py)])) +
+		gap.b
+			.toReversed()
+			.map(([px, py]) => `L${x(px).toFixed(1)} ${yc(py).toFixed(1)}`)
+			.join("") +
+		"Z",
+	aboveA: `${linePath(gap.a.map(([px, py]) => [x(px), yc(py)]))}L${x(gap.a.at(-1)![0]).toFixed(1)} 0L${x(gap.a[0]![0]).toFixed(1)} 0Z`,
+	belowA: `${linePath(gap.a.map(([px, py]) => [x(px), yc(py)]))}L${x(gap.a.at(-1)![0]).toFixed(1)} ${plotH}L${x(gap.a[0]![0]).toFixed(1)} ${plotH}Z`,
 };
 
 /** One crosshair stop per hover x: its column, its tooltip and its dots. */
 const stops = hover
-  ? hover.xs.map((xv, i) => {
-      const n = hover.xs.length;
-      const px = x(xv);
-      const prev = i > 0 ? x(hover.xs[i - 1]!) : 0;
-      const next = i < n - 1 ? x(hover.xs[i + 1]!) : PLOT_W;
-      const x0 = i === 0 ? 0 : hover.step ? px : (prev + px) / 2;
-      const x1 = i === n - 1 ? PLOT_W : hover.step ? next : (px + next) / 2;
-      const values = hover.series.map((s, k) => ({ s, v: hover.values[k]![i] ?? null }));
-      return {
-        i,
-        px,
-        x0,
-        x1,
-        title: `${hover.labelPrefix ?? ""}${hover.labelFormat === "month" ? monthLabel(hover.labels[i]!) : hover.labels[i]!}`,
-        rows: tipRows(values.filter(({ v }) => v !== null).map(({ s, v }) => [s.label, formatValue(v!, s), s.color])),
-        dots: values.filter(({ s, v }) => v !== null && s.dot !== false).map(({ s, v }) => ({ color: s.color, cy: Number((TOP + yc(v!)).toFixed(1)) })),
-      };
-    })
-  : [];
+	? hover.xs.map((xv, i) => {
+			const n = hover.xs.length;
+			const px = x(xv);
+			const prev = i > 0 ? x(hover.xs[i - 1]!) : 0;
+			const next = i < n - 1 ? x(hover.xs[i + 1]!) : PLOT_W;
+			const x0 = i === 0 ? 0 : hover.step ? px : (prev + px) / 2;
+			const x1 = i === n - 1 ? PLOT_W : hover.step ? next : (px + next) / 2;
+			const values = hover.series.map((s, k) => ({ s, v: hover.values[k]![i] ?? null }));
+			return {
+				i,
+				px,
+				x0,
+				x1,
+				title: `${hover.labelPrefix ?? ""}${hover.labelFormat === "month" ? monthLabel(hover.labels[i]!) : hover.labels[i]!}`,
+				rows: tipRows(
+					values
+						.filter(({ v }) => v !== null)
+						.map(({ s, v }) => [s.label, formatValue(v!, s), s.color]),
+				),
+				dots: values
+					.filter(({ s, v }) => v !== null && s.dot !== false)
+					.map(({ s, v }) => ({ color: s.color, cy: Number((TOP + yc(v!)).toFixed(1)) })),
+			};
+		})
+	: [];
 const Host = hover ? "tn-chart" : "div";
 const topTick = yTicks.at(-1);
 ---

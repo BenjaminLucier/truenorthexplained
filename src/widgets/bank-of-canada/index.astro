@@ -1,4 +1,6 @@
 ---
+import Calculator from "./Calculator.astro";
+import Inflation from "./Inflation.astro";
 /**
  * Interest rates and prices: the Bank of Canada's policy rate since 1935,
  * consumer price inflation since 1915, and a what-is-a-dollar-worth calculator
@@ -9,11 +11,9 @@
  * data-chart: rates | inflation | calculator
  */
 import Rates from "./Rates.astro";
-import Inflation from "./Inflation.astro";
-import Calculator from "./Calculator.astro";
 
 interface Props {
-  chart: "rates" | "inflation" | "calculator";
+	chart: "rates" | "inflation" | "calculator";
 }
 const { chart } = Astro.props;
 ---

@@ -9,8 +9,8 @@
  * import anything from Astro.
  */
 export function sitePathFromEntry(entry: string): string {
-  const parts = entry.replace(/\.en\.md$/, "").split("/");
-  if (parts[0] === "learn" && parts[1]) parts[1] = parts[1].replace(/^\d+-/, "");
-  if (parts.at(-1) === "index") parts.pop();
-  return parts.join("/");
+	const parts = entry.replace(/\.en\.md$/, "").split("/");
+	if (parts[0] === "learn" && parts[1]) parts[1] = parts[1].replace(/^\d+-/, "");
+	if (parts.at(-1) === "index") parts.pop();
+	return parts.join("/");
 }

@@ -1,8 +1,8 @@
 ---
 /** The Bank of Canada's policy interest rate: the Bank Rate from 1935, the target for the overnight rate from 1996. */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import SeriesChart from "../../components/charts/SeriesChart.astro";
 import Legend from "../../components/charts/Legend.astro";
+import SeriesChart from "../../components/charts/SeriesChart.astro";
 import { formatDay, formatMonth, monthX, rates } from "../../lib/money";
 
 const BANK = "var(--tn-data-cat-7)";
@@ -13,9 +13,18 @@ const bank = rates.bankRate.filter((p) => p.month < SWITCH);
 const target = rates.overnightTarget;
 const lastMonth = target.at(-1)!.month;
 // One policy-rate series: the Bank Rate until the overnight target takes over.
-const policy = [...bank.map((p) => ({ ...p, kind: "bank" as const })), ...target.map((p) => ({ ...p, kind: "target" as const }))];
+const policy = [
+	...bank.map((p) => ({ ...p, kind: "bank" as const })),
+	...target.map((p) => ({ ...p, kind: "target" as const })),
+];
 // Keep only the months where the rate changed (plus the last), so the page stays light.
-const changes = policy.filter((p, i) => i === 0 || i === policy.length - 1 || p.value !== policy[i - 1]!.value || p.kind !== policy[i - 1]!.kind);
+const changes = policy.filter(
+	(p, i) =>
+		i === 0 ||
+		i === policy.length - 1 ||
+		p.value !== policy[i - 1]!.value ||
+		p.kind !== policy[i - 1]!.kind,
+);
 const peak = bank.reduce((a, b) => (b.value > a.value ? b : a));
 const low = target.reduce((a, b) => (b.value < a.value ? b : a));
 const lowMonths = target.filter((p) => p.value === low.value);
@@ -25,15 +34,17 @@ const firstYear = Number(bank[0]!.month.slice(0, 4));
 const bankChanges = changes.filter((p) => p.kind === "bank");
 const targetChanges = changes.filter((p) => p.kind === "target");
 // For the table: the rate at the end of each year (or the latest month).
-const yearEnds = [...new Set(policy.map((p) => p.month.slice(0, 4)))].map((y) => policy.findLast((p) => p.month.startsWith(y))!);
+const yearEnds = [...new Set(policy.map((p) => p.month.slice(0, 4)))].map(
+	(y) => policy.findLast((p) => p.month.startsWith(y))!,
+);
 
 // The inflation-control target range, drawn as a band from each setting to the next.
 const bands = rates.targetBand.map((b, i, all) => ({
-  x0: monthX(b.from),
-  x1: i + 1 < all.length ? monthX(all[i + 1]!.from) : xEnd,
-  y0: b.low,
-  y1: b.high,
-  color: "var(--tn-data-band)",
+	x0: monthX(b.from),
+	x1: i + 1 < all.length ? monthX(all[i + 1]!.from) : xEnd,
+	y0: b.low,
+	y1: b.high,
+	color: "var(--tn-data-band)",
 }));
 const yMax = Math.ceil(peak.value / 5) * 5;
 const pctFmt = (v: number) => `${v.toFixed(2)}%`;

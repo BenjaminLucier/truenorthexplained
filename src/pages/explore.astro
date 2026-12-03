@@ -1,12 +1,16 @@
 ---
-/** Every map, chart and interactive on the site, grouped by kind. */
-import BaseLayout from "../layouts/BaseLayout.astro";
 import Icon from "../components/Icon.astro";
 import { KINDS, VISUALS, type VisualKind } from "../data/visuals";
 import { t } from "../i18n/en";
+/** Every map, chart and interactive on the site, grouped by kind. */
+import BaseLayout from "../layouts/BaseLayout.astro";
 
 const order: VisualKind[] = ["map", "chart", "money", "interactive", "timeline", "reference"];
-const groups = order.map((kind) => ({ kind, ...KINDS[kind], items: VISUALS.filter((v) => v.kind === kind) }));
+const groups = order.map((kind) => ({
+	kind,
+	...KINDS[kind],
+	items: VISUALS.filter((v) => v.kind === kind),
+}));
 ---
 
 <BaseLayout title={t.nav.explore} description="Every map, chart and interactive explainer on True North Explained.">

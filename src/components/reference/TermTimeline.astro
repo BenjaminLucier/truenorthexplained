@@ -9,25 +9,25 @@
 import { buildDate, yearFraction } from "../../lib/reference";
 
 export interface Segment {
-  start: string;
-  /** null = still in office (drawn to the build date). */
-  end: string | null;
-  /** Short text drawn inside the bar when it's wide enough, e.g. "24". */
-  label: string;
-  /** Full description for the link and tooltip. */
-  title: string;
-  href: string;
-  /** Tailwind fill class, e.g. "fill-party-lpc". */
-  fill: string;
+	start: string;
+	/** null = still in office (drawn to the build date). */
+	end: string | null;
+	/** Short text drawn inside the bar when it's wide enough, e.g. "24". */
+	label: string;
+	/** Full description for the link and tooltip. */
+	title: string;
+	href: string;
+	/** Tailwind fill class, e.g. "fill-party-lpc". */
+	fill: string;
 }
 
 interface Props {
-  segments: Segment[];
-  /** Rows as [startYear, endYear). All rows share one scale. */
-  eras: [number, number][];
-  /** Minimum length in years for a segment to get an inline label. */
-  labelMinYears?: number;
-  label: string;
+	segments: Segment[];
+	/** Rows as [startYear, endYear). All rows share one scale. */
+	eras: [number, number][];
+	/** Minimum length in years for a segment to get an inline label. */
+	labelMinYears?: number;
+	label: string;
 }
 
 const { segments, eras, labelMinYears = 3, label } = Astro.props;
@@ -37,26 +37,26 @@ const BAR_H = 30;
 const HEIGHT = 58;
 
 const rows = eras.map(([from, to]) => {
-  const span = to - from;
-  const x = (year: number) => ((year - from) / span) * 100;
-  const items = segments
-    .map((s) => {
-      const a = Math.max(yearFraction(s.start), from);
-      const b = Math.min(s.end ? yearFraction(s.end) : now, to);
-      return { ...s, a, b };
-    })
-    .filter((s) => s.b > s.a)
-    .map((s) => ({
-      ...s,
-      x: x(s.a),
-      // At least a hairline, so the shortest terms (69 days) still show.
-      w: Math.max(x(s.b) - x(s.a), 0.35),
-      showLabel: s.b - s.a >= labelMinYears,
-      // Labels for segments split across two rows go on the larger piece only.
-    }));
-  const ticks: number[] = [];
-  for (let y = Math.ceil(from / 10) * 10; y < to; y += 10) ticks.push(y);
-  return { from, to, items, ticks, x, nowX: now >= from && now < to ? x(now) : null };
+	const span = to - from;
+	const x = (year: number) => ((year - from) / span) * 100;
+	const items = segments
+		.map((s) => {
+			const a = Math.max(yearFraction(s.start), from);
+			const b = Math.min(s.end ? yearFraction(s.end) : now, to);
+			return { ...s, a, b };
+		})
+		.filter((s) => s.b > s.a)
+		.map((s) => ({
+			...s,
+			x: x(s.a),
+			// At least a hairline, so the shortest terms (69 days) still show.
+			w: Math.max(x(s.b) - x(s.a), 0.35),
+			showLabel: s.b - s.a >= labelMinYears,
+			// Labels for segments split across two rows go on the larger piece only.
+		}));
+	const ticks: number[] = [];
+	for (let y = Math.ceil(from / 10) * 10; y < to; y += 10) ticks.push(y);
+	return { from, to, items, ticks, x, nowX: now >= from && now < to ? x(now) : null };
 });
 ---
 

@@ -14,8 +14,15 @@
  * `<tn-chart>` (src/components/charts/ChartTip.astro).
  */
 import LineChart from "../../components/reference/LineChart.astro";
-import { PLOT_W, compact, niceMax, pct, scale } from "../../lib/charts";
-import { age, formatNumber, formatPeople, immigration, population, type Point } from "../../lib/reference";
+import { compact, niceMax, PLOT_W, pct, scale } from "../../lib/charts";
+import {
+	age,
+	formatNumber,
+	formatPeople,
+	immigration,
+	type Point,
+	population,
+} from "../../lib/reference";
 import AgePyramid from "./AgePyramid.astro";
 import ImmigrantOrigins from "./ImmigrantOrigins.astro";
 import Indigenous from "./Indigenous.astro";
@@ -23,21 +30,27 @@ import Language from "./Language.astro";
 import UrbanRural from "./UrbanRural.astro";
 
 interface Props {
-  chart:
-    | "canada"
-    | "provinces"
-    | "share"
-    | "immigration"
-    | "age"
-    | "median-age"
-    | "language"
-    | "immigrant-origins"
-    | "urban-rural"
-    | "indigenous"
-    | "age-pyramid";
+	chart:
+		| "canada"
+		| "provinces"
+		| "share"
+		| "immigration"
+		| "age"
+		| "median-age"
+		| "language"
+		| "immigrant-origins"
+		| "urban-rural"
+		| "indigenous"
+		| "age-pyramid";
 }
 const { chart } = Astro.props;
-const separate = ["language", "immigrant-origins", "urban-rural", "indigenous", "age-pyramid"].includes(chart);
+const separate = [
+	"language",
+	"immigrant-origins",
+	"urban-rural",
+	"indigenous",
+	"age-pyramid",
+].includes(chart);
 
 const latest = population.latestYear;
 const names = new Map(population.geos.map((g) => [g.slug, g.name]));
@@ -50,21 +63,34 @@ const value = (pts: Point[] | undefined, year: number) => pts?.find((p) => p.yea
  * Territories and Nunavut start in 1991, the first year in today's boundaries.
  */
 function longSeries(slug: string): Point[] {
-  const modern = slug === "northwest-territories" || slug === "nunavut";
-  const census = modern ? [] : (population.census[slug] ?? []).filter((p) => p.year >= 1871 && p.year <= 1971);
-  const from = modern ? 1991 : 1976;
-  const later = (est[slug] ?? []).filter((p) => p.year >= from && (p.year % 5 === 1 || p.year === latest));
-  return [...census, ...later];
+	const modern = slug === "northwest-territories" || slug === "nunavut";
+	const census = modern
+		? []
+		: (population.census[slug] ?? []).filter((p) => p.year >= 1871 && p.year <= 1971);
+	const from = modern ? 1991 : 1976;
+	const later = (est[slug] ?? []).filter(
+		(p) => p.year >= from && (p.year % 5 === 1 || p.year === latest),
+	);
+	return [...census, ...later];
 }
 
 const growthWord = (ratio: number) =>
-  ratio >= 2 ? `about ${Math.round(ratio)} times` : `up ${Math.round((ratio - 1) * 100)}%`;
+	ratio >= 2 ? `about ${Math.round(ratio)} times` : `up ${Math.round((ratio - 1) * 100)}%`;
 
-const statcan = (pid: string, label: string) => ({ href: `https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=${pid}01`, label });
+const statcan = (pid: string, label: string) => ({
+	href: `https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=${pid}01`,
+	label,
+});
 const sources = {
-  population: [statcan("1710006701", "table 17-10-0067-01"), statcan("1710000901", "17-10-0009-01")],
-  immigration: [statcan("1710006301", "table 17-10-0063-01"), statcan("1710000801", "17-10-0008-01")],
-  age: [statcan("1710000501", "table 17-10-0005-01")],
+	population: [
+		statcan("1710006701", "table 17-10-0067-01"),
+		statcan("1710000901", "17-10-0009-01"),
+	],
+	immigration: [
+		statcan("1710006301", "table 17-10-0063-01"),
+		statcan("1710000801", "17-10-0008-01"),
+	],
+	age: [statcan("1710000501", "table 17-10-0005-01")],
 };
 const pctFmt = (v: number) => `${Number(v.toFixed(1))}%`;
 
@@ -76,11 +102,11 @@ const cN = canada.at(-1)!;
 // --- Provinces --------------------------------------------------------------
 const provinceSlugs = population.geos.map((g) => g.slug).filter((s) => s !== "canada");
 const panels = provinceSlugs
-  .map((slug) => {
-    const pts = longSeries(slug);
-    return { slug, name: names.get(slug)!, pts, first: pts[0]!, last: pts.at(-1)! };
-  })
-  .sort((a, b) => b.last.value - a.last.value);
+	.map((slug) => {
+		const pts = longSeries(slug);
+		return { slug, name: names.get(slug)!, pts, first: pts[0]!, last: pts.at(-1)! };
+	})
+	.sort((a, b) => b.last.value - a.last.value);
 const tableYears = [1901, 1951, 2001, latest];
 
 // --- Share ----------------------------------------------------------------
@@ -88,34 +114,55 @@ const shareYears = [1901, 1951, latest] as const;
 const territories = ["yukon", "northwest-territories", "nunavut"];
 /** Population in a year, from census for 1901 and estimates otherwise. Territories are combined. */
 function pop(slug: string, year: number): number | undefined {
-  if (slug === "territories") {
-    if (year === 1901) return (value(population.census["yukon"], 1901) ?? 0) + (value(population.census["northwest-territories"], 1901) ?? 0);
-    if (year < 1991) return (value(est["yukon"], year) ?? 0) + (value(est["northwest-territories-including-nunavut"], year) ?? 0);
-    return territories.reduce((n, t) => n + (value(est[t], year) ?? 0), 0);
-  }
-  return year === 1901 ? value(population.census[slug], 1901) : value(est[slug], year);
+	if (slug === "territories") {
+		if (year === 1901)
+			return (
+				(value(population.census["yukon"], 1901) ?? 0) +
+				(value(population.census["northwest-territories"], 1901) ?? 0)
+			);
+		if (year < 1991)
+			return (
+				(value(est["yukon"], year) ?? 0) +
+				(value(est["northwest-territories-including-nunavut"], year) ?? 0)
+			);
+		return territories.reduce((n, t) => n + (value(est[t], year) ?? 0), 0);
+	}
+	return year === 1901 ? value(population.census[slug], 1901) : value(est[slug], year);
 }
 const shareRows = [...provinceSlugs.filter((s) => !territories.includes(s)), "territories"]
-  .map((slug) => {
-    const shares = shareYears.map((year) => {
-      const p = pop(slug, year);
-      const total = pop("canada", year)!;
-      // Newfoundland and Labrador joined in 1949.
-      return p && !(slug === "newfoundland-and-labrador" && year < 1949) ? (100 * p) / total : null;
-    });
-    return { slug, name: slug === "territories" ? "The three territories" : names.get(slug)!, shares };
-  })
-  .sort((a, b) => (b.shares[2] ?? 0) - (a.shares[2] ?? 0));
-const shareMax = niceMax(Math.max(...shareRows.flatMap((r) => r.shares.filter((s): s is number => s !== null))), 4);
+	.map((slug) => {
+		const shares = shareYears.map((year) => {
+			const p = pop(slug, year);
+			const total = pop("canada", year)!;
+			// Newfoundland and Labrador joined in 1949.
+			return p && !(slug === "newfoundland-and-labrador" && year < 1949) ? (100 * p) / total : null;
+		});
+		return {
+			slug,
+			name: slug === "territories" ? "The three territories" : names.get(slug)!,
+			shares,
+		};
+	})
+	.sort((a, b) => (b.shares[2] ?? 0) - (a.shares[2] ?? 0));
+const shareMax = niceMax(
+	Math.max(...shareRows.flatMap((r) => r.shares.filter((s): s is number => s !== null))),
+	4,
+);
 const sx = scale(0, shareMax, 0, PLOT_W);
 const shareTicks = [0, shareMax / 4, shareMax / 2, (3 * shareMax) / 4, shareMax];
-const biggestGain = [...shareRows].filter((r) => r.shares[1] !== null).sort((a, b) => b.shares[2]! - b.shares[1]! - (a.shares[2]! - a.shares[1]!))[0]!;
-const biggestLoss = [...shareRows].filter((r) => r.shares[1] !== null).sort((a, b) => a.shares[2]! - a.shares[1]! - (b.shares[2]! - b.shares[1]!))[0]!;
+const biggestGain = [...shareRows]
+	.filter((r) => r.shares[1] !== null)
+	.sort((a, b) => b.shares[2]! - b.shares[1]! - (a.shares[2]! - a.shares[1]!))[0]!;
+const biggestLoss = [...shareRows]
+	.filter((r) => r.shares[1] !== null)
+	.sort((a, b) => a.shares[2]! - a.shares[1]! - (b.shares[2]! - b.shares[1]!))[0]!;
 
 // --- Immigration --------------------------------------------------------------
 const imm = immigration;
 const immMax = imm.reduce((m, p) => (p.immigrants > m.immigrants ? p : m));
-const rateMax = imm.filter((p) => p.per1000 !== null).reduce((m, p) => (p.per1000! > m.per1000! ? p : m));
+const rateMax = imm
+	.filter((p) => p.per1000 !== null)
+	.reduce((m, p) => (p.per1000! > m.per1000! ? p : m));
 const immLast = imm.at(-1)!;
 const immYMax = niceMax(immMax.immigrants, 4);
 const ix = scale(imm[0]!.year, immLast.year + 1, 0, PLOT_W);
@@ -124,9 +171,13 @@ const IMM_TOP = 18;
 const IMM_PLOT = IMM_H - IMM_TOP - 22;
 const iy = scale(0, immYMax, IMM_PLOT, 0);
 const immGrid = [0, immYMax / 4, immYMax / 2, (3 * immYMax) / 4, immYMax];
-const rateSeries = imm.filter((p) => p.per1000 !== null).map((p) => ({ year: p.year, value: p.per1000! }));
+const rateSeries = imm
+	.filter((p) => p.per1000 !== null)
+	.map((p) => ({ year: p.year, value: p.per1000! }));
 const y1913 = imm.find((p) => p.period === "1913");
-const rateSince1960 = Math.max(...imm.filter((p) => p.year >= 1960 && p.per1000 !== null).map((p) => p.per1000!));
+const rateSince1960 = Math.max(
+	...imm.filter((p) => p.year >= 1960 && p.per1000 !== null).map((p) => p.per1000!),
+);
 const decades = imm.filter((p) => p.year % 10 === 0 || p === immLast);
 
 // --- Age ----------------------------------------------------------------------
@@ -137,9 +188,13 @@ const median = age.medianAge["canada"] ?? [];
 const m0 = median[0]!;
 const mN = median.at(-1)!;
 const medianLatest = population.geos
-  .filter((g) => g.slug !== "canada")
-  .map((g) => ({ ...g, value: value(age.medianAge[g.slug], mN.year) ?? 0, first: value(age.medianAge[g.slug], m0.year) ?? null }))
-  .sort((a, b) => b.value - a.value);
+	.filter((g) => g.slug !== "canada")
+	.map((g) => ({
+		...g,
+		value: value(age.medianAge[g.slug], mN.year) ?? 0,
+		first: value(age.medianAge[g.slug], m0.year) ?? null,
+	}))
+	.sort((a, b) => b.value - a.value);
 const ageMax = niceMax(Math.max(...medianLatest.map((g) => g.value)), 4);
 const ax = scale(0, ageMax, 0, PLOT_W);
 ---

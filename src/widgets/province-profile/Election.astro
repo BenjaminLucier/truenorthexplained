@@ -13,12 +13,19 @@ import CanadaMap from "../../components/map/CanadaMap.astro";
 import { ridingFeatures } from "../../components/map/geo";
 import ridingsGeoMeta from "../../data/geo/ridings.topo.meta.json";
 import { tipRows } from "../../lib/charts";
-import { PARTIES, resultsMeta, winnersMeta, type PartyKey } from "../../lib/elections";
-import { num, numberWord, pct, possessive, winnerPct, withArticle } from "../../lib/province-profile";
+import { PARTIES, type PartyKey, resultsMeta, winnersMeta } from "../../lib/elections";
+import {
+	num,
+	numberWord,
+	pct,
+	possessive,
+	winnerPct,
+	withArticle,
+} from "../../lib/province-profile";
 import type { ProvinceProfile } from "./data";
 
 interface Props {
-  p: ProvinceProfile;
+	p: ProvinceProfile;
 }
 const { p } = Astro.props;
 const e = p.election;
@@ -31,7 +38,10 @@ const single = r.seats === 1;
 const only = single ? e.ridings[0] : undefined;
 
 const features = single ? [] : ridingFeatures().filter((f) => f.properties.province === p.slug);
-if (!single && features.length !== r.seats) throw new Error(`province-profile: ${features.length} riding shapes for ${r.seats} seats in ${p.slug}`);
+if (!single && features.length !== r.seats)
+	throw new Error(
+		`province-profile: ${features.length} riding shapes for ${r.seats} seats in ${p.slug}`,
+	);
 const bySeat = new Map(e.ridings.map((x) => [x.fed, x]));
 const won = e.parties.filter((x) => x.seats > 0);
 const ridingLink = (fed: number) => `/ridings#r-${fed}`;

@@ -11,15 +11,18 @@ import topo from "../../data/geo/ridings.topo.json";
 type Geometry = { properties?: { fed: number } & Record<string, unknown> };
 
 export const GET: APIRoute = () => {
-  const ridings = topo.objects.ridings as unknown as { geometries: Geometry[] };
-  const slim = {
-    ...topo,
-    objects: {
-      ridings: {
-        ...ridings,
-        geometries: ridings.geometries.map((g) => ({ ...g, properties: { fed: g.properties!.fed } })),
-      },
-    },
-  };
-  return new Response(JSON.stringify(slim), { headers: { "Content-Type": "application/json" } });
+	const ridings = topo.objects.ridings as unknown as { geometries: Geometry[] };
+	const slim = {
+		...topo,
+		objects: {
+			ridings: {
+				...ridings,
+				geometries: ridings.geometries.map((g) => ({
+					...g,
+					properties: { fed: g.properties!.fed },
+				})),
+			},
+		},
+	};
+	return new Response(JSON.stringify(slim), { headers: { "Content-Type": "application/json" } });
 };

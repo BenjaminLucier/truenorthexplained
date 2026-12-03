@@ -16,10 +16,10 @@ import { population, populationPeriod, provinceFeatures } from "../../components
 import { href, provinces } from "../../lib/site";
 
 interface Props {
-  /** Any value turns on the compact version (markdown passes strings). */
-  compact?: boolean | string;
-  /** Unique id prefix, if the page has more than one map. */
-  id?: string;
+	/** Any value turns on the compact version (markdown passes strings). */
+	compact?: boolean | string;
+	/** Unique id prefix, if the page has more than one map. */
+	id?: string;
 }
 
 const { compact: compactProp, id = compactProp ? "pm-compact" : "pm" } = Astro.props;
@@ -29,50 +29,54 @@ const pages = await provinces();
 const features = provinceFeatures();
 const bySlug = new Map(pages.map((p) => [p.id.replace(/^provinces\//, ""), p]));
 for (const f of features) {
-  if (!bySlug.has(f.properties.slug)) throw new Error(`province-map: no page for "${f.properties.slug}"`);
+	if (!bySlug.has(f.properties.slug))
+		throw new Error(`province-map: no page for "${f.properties.slug}"`);
 }
 
 /** Year joined → step on the sequential scale. Earlier is darker. */
 const bins = [
-  { label: "1867", from: 1867, to: 1867, step: 6 },
-  { label: "1870", from: 1870, to: 1870, step: 5 },
-  { label: "1871–1873", from: 1871, to: 1873, step: 4 },
-  { label: "1898–1905", from: 1898, to: 1905, step: 3 },
-  { label: "1949", from: 1949, to: 1949, step: 2 },
-  { label: "1999", from: 1999, to: 1999, step: 1 },
+	{ label: "1867", from: 1867, to: 1867, step: 6 },
+	{ label: "1870", from: 1870, to: 1870, step: 5 },
+	{ label: "1871–1873", from: 1871, to: 1873, step: 4 },
+	{ label: "1898–1905", from: 1898, to: 1905, step: 3 },
+	{ label: "1949", from: 1949, to: 1949, step: 2 },
+	{ label: "1999", from: 1999, to: 1999, step: 1 },
 ];
 const binFor = (year: number) => {
-  const bin = bins.find((b) => year >= b.from && year <= b.to);
-  if (!bin) throw new Error(`province-map: no colour bin for ${year}`);
-  return bin;
+	const bin = bins.find((b) => year >= b.from && year <= b.to);
+	if (!bin) throw new Error(`province-map: no colour bin for ${year}`);
+	return bin;
 };
 const legend = bins.map((b) => ({
-  ...b,
-  names: pages
-    .filter((p) => p.data.joined !== undefined && p.data.joined >= b.from && p.data.joined <= b.to)
-    .sort((a, b2) => (a.data.joined ?? 0) - (b2.data.joined ?? 0) || a.data.title.localeCompare(b2.data.title))
-    .map((p) => p.data.title),
+	...b,
+	names: pages
+		.filter((p) => p.data.joined !== undefined && p.data.joined >= b.from && p.data.joined <= b.to)
+		.sort(
+			(a, b2) =>
+				(a.data.joined ?? 0) - (b2.data.joined ?? 0) || a.data.title.localeCompare(b2.data.title),
+		)
+		.map((p) => p.data.title),
 }));
 
 const fmt = new Intl.NumberFormat("en-CA");
 const period = new Date(`${populationPeriod}T12:00:00Z`).toLocaleDateString("en-CA", {
-  month: "long",
-  day: "numeric",
-  year: "numeric",
-  timeZone: "UTC",
+	month: "long",
+	day: "numeric",
+	year: "numeric",
+	timeZone: "UTC",
 });
 
 const info = (slug: string) => {
-  const page = bySlug.get(slug)!;
-  const pop = population[slug];
-  return {
-    name: page.data.title,
-    type: page.data.type === "territory" ? "Territory" : "Province",
-    capital: page.data.capital ?? "",
-    joined: String(page.data.joined ?? ""),
-    population: pop ? fmt.format(pop) : "",
-    href: href(page.id),
-  };
+	const page = bySlug.get(slug)!;
+	const pop = population[slug];
+	return {
+		name: page.data.title,
+		type: page.data.type === "territory" ? "Territory" : "Province",
+		capital: page.data.capital ?? "",
+		joined: String(page.data.joined ?? ""),
+		population: pop ? fmt.format(pop) : "",
+		href: href(page.id),
+	};
 };
 ---
 

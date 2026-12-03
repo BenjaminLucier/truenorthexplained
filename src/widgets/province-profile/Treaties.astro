@@ -11,15 +11,20 @@ import ChartCard from "../../components/charts/ChartCard.astro";
 import ChartTip from "../../components/charts/ChartTip.astro";
 import Legend from "../../components/charts/Legend.astro";
 import CanadaMap from "../../components/map/CanadaMap.astro";
-import { provinceFeatures, treatyFeatures, type Bounds, type TreatyProps } from "../../components/map/geo";
-import meta from "../../data/geo/treaties.topo.meta.json";
+import {
+	type Bounds,
+	provinceFeatures,
+	type TreatyProps,
+	treatyFeatures,
+} from "../../components/map/geo";
 import provincesMeta from "../../data/geo/provinces.topo.meta.json";
+import meta from "../../data/geo/treaties.topo.meta.json";
 import { tipRows } from "../../lib/charts";
 import { joinList, num, possessive, shareWords, withArticle } from "../../lib/province-profile";
 import type { ProvinceProfile } from "./data";
 
 interface Props {
-  p: ProvinceProfile;
+	p: ProvinceProfile;
 }
 const { p } = Astro.props;
 const t = p.treaties;
@@ -27,17 +32,20 @@ const name = p.name;
 const Name = withArticle(name).replace(/^the/, "The");
 
 const KIND = {
-  historic: { label: "Historic treaty", color: "var(--tn-data-treaty-historic)" },
-  pf: { label: "Peace and Friendship (no land surrendered)", color: "var(--tn-data-treaty-pf)" },
-  modern: { label: "Modern treaty", color: "var(--tn-data-treaty-modern)" },
+	historic: { label: "Historic treaty", color: "var(--tn-data-treaty-historic)" },
+	pf: { label: "Peace and Friendship (no land surrendered)", color: "var(--tn-data-treaty-pf)" },
+	modern: { label: "Modern treaty", color: "var(--tn-data-treaty-modern)" },
 } as const;
-const kindOf = (x: TreatyProps) => (x.era === "modern" ? "modern" : x.noSurrender ? "pf" : "historic");
-const kinds = (Object.keys(KIND) as (keyof typeof KIND)[]).filter((k) => t.treaties.some((x) => kindOf(x.props) === k));
+const kindOf = (x: TreatyProps) =>
+	x.era === "modern" ? "modern" : x.noSurrender ? "pf" : "historic";
+const kinds = (Object.keys(KIND) as (keyof typeof KIND)[]).filter((k) =>
+	t.treaties.some((x) => kindOf(x.props) === k),
+);
 const byId = new Map(t.treaties.map((x) => [x.props.id, x]));
 // Largest first, so smaller areas inside them are drawn on top.
 const features = treatyFeatures()
-  .filter((f) => byId.has(f.properties.id))
-  .sort((a, b) => byId.get(b.properties.id)!.areaKm2 - byId.get(a.properties.id)!.areaKm2);
+	.filter((f) => byId.has(f.properties.id))
+	.sort((a, b) => byId.get(b.properties.id)!.areaKm2 - byId.get(a.properties.id)!.areaKm2);
 
 // Fit the map to the province's box, with a little room.
 const [[w, s], [e, n]] = geoBounds(t.provinceFeature);

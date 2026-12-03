@@ -18,16 +18,37 @@
 import { geoBounds, geoPath } from "d3-geo";
 import type { Feature, FeatureCollection } from "geojson";
 import CanadaMap from "../../components/map/CanadaMap.astro";
-import { INSETS, canadaProjection, ridingFeatures, type MapFeature } from "../../components/map/geo";
-import { PARTIES, PARTY_KEYS, commons, formatDate, formatNumber, ridingsMeta, type PartyKey } from "../../lib/elections";
+import {
+	canadaProjection,
+	INSETS,
+	type MapFeature,
+	ridingFeatures,
+} from "../../components/map/geo";
+import {
+	commons,
+	formatDate,
+	formatNumber,
+	PARTIES,
+	PARTY_KEYS,
+	type PartyKey,
+	ridingsMeta,
+} from "../../lib/elections";
 import { uniqueId } from "../../lib/ids";
-import { MARGIN_BINS, TURNOUT_BINS, binFor, provinceName, provinceShort, resultByFed, results } from "./data";
+import {
+	binFor,
+	MARGIN_BINS,
+	provinceName,
+	provinceShort,
+	resultByFed,
+	results,
+	TURNOUT_BINS,
+} from "./data";
 import "../../styles/segmented.css";
 import "../../styles/portrait.css";
 
 interface Props {
-  /** Unique id prefix, if the page has more than one explorer. */
-  id?: string;
+	/** Unique id prefix, if the page has more than one explorer. */
+	id?: string;
 }
 
 const id = Astro.props.id ?? uniqueId(Astro, "re");
@@ -45,11 +66,13 @@ const HEIGHT = Math.ceil(bottom - top + PAD * 2);
 /** Which inset a riding belongs to: the one whose box holds the centre of the riding's bounding box. */
 const homeInset = new Map<number, string>();
 for (const f of ridings) {
-  const [[w, s], [e, n]] = geoBounds(f);
-  const cx = (w + e) / 2;
-  const cy = (s + n) / 2;
-  const box = INSETS.find((i) => cx >= i.bounds[0] && cx <= i.bounds[2] && cy >= i.bounds[1] && cy <= i.bounds[3]);
-  if (box) homeInset.set(f.properties.fed, box.id);
+	const [[w, s], [e, n]] = geoBounds(f);
+	const cx = (w + e) / 2;
+	const cy = (s + n) / 2;
+	const box = INSETS.find(
+		(i) => cx >= i.bounds[0] && cx <= i.bounds[2] && cy >= i.bounds[1] && cy <= i.bounds[3],
+	);
+	if (box) homeInset.set(f.properties.fed, box.id);
 }
 
 /**
@@ -58,41 +81,57 @@ for (const f of ridings) {
  * they stay visible and clickable.
  */
 const national = canadaProjection().fitExtent(
-  [
-    [PAD, PAD],
-    [WIDTH - PAD, HEIGHT - PAD],
-  ],
-  fit,
+	[
+		[PAD, PAD],
+		[WIDTH - PAD, HEIGHT - PAD],
+	],
+	fit,
 );
 const MIN = 18;
 const r1 = (n: number) => Math.round(n * 10) / 10;
 const markers = INSETS.map((i) => {
-  const [x0, y0] = national([i.bounds[0], i.bounds[3]])!;
-  const [x1, y1] = national([i.bounds[2], i.bounds[1]])!;
-  const w = Math.max(x1 - x0, MIN);
-  const h = Math.max(y1 - y0, MIN);
-  return { id: i.id, label: i.label, x: r1((x0 + x1 - w) / 2), y: r1((y0 + y1 - h) / 2), w: r1(w), h: r1(h) };
+	const [x0, y0] = national([i.bounds[0], i.bounds[3]])!;
+	const [x1, y1] = national([i.bounds[2], i.bounds[1]])!;
+	const w = Math.max(x1 - x0, MIN);
+	const h = Math.max(y1 - y0, MIN);
+	return {
+		id: i.id,
+		label: i.label,
+		x: r1((x0 + x1 - w) / 2),
+		y: r1((y0 + y1 - h) / 2),
+		w: r1(w),
+		h: r1(h),
+	};
 });
 
 const partyName = (k: PartyKey) => (k === "other" ? "Other" : PARTIES[k].en);
 
 const riding = (f: MapFeature<any>) => {
-  const fed = f.properties.fed as number;
-  const r = resultByFed.get(fed);
-  if (!r) throw new Error(`ridings-explorer: no result for district ${fed}`);
-  return {
-    href: `#r-${fed}`,
-    label: `${r.nameEn} (${provinceShort(r.province)}): ${partyName(r.party)}`,
-    class: `p-${r.party} m${binFor(MARGIN_BINS, r.margin).step} t${binFor(TURNOUT_BINS, r.turnout).step}`,
-    data: { fed, inset: homeInset.get(fed) },
-    linkAttrs: { tabindex: "-1" },
-  };
+	const fed = f.properties.fed as number;
+	const r = resultByFed.get(fed);
+	if (!r) throw new Error(`ridings-explorer: no result for district ${fed}`);
+	return {
+		href: `#r-${fed}`,
+		label: `${r.nameEn} (${provinceShort(r.province)}): ${partyName(r.party)}`,
+		class: `p-${r.party} m${binFor(MARGIN_BINS, r.margin).step} t${binFor(TURNOUT_BINS, r.turnout).step}`,
+		data: { fed, inset: homeInset.get(fed) },
+		linkAttrs: { tabindex: "-1" },
+	};
 };
 
 // Legends, with counts.
-const seats = PARTY_KEYS.map((k) => ({ key: k, n: results.filter((r) => r.party === k).length })).filter((p) => p.n > 0);
-const marginLegend = MARGIN_BINS.map((b) => ({ ...b, n: results.filter((r) => b.test(r.margin)).length }));
-const turnoutLegend = TURNOUT_BINS.map((b) => ({ ...b, n: results.filter((r) => b.test(r.turnout)).length }));
+const seats = PARTY_KEYS.map((k) => ({
+	key: k,
+	n: results.filter((r) => r.party === k).length,
+})).filter((p) => p.n > 0);
+const marginLegend = MARGIN_BINS.map((b) => ({
+	...b,
+	n: results.filter((r) => b.test(r.margin)).length,
+}));
+const turnoutLegend = TURNOUT_BINS.map((b) => ({
+	...b,
+	n: results.filter((r) => b.test(r.turnout)).length,
+}));
 const closest = [...results].sort((a, b) => a.marginVotes - b.marginVotes)[0]!;
 
 // Colours and views as CSS, generated from the same tables so they can't drift.
@@ -100,35 +139,39 @@ const closest = [...results].sort((a, b) => a.marginVotes - b.marginVotes)[0]!;
 const root = `#${id}`;
 const mode = (m: string) => `${root}:has(input[name="${id}-mode"][value="${m}"]:checked)`;
 const css = [
-  ...PARTY_KEYS.map((k) => `${mode("party")} .p-${k}{--f:var(--tn-party-${k})}`),
-  ...[1, 2, 3, 4, 5, 6].map((s) => `${mode("margin")} .m${s}{--f:var(--tn-data-seq-${s})}`),
-  ...[1, 2, 3, 4, 5, 6].map((s) => `${mode("turnout")} .t${s}{--f:var(--tn-data-seq-${s})}`),
-  ...["party", "margin", "turnout"].map((m) => `${mode(m)} .re-legend[data-mode="${m}"]{display:block}`),
-  ...["canada", ...INSETS.map((i) => i.id)].map(
-    (v) => `${root}:has(input[name="${id}-view"][value="${v}"]:checked) .re-map[data-view="${v}"]{display:block}`,
-  ),
+	...PARTY_KEYS.map((k) => `${mode("party")} .p-${k}{--f:var(--tn-party-${k})}`),
+	...[1, 2, 3, 4, 5, 6].map((s) => `${mode("margin")} .m${s}{--f:var(--tn-data-seq-${s})}`),
+	...[1, 2, 3, 4, 5, 6].map((s) => `${mode("turnout")} .t${s}{--f:var(--tn-data-seq-${s})}`),
+	...["party", "margin", "turnout"].map(
+		(m) => `${mode(m)} .re-legend[data-mode="${m}"]{display:block}`,
+	),
+	...["canada", ...INSETS.map((i) => i.id)].map(
+		(v) =>
+			`${root}:has(input[name="${id}-view"][value="${v}"]:checked) .re-map[data-view="${v}"]{display:block}`,
+	),
 ].join("");
 
 const sorted = [...results].sort((a, b) => a.fed - b.fed);
 const membersAsOf = formatDate(commons._meta.fetched);
-const searchNames = [...new Set(results.flatMap((r) => [r.nameEn, ...(r.renamed ? [r.renamed.en] : [])]))].sort((a, b) =>
-  a.localeCompare(b, "en-CA"),
-);
+const searchNames = [
+	...new Set(results.flatMap((r) => [r.nameEn, ...(r.renamed ? [r.renamed.en] : [])])),
+].sort((a, b) => a.localeCompare(b, "en-CA"));
 
 // The table and the datalist are large and plain, so they're built as strings:
 // that keeps Astro's scoping attributes off each of their thousands of elements.
-const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const esc = (t: string) =>
+	t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const datalistHtml = searchNames.map((n) => `<option value="${esc(n)}">`).join("");
 const rowsHtml = sorted
-  .map(
-    (r) =>
-      `<tr id="r-${r.fed}" data-fed="${r.fed}"><th scope="row"><a href="#r-${r.fed}" class="re-row-link">${esc(r.nameEn)}</a></th>` +
-      `<td><abbr title="${esc(provinceName(r.province))}">${esc(provinceShort(r.province))}</abbr></td>` +
-      `<td>${esc(r.winner)}</td>` +
-      `<td><span class="re-dot" style="--swatch:var(--tn-party-${r.party})"></span>${esc(partyName(r.party))}</td>` +
-      `<td data-v="${((100 * r.marginVotes) / r.validVotes).toFixed(4)}">${r.margin.toFixed(1)}</td><td>${r.turnout.toFixed(1)}%</td></tr>`,
-  )
-  .join("");
+	.map(
+		(r) =>
+			`<tr id="r-${r.fed}" data-fed="${r.fed}"><th scope="row"><a href="#r-${r.fed}" class="re-row-link">${esc(r.nameEn)}</a></th>` +
+			`<td><abbr title="${esc(provinceName(r.province))}">${esc(provinceShort(r.province))}</abbr></td>` +
+			`<td>${esc(r.winner)}</td>` +
+			`<td><span class="re-dot" style="--swatch:var(--tn-party-${r.party})"></span>${esc(partyName(r.party))}</td>` +
+			`<td data-v="${((100 * r.marginVotes) / r.validVotes).toFixed(4)}">${r.margin.toFixed(1)}</td><td>${r.turnout.toFixed(1)}%</td></tr>`,
+	)
+	.join("");
 ---
 
 <tn-ridings-explorer id={id} class="re not-prose my-8 block" data-results="/data/riding-results.json" data-topo="/data/ridings.topo.json">

@@ -9,16 +9,23 @@
  *   </ChartCard>
  */
 interface Props {
-  title: string;
-  lede?: string;
-  sources: { label: string; url: string }[];
-  /** Text for the table toggle. */
-  tableLabel?: string;
-  class?: string;
+	title: string;
+	lede?: string;
+	sources: { label: string; url: string }[];
+	/** Text for the table toggle. */
+	tableLabel?: string;
+	class?: string;
 }
+
 import { uniqueId } from "../../lib/ids";
 
-const { title, lede, sources, tableLabel = "Show the numbers as a table", class: className } = Astro.props;
+const {
+	title,
+	lede,
+	sources,
+	tableLabel = "Show the numbers as a table",
+	class: className,
+} = Astro.props;
 const id = uniqueId(Astro, "chart", title);
 ---
 

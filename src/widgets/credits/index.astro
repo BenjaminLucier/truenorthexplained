@@ -7,25 +7,29 @@
  *   <tn-widget name="credits" data-part="flags"></tn-widget>
  */
 import Portrait from "../../components/Portrait.astro";
-import { datasets, flags, formatDate } from "../../lib/reference";
 import { portraits, portraitsMeta } from "../../lib/portraits";
+import { datasets, flags, formatDate } from "../../lib/reference";
 
 interface Props {
-  part: "datasets" | "flags" | "portraits";
+	part: "datasets" | "flags" | "portraits";
 }
 const { part } = Astro.props;
 
 const portraitRows = Object.entries(portraits)
-  .map(([qid, p]) => ({ qid, ...p }))
-  .sort((a, b) => a.name.localeCompare(b.name, "en-CA"));
-const licenceCounts = [...portraitRows.reduce((m, p) => m.set(p.licence, (m.get(p.licence) ?? 0) + 1), new Map<string, number>())].sort(
-  (a, b) => b[1] - a[1],
-);
+	.map(([qid, p]) => ({ qid, ...p }))
+	.sort((a, b) => a.name.localeCompare(b.name, "en-CA"));
+const licenceCounts = [
+	...portraitRows.reduce(
+		(m, p) => m.set(p.licence, (m.get(p.licence) ?? 0) + 1),
+		new Map<string, number>(),
+	),
+].sort((a, b) => b[1] - a[1]);
 
-const link = "underline decoration-accent/40 underline-offset-3 hover:text-accent hover:decoration-accent";
+const link =
+	"underline decoration-accent/40 underline-offset-3 hover:text-accent hover:decoration-accent";
 const licenceLinks: Record<string, string> = {
-  "CC0 1.0 (Wikidata)": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "Open Government Licence – Canada": "https://open.canada.ca/en/open-government-licence-canada",
+	"CC0 1.0 (Wikidata)": "https://creativecommons.org/publicdomain/zero/1.0/",
+	"Open Government Licence – Canada": "https://open.canada.ca/en/open-government-licence-canada",
 };
 // The flags dataset is covered in its own section.
 const rows = datasets.filter((d) => d.id !== "flags");

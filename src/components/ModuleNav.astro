@@ -1,4 +1,6 @@
 ---
+import { t } from "../i18n/en";
+import { href, type Page } from "../lib/site";
 /**
  * The pages of a learning module, kept out of the page's own layout so the
  * content can use the full width.
@@ -12,20 +14,19 @@
 import Icon from "./Icon.astro";
 import ModuleIcon from "./ModuleIcon.astro";
 import ProgressRing from "./quiz/ProgressRing.astro";
-import { t } from "../i18n/en";
-import { href, type Page } from "../lib/site";
 
 interface Props {
-  variant: "rail" | "menu";
-  mod: { page: Page; deepDives: Page[] };
-  current: string;
-  questionIds: string[];
+	variant: "rail" | "menu";
+	mod: { page: Page; deepDives: Page[] };
+	current: string;
+	questionIds: string[];
 }
 
 const { variant, mod, current, questionIds } = Astro.props;
 const pages = [mod.page, ...mod.deepDives];
 const position = pages.findIndex((p) => p.id === current) + 1;
-const label = (p: Page, i: number) => (i === 0 ? `${t.page.moduleOverview}: ${p.data.title}` : p.data.title);
+const label = (p: Page, i: number) =>
+	i === 0 ? `${t.page.moduleOverview}: ${p.data.title}` : p.data.title;
 ---
 
 {

@@ -15,7 +15,12 @@
 import { geoArea } from "d3-geo";
 import ChartCard from "../../components/charts/ChartCard.astro";
 import CanadaMap from "../../components/map/CanadaMap.astro";
-import { outsideHistoricTreaties, provinceFeatures, treatyFeatures, type TreatyProps } from "../../components/map/geo";
+import {
+	outsideHistoricTreaties,
+	provinceFeatures,
+	type TreatyProps,
+	treatyFeatures,
+} from "../../components/map/geo";
 import meta from "../../data/geo/treaties.topo.meta.json";
 
 const id = "tm";
@@ -25,14 +30,16 @@ const provinces = provinceFeatures();
 const props = treaties.map((f) => f.properties as TreatyProps);
 const historic = props.filter((p) => p.era === "historic");
 const modern = props.filter((p) => p.era === "modern");
-if (historic.length < 10 || modern.length < 20) throw new Error("treaty-map: the treaty data looks incomplete");
+if (historic.length < 10 || modern.length < 20)
+	throw new Error("treaty-map: the treaty data looks incomplete");
 
 // Share of Canada's land inside a historic treaty area (spherical areas, so
 // the projection doesn't distort it).
 const landArea = provinces.reduce((a, f) => a + geoArea(f), 0);
 const outsideArea = outside.reduce((a, f) => a + geoArea(f), 0);
 const historicShare = Math.round(100 * (1 - outsideArea / landArea));
-if (historicShare < 20 || historicShare > 80) throw new Error(`treaty-map: historic share looks wrong (${historicShare}%)`);
+if (historicShare < 20 || historicShare > 80)
+	throw new Error(`treaty-map: historic share looks wrong (${historicShare}%)`);
 
 const years = [...new Set(props.map((p) => p.year))].sort((a, b) => a - b);
 const first = years[0]!;
@@ -41,14 +48,18 @@ const histLast = Math.max(...historic.map((p) => p.year));
 const modFirst = Math.min(...modern.map((p) => p.year));
 
 const fill = (p: TreatyProps) =>
-  p.era === "modern" ? "var(--tn-data-treaty-modern)" : p.noSurrender ? "var(--tn-data-treaty-pf)" : "var(--tn-data-treaty-historic)";
+	p.era === "modern"
+		? "var(--tn-data-treaty-modern)"
+		: p.noSurrender
+			? "var(--tn-data-treaty-pf)"
+			: "var(--tn-data-treaty-historic)";
 const eraLabel = (p: TreatyProps) => (p.era === "modern" ? "Modern treaty" : "Historic treaty");
 const yearText = (p: TreatyProps) => (p.yearNote ? `${p.years} (${p.yearNote})` : p.years);
 const describe = (p: TreatyProps) =>
-  `${eraLabel(p)}, ${yearText(p)}. ${p.kind}. Parties: ${p.parties}.${p.noSurrender ? " These treaties did not surrender land." : ""}`;
+	`${eraLabel(p)}, ${yearText(p)}. ${p.kind}. Parties: ${p.parties}.${p.noSurrender ? " These treaties did not surrender land." : ""}`;
 
 const OUTSIDE_TEXT =
-  "Land not covered by any historic treaty. Some of it is now covered by modern treaties; much of it, including most of British Columbia, has no treaty at all.";
+	"Land not covered by any historic treaty. Some of it is now covered by modern treaties; much of it, including most of British Columbia, has no treaty at all.";
 const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
 ---
 

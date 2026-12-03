@@ -1,17 +1,19 @@
 ---
 /** Federal debt as a share of GDP: gross debt before 1966-67, the accumulated deficit after. */
 import ChartCard from "../../components/charts/ChartCard.astro";
-import SeriesChart from "../../components/charts/SeriesChart.astro";
 import Legend from "../../components/charts/Legend.astro";
+import SeriesChart from "../../components/charts/SeriesChart.astro";
 import { finances, formatMillions } from "../../lib/money";
-import { ERAS, X_MAX, X_MIN, X_TICKS, last, pct1, years } from "./eras";
+import { ERAS, last, pct1, X_MAX, X_MIN, X_TICKS, years } from "./eras";
 
 const DEBT = "var(--tn-data-cat-7)";
 const old = years.filter((y) => y.source === "hsc");
 const modern = years.filter((y) => y.source === "frt");
 const warPeak = old.reduce((a, b) => (b.debt > a.debt ? b : a));
 const peak = modern.reduce((a, b) => (b.debt > a.debt ? b : a));
-const low = modern.filter((y) => y.year > peak.year && y.year < 2015).reduce((a, b) => (b.debt < a.debt ? b : a));
+const low = modern
+	.filter((y) => y.year > peak.year && y.year < 2015)
+	.reduce((a, b) => (b.debt < a.debt ? b : a));
 const covid = modern.find((y) => y.year === 2020);
 const yMax = Math.ceil(Math.max(...years.map((y) => y.debt)) / 40) * 40;
 ---
