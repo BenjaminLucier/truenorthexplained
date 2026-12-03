@@ -54,14 +54,14 @@ interface EntityBase {
   slug: string;
   name: string;
   /** A shorter name for tight spaces ("Byng" for "Julian Byng, 1st Viscount Byng of Vimy"). */
-  short?: string;
+  short?: string | undefined;
   aliases: string[];
   /** One line, plain text or inline markdown. */
-  summary?: string;
+  summary?: string | undefined;
   /** Explicit home: a site path, optionally with `#anchor`. */
-  page?: string;
+  page?: string | undefined;
   /** An external reference (the official text of a document, say). */
-  url?: string;
+  url?: string | undefined;
   /** The canonical home: `page` when given, otherwise the type's default. */
   href: string;
   /** Where it was defined, relative to the project root. */
@@ -83,7 +83,7 @@ export interface Role {
 
 export interface Person extends EntityBase {
   type: "person";
-  qid?: string;
+  qid?: string | undefined;
   /** Offices held, newest last within each office; empty for people.yaml-only people. */
   roles: Role[];
 }
@@ -97,7 +97,7 @@ export interface Org extends EntityBase {
 export interface Doc extends EntityBase {
   type: "doc";
   parent?: undefined;
-  year?: number;
+  year?: number | undefined;
   /** Ids of its sections, in file order. */
   sections: string[];
   entities: string[];
@@ -110,21 +110,21 @@ export interface DocSection extends EntityBase {
   /** The section number as written: "33", "92A", "91(24)". */
   n: string;
   /** What the section is about ("Notwithstanding clause"). */
-  title?: string;
+  title?: string | undefined;
 }
 
 export interface Case extends EntityBase {
   type: "case";
   year: number;
-  citation?: string;
+  citation?: string | undefined;
   /** Document or section ids the case turns on (`doc:charter/s1`). */
   sections: string[];
   /** One line (inline markdown): what the court decided. */
   holding: string;
   /** Free text shown as the case's label, as on the landmark-cases table ("s. 2(b), s. 33"). */
-  tag?: string;
+  tag?: string | undefined;
   /** Short subject, as in the landmark-cases headings ("freedom of religion"). */
-  topic?: string;
+  topic?: string | undefined;
   people: string[];
   entities: string[];
 }
@@ -132,7 +132,7 @@ export interface Case extends EntityBase {
 /** A page an event links to; `label` defaults to the page's title. */
 export interface EventPage {
   page: string;
-  label?: string;
+  label?: string | undefined;
 }
 
 /** Where an event's facts come from: shown on its card as a "Source" link. */
@@ -147,15 +147,15 @@ export interface Event extends EntityBase {
   /** As written: "1926", "1926-06" or "1926-06-28". */
   date: string;
   year: number;
-  end?: string;
-  endYear?: number;
+  end?: string | undefined;
+  endYear?: number | undefined;
   title: string;
   /** Inline markdown: what happened. */
   text: string;
   /** An era id from the `eras` list in events.yaml. */
   era: string;
   /** A module key ("crown"); defaults to the module of the first `/learn/…` page. */
-  module?: string;
+  module?: string | undefined;
   pages: EventPage[];
   /** Citations for the event's date and wording, best first (`sources` in the YAML). */
   sources: EventSource[];
@@ -210,13 +210,16 @@ const isObj = (v: unknown): v is Raw => typeof v === "object" && v !== null && !
 
 /** Reads typed fields from one YAML record, reporting problems against its file and id. */
 class Fields {
-  constructor(
-    private raw: Raw,
-    private file: string,
-    private id: string | undefined,
-    private problems: Problems,
-    allowed: string[],
-  ) {
+  private raw: Raw;
+  private file: string;
+  private id: string | undefined;
+  private problems: Problems;
+
+  constructor(raw: Raw, file: string, id: string | undefined, problems: Problems, allowed: string[]) {
+    this.raw = raw;
+    this.file = file;
+    this.id = id;
+    this.problems = problems;
     for (const key of Object.keys(raw)) {
       if (!allowed.includes(key)) problems.add(file, id, `unknown field "${key}" (allowed: ${allowed.join(", ")})`);
     }
@@ -305,7 +308,7 @@ function readList(rel: string, problems: Problems, value: unknown = readYaml(rel
 
 /** Checks the `id` field of a YAML entry: a bare slug (the file gives the type). */
 function slugOf(raw: Raw, rel: string, problems: Problems, index: number): string | undefined {
-  const id = raw.id;
+  const id = raw["id"];
   if (typeof id !== "string" || !new RegExp(`^${SLUG}$`).test(id)) {
     problems.add(rel, `entry ${index + 1}`, `"id" must be a lowercase slug like "house-of-commons" (got ${JSON.stringify(id)})`);
     return undefined;
@@ -338,7 +341,7 @@ export function resetEntities(): void {
  * ("alias_of") takes its target's.
  */
 export function glossaryTermSources(): {
-  terms: { slug: string; name: string; aliases: string[]; summary?: string; source: string }[];
+  terms: { slug: string; name: string; aliases: string[]; summary?: string | undefined; source: string }[];
   problems: string[];
 } {
   const { terms, problems } = readTermFiles();
@@ -414,7 +417,7 @@ function load(): Registry {
   readList(peopleFile, problems).forEach((raw, i) => {
     const slug = slugOf(raw, peopleFile, problems, i);
     if (!slug) return;
-    if (typeof raw.qid === "string") overrides.set(raw.qid, { raw, slug, index: i });
+    if (typeof raw["qid"] === "string") overrides.set(raw["qid"], { raw, slug, index: i });
     else extraPeople.push({ raw, slug });
   });
 
@@ -537,12 +540,12 @@ function load(): Registry {
       source: docFile,
     };
     put(doc);
-    const sections = raw.sections;
+    const sections = raw["sections"];
     if (sections !== undefined && !Array.isArray(sections)) problems.add(docFile, id, '"sections" must be a list');
     readList(docFile, problems, Array.isArray(sections) ? sections : []).forEach((s) => {
-      const n = typeof s.n === "number" ? String(s.n) : s.n;
+      const n = typeof s["n"] === "number" ? String(s["n"]) : s["n"];
       if (typeof n !== "string" || !/^[0-9]+[A-Z]?(\.[0-9]+)?(\([0-9a-z]+\))*$/.test(n)) {
-        problems.add(docFile, id, `section "n" must be a section number like 33, "92A" or "91(24)" (got ${JSON.stringify(s.n)})`);
+        problems.add(docFile, id, `section "n" must be a section number like 33, "92A" or "91(24)" (got ${JSON.stringify(s["n"])})`);
         return;
       }
       const sSlug = `s${slugify(n.replace(/[()]/g, " "))}`;
@@ -611,14 +614,14 @@ function load(): Registry {
       for (const key of Object.keys(eventsYaml)) {
         if (key !== "eras" && key !== "events") problems.add(eventFile, undefined, `unknown top-level key "${key}" (allowed: eras, events)`);
       }
-      readList(eventFile, problems, eventsYaml.eras ?? []).forEach((raw, i) => {
+      readList(eventFile, problems, eventsYaml["eras"] ?? []).forEach((raw, i) => {
         const slug = slugOf(raw, eventFile, problems, i);
         if (!slug) return;
         const f = new Fields(raw, eventFile, `era ${slug}`, problems, ["id", "title"]);
         if (eras.some((e) => e.id === slug)) problems.add(eventFile, `era ${slug}`, "duplicate era id");
         eras.push({ id: slug, title: f.str("title", true) ?? slug });
       });
-      eventList = readList(eventFile, problems, eventsYaml.events ?? []);
+      eventList = readList(eventFile, problems, eventsYaml["events"] ?? []);
     }
   }
   eventList.forEach((raw, i) => {
@@ -630,16 +633,16 @@ function load(): Registry {
     const end = f.date("end");
     if (when && end && end.date < when.date) problems.add(eventFile, id, '"end" is before "date"');
     const pages: EventPage[] = [];
-    const rawPages = raw.pages;
+    const rawPages = raw["pages"];
     if (rawPages !== undefined && !Array.isArray(rawPages)) problems.add(eventFile, id, '"pages" must be a list');
     for (const p of Array.isArray(rawPages) ? rawPages : []) {
       if (typeof p === "string" && /^\/\S*$/.test(p)) pages.push({ page: p });
-      else if (isObj(p) && typeof p.page === "string" && /^\/\S*$/.test(p.page) && Object.keys(p).every((k) => k === "page" || k === "label") && (p.label === undefined || typeof p.label === "string")) {
-        pages.push({ page: p.page, label: p.label as string | undefined });
+      else if (isObj(p) && typeof p["page"] === "string" && /^\/\S*$/.test(p["page"]) && Object.keys(p).every((k) => k === "page" || k === "label") && (p["label"] === undefined || typeof p["label"] === "string")) {
+        pages.push({ page: p["page"], label: p["label"] as string | undefined });
       } else problems.add(eventFile, id, `each of "pages" must be a site path or { page, label } (got ${JSON.stringify(p)})`);
     }
     const sources: EventSource[] = [];
-    const rawSources = raw.sources;
+    const rawSources = raw["sources"];
     if (rawSources !== undefined && !Array.isArray(rawSources)) problems.add(eventFile, id, '"sources" must be a list of { label, url }');
     for (const s of Array.isArray(rawSources) ? rawSources : []) {
       if (!isObj(s)) {
@@ -649,10 +652,10 @@ function load(): Registry {
       for (const k of Object.keys(s)) {
         if (k !== "label" && k !== "url") problems.add(eventFile, id, `unknown field "${k}" in "sources" (allowed: label, url)`);
       }
-      const label = typeof s.label === "string" ? s.label.trim() : "";
-      const url = typeof s.url === "string" ? s.url.trim() : "";
+      const label = typeof s["label"] === "string" ? s["label"].trim() : "";
+      const url = typeof s["url"] === "string" ? s["url"].trim() : "";
       if (!label) problems.add(eventFile, id, `each of "sources" needs a non-empty "label" (got ${JSON.stringify(s)})`);
-      if (!/^https:\/\/[^\s/]+\.[^\s/]+(\/\S*)?$/.test(url)) problems.add(eventFile, id, `each of "sources" needs an https "url" (got ${JSON.stringify(s.url)})`);
+      if (!/^https:\/\/[^\s/]+\.[^\s/]+(\/\S*)?$/.test(url)) problems.add(eventFile, id, `each of "sources" needs an https "url" (got ${JSON.stringify(s["url"])})`);
       else if (label) sources.push({ label, url });
     }
     const page = f.page("page");

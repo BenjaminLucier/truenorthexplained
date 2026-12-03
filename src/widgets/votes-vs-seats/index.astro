@@ -17,7 +17,6 @@ const rows = nationalResult.parties
 const max = Math.max(55, ...rows.flatMap((r) => [r.share, r.seatShare]));
 const domain = Math.ceil(max / 10) * 10;
 const x = (v: number) => (100 * v) / domain;
-const ticks = Array.from({ length: domain / 10 + 1 }, (_, i) => i * 10);
 
 const name = (k: PartyKey) => PARTIES[k].en;
 /** "the Liberals", "the NDP", "the Bloc Québécois". */

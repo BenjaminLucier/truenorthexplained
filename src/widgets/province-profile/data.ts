@@ -56,7 +56,7 @@ export function provinceProfile(slug: string) {
     totalSeats: seatAllocation.total,
   });
   const series = statcan.estimates[slug] ?? [];
-  const canadaSeries = statcan.estimates.canada ?? [];
+  const canadaSeries = statcan.estimates["canada"] ?? [];
   const trend = populationTrend(series, canadaSeries);
   const canadaByYear = new Map(canadaSeries.map((p) => [p.year, p.value]));
 
@@ -65,7 +65,7 @@ export function provinceProfile(slug: string) {
   if (!result) throw new Error(`province-profile: no 2025 results for ${code}`);
   const parties = sortParties(result.parties);
   const ridingById = new Map(ridings.filter((r) => r.province === code).map((r) => [r.fed, r]));
-  const ridingRows: (RidingRow & { renamed?: string; validVotes: number })[] = winners
+  const ridingRows: (RidingRow & { renamed?: string | undefined; validVotes: number })[] = winners
     .filter((w) => w.province === code)
     .map((w) => {
       const r = ridingById.get(w.fed);

@@ -37,14 +37,14 @@ import { t } from "../i18n/en";
 <script>
   const root = document.documentElement;
   const sync = () => {
-    const full = root.dataset.width === "full";
+    const full = root.dataset["width"] === "full";
     for (const b of document.querySelectorAll<HTMLButtonElement>("[data-width-toggle]")) b.setAttribute("aria-pressed", String(full));
   };
   for (const b of document.querySelectorAll<HTMLButtonElement>("[data-width-toggle]")) {
     b.addEventListener("click", () => {
-      const full = root.dataset.width !== "full";
-      if (full) root.dataset.width = "full";
-      else delete root.dataset.width;
+      const full = root.dataset["width"] !== "full";
+      if (full) root.dataset["width"] = "full";
+      else delete root.dataset["width"];
       try {
         if (full) localStorage.setItem("tne-width", "full");
         else localStorage.removeItem("tne-width");
@@ -56,8 +56,8 @@ import { t } from "../i18n/en";
   }
   addEventListener("storage", (e) => {
     if (e.key !== "tne-width") return;
-    if (e.newValue === "full") root.dataset.width = "full";
-    else delete root.dataset.width;
+    if (e.newValue === "full") root.dataset["width"] = "full";
+    else delete root.dataset["width"];
     sync();
   });
   sync();

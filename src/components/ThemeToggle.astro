@@ -47,7 +47,7 @@ import { t } from "../i18n/en";
     connectedCallback() {
       const button = this.querySelector("button")!;
       const root = document.documentElement;
-      const current = (): Pref => (root.dataset.themePref as Pref | undefined) ?? "system";
+      const current = (): Pref => (root.dataset["themePref"] as Pref | undefined) ?? "system";
       const next = (p: Pref): Pref => order[(order.indexOf(p) + 1) % order.length]!;
       const sync = () => {
         const p = current();

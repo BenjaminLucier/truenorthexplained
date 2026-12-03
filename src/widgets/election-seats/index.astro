@@ -182,7 +182,7 @@ const aria = (e: Election) =>
       <div class="relative mt-1.5" style={`height: ${H}px`}>
         <svg class="seats-plot absolute inset-0 block size-full" viewBox={`0 0 1000 ${H}`} preserveAspectRatio="none" role="group" aria-label="Seat shares by election; use the arrow keys to move between elections">
           {
-            columns.map(({ e, i, x, segs }) => (
+            columns.map(({ i, x, segs }) => (
               <g class="seats-col" data-group={i}>
                 {segs.map((s) => (
                   <rect x={x} y={s.y} width={slot} height={s.h} fill={FEDERAL[s.f].color} class="seats-seg" />

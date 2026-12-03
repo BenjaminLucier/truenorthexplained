@@ -130,7 +130,7 @@ const cfg = { years: annual.map((p) => p.year), index: annual.map((p) => p.index
       form.addEventListener("submit", (e) => e.preventDefault());
       this.querySelectorAll<HTMLButtonElement>("button[data-year]").forEach((b) =>
         b.addEventListener("click", () => {
-          year.value = b.dataset.year!;
+          year.value = b.dataset["year"]!;
           update();
         }),
       );

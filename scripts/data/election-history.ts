@@ -59,7 +59,7 @@ function fail(msg: string): never {
 if (!offline) {
   const manifest = await loadManifest();
   await runWikipedia(manifest);
-  manifest.runs.wikipedia = new Date().toISOString().replace(/\.\d+Z$/, "Z");
+  manifest.runs["wikipedia"] = new Date().toISOString().replace(/\.\d+Z$/, "Z");
   await saveManifest(manifest);
 }
 const wiki = async (slug: string) => {
@@ -261,8 +261,8 @@ async function electionInfobox(year: number) {
     if (!Number.isFinite(seats)) fail(`${year}: can't read seats for ${key}`);
     parties.push({ key, name: keys.length > 1 ? "Conservative and Liberal-Conservative" : info.name, family: info.family, seats, vote });
   }
-  const house = Number(/^(\d+)/.exec(plain(clean(box.seats_for_election ?? "")))?.[1]);
-  const majority = Number(plain(clean(box.majority_seats ?? "")).replace(/[^\d].*$/, "")) || null;
+  const house = Number(/^(\d+)/.exec(plain(clean(box["seats_for_election"] ?? "")))?.[1]);
+  const majority = Number(plain(clean(box["majority_seats"] ?? "")).replace(/[^\d].*$/, "")) || null;
   return { parties, house, majority };
 }
 

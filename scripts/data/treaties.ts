@@ -42,7 +42,6 @@ const LAYERS = {
 type Era = keyof typeof LAYERS;
 
 const CIRNAC = "https://www.rcaanc-cirnac.gc.ca";
-const NUMBERED = `${CIRNAC}/eng/1360948213124/1544620003549`;
 const FINAL_AGREEMENTS: Record<string, string> = {
   bc: `${CIRNAC}/eng/1100100030588/1542730442128`,
   nl: `${CIRNAC}/eng/1100100030595/1542737592596`,
@@ -137,31 +136,31 @@ const ANNOTATIONS: Record<string, Annotation> = {
     year: 1975,
     yearNote: "signed 1975, in effect 1977",
     parties: "The Cree and Inuit of northern Quebec, Quebec, Canada and Quebec Crown corporations",
-    link: { href: FINAL_AGREEMENTS.qc!, label: "Final agreements in Quebec (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["qc"]!, label: "Final agreements in Quebec (CIRNAC)" },
   },
   GP0026a: {
     id: "nqa",
     name: "Northeastern Quebec Agreement",
     parties: "The Naskapi of Kawawachikamach (then of Schefferville), Quebec, Canada, Quebec Crown corporations, and the Cree and Inuit parties to the James Bay agreement",
-    link: { href: FINAL_AGREEMENTS.qc!, label: "Final agreements in Quebec (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["qc"]!, label: "Final agreements in Quebec (CIRNAC)" },
   },
   NT01: {
     id: "inuvialuit",
     name: "Inuvialuit Final Agreement",
     parties: "The Inuvialuit of the western Arctic and Canada",
-    link: { href: FINAL_AGREEMENTS.nt!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nt"]!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
   },
   YT15: {
     id: "inuvialuit",
     name: "Inuvialuit Final Agreement",
     parties: "The Inuvialuit of the western Arctic and Canada",
-    link: { href: FINAL_AGREEMENTS.nt!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nt"]!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
   },
   GP0013a: {
     id: "gwichin",
     name: "Gwich'in Comprehensive Land Claim Agreement",
     parties: "The Gwich'in of the Northwest Territories and Canada",
-    link: { href: FINAL_AGREEMENTS.nt!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nt"]!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
   },
   GP0022a: {
     id: "nunavut",
@@ -174,7 +173,7 @@ const ANNOTATIONS: Record<string, Annotation> = {
     name: "Sahtu Dene and Metis Comprehensive Land Claim Agreement",
     yearNote: "signed 1993",
     parties: "The Sahtu Dene and Métis and Canada",
-    link: { href: FINAL_AGREEMENTS.nt!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nt"]!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
   },
   GP0005a: {
     id: "nisgaa",
@@ -188,7 +187,7 @@ const ANNOTATIONS: Record<string, Annotation> = {
     name: "Tłı̨chǫ Agreement",
     yearNote: "signed 2003",
     parties: "The Tłı̨chǫ, the Northwest Territories and Canada",
-    link: { href: FINAL_AGREEMENTS.nt!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nt"]!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
   },
   CL1601a: {
     id: "tlicho",
@@ -196,48 +195,48 @@ const ANNOTATIONS: Record<string, Annotation> = {
     year: 2005,
     yearNote: "signed 2003",
     parties: "The Tłı̨chǫ, the Northwest Territories and Canada",
-    link: { href: FINAL_AGREEMENTS.nt!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nt"]!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
   },
   GP0012a: {
     id: "labrador-inuit",
     name: "Labrador Inuit Land Claims Agreement",
     parties: "The Labrador Inuit, Newfoundland and Labrador, and Canada",
-    link: { href: FINAL_AGREEMENTS.nl!, label: "Final agreements in Newfoundland and Labrador (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nl"]!, label: "Final agreements in Newfoundland and Labrador (CIRNAC)" },
   },
   GP0023a: {
     id: "nunavik-inuit",
     name: "Nunavik Inuit Land Claims Agreement",
     yearNote: "signed 2006",
     parties: "The Inuit of Nunavik and Canada",
-    link: { href: FINAL_AGREEMENTS.nu!, label: "Final agreements in Nunavut (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nu"]!, label: "Final agreements in Nunavut (CIRNAC)" },
   },
   NU05: {
     id: "eeyou-marine",
     name: "Eeyou Marine Region Land Claims Agreement",
     yearNote: "signed 2010",
     parties: "The Cree of Eeyou Istchee and Canada",
-    link: { href: FINAL_AGREEMENTS.nu!, label: "Final agreements in Nunavut (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nu"]!, label: "Final agreements in Nunavut (CIRNAC)" },
   },
   BC52: {
     id: "tsawwassen",
     name: "Tsawwassen First Nation Final Agreement",
     yearNote: "signed 2007",
     parties: "Tsawwassen First Nation, British Columbia and Canada",
-    link: { href: FINAL_AGREEMENTS.bc!, label: "Final agreements in British Columbia (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["bc"]!, label: "Final agreements in British Columbia (CIRNAC)" },
   },
   BC30: {
     id: "maa-nulth",
     name: "Maa-nulth First Nations Final Agreement",
     yearNote: "signed 2008",
     parties: "Five Maa-nulth First Nations of western Vancouver Island, British Columbia and Canada",
-    link: { href: FINAL_AGREEMENTS.bc!, label: "Final agreements in British Columbia (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["bc"]!, label: "Final agreements in British Columbia (CIRNAC)" },
   },
   SA0002c: {
     id: "tlaamin",
     name: "Tla'amin Nation Final Agreement",
     yearNote: "signed 2014",
     parties: "Tla'amin Nation, British Columbia and Canada",
-    link: { href: FINAL_AGREEMENTS.bc!, label: "Final agreements in British Columbia (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["bc"]!, label: "Final agreements in British Columbia (CIRNAC)" },
   },
   SG1601a: {
     id: "deline",
@@ -245,14 +244,14 @@ const ANNOTATIONS: Record<string, Annotation> = {
     year: 2016,
     yearNote: "signed 2015",
     parties: "The Délı̨nę First Nation and Délı̨nę Land Corporation, the Northwest Territories and Canada",
-    link: { href: FINAL_AGREEMENTS.nt!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["nt"]!, label: "Final agreements in the Northwest Territories (CIRNAC)" },
   },
   SG2301a: {
     id: "whitecap-dakota",
     name: "Whitecap Dakota Nation self-government treaty",
     year: 2023,
     parties: "Whitecap Dakota Nation and Canada",
-    link: { href: FINAL_AGREEMENTS.sk!, label: "Final agreements in Saskatchewan (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["sk"]!, label: "Final agreements in Saskatchewan (CIRNAC)" },
   },
 };
 
@@ -278,7 +277,7 @@ for (const [tag, nation] of Object.entries(YUKON)) {
     name: `${nation} Final Agreement`,
     ...(YUKON_SIGNED[tag] ? { yearNote: YUKON_SIGNED[tag] } : {}),
     parties: `${nation}, Yukon and Canada`,
-    link: { href: FINAL_AGREEMENTS.yt!, label: "Final agreements in Yukon (CIRNAC)" },
+    link: { href: FINAL_AGREEMENTS["yt"]!, label: "Final agreements in Yukon (CIRNAC)" },
   };
 }
 
@@ -300,7 +299,7 @@ function ms(cmd: string): Promise<void> {
   return new Promise((ok, fail) => mapshaper.runCommands(cmd, (err) => (err ? fail(err) : ok())));
 }
 
-const cache = process.env.GEO_CACHE;
+const cache = process.env["GEO_CACHE"];
 const tmp = cache ? resolve(cache) : await mkdtemp(join(tmpdir(), "tne-treaties-"));
 await mkdir(tmp, { recursive: true });
 const exists = async (p: string) => (await stat(p).catch(() => null)) !== null;
@@ -390,10 +389,10 @@ try {
   type Geom = { type: string; coordinates: unknown };
   const polys = (g: Geom) => (g.type === "Polygon" ? [g.coordinates] : g.coordinates) as number[][][][];
   type Out = { type: "Feature"; properties: Record<string, unknown>; geometry: Geom | null };
-  const order = [...new Set(features.map((f) => f.properties.id as string))];
+  const order = [...new Set(features.map((f) => f.properties["id"] as string))];
   const done: Out[] = [];
   for (const id of order) {
-    const parts = features.filter((f) => f.properties.id === id);
+    const parts = features.filter((f) => f.properties["id"] === id);
     const src = join(tmp, `t-${id}.json`);
     const dst = join(tmp, `t-${id}.out.json`);
     await writeFile(src, JSON.stringify({ type: "FeatureCollection", features: parts }));
@@ -420,8 +419,8 @@ try {
     const fc = JSON.parse(await readFile(dst, "utf8")) as { features: Out[] };
     done.push(fc.features[0] ?? { type: "Feature", properties: parts[0]!.properties, geometry: null });
   }
-  const eraRank = (f: Out) => (f.properties.era === "historic" ? 0 : 1);
-  done.sort((a, b) => eraRank(a) - eraRank(b) || (a.properties.year as number) - (b.properties.year as number));
+  const eraRank = (f: Out) => (f.properties["era"] === "historic" ? 0 : 1);
+  done.sort((a, b) => eraRank(a) - eraRank(b) || (a.properties["year"] as number) - (b.properties["year"] as number));
   const clean = join(tmp, "treaties-3347-clean.json");
   const treatiesWgs = join(tmp, "treaties.json");
   const outsideWgs = join(tmp, "outside.json");

@@ -331,16 +331,16 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
     startX: number;
     startY: number;
     active: boolean;
-    ghost?: HTMLElement;
-    over?: HTMLElement;
+    ghost?: HTMLElement | undefined;
+    over?: HTMLElement | undefined;
     x: number;
     y: number;
-    raf?: number;
+    raf?: number | undefined;
   }
 
   class PowerSorter extends HTMLElement {
-    private selected?: HTMLElement;
-    private drag?: Drag;
+    private selected?: HTMLElement | undefined;
+    private drag?: Drag | undefined;
     private suppressClick = false;
     private live!: HTMLElement;
 
@@ -367,7 +367,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
     // ---- State helpers -------------------------------------------------
 
     private zoneOf(card: HTMLElement): Zone {
-      return (card.closest<HTMLElement>("[data-zone]")?.dataset.zone ?? "pile") as Zone;
+      return (card.closest<HTMLElement>("[data-zone]")?.dataset["zone"] ?? "pile") as Zone;
     }
 
     private list(zone: Zone): HTMLElement {
@@ -409,8 +409,8 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       card?.querySelector(".card-grab")!.setAttribute("aria-pressed", "true");
       this.toggleAttribute("data-armed", !!card);
       for (const place of this.querySelectorAll<HTMLButtonElement>("[data-place]")) {
-        place.hidden = !card || this.zoneOf(card) === place.dataset.place;
-        if (card) place.setAttribute("aria-label", `Place ${this.label(card)} in ${LABELS[place.dataset.place as Zone]}`);
+        place.hidden = !card || this.zoneOf(card) === place.dataset["place"];
+        if (card) place.setAttribute("aria-label", `Place ${this.label(card)} in ${LABELS[place.dataset["place"] as Zone]}`);
       }
     }
 
@@ -422,7 +422,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       for (const card of this.querySelectorAll<HTMLElement>("[data-card]")) {
         const zone = this.zoneOf(card);
         for (const btn of card.querySelectorAll<HTMLElement>("[data-move]")) {
-          btn.setAttribute("aria-pressed", String(btn.dataset.move === zone));
+          btn.setAttribute("aria-pressed", String(btn.dataset["move"] === zone));
         }
       }
       const left = this.list("pile").children.length;
@@ -451,7 +451,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       const moveBtn = target.closest<HTMLElement>("[data-move]");
       if (moveBtn) {
         const card = moveBtn.closest<HTMLElement>("[data-card]")!;
-        this.move(card, moveBtn.dataset.move as Zone, `[data-move="${moveBtn.dataset.move}"]`);
+        this.move(card, moveBtn.dataset["move"] as Zone, `[data-move="${moveBtn.dataset["move"]}"]`);
         return;
       }
 
@@ -476,7 +476,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       const place = target.closest<HTMLElement>("[data-place]");
       if (place && this.selected) {
         const card = this.selected;
-        this.move(card, place.dataset.place as Zone, "[data-grab]");
+        this.move(card, place.dataset["place"] as Zone, "[data-grab]");
         return;
       }
 
@@ -486,7 +486,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       // Tapping anywhere in a column (not on a card) places the picked-up card there.
       const zone = target.closest<HTMLElement>("[data-zone]");
       if (zone && this.selected && !target.closest("[data-card], a")) {
-        this.move(this.selected, zone.dataset.zone as Zone, "[data-grab]");
+        this.move(this.selected, zone.dataset["zone"] as Zone, "[data-grab]");
       }
     }
 
@@ -500,10 +500,10 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       const cards = [...this.querySelectorAll<HTMLElement>("[data-card]")];
       let right = 0;
       for (const card of cards) {
-        const answer = card.dataset.answer as Zone;
+        const answer = card.dataset["answer"] as Zone;
         const ok = this.zoneOf(card) === answer;
         if (ok) right++;
-        card.dataset.verdict = ok ? "right" : "wrong";
+        card.dataset["verdict"] = ok ? "right" : "wrong";
         card.querySelector("[data-verdict-text]")!.textContent = ok ? "Correct" : `Not quite: it's ${LABELS[answer]}`;
         card.querySelector<HTMLElement>("[data-result]")!.hidden = false;
         card.querySelector<HTMLElement>("[data-grab]")!.removeAttribute("aria-pressed");
@@ -527,7 +527,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
     private retry() {
       this.removeAttribute("data-checked");
       for (const card of this.querySelectorAll<HTMLElement>("[data-card]")) {
-        delete card.dataset.verdict;
+        delete card.dataset["verdict"];
         card.querySelector<HTMLElement>("[data-result]")!.hidden = true;
         card.querySelector<HTMLElement>("[data-grab]")!.setAttribute("aria-pressed", "false");
         this.list("pile").append(card);
@@ -576,7 +576,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
         // Synthetic or already-released pointers can't be captured; dragging still works.
       }
       this.select(undefined);
-      d.card.dataset.dragging = "";
+      d.card.dataset["dragging"] = "";
       const ghost = document.createElement("div");
       ghost.className = "tn-drag-ghost";
       ghost.textContent = this.label(d.card);
@@ -599,8 +599,8 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       const zone = el?.closest<HTMLElement>("tn-power-sorter [data-zone]");
       const over = zone && this.contains(zone) ? zone : undefined;
       if (over === d.over) return;
-      if (d.over) delete d.over.dataset.over;
-      if (over) over.dataset.over = "";
+      if (d.over) delete d.over.dataset["over"];
+      if (over) over.dataset["over"] = "";
       d.over = over;
     }
 
@@ -624,7 +624,7 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
         this.suppressClick = true;
         // The click that follows a drag is swallowed in onClick; clear the flag if none comes.
         setTimeout(() => (this.suppressClick = false), 0);
-        const zone = d.over?.dataset.zone as Zone | undefined;
+        const zone = d.over?.dataset["zone"] as Zone | undefined;
         const card = d.card;
         this.endDrag();
         if (zone) this.move(card, zone, "[data-grab]");
@@ -638,8 +638,8 @@ const columnIcon = { federal: "Landmark", provincial: "MapPin", shared: "Handsha
       if (!d) return;
       if (d.raf) cancelAnimationFrame(d.raf);
       d.ghost?.remove();
-      if (d.over) delete d.over.dataset.over;
-      delete d.card.dataset.dragging;
+      if (d.over) delete d.over.dataset["over"];
+      delete d.card.dataset["dragging"];
       this.drag = undefined;
     }
   }

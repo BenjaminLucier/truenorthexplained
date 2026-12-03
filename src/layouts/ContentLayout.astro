@@ -23,7 +23,7 @@ import { eventsFor, relatedPages } from "../lib/semantic";
 
 interface Props {
   page: Page;
-  eyebrow?: string;
+  eyebrow?: string | undefined;
 }
 
 const { page, eyebrow } = Astro.props;

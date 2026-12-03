@@ -379,18 +379,18 @@ const info = (slug: string) => {
           this.#active?.classList.remove("is-active");
           link.classList.add("is-active");
           this.#active = link;
-          set(".pm-name", d.name ?? "");
-          set(".pm-type", d.type ?? "");
-          set(".pm-capital", d.capital ?? "");
-          set(".pm-joined", d.joined ?? "");
-          set(".pm-pop", d.pop ?? "");
-          set(".pm-go-label", `Go to ${d.name}`);
+          set(".pm-name", d["name"] ?? "");
+          set(".pm-type", d["type"] ?? "");
+          set(".pm-capital", d["capital"] ?? "");
+          set(".pm-joined", d["joined"] ?? "");
+          set(".pm-pop", d["pop"] ?? "");
+          set(".pm-go-label", `Go to ${d["name"]}`);
           const go = card.querySelector<HTMLAnchorElement>(".pm-go")!;
           go.href = link.getAttribute("href") ?? "#";
           outline.setAttribute("d", link.querySelector("path")?.getAttribute("d") ?? "");
         }
-        this.dataset.active = d.slug;
-        card.dataset.state = "shown";
+        this.dataset["active"] = d["slug"];
+        card.dataset["state"] = "shown";
         // The docked card's link is only reachable once it has something to show.
         card.setAttribute("aria-hidden", floating.matches ? "true" : "false");
         card.querySelector(".pm-go")?.setAttribute("tabindex", floating.matches ? "-1" : "0");
@@ -399,10 +399,10 @@ const info = (slug: string) => {
 
       const hide = () => {
         if (!floating.matches) return; // The docked card keeps its last province.
-        card.dataset.state = "hidden";
+        card.dataset["state"] = "hidden";
         this.#active?.classList.remove("is-active");
         this.#active = null;
-        delete this.dataset.active;
+        delete this.dataset["active"];
         outline.setAttribute("d", "");
       };
 
@@ -437,11 +437,11 @@ const info = (slug: string) => {
           if (e.pointerType === "mouse") hide();
         });
         link.addEventListener("focus", () => {
-          if (link.matches(":focus-visible")) this.dataset.focusVisible = "";
+          if (link.matches(":focus-visible")) this.dataset["focusVisible"] = "";
           show(link);
         });
         link.addEventListener("blur", () => {
-          delete this.dataset.focusVisible;
+          delete this.dataset["focusVisible"];
           hide();
         });
       }
@@ -457,7 +457,7 @@ const info = (slug: string) => {
         (e) => {
           touchTap = e.pointerType === "touch" || e.pointerType === "pen";
           const link = (e.target as Element).closest?.("a.map-link");
-          sameAsBefore = Boolean(link) && link === this.#active && card.dataset.state === "shown";
+          sameAsBefore = Boolean(link) && link === this.#active && card.dataset["state"] === "shown";
         },
         { capture: true },
       );
@@ -476,10 +476,10 @@ const info = (slug: string) => {
       });
       floating.addEventListener("change", () => {
         card.style.transform = "";
-        card.dataset.state = this.#active ? "shown" : "idle";
+        card.dataset["state"] = this.#active ? "shown" : "idle";
       });
 
-      this.dataset.ready = "";
+      this.dataset["ready"] = "";
     }
   }
 

@@ -24,7 +24,7 @@ export interface Fact {
   /** Strings are printed as they are; numbers get en-CA grouping (use a string for years). */
   value: string | number;
   /** When the value was true: an ISO date or a year. */
-  asOf?: string;
+  asOf?: string | undefined;
   /** Where it comes from: a dataset path, or a citation for facts.yaml entries. */
   source: string;
 }
@@ -96,32 +96,32 @@ function deriveFacts(): Map<string, Fact> {
   {
     const file = "src/data/parliament/commons.json";
     const d = readJson(file);
-    const seats = d.seats as number;
-    const majority = d.majority as number;
+    const seats = d["seats"] as number;
+    const majority = d["majority"] as number;
     if (majority !== Math.floor(seats / 2) + 1) throw new Error(`Facts: ${file} has majority ${majority}, but floor(${seats}/2)+1 is ${Math.floor(seats / 2) + 1}`);
-    set("commons.seats", seats, file, d._meta.fetched);
-    set("commons.majority", majority, file, d._meta.fetched);
+    set("commons.seats", seats, file, d["_meta"].fetched);
+    set("commons.majority", majority, file, d["_meta"].fetched);
   }
   {
     const file = "src/data/parliament/seat-allocation.json";
     const d = readJson(file);
-    for (const p of d.provinces as { province: string; total: number }[]) {
-      set(`commons.seats.${PROVINCE_CODES[p.province] ?? p.province.toLowerCase()}`, p.total, file, d._meta.fetched);
+    for (const p of d["provinces"] as { province: string; total: number }[]) {
+      set(`commons.seats.${PROVINCE_CODES[p.province] ?? p.province.toLowerCase()}`, p.total, file, d["_meta"].fetched);
     }
   }
   {
     const file = "src/data/elections/2025/ridings.json";
     const d = readJson(file);
-    set("ridings.count", (d.ridings as unknown[]).length, file, d._meta.fetched);
+    set("ridings.count", (d["ridings"] as unknown[]).length, file, d["_meta"].fetched);
   }
 
   // Senate
   {
     const file = "src/data/parliament/senate.json";
     const d = readJson(file);
-    set("senate.seats", d.seats as number, file, d._meta.fetched);
-    for (const p of d.byProvince as { province: string; seats: number }[]) {
-      set(`senate.seats.${PROVINCE_CODES[p.province] ?? p.province.toLowerCase()}`, p.seats, file, d._meta.fetched);
+    set("senate.seats", d["seats"] as number, file, d["_meta"].fetched);
+    for (const p of d["byProvince"] as { province: string; seats: number }[]) {
+      set(`senate.seats.${PROVINCE_CODES[p.province] ?? p.province.toLowerCase()}`, p.seats, file, d["_meta"].fetched);
     }
   }
 
@@ -129,14 +129,14 @@ function deriveFacts(): Map<string, Fact> {
   {
     const file = "src/data/wikidata/prime-ministers.json";
     const d = readJson(file);
-    const pms = d.primeMinisters as (Holder & { terms: { start: string; end: string | null; parties: string[] }[] })[];
+    const pms = d["primeMinisters"] as (Holder & { terms: { start: string; end: string | null; parties: string[] }[] })[];
     const { holder, since } = current(pms, "prime minister");
     const term = (holder.terms as { end: string | null; parties: string[] }[]).find((t) => t.end === null)!;
-    set("pm.name", holder.name, file, d._meta.fetched);
-    set("pm.ordinal", ordinal(holder.ordinal), file, d._meta.fetched);
-    set("pm.since", longDate(since), file, d._meta.fetched);
-    set("pm.party", term.parties[0] ?? "", file, d._meta.fetched);
-    set("pm.count", new Set(pms.map((p) => p.ordinal)).size, file, d._meta.fetched);
+    set("pm.name", holder.name, file, d["_meta"].fetched);
+    set("pm.ordinal", ordinal(holder.ordinal), file, d["_meta"].fetched);
+    set("pm.since", longDate(since), file, d["_meta"].fetched);
+    set("pm.party", term.parties[0] ?? "", file, d["_meta"].fetched);
+    set("pm.count", new Set(pms.map((p) => p.ordinal)).size, file, d["_meta"].fetched);
   }
   for (const [key, file, field, what] of [
     ["gg", "src/data/wikidata/governors-general.json", "governorsGeneral", "governor general"],
@@ -145,20 +145,20 @@ function deriveFacts(): Map<string, Fact> {
   ] as const) {
     const d = readJson(file);
     const { holder, since } = current(d[field] as Holder[], what);
-    set(`${key}.name`, holder.name, file, d._meta.fetched);
-    set(`${key}.since`, longDate(since), file, d._meta.fetched);
-    set(`${key}.since-year`, since.slice(0, 4), file, d._meta.fetched);
+    set(`${key}.name`, holder.name, file, d["_meta"].fetched);
+    set(`${key}.since`, longDate(since), file, d["_meta"].fetched);
+    set(`${key}.since-year`, since.slice(0, 4), file, d["_meta"].fetched);
   }
   {
     const file = "src/data/wikidata/premiers.json";
     const d = readJson(file);
-    for (const prov of d.provinces as { slug: string; terms: { name: string; party: string; start: string; end: string | null }[] }[]) {
+    for (const prov of d["provinces"] as { slug: string; terms: { name: string; party: string; start: string; end: string | null }[] }[]) {
       const open = prov.terms.filter((t) => t.end === null);
       if (open.length !== 1) throw new Error(`Facts: expected one current premier of ${prov.slug} in ${file}, found ${open.length}`);
       const t = open[0]!;
-      set(`premier.${prov.slug}.name`, t.name, file, d._meta.fetched);
-      set(`premier.${prov.slug}.party`, t.party, file, d._meta.fetched);
-      set(`premier.${prov.slug}.since`, longDate(t.start), file, d._meta.fetched);
+      set(`premier.${prov.slug}.name`, t.name, file, d["_meta"].fetched);
+      set(`premier.${prov.slug}.party`, t.party, file, d["_meta"].fetched);
+      set(`premier.${prov.slug}.since`, longDate(t.start), file, d["_meta"].fetched);
     }
   }
 
@@ -166,13 +166,13 @@ function deriveFacts(): Map<string, Fact> {
   {
     const file = "src/data/population/provinces.json";
     const d = readJson(file);
-    set("population.canada", d.canada as number, file, d.refDate);
-    set("population.canada.rounded", millions(d.canada as number), file, d.refDate);
-    set("population.as-of", longDate(d.refDate as string), file, d.refDate);
-    for (const p of d.provinces as { province: string; population: number }[]) {
+    set("population.canada", d["canada"] as number, file, d["refDate"]);
+    set("population.canada.rounded", millions(d["canada"] as number), file, d["refDate"]);
+    set("population.as-of", longDate(d["refDate"] as string), file, d["refDate"]);
+    for (const p of d["provinces"] as { province: string; population: number }[]) {
       const slug = PROVINCE_CODES[p.province] ?? p.province.toLowerCase();
-      set(`population.${slug}`, p.population, file, d.refDate);
-      set(`population.${slug}.rounded`, millions(p.population), file, d.refDate);
+      set(`population.${slug}`, p.population, file, d["refDate"]);
+      set(`population.${slug}.rounded`, millions(p.population), file, d["refDate"]);
     }
   }
 
@@ -180,14 +180,14 @@ function deriveFacts(): Map<string, Fact> {
   {
     const file = "src/data/demographics/indigenous.json";
     const d = readJson(file);
-    const canada = (d.places as { slug: string; censuses: Json[] }[]).find((p) => p.slug === "canada");
+    const canada = (d["places"] as { slug: string; censuses: Json[] }[]).find((p) => p.slug === "canada");
     if (!canada) throw new Error(`Facts: ${file} has no "canada" place`);
-    const c = [...canada.censuses].sort((a, b) => b.year - a.year)[0]!;
-    set("indigenous.census-year", String(c.year), file, d._meta.fetched);
-    set("indigenous.share", `${((100 * c.indigenous) / c.total).toFixed(1)}%`, file, d._meta.fetched);
-    set("indigenous.rounded", c.indigenous >= 1_000_000 ? `${(c.indigenous / 1_000_000).toFixed(1)} million` : millions(c.indigenous), file, d._meta.fetched);
+    const c = [...canada.censuses].sort((a, b) => b["year"] - a["year"])[0]!;
+    set("indigenous.census-year", String(c["year"]), file, d["_meta"].fetched);
+    set("indigenous.share", `${((100 * c["indigenous"]) / c["total"]).toFixed(1)}%`, file, d["_meta"].fetched);
+    set("indigenous.rounded", c["indigenous"] >= 1_000_000 ? `${(c["indigenous"] / 1_000_000).toFixed(1)} million` : millions(c["indigenous"]), file, d["_meta"].fetched);
     for (const [key, field] of [["first-nations", "firstNations"], ["metis", "metis"], ["inuit", "inuit"]] as const) {
-      set(`indigenous.${key}.rounded`, millions(c[field] as number), file, d._meta.fetched);
+      set(`indigenous.${key}.rounded`, millions(c[field] as number), file, d["_meta"].fetched);
     }
   }
 
@@ -195,9 +195,9 @@ function deriveFacts(): Map<string, Fact> {
   {
     const file = "src/data/elections/history.json";
     const d = readJson(file);
-    const elections = d.elections as { year: number }[];
-    set("elections.count", elections.length, file, d._meta.fetched);
-    set("elections.latest.year", String(elections.at(-1)!.year), file, d._meta.fetched);
+    const elections = d["elections"] as { year: number }[];
+    set("elections.count", elections.length, file, d["_meta"].fetched);
+    set("elections.latest.year", String(elections.at(-1)!.year), file, d["_meta"].fetched);
   }
 
   return facts;
@@ -220,11 +220,11 @@ function fileFacts(): Map<string, Fact> {
     }
     const f = v as Record<string, unknown>;
     for (const k of Object.keys(f)) if (!["value", "asOf", "source"].includes(k)) problems.push(`${key}: unknown field "${k}" (allowed: value, asOf, source)`);
-    if (typeof f.value !== "string" && typeof f.value !== "number") problems.push(`${key}: "value" must be a string or a number`);
-    if (typeof f.source !== "string" || !f.source.trim()) problems.push(`${key}: "source" is required`);
-    const asOf = f.asOf instanceof Date ? f.asOf.toISOString().slice(0, 10) : f.asOf;
+    if (typeof f["value"] !== "string" && typeof f["value"] !== "number") problems.push(`${key}: "value" must be a string or a number`);
+    if (typeof f["source"] !== "string" || !f["source"].trim()) problems.push(`${key}: "source" is required`);
+    const asOf = f["asOf"] instanceof Date ? f["asOf"].toISOString().slice(0, 10) : f["asOf"];
     if (asOf === undefined || !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(String(asOf))) problems.push(`${key}: "asOf" is required (a year or an ISO date)`);
-    facts.set(key, { value: f.value as string | number, asOf: asOf === undefined ? undefined : String(asOf), source: String(f.source) });
+    facts.set(key, { value: f["value"] as string | number, asOf: asOf === undefined ? undefined : String(asOf), source: String(f["source"]) });
   }
   if (problems.length) throw new Error(`${FACTS_FILE} has ${problems.length} problem(s):\n  ${problems.join("\n  ")}`);
   return facts;

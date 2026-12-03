@@ -50,7 +50,7 @@ function run(step: Step, logDir: string): Promise<{ ok: boolean; ms: number; log
   const started = Date.now();
   // Inside `pnpm run`, npm_execpath points at pnpm itself: a JS file for older
   // pnpm (run it with this Node), a native binary for pnpm 12+ (run it as is).
-  const pnpm = process.env.npm_execpath;
+  const pnpm = process.env["npm_execpath"];
   const [cmd, args]: [string, string[]] = !pnpm
     ? ["pnpm", ["run", step.script]]
     : /\.[cm]?js$/.test(pnpm)

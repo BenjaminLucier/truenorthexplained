@@ -23,26 +23,26 @@ export class QuizQuestion extends HTMLElement {
     onProgress(() => this.showHistory());
   }
 
-  get id(): string {
-    return this.dataset.id ?? "";
+  override get id(): string {
+    return this.dataset["id"] ?? "";
   }
 
   private check() {
-    const answer = JSON.parse(this.dataset.answer ?? "[]") as number[];
+    const answer = JSON.parse(this.dataset["answer"] ?? "[]") as number[];
     const chosen = [...this.form.querySelectorAll<HTMLInputElement>("input:checked")].map((i) => Number(i.value));
     if (chosen.length === 0) return;
     const correct = chosen.length === answer.length && chosen.every((c) => answer.includes(c));
 
     for (const label of this.form.querySelectorAll<HTMLElement>("[data-option]")) {
-      const i = Number(label.dataset.option);
-      if (answer.includes(i)) label.dataset.state = "correct";
-      else if (chosen.includes(i)) label.dataset.state = "incorrect";
+      const i = Number(label.dataset["option"]);
+      if (answer.includes(i)) label.dataset["state"] = "correct";
+      else if (chosen.includes(i)) label.dataset["state"] = "incorrect";
       label.querySelector("input")!.disabled = true;
     }
 
     const template = this.querySelector<HTMLTemplateElement>("[data-feedback-template]")!;
     const feedback = template.content.firstElementChild!.cloneNode(true) as HTMLElement;
-    feedback.dataset.result = correct ? "correct" : "incorrect";
+    feedback.dataset["result"] = correct ? "correct" : "incorrect";
     feedback.querySelector("[data-result-label]")!.textContent = correct ? strings.correct : strings.incorrect;
     this.querySelector("[data-feedback]")!.replaceChildren(feedback);
 
@@ -55,7 +55,7 @@ export class QuizQuestion extends HTMLElement {
   reset() {
     this.form.reset();
     for (const label of this.form.querySelectorAll<HTMLElement>("[data-option]")) {
-      delete label.dataset.state;
+      delete label.dataset["state"];
       label.querySelector("input")!.disabled = false;
     }
     this.querySelector("[data-feedback]")!.replaceChildren();
@@ -77,12 +77,12 @@ export class QuizSummary extends HTMLElement {
     this.render();
     onProgress(() => this.render());
     this.querySelector("[data-reset]")?.addEventListener("click", () => {
-      if (confirm(this.dataset.confirm ?? "Clear progress?")) clearProgress();
+      if (confirm(this.dataset["confirm"] ?? "Clear progress?")) clearProgress();
     });
   }
 
   render() {
-    const { right, total } = scoreFor((this.dataset.ids ?? "").split(" ").filter(Boolean));
+    const { right, total } = scoreFor((this.dataset["ids"] ?? "").split(" ").filter(Boolean));
     const text = this.querySelector("[data-text]");
     if (text) text.textContent = t.quiz.progress(right, total);
     const bar = this.querySelector<HTMLElement>("[data-bar]");

@@ -37,7 +37,7 @@ export interface TermFile {
   term: string;
   aliases: string[];
   /** For a pure cross-reference ("See Officers of Parliament"): the target's slug. */
-  aliasOf?: string;
+  aliasOf?: string | undefined;
   see: SeeLink[];
   /** The definition, as markdown (empty for an alias). */
   body: string;
@@ -98,16 +98,16 @@ export function parseTermFile(text: string, source: string): { term?: TermFile; 
   for (const key of Object.keys(raw)) {
     if (!(TERM_FIELDS as readonly string[]).includes(key)) problems.push(`unknown field "${key}" (allowed: ${TERM_FIELDS.join(", ")})`);
   }
-  const term = typeof raw.term === "string" ? raw.term.trim() : "";
+  const term = typeof raw["term"] === "string" ? raw["term"].trim() : "";
   if (!term) problems.push('"term" must be a non-empty string');
-  const aliases = raw.aliases ?? [];
+  const aliases = raw["aliases"] ?? [];
   if (!Array.isArray(aliases) || aliases.some((a) => typeof a !== "string" || a.trim() === "")) problems.push('"aliases" must be a list of strings');
   let aliasOf: string | undefined;
-  if (raw.alias_of !== undefined) {
-    if (typeof raw.alias_of !== "string" || !SLUG_RE.test(raw.alias_of)) problems.push('"alias_of" must be the slug of another term');
-    else aliasOf = raw.alias_of;
+  if (raw["alias_of"] !== undefined) {
+    if (typeof raw["alias_of"] !== "string" || !SLUG_RE.test(raw["alias_of"])) problems.push('"alias_of" must be the slug of another term');
+    else aliasOf = raw["alias_of"];
   }
-  const { see, problems: seeProblems } = parseSee(raw.see);
+  const { see, problems: seeProblems } = parseSee(raw["see"]);
   problems.push(...seeProblems);
   if (aliasOf) {
     if (body) problems.push('an alias ("alias_of") has no definition of its own: leave the body empty');

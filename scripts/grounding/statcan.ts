@@ -70,14 +70,14 @@ async function table(pid: string, keep: (r: Rec) => boolean): Promise<Rec[]> {
 
 /** The value in persons (or the unit), applying the scalar factor ("thousands" has SCALAR_ID 3). */
 const value = (r: Rec) =>
-  r.VALUE === "" || r.VALUE === undefined ? null : Number(r.VALUE) * 10 ** Number(r.SCALAR_ID ?? 0);
+  r["VALUE"] === "" || r["VALUE"] === undefined ? null : Number(r["VALUE"]) * 10 ** Number(r["SCALAR_ID"] ?? 0);
 type Point = { year: number; value: number };
 const sortPoints = (xs: Point[]) => xs.sort((a, b) => a.year - b.year);
 
 function bySlug(rows: Rec[], year: (r: Rec) => number): Record<string, Point[]> {
   const out: Record<string, Point[]> = Object.fromEntries(GEOS.map((g) => [g.slug, [] as Point[]]));
   for (const r of rows) {
-    const slug = slugOf.get(r.GEO!);
+    const slug = slugOf.get(r["GEO"]!);
     const v = value(r);
     if (!slug || v === null) continue;
     (out[slug] ??= []).push({ year: year(r), value: v });
@@ -90,44 +90,44 @@ export async function runStatcan(manifest: Manifest): Promise<void> {
   console.log("Statistics Canada: downloading tables…");
 
   // --- Population ---------------------------------------------------------
-  const census = await table("17100067", (r) => r.Estimates === "Population");
-  const quarterly = await table("17100009", (r) => r.REF_DATE!.endsWith("-07-01"));
-  const estimates = bySlug(quarterly, (r) => Number(r.REF_DATE!.slice(0, 4)));
-  const censusBySlug = bySlug(census, (r) => Number(r.REF_DATE));
-  const latestEstimate = Math.max(...(estimates.canada ?? []).map((p) => p.year));
+  const census = await table("17100067", (r) => r["Estimates"] === "Population");
+  const quarterly = await table("17100009", (r) => r["REF_DATE"]!.endsWith("-07-01"));
+  const estimates = bySlug(quarterly, (r) => Number(r["REF_DATE"]!.slice(0, 4)));
+  const censusBySlug = bySlug(census, (r) => Number(r["REF_DATE"]));
+  const latestEstimate = Math.max(...(estimates["canada"] ?? []).map((p) => p.year));
 
   // --- Immigration --------------------------------------------------------
   const historical = await table("17100063", () => true);
-  const components = await table("17100008", (r) => r.GEO === "Canada" && r["Components of population growth"] === "Immigrants");
+  const components = await table("17100008", (r) => r["GEO"] === "Canada" && r["Components of population growth"] === "Immigrants");
   const histPop = new Map(
-    historical.filter((r) => r.Estimates === "Estimated population").map((r) => [Number(r.REF_DATE), value(r)!]),
+    historical.filter((r) => r["Estimates"] === "Estimated population").map((r) => [Number(r["REF_DATE"]), value(r)!]),
   );
-  const julyPop = new Map((estimates.canada ?? []).map((p) => [p.year, p.value]));
+  const julyPop = new Map((estimates["canada"] ?? []).map((p) => [p.year, p.value]));
   const immigration: { year: number; period: string; immigrants: number; per1000: number | null }[] = [];
   for (const r of historical) {
-    if (r.Estimates !== "Immigrant arrivals") continue;
-    const year = Number(r.REF_DATE);
+    if (r["Estimates"] !== "Immigrant arrivals") continue;
+    const year = Number(r["REF_DATE"]);
     if (year >= 1971) continue; // From 1971/72 the components table takes over.
     const pop = histPop.get(year);
     const n = value(r)!;
     immigration.push({ year, period: String(year), immigrants: n, per1000: pop ? round(n / (pop / 1000), 1) : null });
   }
   for (const r of components) {
-    const year = Number(r.REF_DATE!.slice(0, 4)); // "1971/1972" → 1971 (July 1971 to June 1972)
+    const year = Number(r["REF_DATE"]!.slice(0, 4)); // "1971/1972" → 1971 (July 1971 to June 1972)
     const n = value(r);
     if (n === null) continue;
     const pop = julyPop.get(year);
-    immigration.push({ year, period: r.REF_DATE!, immigrants: n, per1000: pop ? round(n / (pop / 1000), 1) : null });
+    immigration.push({ year, period: r["REF_DATE"]!, immigrants: n, per1000: pop ? round(n / (pop / 1000), 1) : null });
   }
   immigration.sort((a, b) => a.year - b.year);
 
   // --- Age ----------------------------------------------------------------
   const wanted = new Set(["All ages", "Median age", "0 to 14 years", "65 years and older"]);
-  const ages = await table("17100005", (r) => r.Gender === "Total - gender" && wanted.has(r["Age group"]!));
+  const ages = await table("17100005", (r) => r["Gender"] === "Total - gender" && wanted.has(r["Age group"]!));
   const ageSeries = (group: string) =>
     bySlug(
       ages.filter((r) => r["Age group"] === group),
-      (r) => Number(r.REF_DATE),
+      (r) => Number(r["REF_DATE"]),
     );
   const total = ageSeries("All ages");
   const share = (group: string) => {
@@ -202,7 +202,7 @@ export async function runStatcan(manifest: Manifest): Promise<void> {
   }
 
   // Sanity checks on things we know.
-  const can = (estimates.canada ?? []).find((p) => p.year === 2021)?.value ?? 0;
+  const can = (estimates["canada"] ?? []).find((p) => p.year === 2021)?.value ?? 0;
   if (can < 38_000_000 || can > 39_000_000) throw new Error(`Canada's July 2021 estimate looks wrong: ${can}`);
   const peak = immigration.find((p) => p.year === 1913)?.immigrants ?? 0;
   if (peak < 380_000) throw new Error(`1913 immigration looks wrong: ${peak}`);

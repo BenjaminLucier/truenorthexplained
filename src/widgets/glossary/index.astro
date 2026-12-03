@@ -219,7 +219,7 @@ const byLetter = letters.map((letter) => ({ letter, terms: terms.filter((t) => t
       if (!input || !status || !none) return;
       const sections = [...this.querySelectorAll<HTMLElement>(".gl-letter")].map((section) => ({
         section,
-        entries: [...section.querySelectorAll<HTMLElement>(".gl-entry")].map((el) => ({ el, text: fold(el.dataset.keywords ?? "") })),
+        entries: [...section.querySelectorAll<HTMLElement>(".gl-entry")].map((el) => ({ el, text: fold(el.dataset["keywords"] ?? "") })),
       }));
       const letters = new Map([...this.querySelectorAll<HTMLAnchorElement>(".gl-az a")].map((a) => [a.hash.slice(1), a.parentElement!]));
       const apply = () => {

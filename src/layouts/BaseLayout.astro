@@ -7,7 +7,7 @@ import { t } from "../i18n/en";
 
 interface Props {
   title: string;
-  description?: string;
+  description?: string | undefined;
 }
 
 const { title, description = t.tagline } = Astro.props;

@@ -1,0 +1,35 @@
+{
+	// The shared strict base for every TypeScript project (logos). Copy it to the repo root as
+	// `tsconfig.base.json` and keep it identical; put anything project-specific (jsx, types,
+	// paths, lib additions) in the package's own tsconfig.json, which extends this one.
+	"compilerOptions": {
+		"target": "ES2024",
+		"lib": ["ES2024", "DOM", "DOM.Iterable"],
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"moduleDetection": "force",
+		"resolveJsonModule": true,
+		"noEmit": true,
+		"skipLibCheck": true,
+
+		// Type checking: the maximal tier.
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"exactOptionalPropertyTypes": true,
+		"noPropertyAccessFromIndexSignature": true,
+		"noImplicitOverride": true,
+		"noImplicitReturns": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"allowUnreachableCode": false,
+		"allowUnusedLabels": false,
+
+		// Modules: what a bundler or Node's type stripping can run without a compiler.
+		"verbatimModuleSyntax": true,
+		"isolatedModules": true,
+		"erasableSyntaxOnly": true,
+		"noUncheckedSideEffectImports": true,
+		"forceConsistentCasingInFileNames": true
+	}
+}

@@ -80,7 +80,7 @@ interface Group {
   key: string;
   label: string;
   /** Module key whose hue colours this group; undefined = neutral. */
-  hue?: string;
+  hue?: string | undefined;
 }
 const palette = ["government", "federalism", "charter", "crown", "constitution", "elections", "law", "indigenous", "parliament", "big-picture"];
 const shortModule: Record<string, string> = {
@@ -1122,9 +1122,9 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
     more: HTMLButtonElement | null;
     era: number;
     year: number;
-    end?: number;
+    end?: number | undefined;
     groups: string[];
-    module?: string;
+    module?: string | undefined;
     neutral: boolean;
     /** Position on the axis in years (same-year events spread across the year). */
     t: number;
@@ -1152,7 +1152,6 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
     #visible: Item[] = [];
     #anchors: { t: number; x: number }[] = [];
     #slope = 40;
-    #total = 0;
     #cardW = 0;
     #current: Item | undefined;
     #pending: number | undefined;
@@ -1173,10 +1172,10 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
           text: el.querySelector<HTMLElement>(".tl-text"),
           more: el.querySelector<HTMLButtonElement>(".tl-more"),
           era: i,
-          year: Number(el.dataset.year),
-          end: el.dataset.end ? Number(el.dataset.end) : undefined,
-          groups: (el.dataset.groups ?? "").split(" ").filter(Boolean),
-          module: el.dataset.module,
+          year: Number(el.dataset["year"]),
+          end: el.dataset["end"] ? Number(el.dataset["end"]) : undefined,
+          groups: (el.dataset["groups"] ?? "").split(" ").filter(Boolean),
+          module: el.dataset["module"],
           neutral: el.hasAttribute("data-neutral"),
           t: 0,
           x: 0,
@@ -1190,7 +1189,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
       this.#bindMinimap();
       this.#bindButtons();
 
-      this.dataset.ready = "";
+      this.dataset["ready"] = "";
       this.#layout();
       this.#setCurrent(this.#visible[0]);
       this.#onScroll();
@@ -1287,12 +1286,12 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
             gaps.push({ from: prev.x, to: it.x, years, a: prev.year, b: it.year });
           } else it.x = prev.x + Math.max(minGap, years * slope);
         }
-        it.el.dataset.side = i % 2 ? "below" : "above";
+        it.el.dataset["side"] = i % 2 ? "below" : "above";
       });
       this.#anchors = vis.map((it) => ({ t: it.t, x: it.x }));
       const lastX = vis.at(-1)?.x ?? pad;
       const maxEnd = Math.max(0, ...vis.map((i) => i.end ?? 0));
-      const total = (this.#total = Math.max(lastX + pad, maxEnd ? this.#xOf(maxEnd) + 32 : 0));
+      const total = Math.max(lastX + pad, maxEnd ? this.#xOf(maxEnd) + 32 : 0);
       this.#inner.style.setProperty("--total", px(total));
 
       // Eras: each band runs from midway between its neighbours' events.
@@ -1307,11 +1306,11 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         const next = shownEras[i + 1]?.items[0];
         const start = prev ? (prev.x + items[0]!.x) / 2 : 0;
         const end = next ? (items.at(-1)!.x + next.x) / 2 : total;
-        el.dataset.start = String(start);
+        el.dataset["start"] = String(start);
         el.style.setProperty("--w", px(end - start));
         for (const it of items) it.el.style.setProperty("--x", px(it.x - start));
         const count = el.querySelector("[data-era-count]");
-        if (count) count.textContent = `${items.length} ${this.dataset.noun ?? "events"}`;
+        if (count) count.textContent = `${items.length} ${this.dataset["noun"] ?? "events"}`;
       });
 
       this.#drawAxis(gaps, vis, total);
@@ -1337,7 +1336,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
       let below = 0;
       for (const it of this.#visible) {
         const h = it.card.offsetHeight;
-        if (it.el.dataset.side === "above") above = Math.max(above, h);
+        if (it.el.dataset["side"] === "above") above = Math.max(above, h);
         else below = Math.max(below, h);
       }
       this.#inner.style.setProperty("--above", px(above));
@@ -1404,10 +1403,10 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
       const parts: string[] = [];
       const labels: string[] = [];
       for (const el of eras) {
-        if (!el.dataset.tone) continue;
-        const start = Number(el.dataset.start);
+        if (!el.dataset["tone"]) continue;
+        const start = Number(el.dataset["start"]);
         const w = parseFloat(el.style.getPropertyValue("--w"));
-        parts.push(`<span class="tl-map-band" style="left:${pct(start)};width:${pct(w)};--era:var(--tn-data-seq-${Number(el.dataset.tone) + 2})"></span>`);
+        parts.push(`<span class="tl-map-band" style="left:${pct(start)};width:${pct(w)};--era:var(--tn-data-seq-${Number(el.dataset["tone"]) + 2})"></span>`);
       }
       for (const g of gaps) parts.push(`<span class="tl-map-break" style="left:${pct((g.from + g.to) / 2)}"></span>`);
       for (const it of this.#visible) {
@@ -1422,7 +1421,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         // Era starts in between, where they don't crowd the ends.
         for (const el of eras.slice(1)) {
           const firstItem = vis.find((it) => this.#eras[it.era] === el);
-          const start = Number(el.dataset.start);
+          const start = Number(el.dataset["start"]);
           if (!firstItem || start / total < 0.08 || start / total > 0.9) continue;
           labels.push(`<span class="tl-map-mid" style="left:${pct(start)};translate:-50% 0">${firstItem.year}</span>`);
         }
@@ -1571,7 +1570,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         const dx = e.clientX - drag.x;
         if (!drag.moved && Math.abs(dx) > 5) {
           drag.moved = true;
-          this.dataset.dragging = "";
+          this.dataset["dragging"] = "";
           track.setPointerCapture(drag.id);
           getSelection()?.removeAllRanges();
         }
@@ -1593,7 +1592,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
           }
         }
         drag = undefined;
-        delete this.dataset.dragging;
+        delete this.dataset["dragging"];
       };
       track.addEventListener("pointerup", end);
       track.addEventListener("pointercancel", end);
@@ -1681,8 +1680,8 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         if (!drag.moved && Math.abs(dx) < 3) return;
         if (!drag.moved) {
           drag.moved = true;
-          this.dataset.dragging = "";
-          this.dataset.mapDragging = "";
+          this.dataset["dragging"] = "";
+          this.dataset["mapDragging"] = "";
         }
         const r = strip.getBoundingClientRect();
         track.scrollLeft = drag.onWindow ? drag.left + (dx / r.width) * track.scrollWidth : centreAt(e.clientX);
@@ -1691,8 +1690,8 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         if (!drag || e.pointerId !== drag.id) return;
         if (!drag.moved && !drag.onWindow) track.scrollTo({ left: centreAt(e.clientX), behavior: behavior() });
         drag = undefined;
-        delete this.dataset.dragging;
-        delete this.dataset.mapDragging;
+        delete this.dataset["dragging"];
+        delete this.dataset["mapDragging"];
       };
       strip.addEventListener("pointerup", end);
       strip.addEventListener("pointercancel", end);
@@ -1702,8 +1701,8 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
 
     #bindFilters() {
       const status = this.querySelector<HTMLElement>("[data-status]");
-      const noun = this.dataset.noun ?? "events";
-      const total = Number(this.dataset.total ?? 0);
+      const noun = this.dataset["noun"] ?? "events";
+      const total = Number(this.dataset["total"] ?? 0);
       this.querySelector("[data-filters]")?.addEventListener("change", (e) => {
         const input = e.target as HTMLInputElement;
         const key = input.value;
@@ -1712,7 +1711,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         for (const it of this.#items) {
           it.el.hidden = !!key && !it.groups.includes(key);
           if (!it.el.hidden) shown++;
-          else delete it.el.dataset.target;
+          else delete it.el.dataset["target"];
         }
         this.#layout(true);
         if (!this.#current || this.#current.el.hidden) this.#setCurrent(this.#visible[0]);
@@ -1739,8 +1738,8 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
       const it = this.#items.find((i) => i.el === target || (target.hasAttribute("data-alias") && target.parentElement === i.el));
       if (it) {
         if (it.el.hidden) this.#showAll();
-        for (const other of this.#items) delete other.el.dataset.target;
-        it.el.dataset.target = "";
+        for (const other of this.#items) delete other.el.dataset["target"];
+        it.el.dataset["target"] = "";
         this.#setCurrent(it);
         // Bring the whole track on screen, then the event to its centre. On first load,
         // wait until the browser has done its own jump to the fragment.
@@ -1762,7 +1761,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
       const era = target.closest<HTMLElement>("[data-era]");
       if (era && !era.hidden) {
         const firstItem = this.#visible.find((i) => this.#eras[i.era] === era);
-        if (firstItem) this.#track.scrollTo({ left: Number(era.dataset.start), behavior: initial ? "auto" : behavior() });
+        if (firstItem) this.#track.scrollTo({ left: Number(era.dataset["start"]), behavior: initial ? "auto" : behavior() });
       }
     }
 
@@ -1772,7 +1771,7 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
     #linkCaseTitles() {
       const headings = [...document.querySelectorAll<HTMLElement>("article h3[id]")];
       for (const title of this.querySelectorAll<HTMLElement>("[data-title]")) {
-        const name = (title.dataset.title ?? "").replace(/\.$/, "");
+        const name = (title.dataset["title"] ?? "").replace(/\.$/, "");
         const target = headings.find((h) => (h.textContent ?? "").trim().startsWith(name));
         if (!target || title.querySelector("a")) continue;
         const a = document.createElement("a");

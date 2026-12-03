@@ -394,7 +394,7 @@ const titleId = "amending-formula-title";
     private chips: HTMLButtonElement[] = [];
 
     connectedCallback() {
-      this.total = Number(this.dataset.total);
+      this.total = Number(this.dataset["total"]);
       this.querySelector<HTMLElement>("[data-static]")!.hidden = true;
       this.querySelector<HTMLElement>("[data-enhanced]")!.hidden = false;
       this.chips = [...this.querySelectorAll<HTMLButtonElement>("[data-province]")];
@@ -403,7 +403,7 @@ const titleId = "amending-formula-title";
         const input = e.target as HTMLInputElement;
         if (input.name !== "amending-change") return;
         const panel = this.show(input.value);
-        const name = panel?.dataset.name ?? "";
+        const name = panel?.dataset["name"] ?? "";
         this.announce(`${input.closest("label")?.textContent?.trim()}: ${name}.`);
       });
       for (const chip of this.chips) {
@@ -425,17 +425,17 @@ const titleId = "amending-formula-title";
     private show(id: string): HTMLElement | undefined {
       let panel: HTMLElement | undefined;
       for (const p of this.querySelectorAll<HTMLElement>("[data-change]")) {
-        p.hidden = p.dataset.change !== id;
+        p.hidden = p.dataset["change"] !== id;
         if (!p.hidden) panel = p;
       }
       if (!panel) return undefined;
-      this.procedure = panel.dataset.procedure as Procedure;
-      const affected = (panel.dataset.affected ?? "").split(" ").filter(Boolean);
+      this.procedure = panel.dataset["procedure"] as Procedure;
+      const affected = (panel.dataset["affected"] ?? "").split(" ").filter(Boolean);
       const interactive = this.procedure === "general" || this.procedure === "unanimity";
 
       for (const chip of this.chips) {
         chip.disabled = !interactive;
-        const on = !interactive && affected.includes(chip.dataset.province!);
+        const on = !interactive && affected.includes(chip.dataset["province"]!);
         if (interactive) chip.setAttribute("aria-pressed", "false");
         else chip.removeAttribute("aria-pressed");
         this.paintChip(chip, on, !interactive && !on);
@@ -458,10 +458,10 @@ const titleId = "amending-formula-title";
     }
 
     private paintChip(el: HTMLElement, on: boolean, off = false) {
-      if (on) el.dataset.on = "";
-      else delete el.dataset.on;
-      if (off) el.dataset.off = "";
-      else delete el.dataset.off;
+      if (on) el.dataset["on"] = "";
+      else delete el.dataset["on"];
+      if (off) el.dataset["off"] = "";
+      else delete el.dataset["off"];
     }
 
     /** Recompute the status line; returns its text. */
@@ -469,7 +469,7 @@ const titleId = "amending-formula-title";
       const status = this.querySelector<HTMLElement>("[data-status]")!;
       const fill = this.querySelector<HTMLElement>("[data-pop-fill]")!;
       const on = this.chips.filter((c) => c.getAttribute("aria-pressed") === "true");
-      const pop = on.reduce((n, c) => n + Number(c.dataset.population), 0);
+      const pop = on.reduce((n, c) => n + Number(c.dataset["population"]), 0);
       const pct = this.total ? (pop / this.total) * 100 : 0;
       fill.style.width = `${pct}%`;
 
@@ -504,8 +504,8 @@ const titleId = "amending-formula-title";
           break;
       }
       status.textContent = text;
-      if (met === undefined) delete status.dataset.met;
-      else status.dataset.met = String(met);
+      if (met === undefined) delete status.dataset["met"];
+      else status.dataset["met"] = String(met);
       return text;
     }
   }

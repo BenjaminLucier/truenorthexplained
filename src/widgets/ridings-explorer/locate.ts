@@ -27,7 +27,7 @@ export async function loadShapes(url: string): Promise<void> {
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const topo = (await res.json()) as Parameters<typeof feature>[0];
-  const fc = feature(topo, topo.objects.ridings!) as unknown as {
+  const fc = feature(topo, topo.objects["ridings"]!) as unknown as {
     features: { geometry: Polygon | MultiPolygon; properties: { fed: number } }[];
   };
   shapes = fc.features.map((f) => {

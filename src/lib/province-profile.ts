@@ -296,7 +296,7 @@ export interface RidingRow {
   /** The winner's share of valid votes, unrounded (see voteShare): 50% means exactly half. */
   winnerShare: number;
   /** The runner-up's party, if there was one. */
-  second?: PartyKey;
+  second?: PartyKey | undefined;
 }
 
 /** "The closest race was Terrebonne, decided by 1 vote; 12 of the 78 winners had less than half the votes." */

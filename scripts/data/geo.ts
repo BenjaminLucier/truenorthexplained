@@ -57,7 +57,7 @@ const PROVINCES: Record<string, string> = {
 };
 
 const PR_ZIP = "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/files-fichiers/lpr_000b21a_e.zip";
-const PR_LOCAL = resolve(ROOT, process.env.GEO_PROVINCES ?? "data/lpr_000b21a_e/lpr_000b21a_e.shp");
+const PR_LOCAL = resolve(ROOT, process.env["GEO_PROVINCES"] ?? "data/lpr_000b21a_e/lpr_000b21a_e.shp");
 const PR_SERVICE = "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/0";
 const PR_DATASET = "https://open.canada.ca/data/en/dataset/ef70dc3b-1069-4037-9bce-61f47e628a1d";
 const FED_ZIP = "https://www.elections.ca/res/cir/mapsCorner/edb/FederalElectoralDistricts_SHP.zip";
@@ -82,7 +82,7 @@ function ms(cmd: string): Promise<void> {
 }
 
 // GEO_CACHE=<dir> keeps the downloads between runs, for tuning the simplification.
-const cache = process.env.GEO_CACHE;
+const cache = process.env["GEO_CACHE"];
 const tmp = cache ? resolve(cache) : await mkdtemp(join(tmpdir(), "tne-geo-"));
 await mkdir(tmp, { recursive: true });
 const cached = async (path: string) => Boolean(cache) && (await stat(path).catch(() => null)) !== null;

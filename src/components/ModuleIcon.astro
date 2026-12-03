@@ -8,10 +8,10 @@ import Icon from "./Icon.astro";
 import type * as icons from "lucide-static";
 
 interface Props {
-  name?: string;
-  module?: string;
-  size?: "sm" | "md" | "lg";
-  class?: string;
+  name?: string | undefined;
+  module?: string | undefined;
+  size?: "sm" | "md" | "lg" | undefined;
+  class?: string | undefined;
 }
 
 const { name, module, size = "md", class: className = "" } = Astro.props;

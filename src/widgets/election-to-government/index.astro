@@ -4,7 +4,6 @@
  * At the seat count the reader picks "majority" or "minority", and the later steps
  * follow that path. Without JavaScript it's an ordered list that shows both paths.
  */
-import Icon from "../../components/Icon.astro";
 import StepperControls from "../../components/stepper/StepperControls.astro";
 import "../../styles/segmented.css";
 
@@ -265,8 +264,8 @@ const example: Record<Path, number> = { majority: 184, minority: 158 };
     private path?: Path;
     private branch = 0;
 
-    connectedCallback() {
-      this.branch = Number(this.dataset.branch);
+    override connectedCallback() {
+      this.branch = Number(this.dataset["branch"]);
       super.connectedCallback();
       for (const radio of this.querySelectorAll<HTMLInputElement>('input[name="election-path"]')) {
         radio.checked = false;
@@ -274,23 +273,23 @@ const example: Record<Path, number> = { majority: 184, minority: 158 };
       }
     }
 
-    protected canGo(i: number): boolean {
+    protected override canGo(i: number): boolean {
       return super.canGo(i) && (i <= this.branch || this.path !== undefined);
     }
 
-    protected blockedFocus(): HTMLElement | null {
+    protected override blockedFocus(): HTMLElement | null {
       return this.index === this.branch ? this.querySelector<HTMLElement>('input[name="election-path"]') : null;
     }
 
     private choose(path: Path) {
       this.path = path;
-      this.dataset.path = path;
+      this.dataset["path"] = path;
       const majority = path === "majority";
       const caption = this.querySelector("[data-seat-caption]");
       if (caption) {
         caption.textContent = majority
-          ? `Example: the largest party wins ${this.dataset.majorityExample} seats, past the line.`
-          : `Example: the largest party wins ${this.dataset.minorityExample} seats, short of the line.`;
+          ? `Example: the largest party wins ${this.dataset["majorityExample"]} seats, past the line.`
+          : `Example: the largest party wins ${this.dataset["minorityExample"]} seats, short of the line.`;
       }
       const hint = this.querySelector<HTMLElement>("[data-branch-hint]");
       if (hint) hint.textContent = majority ? "Following the majority path." : "Following the minority path.";

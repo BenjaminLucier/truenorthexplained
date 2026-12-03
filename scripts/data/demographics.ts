@@ -127,11 +127,11 @@ console.log("Mother tongue");
   // out among them, so English + French + other = 100%.
   const keep = rows.filter((r) => r["Multiple responses"] === "Distributed");
   const val = (geo: string, year: string, tongue: string, stat: "Number" | "Percentage") => {
-    const r = keep.find((x) => x.GEO === geo && x.REF_DATE === year && x["Mother tongue"] === tongue && x.Statistics === stat);
-    if (!r || r.VALUE === "") throw new Error(`No ${stat} for ${tongue}, ${geo}, ${year}`);
-    return Number(r.VALUE);
+    const r = keep.find((x) => x["GEO"] === geo && x["REF_DATE"] === year && x["Mother tongue"] === tongue && x["Statistics"] === stat);
+    if (!r || r["VALUE"] === "") throw new Error(`No ${stat} for ${tongue}, ${geo}, ${year}`);
+    return Number(r["VALUE"]);
   };
-  const years = [...new Set(keep.map((r) => r.REF_DATE!))].sort();
+  const years = [...new Set(keep.map((r) => r["REF_DATE"]!))].sort();
   check(years[0] === "1951" && years.length >= 11, `census years ${years.join(",")}`);
   const series = GEOS.map((g) => ({
     ...g,
@@ -202,7 +202,7 @@ console.log("Immigrants by region of birth");
   const periodSum = periods.reduce((n, p) => n + p.total, 0);
   check(near(periodSum, all, all * 0.01), "periods add to all immigrants");
   const recent = periods.at(-1)!;
-  check((recent as unknown as Record<string, number>).asia! > (recent as unknown as Record<string, number>).europe!, "recent immigrants: Asia ahead of Europe");
+  check((recent as unknown as Record<string, number>)["asia"]! > (recent as unknown as Record<string, number>)["europe"]!, "recent immigrants: Asia ahead of Europe");
   await write("immigrant-origins", {
     _meta: meta([PID], "immigrant status and period of immigration by place of birth (2021 Census, 25% sample)", [
       "Immigrants living in Canada on census day in 2021, by when they first became permanent residents and where they were born. People who arrived long ago and have since died or left are not counted, so earlier periods are smaller than the number who actually came.",
@@ -222,8 +222,8 @@ console.log("Immigrants by region of birth");
 console.log("Urban and rural");
 {
   const hist = await table("17100068");
-  const years = [...new Set(hist.rows.map((r) => r.REF_DATE!))].sort();
-  const get = (y: string, what: string) => Number(hist.rows.find((r) => r.REF_DATE === y && r.Population === what && r.GEO === "Canada")!.VALUE);
+  const years = [...new Set(hist.rows.map((r) => r["REF_DATE"]!))].sort();
+  const get = (y: string, what: string) => Number(hist.rows.find((r) => r["REF_DATE"] === y && r["Population"] === what && r["GEO"] === "Canada")!["VALUE"]);
   const points = years.map((y) => {
     const total = get(y, "Total population");
     const urban = get(y, "Urban population");
@@ -313,13 +313,13 @@ console.log("Indigenous population");
     censuses: STATS.map(([s, year]) => {
       // The two small residual groups are suppressed in a few places and years; the sum check still applies.
       const v = Object.fromEntries(IDS.map((i) => [i.key, one(data, coord(g, s, i.id), undefined, i.id >= 7)])) as Record<string, number>;
-      const parts = v.firstNations! + v.metis! + v.inuit! + v.multiple! + v.otherIndigenous!;
-      check(near(parts, v.indigenous!, Math.max(60, v.indigenous! * 0.002)), `${name} ${year}: groups add to the Indigenous total`);
-      return { year, ...v, sharePct: round((100 * v.indigenous!) / v.total!, 1) } as { year: number; sharePct: number } & Record<string, number>;
+      const parts = v["firstNations"]! + v["metis"]! + v["inuit"]! + v["multiple"]! + v["otherIndigenous"]!;
+      check(near(parts, v["indigenous"]!, Math.max(60, v["indigenous"]! * 0.002)), `${name} ${year}: groups add to the Indigenous total`);
+      return { year, ...v, sharePct: round((100 * v["indigenous"]!) / v["total"]!, 1) } as { year: number; sharePct: number } & Record<string, number>;
     }),
   }));
   const ca = places[0]!.censuses[0]!;
-  check(ca.year === 2021 && ca.indigenous! > 1_750_000 && ca.indigenous! < 1_850_000, `Indigenous 2021 = ${ca.indigenous}`);
+  check(ca.year === 2021 && ca["indigenous"]! > 1_750_000 && ca["indigenous"]! < 1_850_000, `Indigenous 2021 = ${ca["indigenous"]}`);
   const nu = places.find((p) => p.slug === "nunavut")!.censuses[0]!;
   check(nu.sharePct > 80, `Nunavut Indigenous share = ${nu.sharePct}`);
   const AGE_LABELS = ["All ages", "0 to 14", "15 to 24", "25 to 34", "35 to 44", "45 to 54", "55 to 64", "65 and older"];

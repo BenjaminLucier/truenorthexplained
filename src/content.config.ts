@@ -87,7 +87,7 @@ function quizLoader(): Loader {
         for (const file of files) {
           const list = parse(await readFile(new URL(file, dir), "utf8")) ?? [];
           for (const raw of list as Record<string, unknown>[]) {
-            const id = String(raw.id);
+            const id = String(raw["id"]);
             if (store.has(id)) throw new Error(`Duplicate quiz id "${id}" in ${file}`);
             const data = await parseData({ id, data: { ...raw, file } });
             store.set({ id, data, digest: generateDigest(data) });

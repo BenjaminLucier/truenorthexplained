@@ -131,7 +131,7 @@
   };
   const rowsOf = (stop: Stop): Row[] => {
     try {
-      return stop.dataset.tipRows ? (JSON.parse(stop.dataset.tipRows) as Row[]) : [];
+      return stop.dataset["tipRows"] ? (JSON.parse(stop.dataset["tipRows"]) as Row[]) : [];
     } catch {
       return [];
     }
@@ -141,8 +141,8 @@
   function fromData(stop: Stop): Node[] {
     const d = stop.dataset;
     const out: Node[] = [];
-    if (d.tipTitle) out.push(el("p", "ct-h", d.tipTitle));
-    if (d.tipSub) out.push(el("p", "ct-sub", d.tipSub));
+    if (d["tipTitle"]) out.push(el("p", "ct-h", d["tipTitle"]));
+    if (d["tipSub"]) out.push(el("p", "ct-sub", d["tipSub"]));
     const rows = rowsOf(stop);
     if (rows.length) {
       const table = el("table", "ct-rows");
@@ -161,15 +161,15 @@
       }
       out.push(table);
     }
-    if (d.tipNote) out.push(el("p", "ct-sub", d.tipNote));
+    if (d["tipNote"]) out.push(el("p", "ct-sub", d["tipNote"]));
     return out;
   }
 
   /** A plain-text version of a stop's tooltip, for its accessible name. */
   function textOf(stop: Stop): string {
     const d = stop.dataset;
-    if (d.tip) {
-      const tpl = document.getElementById(d.tip);
+    if (d["tip"]) {
+      const tpl = document.getElementById(d["tip"]);
       if (!(tpl instanceof HTMLTemplateElement)) return "";
       const parts: string[] = [];
       const walk = (n: Node) => {
@@ -180,7 +180,7 @@
       return parts.join(" ").replace(/\s+/g, " ").replace(/ ([,.:;])/g, "$1").trim();
     }
     const rows = rowsOf(stop).map(([label, value]) => (value ? `${label}: ${value}` : label));
-    return [d.tipTitle, d.tipSub, ...rows, d.tipNote].filter(Boolean).join(". ");
+    return [d["tipTitle"], d["tipSub"], ...rows, d["tipNote"]].filter(Boolean).join(". ");
   }
 
   const shown = (s: Element) => s.getClientRects().length > 0;
@@ -204,26 +204,26 @@
         if (!s.hasAttribute("role")) s.setAttribute("role", "img");
         if (!s.hasAttribute("aria-label")) s.setAttribute("aria-label", textOf(s));
       }
-      const side = this.dataset.tipPlace === "side";
-      const grid = this.dataset.nav === "grid";
+      const side = this.dataset["tipPlace"] === "side";
+      const grid = this.dataset["nav"] === "grid";
 
       const clear = () => {
         for (const a of this.querySelectorAll(".is-active")) a.classList.remove("is-active");
-        delete this.dataset.active;
+        delete this.dataset["active"];
       };
 
       const show = (stop: Stop, point?: { x: number; y: number }) => {
         if (this.#active !== stop) {
           clear();
           this.#active = stop;
-          const tpl = stop.dataset.tip ? document.getElementById(stop.dataset.tip) : null;
+          const tpl = stop.dataset["tip"] ? document.getElementById(stop.dataset["tip"]) : null;
           if (tpl instanceof HTMLTemplateElement) tip.replaceChildren(tpl.content.cloneNode(true));
-          else if (stop.dataset.tipTitle || stop.dataset.tipRows) tip.replaceChildren(...fromData(stop));
+          else if (stop.dataset["tipTitle"] || stop.dataset["tipRows"]) tip.replaceChildren(...fromData(stop));
           else tip.replaceChildren(stop.getAttribute("aria-label") ?? "");
-          const group = stop.dataset.group;
+          const group = stop.dataset["group"];
           if (group) for (const g of this.querySelectorAll(`[data-group="${CSS.escape(group)}"]`)) g.classList.add("is-active");
           stop.classList.add("is-active");
-          this.dataset.active = group ?? "";
+          this.dataset["active"] = group ?? "";
         }
         tip.hidden = false;
         place(stop, point);
@@ -236,7 +236,7 @@
       };
 
       const anchorOf = (stop: Stop): Element => {
-        const group = stop.dataset.group;
+        const group = stop.dataset["group"];
         return (group && this.querySelector(`[data-group="${CSS.escape(group)}"][data-tip-anchor]`)) || stop;
       };
 
@@ -349,20 +349,20 @@
         const list = stops();
         const i = list.indexOf(current);
         const page = Math.max(1, Math.round(list.length / 10));
-        const row = current.dataset.row;
+        const row = current.dataset["row"];
         const arrow = e.key.startsWith("Arrow");
         let next: Stop | undefined;
         if (grid && arrow) {
           next = toward(current, list, e.key);
           if (!next) return e.preventDefault();
         } else if (grid && row !== undefined && (e.key === "Home" || e.key === "End")) {
-          const same = list.filter((s) => s.dataset.row === row);
+          const same = list.filter((s) => s.dataset["row"] === row);
           next = e.key === "Home" ? same[0] : same.at(-1);
         } else if ((e.key === "ArrowUp" || e.key === "ArrowDown") && row !== undefined) {
           const target = Number(row) + (e.key === "ArrowDown" ? 1 : -1);
           const x = centre(current).x;
           next = list
-            .filter((s) => Number(s.dataset.row) === target)
+            .filter((s) => Number(s.dataset["row"]) === target)
             .sort((a, b) => Math.abs(centre(a).x - x) - Math.abs(centre(b).x - x))[0];
           if (!next) return;
         } else if (e.key === "ArrowRight" || e.key === "ArrowDown") next = list[Math.min(i + 1, list.length - 1)];

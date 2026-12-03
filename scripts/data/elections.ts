@@ -245,17 +245,17 @@ check(resultsStatus === "official", "Elections Canada results page no longer say
 const popFile = Object.entries(unzipSync(popZip, { filter: (f) => f.name === "17100009.csv" }))[0];
 if (!popFile) throw new Error("17100009.csv missing from Statistics Canada zip");
 const popRows = csv(strFromU8(popFile[1]));
-const latest = popRows.reduce((m, r) => (r.REF_DATE! > m ? r.REF_DATE! : m), "");
-const latestRows = popRows.filter((r) => r.REF_DATE === latest);
-const canadaPop = num(latestRows.find((r) => r.GEO === "Canada")!.VALUE!);
+const latest = popRows.reduce((m, r) => (r["REF_DATE"]! > m ? r["REF_DATE"]! : m), "");
+const latestRows = popRows.filter((r) => r["REF_DATE"] === latest);
+const canadaPop = num(latestRows.find((r) => r["GEO"] === "Canada")!["VALUE"]!);
 /** PRUID per province, read from Statistics Canada's own DGUIDs (e.g. 2021A000235 → 35). */
 const statcanPruid = new Map<ProvinceCode, string>();
 const population = PROVINCE_CODES.map((code) => {
-  const row = latestRows.find((r) => r.GEO === PROVINCES[code].en);
+  const row = latestRows.find((r) => r["GEO"] === PROVINCES[code].en);
   if (!row) throw new Error(`No population for ${code} at ${latest}`);
-  statcanPruid.set(code, row.DGUID!.slice(-2));
-  check(row.DGUID!.slice(-2) === PROVINCES[code].pruid, `PRUID for ${code}: StatCan says ${row.DGUID}, constants say ${PROVINCES[code].pruid}`);
-  return { province: code, population: num(row.VALUE!), share: pct(num(row.VALUE!), canadaPop, 3) };
+  statcanPruid.set(code, row["DGUID"]!.slice(-2));
+  check(row["DGUID"]!.slice(-2) === PROVINCES[code].pruid, `PRUID for ${code}: StatCan says ${row["DGUID"]}, constants say ${PROVINCES[code].pruid}`);
+  return { province: code, population: num(row["VALUE"]!), share: pct(num(row["VALUE"]!), canadaPop, 3) };
 });
 check(
   population.reduce((s, r) => s + r.population, 0) === canadaPop,
@@ -423,7 +423,7 @@ const ecMeta = (what: string, url: string) => ({
 // House of Commons: current members
 
 const memberRows = csv(membersCsv);
-const frenchConstituency = new Map(csv(membersFrCsv).map((m) => [m["ID de la personne"]!, m.Circonscription!]));
+const frenchConstituency = new Map(csv(membersFrCsv).map((m) => [m["ID de la personne"]!, m["Circonscription"]!]));
 /** Match by the name at the election and by the current name in the boundary file (some districts have been renamed since). */
 const fedByName = new Map([
   ...[...feds].map(([fed, n]) => [nameKey(n.en), fed] as const),
@@ -433,7 +433,7 @@ const members = memberRows.map((m) => {
   const caucus = m["Political Affiliation"]!;
   const party = CAUCUS[caucus];
   if (!party) throw new Error(`Unknown caucus "${caucus}". Add it to CAUCUS.`);
-  const constituency = m.Constituency!;
+  const constituency = m["Constituency"]!;
   const fed = fedByName.get(nameKey(constituency));
   if (fed === undefined) throw new Error(`Can't match constituency "${constituency}" to a district number`);
   const code = province(m["Province / Territory"]!);

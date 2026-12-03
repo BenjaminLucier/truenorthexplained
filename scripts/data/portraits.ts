@@ -116,7 +116,7 @@ const FREE =
   /^(cc0|cc[ -]by|cc[ -]by[ -]sa|public domain|pd\b|pd-|pdm\b|pdm-|gfdl|fal\b|free art|ogl|open government licen[cs]e|attribution|copyrighted free use|no restrictions|kopimi)/i;
 
 function licenceProblem(meta: Record<string, { value: string } | undefined>, licence: string): string | null {
-  if (meta.NonFree?.value === "true") return "marked non-free on Commons";
+  if (meta["NonFree"]?.value === "true") return "marked non-free on Commons";
   if (NOT_FREE.test(licence)) return `licence "${licence}" isn't free`;
   if (!FREE.test(licence)) return `licence "${licence}" isn't on the free-licence allowlist`;
   return null;
@@ -190,22 +190,22 @@ async function supremeCourt(): Promise<Judge[]> {
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en,en-ca,mul". }
     }`);
   const byPerson = new Map<string, typeof rows>();
-  for (const r of rows) byPerson.set(r.p!, [...(byPerson.get(r.p!) ?? []), r]);
+  for (const r of rows) byPerson.set(r["p"]!, [...(byPerson.get(r["p"]!) ?? []), r]);
   let judges: Judge[] = [];
   for (const [qid, rs] of byPerson) {
-    const open = rs.filter((r) => !r.end && r.start);
+    const open = rs.filter((r) => !r["end"] && r["start"]);
     if (!open.length) continue;
-    const chief = open.find((r) => r.pos === "Q1339242");
-    const current = chief ?? open.sort((a, b) => (a.start! < b.start! ? -1 : 1))[0]!;
-    const joined = rs.map((r) => day(r.start)).filter((d): d is string => !!d).sort()[0]!;
-    const article = rs.find((r) => r.article)?.article;
+    const chief = open.find((r) => r["pos"] === "Q1339242");
+    const current = chief ?? open.sort((a, b) => (a["start"]! < b["start"]! ? -1 : 1))[0]!;
+    const joined = rs.map((r) => day(r["start"])).filter((d): d is string => !!d).sort()[0]!;
+    const article = rs.find((r) => r["article"])?.["article"];
     judges.push({
       qid,
-      name: article ? decodeURIComponent(article.replace(/^.*\/wiki\//, "")).replace(/_/g, " ").replace(/ \([^)]*\)$/, "") : rs[0]!.pLabel!,
+      name: article ? decodeURIComponent(article.replace(/^.*\/wiki\//, "")).replace(/_/g, " ").replace(/ \([^)]*\)$/, "") : rs[0]!["pLabel"]!,
       role: chief ? "chief" : "puisne",
-      since: day(current.start)!,
+      since: day(current["start"])!,
       joined,
-      born: rs[0]!.born ? Number(rs[0]!.born.slice(0, 4)) : null,
+      born: rs[0]!["born"] ? Number(rs[0]!["born"].slice(0, 4)) : null,
       wikipedia: article ?? null,
     });
   }
@@ -244,10 +244,10 @@ async function wikidataMps(): Promise<MpRow[]> {
     }`);
   const byQid = new Map<string, MpRow>();
   for (const r of rows) {
-    const m = byQid.get(r.p!) ?? { qid: r.p!, label: r.pLabel!, names: [r.pLabel!], districts: new Set<string>() };
-    if (r.districtLabel) m.districts.add(fold(r.districtLabel));
-    if (r.img && (!m.image || fileFromUrl(r.img) < m.image)) m.image = fileFromUrl(r.img);
-    byQid.set(r.p!, m);
+    const m = byQid.get(r["p"]!) ?? { qid: r["p"]!, label: r["pLabel"]!, names: [r["pLabel"]!], districts: new Set<string>() };
+    if (r["districtLabel"]) m.districts.add(fold(r["districtLabel"]));
+    if (r["img"] && (!m.image || fileFromUrl(r["img"]) < m.image)) m.image = fileFromUrl(r["img"]);
+    byQid.set(r["p"]!, m);
   }
   // Alternative names ("Bob" for "Robert") help with matching.
   const qids = [...byQid.keys()];
@@ -258,7 +258,7 @@ async function wikidataMps(): Promise<MpRow[]> {
         { ?p skos:altLabel ?alt } UNION { ?p rdfs:label ?alt }
         FILTER(LANG(?alt) IN ("en", "fr", "mul"))
       }`);
-    for (const a of alts) byQid.get(a.p!)?.names.push(a.alt!);
+    for (const a of alts) byQid.get(a["p"]!)?.names.push(a["alt"]!);
   }
   return [...byQid.values()].sort((a, b) => qidNum(a.qid) - qidNum(b.qid));
 }
@@ -355,7 +355,7 @@ async function matchMps(add: (qid: string, name: string, role: Role) => void, pe
         OPTIONAL { ?p wdt:P18 ?img }
       }`);
     for (const { seat, out, label } of missing) {
-      const hits = [...new Set(rows.filter((r) => r.name === seat.name).map((r) => r.p!))];
+      const hits = [...new Set(rows.filter((r) => r["name"] === seat.name).map((r) => r["p"]!))];
       if (hits.length !== 1) {
         unmatched.push(`${label}: ${seat.name} (${seat.districts[0]}, ${seat.fed})`);
         continue;
@@ -364,7 +364,7 @@ async function matchMps(add: (qid: string, name: string, role: Role) => void, pe
       notes.push(`${label}: ${seat.name} (${seat.districts[0]}) matched on name only (no 45th Parliament seat on Wikidata)`);
       out[String(seat.fed)] = qid;
       add(qid, seat.name, "mp");
-      const img = rows.find((r) => r.p === qid && r.img)?.img;
+      const img = rows.find((r) => r["p"] === qid && r["img"])?.["img"];
       const p = people.get(qid)!;
       if (img && !p.image) p.image = fileFromUrl(img);
     }
@@ -513,8 +513,8 @@ async function main() {
   for (let i = 0; i < need.length; i += 200) {
     const rows = await sparql(`SELECT ?p ?img WHERE { VALUES ?p { ${values(need.slice(i, i + 200))} } ?p wdt:P18 ?img }`);
     for (const r of rows) {
-      const p = people.get(r.p!)!;
-      const file = fileFromUrl(r.img!);
+      const p = people.get(r["p"]!)!;
+      const file = fileFromUrl(r["img"]!);
       if (!p.image || file < p.image) p.image = file;
     }
   }
@@ -548,14 +548,14 @@ async function main() {
       return;
     }
     const meta = ii.extmetadata ?? {};
-    const licence = plain(meta.LicenseShortName?.value) ?? "Unknown";
+    const licence = plain(meta["LicenseShortName"]?.value) ?? "Unknown";
     const problem = licenceProblem(meta, licence);
     if (problem) {
       skipped.push({ qid: p.qid, name: p.name, file, reason: problem });
       return;
     }
-    const author = plain(meta.Artist?.value);
-    const credit = plain(meta.Attribution?.value) ?? author;
+    const author = plain(meta["Artist"]?.value);
+    const credit = plain(meta["Attribution"]?.value) ?? author;
     const prev = previous?.portraits?.[p.qid];
     const paths = SIZES.map((s) => resolve(OUT_DIR, `${p.qid}-${s}.webp`));
     const exists = paths.every((f) => existsSync(f));
@@ -586,7 +586,7 @@ async function main() {
       file,
       page: ii.descriptionurl,
       licence,
-      licenceUrl: plain(meta.LicenseUrl?.value),
+      licenceUrl: plain(meta["LicenseUrl"]?.value),
       author,
       attribution: `${credit ?? "Unknown author"}, ${licence}, via Wikimedia Commons`,
       sha1: ii.sha1,

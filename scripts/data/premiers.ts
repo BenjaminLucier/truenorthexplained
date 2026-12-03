@@ -182,7 +182,7 @@ const day = (iso?: string) => (iso ? iso.slice(0, 10) : null);
 // ---------------------------------------------------------------------------
 // Wikipedia infoboxes of every premier
 
-const titles = [...new Set(termRows.map((r) => r.article).filter(Boolean))].map((u) =>
+const titles = [...new Set(termRows.map((r) => r["article"]).filter(Boolean))].map((u) =>
   decodeURIComponent(u!.replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " "),
 );
 const pages = new Map<string, string>();
@@ -251,7 +251,7 @@ function wikipediaTerms(title: string, provinceName: string): { terms: WpTerm[];
     terms.push({ start: parseDate(box[`term_start${n}`]), end: parseDate(box[`term_end${n}`]) });
   }
   // Party links: [[Target|text]] → target.
-  const parties = [...(box.party ?? "").matchAll(/\[\[([^\]|]+)/g)].map((m) => m[1]!.trim());
+  const parties = [...(box["party"] ?? "").matchAll(/\[\[([^\]|]+)/g)].map((m) => m[1]!.trim());
   return { terms, parties };
 }
 
@@ -324,11 +324,11 @@ for (const p of PROVINCES) {
   listRows.set(
     p.slug,
     templateCalls(page, "Canadian first minister list").map((f) => ({
-      title: /\[\[([^\]|]+)/.exec(f.name ?? "")?.[1]?.trim() ?? "",
-      name: plain(clean(f.name ?? "")),
-      party: f.party ?? "",
-      start: parseDate(f.term_start),
-      end: parseDate(f.term_end),
+      title: /\[\[([^\]|]+)/.exec(f["name"] ?? "")?.[1]?.trim() ?? "",
+      name: plain(clean(f["name"] ?? "")),
+      party: f["party"] ?? "",
+      start: parseDate(f["term_start"]),
+      end: parseDate(f["term_end"]),
     })),
   );
 }
@@ -359,10 +359,10 @@ function choosePartyFor(
   const inRange = (m: { from?: string; until?: string }) => (!m.from || start >= m.from) && (!m.until || start < m.until);
   const lookup = (name: string) => PARTIES[name.toLowerCase()]?.find(inRange);
   // Wikidata memberships covering the term start, then undated ones.
-  const wd = partyRows.filter((r) => r.p === qid);
-  const covering = wd.filter((r) => (!r.ps || day(r.ps)! <= start) && (!r.pe || day(r.pe)! > start) && (r.ps || r.pe));
-  const undated = wd.filter((r) => !r.ps && !r.pe);
-  const fromWd = (rows: typeof wd) => [...new Set(rows.map((r) => lookup(r.partyLabel ?? "")).filter((x) => x))];
+  const wd = partyRows.filter((r) => r["p"] === qid);
+  const covering = wd.filter((r) => (!r["ps"] || day(r["ps"])! <= start) && (!r["pe"] || day(r["pe"])! > start) && (r["ps"] || r["pe"]));
+  const undated = wd.filter((r) => !r["ps"] && !r["pe"]);
+  const fromWd = (rows: typeof wd) => [...new Set(rows.map((r) => lookup(r["partyLabel"] ?? "")).filter((x) => x))];
   for (const rows of [covering, undated]) {
     const found = fromWd(rows);
     if (found.length === 1) return found[0]!;
@@ -377,7 +377,7 @@ function choosePartyFor(
   const wp = wpParties.map(lookup).find((x) => x);
   if (wp) return wp;
   if (start < "1950-01-01") {
-    const proxy = [...wd.map((r) => r.partyLabel ?? ""), ...wpParties].map((n) => FEDERAL_PROXY[n.toLowerCase()]).find((x) => x);
+    const proxy = [...wd.map((r) => r["partyLabel"] ?? ""), ...wpParties].map((n) => FEDERAL_PROXY[n.toLowerCase()]).find((x) => x);
     if (proxy) return proxy;
   }
   return null;
@@ -389,43 +389,43 @@ for (const prov of PROVINCES) {
   const info = provinceData.provinces.find((p) => p.slug === prov.slug) ?? fail(`provinces.json has no ${prov.slug}`);
   // Newfoundland was renamed Newfoundland and Labrador in 2001; older infoboxes use the old name.
   const officeName = prov.slug === "newfoundland-and-labrador" ? "Newfoundland( and Labrador)?" : prov.name;
-  const rows = termRows.filter((r) => r.office === OFFICES[prov.slug]);
+  const rows = termRows.filter((r) => r["office"] === OFFICES[prov.slug]);
   if (!rows.length) fail(`${prov.name}: no premiers on Wikidata`);
 
   // Wikidata terms, with Wikipedia filling missing or imprecise dates.
-  const raw: { name: string; qid: string; start: string | null; end: string | null; src: string; title?: string }[] = [];
+  const raw: { name: string; qid: string; start: string | null; end: string | null; src: string; title?: string | undefined }[] = [];
   const usedWp = new Set<string>();
   for (const r of rows) {
-    const title = r.article ? decodeURIComponent(r.article.replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") : undefined;
+    const title = r["article"] ? decodeURIComponent(r["article"].replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") : undefined;
     const wp = title ? wikipediaTerms(title, officeName).terms : [];
-    let start = r.start && Number(r.sp) >= 11 ? day(r.start) : null;
-    let end = r.end && Number(r.ep) >= 11 ? day(r.end) : null;
+    let start = r["start"] && Number(r["sp"]) >= 11 ? day(r["start"]) : null;
+    let end = r["end"] && Number(r["ep"]) >= 11 ? day(r["end"]) : null;
     let src = "Wikidata";
     // The Wikipedia term that best matches this one.
     const near = (a: string | null, b: string | null) => (a && b ? Math.abs(daysBetween(a, b)) : Infinity);
     const match = wp
-      .map((t, i) => ({ t, i, d: Math.min(near(t.start, start ?? (r.start ? day(r.start) : null)), near(t.end, end ?? (r.end ? day(r.end) : null))) }))
+      .map((t, i) => ({ t, i, d: Math.min(near(t.start, start ?? (r["start"] ? day(r["start"]) : null)), near(t.end, end ?? (r["end"] ? day(r["end"]) : null))) }))
       .sort((a, b) => a.d - b.d)[0];
     const exact = start || end ? match && match.d < 400 : match && wp.length === 1;
     if (match && exact) {
-      usedWp.add(`${r.p}#${match.i}`);
+      usedWp.add(`${r["p"]}#${match.i}`);
       if (!start && match.t.start) [start, src] = [match.t.start, "Wikidata + Wikipedia"];
-      if (!end && match.t.end && r.end !== undefined) [end, src] = [match.t.end, "Wikidata + Wikipedia"];
-      if (!end && !r.end && match.t.end) [end, src] = [match.t.end, "Wikidata + Wikipedia"];
+      if (!end && match.t.end && r["end"] !== undefined) [end, src] = [match.t.end, "Wikidata + Wikipedia"];
+      if (!end && !r["end"] && match.t.end) [end, src] = [match.t.end, "Wikidata + Wikipedia"];
       if (start && match.t.start && Math.abs(daysBetween(start, match.t.start)) > 31)
-        notes.push(`${prov.name}, ${r.pLabel}: Wikidata says the term began ${start}, Wikipedia ${match.t.start}. Using Wikidata.`);
+        notes.push(`${prov.name}, ${r["pLabel"]}: Wikidata says the term began ${start}, Wikipedia ${match.t.start}. Using Wikidata.`);
     }
-    raw.push({ name: r.pLabel!, qid: r.p!, start, end, src, title });
+    raw.push({ name: r["pLabel"]!, qid: r["p"]!, start, end, src, title });
   }
   // Terms on Wikipedia that Wikidata doesn't have (a second term, say).
   for (const r of rows) {
-    const title = r.article ? decodeURIComponent(r.article.replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") : undefined;
+    const title = r["article"] ? decodeURIComponent(r["article"].replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") : undefined;
     if (!title) continue;
     wikipediaTerms(title, officeName).terms.forEach((t, i) => {
-      if (usedWp.has(`${r.p}#${i}`) || !t.start) return;
-      if (raw.some((x) => x.qid === r.p && x.start && Math.abs(daysBetween(x.start, t.start!)) < 400)) return;
-      raw.push({ name: r.pLabel!, qid: r.p!, start: t.start, end: t.end, src: "Wikipedia", title });
-      usedWp.add(`${r.p}#${i}`);
+      if (usedWp.has(`${r["p"]}#${i}`) || !t.start) return;
+      if (raw.some((x) => x.qid === r["p"] && x.start && Math.abs(daysBetween(x.start, t.start!)) < 400)) return;
+      raw.push({ name: r["pLabel"]!, qid: r["p"]!, start: t.start, end: t.end, src: "Wikipedia", title });
+      usedWp.add(`${r["p"]}#${i}`);
     });
   }
   // Terms in Wikipedia's list of premiers that fall where neither source above
@@ -441,11 +441,11 @@ for (const prov of PROVINCES) {
     const len = daysBetween(row.start, row.end);
     const covered = raw.reduce((n, t) => n + overlapDays(t, row.start!, row.end!), 0);
     if (covered >= len / 2) continue;
-    const wd = rows.find((r) => r.article && decodeURIComponent(r.article.replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") === row.title);
+    const wd = rows.find((r) => r["article"] && decodeURIComponent(r["article"].replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") === row.title);
     // Drop the dateless Wikidata record of the same person, now that we have dates.
-    const dateless = raw.findIndex((t) => !t.start && !t.end && (t.qid === wd?.p || t.title === row.title));
+    const dateless = raw.findIndex((t) => !t.start && !t.end && (t.qid === wd?.["p"] || t.title === row.title));
     if (dateless >= 0) raw.splice(dateless, 1);
-    raw.push({ name: wd?.pLabel ?? row.name, qid: wd?.p ?? "", start: row.start, end: row.end, src: "Wikipedia list of premiers", title: row.title });
+    raw.push({ name: wd?.["pLabel"] ?? row.name, qid: wd?.["p"] ?? "", start: row.start, end: row.end, src: "Wikipedia list of premiers", title: row.title });
   }
 
   // Order, drop what we can't place, clip to when the province joined.
@@ -507,7 +507,7 @@ for (const prov of PROVINCES) {
     let chosen = choosePartyFor(prov.slug, t.qid, t.name, t.start!, wpParties, t.title);
     if (!chosen && cur && t.qid === cur.qid && cur.party) chosen = PARTIES[cur.party.toLowerCase()]?.[0] ?? null;
     if (!chosen) {
-      const wd = partyRows.filter((r) => r.p === t.qid).map((r) => r.partyLabel);
+      const wd = partyRows.filter((r) => r["p"] === t.qid).map((r) => r["partyLabel"]);
       unresolved.push(`${prov.name}, ${t.name} (${t.qid}, from ${t.start}): Wikidata [${wd.join("; ")}], Wikipedia [${wpParties.join("; ")}]`);
       chosen = { family: "other", label: "?" };
     }

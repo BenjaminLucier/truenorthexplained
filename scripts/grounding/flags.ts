@@ -108,8 +108,8 @@ export async function runFlags(manifest: Manifest): Promise<void> {
     }`);
   const fileFor = (qid: string) => {
     const files = rows
-      .filter((r) => r.p === qid)
-      .map((r) => decodeURIComponent(r.flag!.replace(/^.*Special:FilePath\//, "")))
+      .filter((r) => r["p"] === qid)
+      .map((r) => decodeURIComponent(r["flag"]!.replace(/^.*Special:FilePath\//, "")))
       .sort();
     if (!files.length) throw new Error(`No flag image (P41) for ${qid}`);
     return files[0]!;
@@ -132,7 +132,7 @@ export async function runFlags(manifest: Manifest): Promise<void> {
 
     const previous = manifest.flags[g.slug];
     let optimizedSha = previous?.sha1;
-    if (previous?.commonsSha1 !== ii.sha1 || !(await import("node:fs")).existsSync(resolve(OUT, `${g.slug}.svg`))) {
+    if (previous?.["commonsSha1"] !== ii.sha1 || !(await import("node:fs")).existsSync(resolve(OUT, `${g.slug}.svg`))) {
       const svg = await (await politeFetch(ii.url)).text();
       const cleaned = cleanSvg(svg);
       if (!/<svg[\s>]/.test(cleaned)) throw new Error(`Downloaded file for ${g.name} doesn't look like an SVG`);
@@ -145,7 +145,7 @@ export async function runFlags(manifest: Manifest): Promise<void> {
     manifest.flags[g.slug] = stamp<FileEntry>(
       previous,
       { file: `public/flags/${g.slug}.svg`, sha1: optimizedSha, commonsSha1: ii.sha1, commons: file },
-      (o) => o.commonsSha1 === ii.sha1,
+      (o) => o["commonsSha1"] === ii.sha1,
     );
 
     return {
@@ -154,11 +154,11 @@ export async function runFlags(manifest: Manifest): Promise<void> {
       path: `/flags/${g.slug}.svg`,
       commonsFile: file,
       commonsUrl: ii.descriptionurl,
-      licence: plain(meta.LicenseShortName?.value) ?? "Unknown",
-      licenceUrl: plain(meta.LicenseUrl?.value),
-      author: plain(meta.Artist?.value),
-      credit: plain(meta.Credit?.value),
-      attributionRequired: meta.AttributionRequired?.value === "true",
+      licence: plain(meta["LicenseShortName"]?.value) ?? "Unknown",
+      licenceUrl: plain(meta["LicenseUrl"]?.value),
+      author: plain(meta["Artist"]?.value),
+      credit: plain(meta["Credit"]?.value),
+      attributionRequired: meta["AttributionRequired"]?.value === "true",
     };
   });
 

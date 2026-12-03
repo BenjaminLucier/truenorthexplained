@@ -31,8 +31,8 @@ const option = (name: string) => {
 interface Result extends SourceLink {
   status: CheckStatus;
   code: number | null;
-  finalUrl?: string;
-  error?: string;
+  finalUrl?: string | undefined;
+  error?: string | undefined;
 }
 
 async function fetchOnce(url: string, method: "HEAD" | "GET"): Promise<{ code: number; finalUrl: string }> {

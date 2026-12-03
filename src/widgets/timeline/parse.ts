@@ -21,7 +21,7 @@ export interface TimelinePerson {
   label: string;
   /** Full name, for the portrait's text alternative. */
   name: string;
-  qid?: string;
+  qid?: string | undefined;
 }
 
 /** A related entity on an event card (a court case, another event). */
@@ -33,26 +33,26 @@ export interface TimelineEvent {
   /** Unique, stable anchor for deep links (`#king-byng-affair`, `#event-1986-r-v-oakes`). */
   id: string;
   /** Older ids of the same event, still emitted as anchors so old deep links work. */
-  anchors?: string[];
+  anchors?: string[] | undefined;
   year: number;
   /** As written: "1867" or "1982–1987". */
   yearLabel: string;
-  endYear?: number;
+  endYear?: number | undefined;
   /** ISO date with the precision known ("1926", "1867-07", "1867-07-01"), for `<time>`. */
-  date?: string;
+  date?: string | undefined;
   /** Optional title (inline HTML), e.g. a case name. */
-  title?: string;
+  title?: string | undefined;
   /** Inline HTML. */
   text: string;
   /** Raw tag text shown on the card, e.g. "s. 2(b), s. 33". */
-  tag?: string;
+  tag?: string | undefined;
   /** Group keys this event belongs to; the first one sets its colour. */
   groups: string[];
   links: TimelineLink[];
   /** External citations for the event, shown as a small "Source(s)" link. */
-  sources?: TimelineLink[];
-  people?: TimelinePerson[];
-  related?: TimelineRelated[];
+  sources?: TimelineLink[] | undefined;
+  people?: TimelinePerson[] | undefined;
+  related?: TimelineRelated[] | undefined;
 }
 
 export interface TimelineEra {
@@ -74,7 +74,7 @@ export const textOf = (html: string) => decode(html.replace(/<[^>]+>/g, "")).rep
 
 const YEAR = /(\d{4})(?:\s*[–-]\s*(\d{4}))?/;
 
-function parseYear(label: string): { year: number; endYear?: number } | undefined {
+function parseYear(label: string): { year: number; endYear?: number | undefined } | undefined {
   const m = label.match(YEAR);
   if (!m) return undefined;
   return { year: Number(m[1]), endYear: m[2] ? Number(m[2]) : undefined };
@@ -89,10 +89,10 @@ export function groupForHref(href: string): string | undefined {
 }
 
 export interface TableColumns {
-  title?: string;
-  text?: string;
+  title?: string | undefined;
+  text?: string | undefined;
   /** Column whose value becomes the event's tag and groups. */
-  group?: string;
+  group?: string | undefined;
 }
 
 export function parseTable(
@@ -162,7 +162,12 @@ export function sortEras(eras: TimelineEra[]): TimelineEra[] {
  * still use it as their id; for event entities it is kept as an extra anchor, because
  * the timeline used these ids before events had ids of their own.
  */
-export function anchorBase(e: { year: number; title?: string; tag?: string; text: string }): string {
+export function anchorBase(e: {
+  year: number;
+  title?: string | undefined;
+  tag?: string | undefined;
+  text: string;
+}): string {
   const basis = e.title ? textOf(e.title) : (e.tag ?? textOf(e.text));
   const words = slugify(basis)
     .split("-")

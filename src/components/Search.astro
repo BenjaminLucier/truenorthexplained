@@ -276,7 +276,7 @@ import Icon from "./Icon.astro";
         this.list.replaceChildren();
         this.setExpanded(false);
         this.status.textContent =
-          this.dataset.dev !== undefined
+          this.dataset["dev"] !== undefined
             ? "Search runs on the built site. Run “pnpm build”, then “pnpm preview”, to try it. (The dev server has no search index.)"
             : "Search couldn't load. Check your connection and try again.";
         return;
@@ -307,7 +307,7 @@ import Icon from "./Icon.astro";
     private option(id: string, url: string, title: string, excerpt: string, section?: string, sub = false) {
       const li = (this.template.content.firstElementChild as HTMLLIElement).cloneNode(true) as HTMLLIElement;
       li.id = id;
-      if (sub) li.dataset.sub = "";
+      if (sub) li.dataset["sub"] = "";
       const a = li.querySelector("a")!;
       a.href = url;
       li.querySelector("[data-title]")!.textContent = title;

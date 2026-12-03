@@ -9,13 +9,13 @@ class QuizRing extends HTMLElement {
   }
 
   render() {
-    const { right, total } = scoreFor((this.dataset.ids ?? "").split(" ").filter(Boolean));
+    const { right, total } = scoreFor((this.dataset["ids"] ?? "").split(" ").filter(Boolean));
     const pct = total ? (right / total) * 100 : 0;
     const arc = this.querySelector<SVGCircleElement>("[data-arc]");
     if (arc) arc.style.strokeDasharray = `${pct} 100`;
     const label = t.quiz.progress(right, total);
     const count = this.querySelector<HTMLElement>("[data-count]");
-    if (count) count.textContent = count.dataset.count === "long" ? label : `${right}/${total}`;
+    if (count) count.textContent = count.dataset["count"] === "long" ? label : `${right}/${total}`;
     this.setAttribute("aria-label", label);
     this.title = label;
     this.toggleAttribute("data-complete", total > 0 && right === total);

@@ -152,11 +152,11 @@ async function holders(position: string, since?: string): Promise<Holder[]> {
     }`);
   const people = new Map<string, Holder>();
   for (const r of rows) {
-    const start = day(r.start)!;
+    const start = day(r["start"])!;
     if (since && start < since) continue;
-    const h = people.get(r.p!) ?? { ordinal: 0, name: displayName(r.pLabel!, r.article), qid: r.p!, wikipedia: r.article ?? null, terms: [] };
-    if (!h.terms.some((t) => t.start === start)) h.terms.push({ start, end: day(r.end) });
-    people.set(r.p!, h);
+    const h = people.get(r["p"]!) ?? { ordinal: 0, name: displayName(r["pLabel"]!, r["article"]), qid: r["p"]!, wikipedia: r["article"] ?? null, terms: [] };
+    if (!h.terms.some((t) => t.start === start)) h.terms.push({ start, end: day(r["end"]) });
+    people.set(r["p"]!, h);
   }
   const list = [...people.values()];
   for (const h of list) h.terms.sort(byKey((t) => t.start));
@@ -188,14 +188,14 @@ async function primeMinisters(): Promise<PrimeMinister[]> {
       VALUES ?party { ${Object.keys(PARTIES).map((q) => `wd:${q}`).join(" ")} }
       OPTIONAL { ?party wdt:P571 ?inc } OPTIONAL { ?party wdt:P576 ?dis }
     }`);
-  const life = new Map(partyDates.map((r) => [r.party!, { inc: day(r.inc) ?? "0000", dis: day(r.dis) ?? "9999" }]));
+  const life = new Map(partyDates.map((r) => [r["party"]!, { inc: day(r["inc"]) ?? "0000", dis: day(r["dis"]) ?? "9999" }]));
   const memberships = new Map<string, { party: string; from: string; to: string }[]>();
   for (const r of rows) {
-    if (!PARTIES[r.party!]) continue;
-    const list = memberships.get(r.p!) ?? [];
-    const m = { party: r.party!, from: day(r.ps) ?? "0000", to: day(r.pe) ?? "9999" };
+    if (!PARTIES[r["party"]!]) continue;
+    const list = memberships.get(r["p"]!) ?? [];
+    const m = { party: r["party"]!, from: day(r["ps"]) ?? "0000", to: day(r["pe"]) ?? "9999" };
     if (!list.some((x) => x.party === m.party && x.from === m.from)) list.push(m);
-    memberships.set(r.p!, list);
+    memberships.set(r["p"]!, list);
   }
   return base.map((h) => {
     const terms = h.terms.map((t) => {
@@ -259,7 +259,7 @@ export async function wikipediaIncumbent(office: string): Promise<{ title: strin
  * Q39825), or dated 1 January of a census year (1871, 1881 … 2016, 2021), since Wikidata
  * sometimes tags those with a more specific item. Mid-census estimates are only a fallback.
  */
-function censusFirst<T extends { date: string; method?: string }>(rows: T[]): T[] {
+function censusFirst<T extends { date: string; method?: string | undefined }>(rows: T[]): T[] {
   const isCensus = (r: T) => r.method === "Q39825" || (Number(r.date.slice(0, 4)) % 5 === 1 && r.date.slice(5) === "01-01");
   const census = rows.filter(isCensus);
   return census.length ? census : rows;
@@ -295,7 +295,7 @@ async function provinces() {
     }`);
   // Cross-check: the incumbent named on each "Premier of …" Wikipedia page.
   const offices = await Promise.all(PROVINCES.map((p) => wikipediaIncumbent(premierOffice(p.name))));
-  const premierQids = [...new Set([...heads.map((h) => h.hog!), ...offices.flatMap((o) => (o ? [o.qid] : []))])];
+  const premierQids = [...new Set([...heads.map((h) => h["hog"]!), ...offices.flatMap((o) => (o ? [o.qid] : []))])];
   const labels = new Map(
     (
       await sparql(`
@@ -303,7 +303,7 @@ async function provinces() {
       VALUES ?hog { ${premierQids.map((q) => `wd:${q}`).join(" ")} }
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en,en-ca,mul". }
     }`)
-    ).map((r) => [r.hog!, r.hogLabel!]),
+    ).map((r) => [r["hog"]!, r["hogLabel"]!]),
   );
   const partyRows = premierQids.length
     ? await sparql(`
@@ -327,7 +327,7 @@ async function provinces() {
     }`);
 
   /** Latest-dated value; ties broken by preferred rank, then the larger figure (stable). */
-  const latest = <T extends { date: string; rank?: string; value: number }>(xs: T[]) =>
+  const latest = <T extends { date: string; rank?: string | undefined; value: number }>(xs: T[]) =>
     [...xs].sort((a, b) =>
       a.date !== b.date
         ? a.date < b.date
@@ -337,23 +337,23 @@ async function provinces() {
     )[0];
 
   return PROVINCES.map((prov) => {
-    const c = core.filter((r) => r.p === prov.qid);
+    const c = core.filter((r) => r["p"] === prov.qid);
     const one = (k: string) => [...new Set(c.map((r) => r[k]).filter(Boolean))].sort()[0];
     // Prefer the latest census figure so every province is measured the same way.
     const popRows = pops
-      .filter((r) => r.p === prov.qid)
-      .map((r) => ({ value: Number(r.pop), date: day(r.date)!, rank: r.rank, method: r.method }));
+      .filter((r) => r["p"] === prov.qid)
+      .map((r) => ({ value: Number(r["pop"]), date: day(r["date"])!, rank: r["rank"], method: r["method"] }));
     const pop = latest(censusFirst(popRows));
-    const joinedRow = joined.find((r) => r.p === prov.qid && r.start);
-    const joinedDate = joinedRow ? day(joinedRow.start) : JOINED_AT_CONFEDERATION.has(prov.qid) ? "1867-07-01" : null;
+    const joinedRow = joined.find((r) => r["p"] === prov.qid && r["start"]);
+    const joinedDate = joinedRow ? day(joinedRow["start"]) : JOINED_AT_CONFEDERATION.has(prov.qid) ? "1867-07-01" : null;
 
     // Current premier: a P6 statement without an end date, latest start wins…
     const wd = heads
-      .filter((h) => h.p === prov.qid && !h.end)
-      .sort((a, b) => ((a.start ?? "") < (b.start ?? "") ? 1 : -1))[0];
+      .filter((h) => h["p"] === prov.qid && !h["end"])
+      .sort((a, b) => ((a["start"] ?? "") < (b["start"] ?? "") ? 1 : -1))[0];
     // …unless the Wikipedia page for the office names someone else.
     const wp = offices[PROVINCES.indexOf(prov)];
-    const qid = wp?.qid ?? wd?.hog;
+    const qid = wp?.qid ?? wd?.["hog"];
     let premier = null as null | {
       name: string;
       qid: string;
@@ -363,30 +363,30 @@ async function provinces() {
     };
     if (qid) {
       const parties = partyRows
-        .filter((r) => r.hog === qid && !r.end)
-        .sort((a, b) => ((a.start ?? "") < (b.start ?? "") ? 1 : -1));
-      const wdSince = wd ? day(wd.start) : null;
-      const since = wp?.since ?? (wd?.hog === qid ? wdSince : null);
-      const agrees = wd?.hog === qid && (wp?.since == null || wp.since === wdSince);
+        .filter((r) => r["hog"] === qid && !r["end"])
+        .sort((a, b) => ((a["start"] ?? "") < (b["start"] ?? "") ? 1 : -1));
+      const wdSince = wd ? day(wd["start"]) : null;
+      const since = wp?.since ?? (wd?.["hog"] === qid ? wdSince : null);
+      const agrees = wd?.["hog"] === qid && (wp?.since == null || wp.since === wdSince);
       if (!agrees)
         console.log(
-          `  note: ${prov.name} premier: Wikidata says ${wd ? labels.get(wd.hog!) : "nobody"} (${wdSince}); Wikipedia says ${labels.get(qid)} (${since}). Using Wikipedia.`,
+          `  note: ${prov.name} premier: Wikidata says ${wd ? labels.get(wd["hog"]!) : "nobody"} (${wdSince}); Wikipedia says ${labels.get(qid)} (${since}). Using Wikipedia.`,
         );
       premier = {
         name: labels.get(qid) ?? qid,
         qid,
-        party: CONSENSUS.has(prov.qid) ? null : (parties[0]?.partyLabel ?? null),
+        party: CONSENSUS.has(prov.qid) ? null : (parties[0]?.["partyLabel"] ?? null),
         since,
-        check: { wikidata: wd ? (labels.get(wd.hog!) ?? null) : null, wikidataSince: wdSince, agrees },
+        check: { wikidata: wd ? (labels.get(wd["hog"]!) ?? null) : null, wikidataSince: wdSince, agrees },
       };
     }
 
     const candidates = CITY_CANDIDATES[prov.slug]!.map((title) => {
       const rows = cities.filter(
-        (r) => decodeURIComponent(r.article!.replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") === title,
+        (r) => decodeURIComponent(r["article"]!.replace("https://en.wikipedia.org/wiki/", "")).replace(/_/g, " ") === title,
       );
       const best = latest(
-        censusFirst(rows.map((r) => ({ value: Number(r.pop), date: day(r.date)!, name: r.cityLabel!, qid: r.city!, method: r.method }))),
+        censusFirst(rows.map((r) => ({ value: Number(r["pop"]), date: day(r["date"])!, name: r["cityLabel"]!, qid: r["city"]!, method: r["method"] }))),
       );
       return best;
     }).filter((x) => x !== undefined);
@@ -426,10 +426,10 @@ async function populationHistory() {
   const series: Record<string, { year: number; population: number }[]> = {};
   for (const g of geos) {
     const byYear = new Map<number, number>();
-    for (const r of rows.filter((x) => x.p === g.qid)) {
-      const year = Number(r.date!.slice(0, 4));
+    for (const r of rows.filter((x) => x["p"] === g.qid)) {
+      const year = Number(r["date"]!.slice(0, 4));
       // Keep one figure per census year (the largest, so the choice is stable).
-      byYear.set(year, Math.max(byYear.get(year) ?? 0, Number(r.pop)));
+      byYear.set(year, Math.max(byYear.get(year) ?? 0, Number(r["pop"])));
     }
     series[g.slug] = [...byYear.entries()].sort((a, b) => a[0] - b[0]).map(([year, population]) => ({ year, population }));
   }
@@ -502,7 +502,7 @@ export async function runWikidata(manifest: Manifest): Promise<void> {
     check(!!p.capital && !!p.joined && !!p.population && !!p.flagFile && !!p.largestCity, `incomplete data for ${p.name}: ${JSON.stringify(p)}`);
   }
   const history = await populationHistory();
-  check((history.canada?.length ?? 0) >= 10, "expected 10+ census figures for Canada");
+  check((history["canada"]?.length ?? 0) >= 10, "expected 10+ census figures for Canada");
 
   const outputs: [string, string, string, Record<string, unknown>][] = [
     [

@@ -89,8 +89,8 @@ const territories = ["yukon", "northwest-territories", "nunavut"];
 /** Population in a year, from census for 1901 and estimates otherwise. Territories are combined. */
 function pop(slug: string, year: number): number | undefined {
   if (slug === "territories") {
-    if (year === 1901) return (value(population.census.yukon, 1901) ?? 0) + (value(population.census["northwest-territories"], 1901) ?? 0);
-    if (year < 1991) return (value(est.yukon, year) ?? 0) + (value(est["northwest-territories-including-nunavut"], year) ?? 0);
+    if (year === 1901) return (value(population.census["yukon"], 1901) ?? 0) + (value(population.census["northwest-territories"], 1901) ?? 0);
+    if (year < 1991) return (value(est["yukon"], year) ?? 0) + (value(est["northwest-territories-including-nunavut"], year) ?? 0);
     return territories.reduce((n, t) => n + (value(est[t], year) ?? 0), 0);
   }
   return year === 1901 ? value(population.census[slug], 1901) : value(est[slug], year);
@@ -130,10 +130,10 @@ const rateSince1960 = Math.max(...imm.filter((p) => p.year >= 1960 && p.per1000 
 const decades = imm.filter((p) => p.year % 10 === 0 || p === immLast);
 
 // --- Age ----------------------------------------------------------------------
-const old = age.share65plus.canada ?? [];
-const young = age.share0to14.canada ?? [];
+const old = age.share65plus["canada"] ?? [];
+const young = age.share0to14["canada"] ?? [];
 const crossing = old.find((p) => p.value > (value(young, p.year) ?? Infinity));
-const median = age.medianAge.canada ?? [];
+const median = age.medianAge["canada"] ?? [];
 const m0 = median[0]!;
 const mN = median.at(-1)!;
 const medianLatest = population.geos

@@ -444,15 +444,15 @@ const titleId = "court-map-title";
     connectedCallback() {
       this.details = this.querySelector<HTMLElement>("[data-details]")!;
       this.details.removeAttribute("aria-live");
-      this.dataset.js = "";
+      this.dataset["js"] = "";
       this.addEventListener("click", (e) => {
         const link = (e.target as HTMLElement).closest<HTMLAnchorElement>("a[data-court]");
         if (!link) return;
         e.preventDefault();
         const fromPanel = !!link.closest("[data-detail]");
-        this.select(link.dataset.court!, true);
+        this.select(link.dataset["court"]!, true);
         // Following a link inside the panel moves focus to that court's button.
-        if (fromPanel) this.button(link.dataset.court!)?.focus();
+        if (fromPanel) this.button(link.dataset["court"]!)?.focus();
       });
       this.wide.addEventListener("change", () => this.place());
       this.select("scc", false);
@@ -466,18 +466,18 @@ const titleId = "court-map-title";
       this.current = id;
       const detail = this.querySelector<HTMLElement>(`[data-detail="${id}"]`);
       for (const d of this.querySelectorAll<HTMLElement>("[data-detail]")) {
-        if (d === detail) d.dataset.current = "";
-        else delete d.dataset.current;
+        if (d === detail) d.dataset["current"] = "";
+        else delete d.dataset["current"];
       }
-      const up = new Set((detail?.dataset.up ?? "").split(" "));
-      const down = new Set((detail?.dataset.down ?? "").split(" "));
+      const up = new Set((detail?.dataset["up"] ?? "").split(" "));
+      const down = new Set((detail?.dataset["down"] ?? "").split(" "));
       for (const court of this.querySelectorAll<HTMLElement>("a.court[data-court]")) {
-        const cid = court.dataset.court!;
+        const cid = court.dataset["court"]!;
         if (cid === id) court.setAttribute("aria-current", "true");
         else court.removeAttribute("aria-current");
-        if (up.has(cid)) court.dataset.rel = "up";
-        else if (down.has(cid)) court.dataset.rel = "down";
-        else delete court.dataset.rel;
+        if (up.has(cid)) court.dataset["rel"] = "up";
+        else if (down.has(cid)) court.dataset["rel"] = "down";
+        else delete court.dataset["rel"];
       }
       this.place();
       if (announce) {

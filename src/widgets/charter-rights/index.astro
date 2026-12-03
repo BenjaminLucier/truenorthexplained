@@ -385,7 +385,7 @@ const titleId = "charter-rights-title";
 
       for (const btn of this.querySelectorAll<HTMLButtonElement>("[data-expand]")) {
         btn.addEventListener("click", () => {
-          const open = btn.dataset.expand === "open";
+          const open = btn.dataset["expand"] === "open";
           for (const d of this.querySelectorAll<HTMLDetailsElement>("[data-right]:not([hidden]) details")) d.open = open;
           live.textContent = open ? "All cards expanded." : "All cards collapsed.";
         });
@@ -404,7 +404,7 @@ const titleId = "charter-rights-title";
     private filter(value: string): number {
       let shown = 0;
       for (const item of this.querySelectorAll<HTMLElement>("[data-right]")) {
-        const keys = (item.dataset.filter ?? "").split(" ");
+        const keys = (item.dataset["filter"] ?? "").split(" ");
         item.hidden = value !== "all" && !keys.includes(value);
         if (!item.hidden) shown++;
       }

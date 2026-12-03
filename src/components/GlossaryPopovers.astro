@@ -97,7 +97,7 @@ const terms = linkedGlossarySlugs(page).flatMap((slug) => {
 
     connectedCallback() {
       const pops = new Map<string, HTMLElement>();
-      for (const pop of this.querySelectorAll<HTMLElement>("[popover][data-slug]")) pops.set(pop.dataset.slug!, pop);
+      for (const pop of this.querySelectorAll<HTMLElement>("[popover][data-slug]")) pops.set(pop.dataset["slug"]!, pop);
       const scope = this.closest("main") ?? document;
       for (const link of scope.querySelectorAll<HTMLAnchorElement>('article a[href*="/glossary#"]')) {
         const slug = decodeURIComponent(link.hash.slice(1));

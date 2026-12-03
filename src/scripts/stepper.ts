@@ -17,18 +17,18 @@
 export class Stepper extends HTMLElement {
   protected steps: HTMLElement[] = [];
   protected index = 0;
-  private live?: HTMLElement;
+  private live?: HTMLElement | undefined;
 
   connectedCallback() {
     this.steps = [...this.querySelectorAll<HTMLElement>("[data-step]")];
     this.live = this.querySelector<HTMLElement>("[data-live]") ?? undefined;
     for (const el of this.querySelectorAll<HTMLElement>("[data-enhanced]")) el.hidden = false;
-    this.dataset.js = "";
+    this.dataset["js"] = "";
 
     this.querySelector("[data-prev]")?.addEventListener("click", () => this.go(this.index - 1));
     this.querySelector("[data-next]")?.addEventListener("click", () => this.go(this.index + 1));
     for (const dot of this.querySelectorAll<HTMLElement>("[data-dot]")) {
-      dot.addEventListener("click", () => this.go(Number(dot.dataset.dot)));
+      dot.addEventListener("click", () => this.go(Number(dot.dataset["dot"])));
     }
     this.addEventListener("keydown", (e) => this.onKey(e));
     this.render(false);
@@ -80,13 +80,13 @@ export class Stepper extends HTMLElement {
     // widget doesn't change height as the reader moves; only the current one is visible.
     this.steps.forEach((step, i) => {
       const current = i === this.index;
-      if (current) step.dataset.current = "";
-      else delete step.dataset.current;
+      if (current) step.dataset["current"] = "";
+      else delete step.dataset["current"];
       step.inert = !current;
     });
     for (const dot of this.querySelectorAll<HTMLElement>("[data-dot]")) {
-      const i = Number(dot.dataset.dot);
-      dot.dataset.state = i === this.index ? "current" : i < this.index ? "done" : "todo";
+      const i = Number(dot.dataset["dot"]);
+      dot.dataset["state"] = i === this.index ? "current" : i < this.index ? "done" : "todo";
       if (i === this.index) dot.setAttribute("aria-current", "step");
       else dot.removeAttribute("aria-current");
       (dot as HTMLButtonElement).disabled = !this.canGo(i) && i !== this.index;

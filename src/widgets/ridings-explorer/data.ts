@@ -21,8 +21,8 @@ export interface Photo {
 /** The current MP, when it isn't simply the person elected in 2025 for the same party. */
 export type NowStatus =
   | { kind: "vacant" }
-  | { kind: "new"; name: string; party: PartyKey; since: string; photo?: Photo }
-  | { kind: "switched"; name: string; party: PartyKey; photo?: Photo };
+  | { kind: "new"; name: string; party: PartyKey; since: string; photo?: Photo | undefined }
+  | { kind: "switched"; name: string; party: PartyKey; photo?: Photo | undefined };
 
 export interface CandidateRow {
   name: string;
@@ -39,7 +39,7 @@ export interface RidingResult {
   nameEn: string;
   nameFr: string;
   /** Parliament renamed the district after the election. */
-  renamed?: { en: string; fr: string };
+  renamed?: { en: string; fr: string } | undefined;
   province: ProvinceCode;
   party: PartyKey;
   winner: string;
@@ -56,8 +56,8 @@ export interface RidingResult {
   winnerShare: number;
   candidates: CandidateRow[];
   /** Portrait of the 2025 winner. */
-  winnerPhoto?: Photo;
-  now?: NowStatus;
+  winnerPhoto?: Photo | undefined;
+  now?: NowStatus | undefined;
 }
 
 const byFed = new Map(ridings.map((r) => [r.fed, r]));

@@ -7,8 +7,8 @@ import * as icons from "lucide-static";
 
 interface Props {
   name: keyof typeof icons;
-  class?: string;
-  label?: string;
+  class?: string | undefined;
+  label?: string | undefined;
 }
 
 const { name, class: className = "size-5", label } = Astro.props;

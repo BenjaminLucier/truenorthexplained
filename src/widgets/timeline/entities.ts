@@ -31,8 +31,8 @@ export interface Lookup {
 
 export interface DateParts {
   year: number;
-  month?: number;
-  day?: number;
+  month?: number | undefined;
+  day?: number | undefined;
   precision: "year" | "month" | "day";
 }
 

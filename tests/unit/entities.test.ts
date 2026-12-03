@@ -66,14 +66,14 @@ const WIKIDATA = {
     provinces: [
       {
         slug: "nova-scotia",
-        terms: <PremierTerm[]>[{ name: "Charles Tupper", qid: "Q6", start: "1864-05-11", end: "1867-07-04", party: "Conservative", family: "cpc" }],
+        terms: [{ name: "Charles Tupper", qid: "Q6", start: "1864-05-11", end: "1867-07-04", party: "Conservative", family: "cpc" }] as PremierTerm[],
       },
       {
         slug: "quebec",
-        terms: <PremierTerm[]>[
+        terms: [
           { name: "Daniel Johnson", qid: "Q301", start: "1966-06-16", end: "1968-09-26", party: "Union Nationale", family: "other" },
           { name: "Daniel Johnson", qid: "Q302", start: "1994-01-11", end: "1994-09-26", party: "Liberal", family: "lpc" },
-        ],
+        ] as PremierTerm[],
       },
     ],
   },

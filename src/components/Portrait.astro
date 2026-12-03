@@ -16,14 +16,14 @@ import { photoCredit, portraitFor, portraitSrc } from "../lib/portraits";
 import "../styles/portrait.css";
 
 interface Props {
-  qid?: string | null;
-  person?: { qid?: string | null; name: string };
-  name?: string;
+  qid?: string | null | undefined;
+  person?: { qid?: string | null; name: string } | undefined;
+  name?: string | undefined;
   size: number;
-  shape?: "round" | "soft";
+  shape?: "round" | "soft" | undefined;
   /** Extra classes on the frame, e.g. a ring in a party colour. */
-  class?: string;
-  loading?: "lazy" | "eager";
+  class?: string | undefined;
+  loading?: "lazy" | "eager" | undefined;
 }
 
 const { person, size, shape = "round", class: className, loading = "lazy" } = Astro.props;

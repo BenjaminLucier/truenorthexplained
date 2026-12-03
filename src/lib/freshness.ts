@@ -63,7 +63,7 @@ const DAY = 24 * 60 * 60 * 1000;
 
 /** Today, or TNE_TODAY (YYYY-MM-DD) when set, for tests and reproducible reports. */
 export function today(): Date {
-  const forced = process.env.TNE_TODAY;
+  const forced = process.env["TNE_TODAY"];
   if (forced) return parseDate(forced);
   const now = new Date(); // the local calendar date, not UTC's
   return new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
@@ -92,7 +92,7 @@ export interface DatasetAge {
   path: string;
   fetched: string;
   days: number;
-  rule?: DatasetRule;
+  rule?: DatasetRule | undefined;
   stale: boolean;
 }
 
@@ -199,7 +199,7 @@ export interface FreshnessReport {
   today: string;
   datasets: DatasetAge[];
   facts: { key: string; asOf: string; days: number }[];
-  timeline: { newest?: string; newestTitle?: string; days?: number; stale: boolean };
+  timeline: { newest?: string | undefined; newestTitle?: string | undefined; days?: number | undefined; stale: boolean };
   watch: { item: WatchItem; status: WatchStatus }[];
   phrases: DatedPhrase[];
   errors: string[];

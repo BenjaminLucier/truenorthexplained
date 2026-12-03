@@ -381,8 +381,8 @@ const cpiCsv = cpiZip["18100005.csv"];
 if (!cpiCsv) throw new Error("18100005.csv missing from the zip");
 const cpiRows = parse(strFromU8(cpiCsv), { columns: true, bom: true }) as Record<string, string>[];
 const cpiAnnual = cpiRows
-  .filter((r) => r.VECTOR === CPI_ANNUAL_VECTOR && r.VALUE)
-  .map((r) => ({ year: Number(r.REF_DATE), index: Number(r.VALUE) }))
+  .filter((r) => r["VECTOR"] === CPI_ANNUAL_VECTOR && r["VALUE"])
+  .map((r) => ({ year: Number(r["REF_DATE"]), index: Number(r["VALUE"]) }))
   .sort((a, b) => a.year - b.year);
 check(cpiAnnual[0]?.year === 1914, `Annual CPI should start in 1914, starts ${cpiAnnual[0]?.year}`);
 cpiAnnual.forEach((p, i) => i && check(p.year === cpiAnnual[i - 1]!.year + 1, `Annual CPI has a gap before ${p.year}`));

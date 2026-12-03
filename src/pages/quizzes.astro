@@ -114,8 +114,8 @@ const selectClass =
       const progress = readProgress();
       let visible = 0;
       for (const el of this.querySelectorAll<HTMLElement>("quiz-question")) {
-        const pages = (el.dataset.pages ?? "").split(" ");
-        const attempt = progress[el.dataset.id ?? ""];
+        const pages = (el.dataset["pages"] ?? "").split(" ");
+        const attempt = progress[el.dataset["id"] ?? ""];
         const inScope = !scope || pages.some((p) => p === scope || p.startsWith(`${scope}/`));
         const passes =
           show === "all" || (show === "unanswered" && !attempt) || (show === "missed" && attempt && !attempt.correct);

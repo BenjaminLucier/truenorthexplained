@@ -49,7 +49,7 @@ export function splitWidgets(html: string): Chunk[] {
     }
     if (!name) throw new Error(`<tn-widget> without a name: ${match[0]}`);
     const content = (match[2] ?? "").trim();
-    if (content) props.content = content;
+    if (content) props["content"] = content;
     chunks.push({ kind: "widget", name, props });
     last = match.index + match[0].length;
     const after = html.slice(last);
