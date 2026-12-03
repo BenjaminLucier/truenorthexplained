@@ -1,11 +1,11 @@
 /**
  * Stable, page-unique ids for build-time components.
  *
- *   const id = uniqueId(Astro, "chart", title);   // "chart-votes-vs-seats-2025", then "…-2"
+ * const id = uniqueId(Astro, "chart", title);   // "chart-votes-vs-seats-2025", then "…-2"
  *
- * The id comes from the props (slugified), so the same page always builds the
- * same markup. A counter kept on `Astro.locals`, which lives for one page
- * render, adds a suffix when the same base appears twice on a page.
+ * The id comes from the props (slugified), so the same page always builds the same markup. A
+ * counter kept on `Astro.locals`, which lives for one page render, adds a suffix when the same base
+ * appears twice on a page.
  */
 
 /** Lowercase ASCII words joined by hyphens: "Votes vs seats, 2025" → "votes-vs-seats-2025". */

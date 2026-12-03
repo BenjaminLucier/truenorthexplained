@@ -34,7 +34,8 @@ describe("rankRelated scoring", () => {
 	});
 
 	it("adds the three up for one entity, and orders `via` by points then id", () => {
-		// Entity a: P links to it, both are about it, Q links to it → 3 + 2 + 1. Entity b: Q links to it, P is about it → 1.
+		// Entity a: P links to it, both are about it, Q links to it → 3 + 2 + 1. Entity b: Q links to
+		// it, P is about it → 1.
 		const r = rankRelated({
 			pageId: "p",
 			about: m({ p: ["a", "b"], q: ["a"] }),

@@ -1,15 +1,13 @@
 /**
  * `pnpm grounding`: re-download the grounding corpus and the reference datasets.
  *
- *   pnpm grounding                    everything
- *   pnpm grounding --only wikipedia   grounding/wikipedia/*.wiki + *.txt
- *   pnpm grounding --only wikidata    src/data/wikidata/*.json
- *   pnpm grounding --only flags       public/flags/*.svg + src/data/flags.json
- *   pnpm grounding --only statcan     src/data/statcan/*.json
+ * pnpm grounding                    everything pnpm grounding --only wikipedia
+ * grounding/wikipedia/*.wiki + *.txt pnpm grounding --only wikidata    src/data/wikidata/*.json
+ * pnpm grounding --only flags       public/flags/*.svg + src/data/flags.json pnpm grounding --only
+ * statcan     src/data/statcan/*.json
  *
- * `--only` can be repeated or comma-separated. Re-running with no upstream
- * changes produces no diff except the run times in grounding/manifest.json.
- * See grounding/README.md.
+ * `--only` can be repeated or comma-separated. Re-running with no upstream changes produces no diff
+ * except the run times in grounding/manifest.json. See grounding/README.md.
  */
 import { runFlags } from "./flags.ts";
 import { runStatcan } from "./statcan.ts";

@@ -1,7 +1,7 @@
 /**
- * scripts/validate.ts (`pnpm validate`) against the real repository, as a child
- * process: it exits 0 and prints its summary lines. Counts change with the
- * content, so only the shape of each line is checked.
+ * scripts/validate.ts (`pnpm validate`) against the real repository, as a child process: it exits 0
+ * and prints its summary lines. Counts change with the content, so only the shape of each line is
+ * checked.
  */
 import { spawnSync } from "node:child_process";
 import { createRequire } from "node:module";

@@ -1,7 +1,7 @@
 /**
  * Cards for the "Who does what?" sorter. Facts follow
- * content/learn/05-federalism/division-of-powers.en.md and the Constitution Act, 1867,
- * ss. 91–95 (https://laws-lois.justice.gc.ca/eng/const/page-3.html).
+ * content/learn/05-federalism/division-of-powers.en.md and the Constitution Act, 1867, ss. 91–95
+ * (https://laws-lois.justice.gc.ca/eng/const/page-3.html).
  */
 export type Answer = "federal" | "provincial" | "shared";
 export type CardSet = "federalism" | "1867";

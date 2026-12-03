@@ -1,7 +1,7 @@
 /**
- * Shared by the premiers ribbon (all 13 rows, src/widgets/premiers-ribbon) and
- * the province profile (one row, src/widgets/province-profile): which rows to
- * draw, in what order, and where each premier's block sits on the time axis.
+ * Shared by the premiers ribbon (all 13 rows, src/widgets/premiers-ribbon) and the province profile
+ * (one row, src/widgets/province-profile): which rows to draw, in what order, and where each
+ * premier's block sits on the time axis.
  */
 import {
 	buildDate,
@@ -36,9 +36,8 @@ export const daysBetween = (a: string, b: string) =>
 export const MIN_GAP_DAYS = 60;
 
 /**
- * Blocks for one row on an axis from `x0` (fractional year) to `x1`, as 0–1000
- * positions. With the default axis (1867 to the end of this year) these match
- * the election-history charts' `xOf`.
+ * Blocks for one row on an axis from `x0` (fractional year) to `x1`, as 0–1000 positions. With the
+ * default axis (1867 to the end of this year) these match the election-history charts' `xOf`.
  */
 export function ribbonRow(slug: string, code: ProvinceCode, row: number, x0: number, x1: number) {
 	const p = governmentsFor(slug);
@@ -47,7 +46,8 @@ export function ribbonRow(slug: string, code: ProvinceCode, row: number, x0: num
 	const gaps = p.gaps
 		.filter((g) => daysBetween(g.start, g.end) >= MIN_GAP_DAYS)
 		.map((g) => ({ ...g, x: Math.max(0, xd(g.start)), w: xd(g.end) - Math.max(0, xd(g.start)) }))
-		// An axis that starts after a gap began (a single row starting at its first premier) cuts the gap at the start.
+		// An axis that starts after a gap began (a single row starting at its first premier) cuts the
+		// gap at the start.
 		.filter((g) => g.w > 0);
 	return { p, code, row, terms, gaps, joinedX: Math.max(0, xd(p.joined)) };
 }

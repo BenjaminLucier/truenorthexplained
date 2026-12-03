@@ -1,7 +1,7 @@
 /**
- * Smoke tests for the interactive parts: each drives a feature the way a
- * visitor would and checks the visible result. Every test also fails on
- * console errors and bad requests, like the page sweep.
+ * Smoke tests for the interactive parts: each drives a feature the way a visitor would and checks
+ * the visible result. Every test also fails on console errors and bad requests, like the page
+ * sweep.
  */
 import { expect, type Page, test } from "@playwright/test";
 import { watchPage } from "./helpers";

@@ -1,7 +1,7 @@
 /**
- * Freshness (src/lib/freshness.ts): date handling, dataset rules, the
- * watchlist and dated-phrase detection. The project report itself is only
- * checked for shape, since its contents change as data is refreshed.
+ * Freshness (src/lib/freshness.ts): date handling, dataset rules, the watchlist and dated-phrase
+ * detection. The project report itself is only checked for shape, since its contents change as data
+ * is refreshed.
  */
 import { describe, expect, it } from "vitest";
 import {

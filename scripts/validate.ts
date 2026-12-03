@@ -1,17 +1,15 @@
 /**
- * Content checks that the Astro build doesn't cover on its own:
- * internal links, quiz page references, pages without questions, the
- * semantic layer (entity links `[…](type:slug)`, `about:` ids, the entity YAML
- * and its page targets, links and facts in the YAML's inline markdown such as
- * event `text`, `{{fact}}` keys), the glossary term files
- * (content/glossary/*.en.md: fields, `see` pages, `alias_of`) and the review markers
- * (`<!-- check -->`, `<!-- unverified link -->`, and `# check:` in YAML).
+ * Content checks that the Astro build doesn't cover on its own: internal links, quiz page
+ * references, pages without questions, the semantic layer (entity links `[…](type:slug)`, `about:`
+ * ids, the entity YAML and its page targets, links and facts in the YAML's inline markdown such as
+ * event `text`, `{{fact}}` keys), the glossary term files (content/glossary/*.en.md: fields, `see`
+ * pages, `alias_of`) and the review markers (`<!-- check -->`, `<!-- unverified link -->`, and
+ * `# check:` in YAML).
  *
- *   pnpm validate          check everything
- *   pnpm review            also regenerate REVIEW.md
+ * pnpm validate          check everything pnpm review            also regenerate REVIEW.md
  *
- * Front matter and quiz fields are validated by the schemas in
- * src/content.config.ts during `pnpm build`.
+ * Front matter and quiz fields are validated by the schemas in src/content.config.ts during
+ * `pnpm build`.
  */
 import { glob, readFile, writeFile } from "node:fs/promises";
 import { relative, resolve } from "node:path";
@@ -48,8 +46,8 @@ const pages = new Map(pageFiles.map((f) => [sitePathFromEntry(f), resolve(CONTEN
 const validPaths = new Set([...pages.keys(), ...GENERATED]);
 validPaths.delete("home");
 
-// The entity registry and facts: loading them checks the YAML (fields, types,
-// duplicate ids, references between entities) and the derivations.
+// The entity registry and facts: loading them checks the YAML (fields, types, duplicate ids,
+// references between entities) and the derivations.
 let entityCount: Record<string, number> = {};
 let entitiesOk = false;
 try {
@@ -91,8 +89,8 @@ const withoutCode = (text: string) =>
 	text
 		.replace(/^(```|~~~)(?!mermaid)[^\n]*\n[\s\S]*?^\1[^\n]*$/gm, blank)
 		.replace(/`[^`\n]*`/g, blank);
-// Glossary term files: fields, duplicate slugs, `alias_of` targets and `see` pages.
-// (The registry reports the same problems, without the page check, when it loads.)
+// Glossary term files: fields, duplicate slugs, `alias_of` targets and `see` pages. (The registry
+// reports the same problems, without the page check, when it loads.)
 const glossary = readTermFiles();
 if (entitiesOk) errors.push(...glossary.problems, ...checkTerms(glossary.terms, validPaths));
 const glossaryFiles = glossary.terms.map((t) => resolve(ROOT, t.source));
@@ -148,8 +146,8 @@ for (const file of [...pages.values(), ...glossaryFiles]) {
 	}
 }
 
-// Inline markdown in the entity YAML (an event's `text`, a case's `holding`, any
-// `summary`) is rendered on the timelines: check its links and facts like a page's.
+// Inline markdown in the entity YAML (an event's `text`, a case's `holding`, any `summary`) is
+// rendered on the timelines: check its links and facts like a page's.
 for (const e of entitiesOk ? allEntities() : []) {
 	const fields = {
 		summary: e.summary,

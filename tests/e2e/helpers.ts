@@ -1,6 +1,6 @@
 /**
- * Shared pieces for the end-to-end tests: the list of built pages, theme
- * setup, and a collector for console errors and bad requests.
+ * Shared pieces for the end-to-end tests: the list of built pages, theme setup, and a collector for
+ * console errors and bad requests.
  */
 import { existsSync, readdirSync } from "node:fs";
 import { join, relative, sep } from "node:path";
@@ -9,8 +9,8 @@ import type { Page } from "@playwright/test";
 const DIST = join(import.meta.dirname, "../../dist");
 
 /**
- * Every built page as a site path ("/", "/learn/crown/", "/404.html"), found by
- * walking dist/ so new pages are covered without editing the tests.
+ * Every built page as a site path ("/", "/learn/crown/", "/404.html"), found by walking dist/ so
+ * new pages are covered without editing the tests.
  */
 export function builtPages(): string[] {
 	if (!existsSync(DIST))
@@ -43,9 +43,9 @@ export function builtPages(): string[] {
 export type Theme = "light" | "dark";
 
 /**
- * Sets the theme the way a visitor's choice is stored (localStorage "tne-theme",
- * read by src/components/theme-script.astro before first paint), and emulates the
- * matching OS colour scheme.
+ * Sets the theme the way a visitor's choice is stored (localStorage "tne-theme", read by
+ * src/components/theme-script.astro before first paint), and emulates the matching OS colour
+ * scheme.
  */
 export async function useTheme(page: Page, theme: Theme): Promise<void> {
 	await page.emulateMedia({ colorScheme: theme });
@@ -59,9 +59,8 @@ export async function useTheme(page: Page, theme: Theme): Promise<void> {
 }
 
 /**
- * Records console errors, uncaught exceptions, failed requests and 4xx/5xx
- * responses. Requests to other hosts are blocked (the site must be
- * self-contained) and reported.
+ * Records console errors, uncaught exceptions, failed requests and 4xx/5xx responses. Requests to
+ * other hosts are blocked (the site must be self-contained) and reported.
  */
 export function watchPage(
 	page: Page,

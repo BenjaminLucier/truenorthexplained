@@ -1,16 +1,14 @@
 /**
- * Ranking for "Related pages": a pure function over plain maps, so it can be
- * tested without Astro. src/lib/semantic.ts builds the maps from the site.
+ * Ranking for "Related pages": a pure function over plain maps, so it can be tested without Astro.
+ * src/lib/semantic.ts builds the maps from the site.
  *
  * For the page being read (P) and every other page (Q):
  *
- *   3 points for each entity P links to that Q is about
- *   2 points for each entity both pages are about
- *   1 point  for each entity P is about that Q links to
+ * 3 points for each entity P links to that Q is about 2 points for each entity both pages are about
+ * 1 point  for each entity P is about that Q links to
  *
- * Pages scoring 0, P itself and anything in `exclude` are dropped. Ties go to
- * the page with more connecting entities, then to the id, so the order is
- * stable from build to build.
+ * Pages scoring 0, P itself and anything in `exclude` are dropped. Ties go to the page with more
+ * connecting entities, then to the id, so the order is stable from build to build.
  */
 
 export interface RelatedInput {
@@ -83,10 +81,9 @@ export interface MentioningEvent {
 }
 
 /**
- * Events that mention an entity or a page, sorted by year (input order within a
- * year). An entity id (`type:slug`) matches `people` and `entities`; anything else
- * is a page id ("learn/crown/reserve-powers", "home") matched against `pages`,
- * ignoring any `#anchor`.
+ * Events that mention an entity or a page, sorted by year (input order within a year). An entity id
+ * (`type:slug`) matches `people` and `entities`; anything else is a page id
+ * ("learn/crown/reserve-powers", "home") matched against `pages`, ignoring any `#anchor`.
  */
 export function eventsMentioning<E extends MentioningEvent>(
 	events: readonly E[],

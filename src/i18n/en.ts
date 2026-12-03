@@ -1,6 +1,6 @@
 /**
- * Interface text (not page content). Every user-facing string in the site's
- * chrome lives here so a French dictionary can be added beside it later.
+ * Interface text (not page content). Every user-facing string in the site's chrome lives here so a
+ * French dictionary can be added beside it later.
  */
 export const en = {
 	siteName: "True North Explained",

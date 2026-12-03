@@ -1,7 +1,7 @@
 /**
- * Demographic series from Statistics Canada open data (Open Government
- * Licence – Canada). Each table is downloaded as the full-table CSV zip,
- * filtered to what the site needs, and written to src/data/statcan/*.json.
+ * Demographic series from Statistics Canada open data (Open Government Licence – Canada). Each
+ * table is downloaded as the full-table CSV zip, filtered to what the site needs, and written to
+ * src/data/statcan/*.json.
  *
  *   population.json   census counts 1851–1971 (17-10-0067) and July 1
  *                     estimates 1971–today (17-10-0009), Canada and each
@@ -43,10 +43,9 @@ export const GEOS: { slug: string; name: string }[] = [
 ];
 const slugOf = new Map(GEOS.map((g) => [g.name, g.slug]));
 /**
- * StatCan's estimates give the Northwest Territories and Nunavut in today's
- * boundaries from 1991, and the old, larger territory as "Northwest
- * Territories including Nunavut" before that. The older series is kept under
- * its own key so the two never mix.
+ * StatCan's estimates give the Northwest Territories and Nunavut in today's boundaries from 1991,
+ * and the old, larger territory as "Northwest Territories including Nunavut" before that. The older
+ * series is kept under its own key so the two never mix.
  */
 slugOf.set("Northwest Territories including Nunavut", "northwest-territories-including-nunavut");
 

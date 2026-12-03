@@ -1,7 +1,7 @@
 /**
- * The riding boundaries as a static file, /data/ridings.topo.json, for the
- * ridings explorer's "find my riding" button. It's fetched only when a reader
- * asks, and the point-in-polygon test runs in their browser.
+ * The riding boundaries as a static file, /data/ridings.topo.json, for the ridings explorer's "find
+ * my riding" button. It's fetched only when a reader asks, and the point-in-polygon test runs in
+ * their browser.
  *
  * Only the district number is kept per riding; names come from the results.
  */

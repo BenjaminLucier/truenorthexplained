@@ -117,8 +117,8 @@ const t7 = frtTable(/^7 - Expenses$/);
 const t10 = frtTable(/^10 - Major Transfers to Persons/);
 const t11 = frtTable(/^11-MajorTransfersGov/);
 
-// Table 1 and 2 share a layout: revenues, program expenses, public debt charges,
-// (balance before actuarial losses), net actuarial losses, budgetary balance, …, accumulated deficit.
+// Table 1 and 2 share a layout: revenues, program expenses, public debt charges, (balance before
+// actuarial losses), net actuarial losses, budgetary balance, …, accumulated deficit.
 const fiscalCols = (t: ReturnType<typeof frtTable>) => ({
 	revenue: t.col(/^Revenues/),
 	program: t.col(/^Program/),
@@ -595,7 +595,8 @@ check(
 	daily[0]?.v === lastDecision.v,
 	`Latest daily target (${daily[0]?.v}) ≠ latest decision (${lastDecision.v})`,
 );
-// Since 1996 the Bank Rate has been the top of the operating band, a quarter point above the target.
+// Since 1996 the Bank Rate has been the top of the operating band, a quarter point above the
+// target.
 const bandChecks = overnight.filter((o) => o.month >= "2001-01");
 const bankByMonth = new Map(bankRate.map((b) => [b.month, b.value]));
 const offBand = bandChecks.filter(
@@ -611,11 +612,11 @@ console.log(
 
 /**
  * The inflation-control target, from the Bank of Canada's history of the framework
- * (https://www.bankofcanada.ca/rates/indicators/key-variables/inflation-control-target/
- * and the 1991 joint announcement): introduced February 1991 with a path of 3% by
- * the end of 1992, 2.5% by mid-1994 and 2% by the end of 1995, each with a band of
- * one percentage point either side. The 2% midpoint has been renewed every five
- * years since. These are policy settings, not statistics, so they're recorded here.
+ * (https://www.bankofcanada.ca/rates/indicators/key-variables/inflation-control-target/ and the
+ * 1991 joint announcement): introduced February 1991 with a path of 3% by the end of 1992, 2.5% by
+ * mid-1994 and 2% by the end of 1995, each with a band of one percentage point either side. The 2%
+ * midpoint has been renewed every five years since. These are policy settings, not statistics, so
+ * they're recorded here.
  */
 const targetBand = [
 	{ from: "1992-12", low: 2, mid: 3, high: 4 },

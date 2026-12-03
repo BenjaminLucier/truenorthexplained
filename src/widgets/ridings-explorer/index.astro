@@ -51,8 +51,8 @@ const ridings = ridingFeatures();
 const WIDTH = 800;
 const PAD = 6;
 
-// The national map's natural height (as CanadaMap would work it out), shared by
-// every inset so switching views doesn't change the size of the map.
+// The national map's natural height (as CanadaMap would work it out), shared by every inset so
+// switching views doesn't change the size of the map.
 const fit: FeatureCollection = { type: "FeatureCollection", features: ridings as Feature[] };
 const projection = canadaProjection().fitWidth(WIDTH - PAD * 2, fit);
 const [[, top], [, bottom]] = geoPath(projection).bounds(fit);
@@ -130,8 +130,8 @@ const turnoutLegend = TURNOUT_BINS.map((b) => ({
 }));
 const closest = [...results].sort((a, b) => a.marginVotes - b.marginVotes)[0]!;
 
-// Colours and views as CSS, generated from the same tables so they can't drift.
-// Scoped to this widget's id; the radio buttons drive everything through :has().
+// Colours and views as CSS, generated from the same tables so they can't drift. Scoped to this
+// widget's id; the radio buttons drive everything through :has().
 const root = `#${id}`;
 const mode = (m: string) => `${root}:has(input[name="${id}-mode"][value="${m}"]:checked)`;
 const css = [
@@ -153,8 +153,8 @@ const searchNames = [
 	...new Set(results.flatMap((r) => [r.nameEn, ...(r.renamed ? [r.renamed.en] : [])])),
 ].sort((a, b) => a.localeCompare(b, "en-CA"));
 
-// The table and the datalist are large and plain, so they're built as strings:
-// that keeps Astro's scoping attributes off each of their thousands of elements.
+// The table and the datalist are large and plain, so they're built as strings: that keeps Astro's
+// scoping attributes off each of their thousands of elements.
 const esc = (t: string) =>
 	t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const datalistHtml = searchNames.map((n) => `<option value="${esc(n)}">`).join("");
@@ -1169,7 +1169,8 @@ const rowsHtml = sorted
         const outline = svg.querySelector<SVGPathElement>(".re-outline")!;
         const path = link?.querySelector("path");
         outline.setAttribute("d", path?.getAttribute("d") ?? "");
-        // Ring a riding that's too small to spot. Hidden maps can't be measured; they're redone when shown.
+        // Ring a riding that's too small to spot. Hidden maps can't be measured; they're redone
+        // when shown.
         const ring = svg.querySelector<SVGCircleElement>(".re-ring")!;
         const box = path && svg.getBoundingClientRect().width > 0 ? path.getBBox() : undefined;
         const size = box ? Math.max(box.width, box.height) : Infinity;

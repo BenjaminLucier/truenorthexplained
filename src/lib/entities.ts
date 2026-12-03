@@ -1,24 +1,23 @@
 /**
- * The entity registry: one identity for each thing the site talks about.
- * See ARCHITECTURE.md, "The semantic layer".
+ * The entity registry: one identity for each thing the site talks about. See ARCHITECTURE.md, "The
+ * semantic layer".
  *
- *   person:<slug>        derived from src/data/wikidata/*.json, plus content/entities/people.yaml
- *   org:<slug>           content/entities/institutions.yaml
- *   doc:<slug>           content/entities/documents.yaml
- *   doc:<slug>/s<NN>     a section, nested under its document in documents.yaml
- *   case:<slug>          content/entities/cases.yaml
- *   event:<slug>         content/entities/events.yaml
- *   term:<slug>          content/glossary/<slug>.en.md (see glossaryTermSources below)
+ * person:<slug>        derived from src/data/wikidata/*.json, plus content/entities/people.yaml
+ * org:<slug>           content/entities/institutions.yaml doc:<slug>
+ * content/entities/documents.yaml doc:<slug>/s<NN>     a section, nested under its document in
+ * documents.yaml case:<slug>          content/entities/cases.yaml event:<slug>
+ * content/entities/events.yaml term:<slug>          content/glossary/<slug>.en.md (see
+ * glossaryTermSources below)
  *
- * Plain Node on purpose (node:fs and yaml only, no `astro:` imports): the
- * markdown plugins load it from the Astro config, scripts/validate.ts loads it
- * under tsx, and tests load it under vitest. Everything is read once and
- * memoised; call resetEntities() to re-read (tests, long-running processes).
+ * Plain Node on purpose (node:fs and yaml only, no `astro:` imports): the markdown plugins load it
+ * from the Astro config, scripts/validate.ts loads it under tsx, and tests load it under vitest.
+ * Everything is read once and memoised; call resetEntities() to re-read (tests, long-running
+ * processes).
  *
- * Problems in the YAML (unknown fields, wrong types, duplicate ids, references
- * to unknown entities) throw one error listing every problem with its file and
- * id. Checks that need the list of site pages (`page` targets, event modules)
- * live in checkEntityPages(), which scripts/validate.ts calls.
+ * Problems in the YAML (unknown fields, wrong types, duplicate ids, references to unknown entities)
+ * throw one error listing every problem with its file and id. Checks that need the list of site
+ * pages (`page` targets, event modules) live in checkEntityPages(), which scripts/validate.ts
+ * calls.
  */
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
@@ -38,9 +37,9 @@ const SLUG = "[a-z0-9]+(?:-[a-z0-9]+)*";
 /** A full entity id: `type:slug`, or `doc:slug/sNN` for a document section. */
 export const ENTITY_ID_RE = new RegExp(`^(${ENTITY_TYPES.join("|")}):(${SLUG})(?:/(s${SLUG}))?$`);
 /**
- * A markdown link whose destination starts with an entity type prefix:
- * `[text](type:slug)` or `[](type:slug)`. Group 1 is the destination.
- * Used by scripts/validate.ts to scan the markdown source.
+ * A markdown link whose destination starts with an entity type prefix: `[text](type:slug)` or
+ * `[](type:slug)`. Group 1 is the destination. Used by scripts/validate.ts to scan the markdown
+ * source.
  */
 export const ENTITY_LINK_RE = new RegExp(`\\]\\(((?:${ENTITY_TYPES.join("|")}):[^)\\s]*)\\)`, "g");
 
@@ -317,7 +316,8 @@ class Fields {
 			if (required) this.problems.add(this.file, this.id, `missing required field "${key}"`);
 			return undefined;
 		}
-		// YAML parses an unquoted 1926-06-28 as a string with the default schema, but be safe with Dates.
+		// YAML parses an unquoted 1926-06-28 as a string with the default schema, but be safe with
+		// Dates.
 		const s = v instanceof Date ? v.toISOString().slice(0, 10) : String(v);
 		const m = s.match(/^(\d{4})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/);
 		if (!m) {
@@ -391,10 +391,9 @@ export function resetEntities(): void {
 }
 
 /**
- * The glossary terms that become `term:` entities: one per file in
- * content/glossary/<slug>.en.md (src/lib/glossary-terms.ts reads and checks
- * them). The summary is the definition's first sentence; an alias
- * ("alias_of") takes its target's.
+ * The glossary terms that become `term:` entities: one per file in content/glossary/<slug>.en.md
+ * (src/lib/glossary-terms.ts reads and checks them). The summary is the definition's first
+ * sentence; an alias ("alias_of") takes its target's.
  */
 export function glossaryTermSources(): {
 	terms: {
@@ -515,9 +514,9 @@ function load(): Registry {
 			const base = slugify(p.name, 80);
 			slug = base;
 			if (taken.has(slug)) {
-				// Same name, different person: the higher-priority (then earlier) one keeps the
-				// plain slug; this one gets the year they first took office, or failing that
-				// their Wikidata id. people.yaml can rename either (qid + id).
+				// Same name, different person: the higher-priority (then earlier) one keeps the plain slug;
+				// this one gets the year they first took office, or failing that their Wikidata id.
+				// people.yaml can rename either (qid + id).
 				const firstYear = p.roles
 					.map((r) => r.start)
 					.sort()[0]
@@ -994,9 +993,8 @@ export const eras = (): Era[] => registryOrLoad().eras;
 export const entityNotes = (): string[] => registryOrLoad().notes;
 
 /**
- * A short hash of every id with its home and label. The markdown plugins
- * carry it, so Astro's content cache is dropped whenever an entity link would
- * render differently (see astro.config.ts).
+ * A short hash of every id with its home and label. The markdown plugins carry it, so Astro's
+ * content cache is dropped whenever an entity link would render differently (see astro.config.ts).
  */
 export function entityDigest(): string {
 	const h = createHash("sha1");
@@ -1005,10 +1003,9 @@ export function entityDigest(): string {
 }
 
 /**
- * Checks that need the list of site paths: every `page` (entities, event
- * `pages`) points at a real page, and every event `module` is a module.
- * `validPaths` are site paths without the leading slash ("learn/crown",
- * "" for the home page). Returns problems as "file: id: message" strings.
+ * Checks that need the list of site paths: every `page` (entities, event `pages`) points at a real
+ * page, and every event `module` is a module. `validPaths` are site paths without the leading slash
+ * ("learn/crown", "" for the home page). Returns problems as "file: id: message" strings.
  */
 export function checkEntityPages(validPaths: Set<string>): string[] {
 	const out: string[] = [];

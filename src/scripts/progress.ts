@@ -1,6 +1,6 @@
 /**
- * Quiz progress, stored only in this browser. Every access is guarded:
- * private windows or blocked storage just mean progress isn't remembered.
+ * Quiz progress, stored only in this browser. Every access is guarded: private windows or blocked
+ * storage just mean progress isn't remembered.
  */
 export interface Attempt {
 	correct: boolean;

@@ -1,5 +1,5 @@
-# Task runner for the site. Recipes wrap the pnpm scripts in package.json,
-# which stay the source of truth; see README.md for what each one does.
+# Task runner for the site. Recipes wrap the pnpm scripts in package.json, which stay the source of
+# truth; see README.md for what each one does.
 
 set positional-arguments
 
@@ -65,8 +65,8 @@ check: lint test e2e
 review:
     pnpm review
 
-# Names: geo, elections, election-history, money, premiers, population,
-# treaties, demographics, portraits (the data:* scripts in package.json).
+# Names: geo, elections, election-history, money, premiers, population, treaties, demographics,
+# portraits (the data:* scripts in package.json).
 [doc("Re-download one dataset, e.g. `just data geo`")]
 data name:
     pnpm data:{{name}}

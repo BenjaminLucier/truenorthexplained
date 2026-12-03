@@ -1,6 +1,5 @@
-// PostToolUse (Edit|Write|MultiEdit): after a change under content/, run
-// `pnpm validate` (under a second). On errors, exit 2 so they go back to
-// Claude to fix; otherwise stay quiet.
+// PostToolUse (Edit|Write|MultiEdit): after a change under content/, run `pnpm validate` (under a
+// second). On errors, exit 2 so they go back to Claude to fix; otherwise stay quiet.
 import { relative } from "node:path";
 import { pnpm, root } from "./pnpm.mjs";
 

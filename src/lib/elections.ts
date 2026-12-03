@@ -1,15 +1,13 @@
 /**
- * Typed access to the election, Parliament and population datasets written by
- * `pnpm data:elections` (scripts/data/elections.ts).
+ * Typed access to the election, Parliament and population datasets written by `pnpm data:elections`
+ * (scripts/data/elections.ts).
  *
- *   2025 election results   ridings, nationalResult, provinceResults, winners
- *   House of Commons now    commons (current members, vacancies, standing)
- *   Senate                  senate
- *   Seat distribution       seatAllocation, population
+ * 2025 election results   ridings, nationalResult, provinceResults, winners House of Commons now
+ * commons (current members, vacancies, standing) Senate                  senate Seat distribution
+ * seatAllocation, population
  *
- * Election results and the current standing are deliberately separate:
- * by-elections, resignations and floor-crossings change the House after an
- * election, but never the result.
+ * Election results and the current standing are deliberately separate: by-elections, resignations
+ * and floor-crossings change the House after an election, but never the result.
  */
 
 import partiesJson from "../data/elections/2025/parties.json";

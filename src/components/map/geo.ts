@@ -1,12 +1,12 @@
 /**
- * Build-time map helpers: geometry, projection and compact SVG paths.
- * Runs only in Astro frontmatter, so none of this ships to the browser.
+ * Build-time map helpers: geometry, projection and compact SVG paths. Runs only in Astro
+ * frontmatter, so none of this ships to the browser.
  *
- *   provinceFeatures()   13 provinces and territories (src/data/geo/provinces.topo.json)
- *   ridingFeatures()     343 federal electoral districts, 2023 Representation Order
- *   treatyFeatures()     historic and modern treaty areas (src/data/geo/treaties.topo.json)
- *   outsideHistoricTreaties()  land outside every historic treaty area (same file)
- *   INSETS               lon/lat boxes for the dense cities, for <CanadaMap bounds=…>
+ * provinceFeatures()   13 provinces and territories (src/data/geo/provinces.topo.json)
+ * ridingFeatures()     343 federal electoral districts, 2023 Representation Order treatyFeatures()
+ * historic and modern treaty areas (src/data/geo/treaties.topo.json) outsideHistoricTreaties()
+ * land outside every historic treaty area (same file) INSETS               lon/lat boxes for the
+ * dense cities, for <CanadaMap bounds=…>
  *
  * See canada-map.astro for the component and examples.
  */
@@ -122,9 +122,8 @@ export function outsideHistoricTreaties(): MapFeature[] {
 }
 
 /**
- * Statistics Canada Lambert conformal conic (EPSG:3347): standard parallels
- * 49° and 77°, central meridian −91° 52′. Scale and translation come from
- * fitSize/fitExtent/fitWidth.
+ * Statistics Canada Lambert conformal conic (EPSG:3347): standard parallels 49° and 77°, central
+ * meridian −91° 52′. Scale and translation come from fitSize/fitExtent/fitWidth.
  */
 export function canadaProjection(): GeoProjection {
 	return geoConicConformal().parallels([49, 77]).rotate([91.866667, 0]);
@@ -211,14 +210,12 @@ export function inset(id: string): Inset {
 /**
  * Compact SVG path data for a projected feature.
  *
- * Coordinates are rounded to `digits` decimals in viewBox units, consecutive
- * duplicates (and points within `tolerance` units of the previous one) are
- * dropped, and every point after the first in a ring is
- * written relative ("l dx dy"), which is far shorter than d3's absolute
- * "L x,y" output. Rings that collapse to under three points, or whose area is
- * under `minArea` square viewBox units (specks of islands, tiny lakes), are
- * skipped, except that a feature always keeps its largest ring. A feature
- * too small to draw at all comes back as "".
+ * Coordinates are rounded to `digits` decimals in viewBox units, consecutive duplicates (and points
+ * within `tolerance` units of the previous one) are dropped, and every point after the first in a
+ * ring is written relative ("l dx dy"), which is far shorter than d3's absolute "L x,y" output.
+ * Rings that collapse to under three points, or whose area is under `minArea` square viewBox units
+ * (specks of islands, tiny lakes), are skipped, except that a feature always keeps its largest
+ * ring. A feature too small to draw at all comes back as "".
  */
 export function pathData(
 	projection: GeoProjection,

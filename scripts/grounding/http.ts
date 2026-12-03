@@ -3,8 +3,8 @@
  *
  * - One shared User-Agent with no personal details.
  * - At most MAX_CONCURRENCY requests in flight at once, across all callers.
- * - Retries with exponential backoff on network errors, 429, 5xx, and
- *   MediaWiki `maxlag` errors, honouring Retry-After when the server sends it.
+ * - Retries with exponential backoff on network errors, 429, 5xx, and MediaWiki `maxlag` errors,
+ *   honouring Retry-After when the server sends it.
  */
 
 export const USER_AGENT = "tne-data-scripts/1.0 (educational static site build script)";

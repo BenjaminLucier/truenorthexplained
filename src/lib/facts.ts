@@ -1,16 +1,14 @@
 /**
- * The facts registry: values that change (seat counts, who holds an office,
- * the latest population), each defined once. See ARCHITECTURE.md, "Facts
- * registry".
+ * The facts registry: values that change (seat counts, who holds an office, the latest population),
+ * each defined once. See ARCHITECTURE.md, "Facts registry".
  *
- * Most facts are derived from the committed datasets in src/data, so a re-run
- * of a `pnpm data:*` script updates every page that uses them. The few that
- * can't be derived live in content/facts.yaml.
+ * Most facts are derived from the committed datasets in src/data, so a re-run of a `pnpm data:*`
+ * script updates every page that uses them. The few that can't be derived live in
+ * content/facts.yaml.
  *
  * In markdown, `{{commons.seats}}` (formatted: numbers get en-CA grouping) or
- * `{{commons.seats|raw}}` (the bare value). The `facts` hast plugin
- * (src/plugins/facts.ts) replaces them; resolveFacts() does the same for
- * front-matter strings. An unknown key throws.
+ * `{{commons.seats|raw}}` (the bare value). The `facts` hast plugin (src/plugins/facts.ts) replaces
+ * them; resolveFacts() does the same for front-matter strings. An unknown key throws.
  *
  * Plain Node (node:fs and yaml only), like src/lib/entities.ts. Memoised;
  * resetFacts() re-reads.

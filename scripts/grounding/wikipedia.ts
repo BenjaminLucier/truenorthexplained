@@ -1,8 +1,7 @@
 /**
- * Wikipedia corpus: every page listed in grounding/sources.yaml, saved as raw
- * wikitext (<slug>.wiki) and a plain-text extract (<slug>.txt, one paragraph
- * per line). Pages whose revision hasn't changed since the last run are not
- * downloaded again.
+ * Wikipedia corpus: every page listed in grounding/sources.yaml, saved as raw wikitext
+ * (<slug>.wiki) and a plain-text extract (<slug>.txt, one paragraph per line). Pages whose revision
+ * hasn't changed since the last run are not downloaded again.
  */
 import { resolve } from "node:path";
 import { parse } from "yaml";

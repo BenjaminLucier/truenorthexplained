@@ -1,30 +1,26 @@
 /**
- * `pnpm data:premiers`: every premier of every province and territory, with
- * dates and party, for the "who has governed" ribbon chart.
+ * `pnpm data:premiers`: every premier of every province and territory, with dates and party, for
+ * the "who has governed" ribbon chart.
  *
- *   src/data/wikidata/premiers.json
+ * src/data/wikidata/premiers.json
  *
  * Sources, in order of preference:
- * 1. Wikidata (CC0): everyone with a "position held" (P39) statement for each
- *    "Premier of …" item, with start (P580) and end (P582) dates, and their
- *    party memberships (P102).
- * 2. English Wikipedia (CC BY-SA 4.0): the infobox of each premier's article
- *    (office, term_start, term_end, party), used where Wikidata has no date or
- *    only a year, for terms Wikidata is missing (a premier's second term), and
- *    as a cross-check.
- * 3. src/data/wikidata/provinces.json (pnpm grounding): the current premier,
- *    checked against the office's Wikipedia page, for changes Wikidata hasn't
- *    caught up with yet.
+ * 1. Wikidata (CC0): everyone with a "position held" (P39) statement for each "Premier of …" item,
+ *    with start (P580) and end (P582) dates, and their party memberships (P102).
+ * 2. English Wikipedia (CC BY-SA 4.0): the infobox of each premier's article (office, term_start,
+ *    term_end, party), used where Wikidata has no date or only a year, for terms Wikidata is
+ *    missing (a premier's second term), and as a cross-check.
+ * 3. src/data/wikidata/provinces.json (pnpm grounding): the current premier, checked against the
+ *    office's Wikipedia page, for changes Wikidata hasn't caught up with yet.
  *
- * Party families are defined and explained in src/lib/party-families.ts. The
- * party for each term is the premier's provincial party, chosen from the
- * PARTIES table below; a party missing from it fails the run, so every party
- * is classified on purpose.
+ * Party families are defined and explained in src/lib/party-families.ts. The party for each term is
+ * the premier's provincial party, chosen from the PARTIES table below; a party missing from it
+ * fails the run, so every party is classified on purpose.
  *
- * Checks (the script fails if any is wrong): every province and territory has
- * terms; terms don't overlap (after the documented repairs); the latest term
- * is the current premier in provinces.json; every term has a family; and the
- * total time covered with no premier on record is reported, with a hard limit.
+ * Checks (the script fails if any is wrong): every province and territory has terms; terms don't
+ * overlap (after the documented repairs); the latest term is the current premier in provinces.json;
+ * every term has a family; and the total time covered with no premier on record is reported, with a
+ * hard limit.
  */
 import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -60,9 +56,8 @@ const OFFICES: Record<string, string> = {
 };
 
 /**
- * Provincial parties by name (Wikidata English label or Wikipedia article
- * title, lower case), mapped to a family. `from`/`until` limit a mapping to
- * terms starting in that range (ISO dates).
+ * Provincial parties by name (Wikidata English label or Wikipedia article title, lower case),
+ * mapped to a family. `from`/`until` limit a mapping to terms starting in that range (ISO dates).
  */
 const PARTIES: Record<
 	string,
@@ -158,9 +153,9 @@ party("autonomist", "Union Nationale", ["Union Nationale", "Union nationale"]);
 party("autonomist", "Coalition Avenir Québec", ["Coalition Avenir Québec"]);
 
 /**
- * Before about 1950, provincial and federal parties were closely tied, and
- * Wikidata often records only the federal one. For terms starting before 1950
- * with no provincial party on record, the federal party is used.
+ * Before about 1950, provincial and federal parties were closely tied, and Wikidata often records
+ * only the federal one. For terms starting before 1950 with no provincial party on record, the
+ * federal party is used.
  */
 const FEDERAL_PROXY: Record<string, { family: ProvincialFamily; label: string }> = {
 	"liberal party of canada": { family: "lpc", label: "Liberal" },
@@ -183,9 +178,9 @@ const PARTY_OVERRIDES: Record<string, { family: ProvincialFamily; label: string;
 };
 
 /**
- * Non-partisan periods: consensus government (Northwest Territories since its
- * modern premiers, Nunavut), and the years before party lines formed in
- * British Columbia (before 1903) and the old North-West Territories.
+ * Non-partisan periods: consensus government (Northwest Territories since its modern premiers,
+ * Nunavut), and the years before party lines formed in British Columbia (before 1903) and the old
+ * North-West Territories.
  */
 function nonpartisan(slug: string, start: string): boolean {
 	if (slug === "northwest-territories" || slug === "nunavut") return true;
@@ -357,10 +352,10 @@ const daysBetween = (a: string, b: string) =>
 	Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86_400_000);
 
 /**
- * The party of each premier's government as Wikipedia's "List of premiers of
- * …" pages give it ({{Canadian first minister list}} rows), the first choice
- * for a term's party: it's recorded per term, where Wikidata's P102 is a
- * person's memberships over a whole career. Short labels, mapped here.
+ * The party of each premier's government as Wikipedia's "List of premiers of …" pages give it
+ * ({{Canadian first minister list}} rows), the first choice for a term's party: it's recorded per
+ * term, where Wikidata's P102 is a person's memberships over a whole career. Short labels, mapped
+ * here.
  */
 const LIST_PARTY: Record<
 	string,
@@ -482,8 +477,8 @@ function choosePartyFor(
 		const found = fromWd(rows);
 		if (found.length === 1) return found[0]!;
 		if (found.length > 1) {
-			// Several provincial parties and no dates: Wikipedia's infobox (which
-			// lists the party as premier first) decides.
+			// Several provincial parties and no dates: Wikipedia's infobox (which lists the party as
+			// premier first) decides.
 			const wp = wpParties.map(lookup).find((x) => x && found.includes(x));
 			if (wp) return wp;
 			return found[0]!;
@@ -588,8 +583,8 @@ for (const prov of PROVINCES) {
 			usedWp.add(`${r["p"]}#${i}`);
 		});
 	}
-	// Terms in Wikipedia's list of premiers that fall where neither source above
-	// has anyone (Wikidata has the person but no dates, or not the person at all).
+	// Terms in Wikipedia's list of premiers that fall where neither source above has anyone (Wikidata
+	// has the person but no dates, or not the person at all).
 	const overlapDays = (a: { start: string | null; end: string | null }, s: string, e: string) => {
 		if (!a.start) return 0;
 		const lo = a.start > s ? a.start : s;
@@ -646,7 +641,8 @@ for (const prov of PROVINCES) {
 	);
 	for (const t of terms) if (t.start! < info.joined) t.start = info.joined;
 
-	// The same person recorded twice for one term (two statements with slightly different dates): merge.
+	// The same person recorded twice for one term (two statements with slightly different dates):
+	// merge.
 	terms = terms.filter((t, i) => {
 		const prev = terms[i - 1];
 		if (!prev || prev.qid !== t.qid || (prev.end && t.start! > prev.end)) return true;
@@ -742,8 +738,8 @@ if (unresolved.length)
 		`No party family for:\n  ${unresolved.join("\n  ")}\nAdd the party to PARTIES or the premier to PARTY_OVERRIDES.`,
 	);
 
-// Report gaps. Long ones are expected only where there was no elected premier
-// (the territories before responsible government), so they're listed.
+// Report gaps. Long ones are expected only where there was no elected premier (the territories
+// before responsible government), so they're listed.
 for (const p of provinces) {
 	for (const g of p.gaps) {
 		const days = daysBetween(g.start, g.end);

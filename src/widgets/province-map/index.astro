@@ -450,10 +450,9 @@ const info = (slug: string) => {
         });
       }
 
-      // On a touch screen the first tap on a province shows its card (with a
-      // link); tapping the same province again follows its link. The tap also
-      // focuses the link, which shows the card, so remember beforehand whether
-      // the card already showed this province.
+      // On a touch screen the first tap on a province shows its card (with a link); tapping the
+      // same province again follows its link. The tap also focuses the link, which shows the card,
+      // so remember beforehand whether the card already showed this province.
       let touchTap = false;
       let sameAsBefore = false;
       this.addEventListener(

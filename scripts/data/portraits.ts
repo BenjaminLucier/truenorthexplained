@@ -5,23 +5,21 @@
  *   src/data/portraits.json                           licence and author per file, keyed by QID,
  *                                                     plus the MP and Supreme Court lookups
  *
- * Who: prime ministers, monarchs, governors general, chief justices and
- * premiers (QIDs from src/data/wikidata/*.json), the current Supreme Court
- * bench, and every MP elected in 2025 or sitting now. MPs aren't in the
- * Wikidata datasets, so they're matched to Wikidata by name and riding on
- * "position held: Member of the House of Commons of Canada" (P39 = Q15964890)
- * statements for the 45th Parliament (P2937 = Q134270611). Anyone unmatched is
- * logged and listed in `unmatched`.
+ * Who: prime ministers, monarchs, governors general, chief justices and premiers (QIDs from
+ * src/data/wikidata/*.json), the current Supreme Court bench, and every MP elected in 2025 or
+ * sitting now. MPs aren't in the Wikidata datasets, so they're matched to Wikidata by name and
+ * riding on "position held: Member of the House of Commons of Canada" (P39 = Q15964890) statements
+ * for the 45th Parliament (P2937 = Q134270611). Anyone unmatched is logged and listed in
+ * `unmatched`.
  *
- * Images: each person's Wikidata image (P18), a Wikimedia Commons file. Only
- * files under a free licence are used (the licence comes from the Commons API
- * `extmetadata`); anything else is skipped and logged. A Commons thumbnail is
- * square-cropped with sharp: top-weighted for portrait-shaped photos (faces
- * sit in the upper third), saliency-based ("attention") for landscape ones.
+ * Images: each person's Wikidata image (P18), a Wikimedia Commons file. Only files under a free
+ * licence are used (the licence comes from the Commons API `extmetadata`); anything else is skipped
+ * and logged. A Commons thumbnail is square-cropped with sharp: top-weighted for portrait-shaped
+ * photos (faces sit in the upper third), saliency-based ("attention") for landscape ones.
  *
- * Re-runs are idempotent: a file is only downloaded again when its Commons
- * SHA-1 or the processing settings change, outputs are written only when
- * their bytes change, and portraits no longer needed are removed.
+ * Re-runs are idempotent: a file is only downloaded again when its Commons SHA-1 or the processing
+ * settings change, outputs are written only when their bytes change, and portraits no longer needed
+ * are removed.
  */
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
@@ -175,11 +173,10 @@ async function knownPeople(people: Map<string, Person>) {
 }
 
 /**
- * Corrections for when Wikidata lags behind the Court. Checked against the
- * Court's list of current and former judges
- * (https://scc-csc.ca/about-apropos/judges-juges/list-liste/, 2026-11-13).
- * Each entry stops applying once Wikidata catches up: `ended` only removes a
- * judge Wikidata still shows as sitting, and `added` only adds one it lacks.
+ * Corrections for when Wikidata lags behind the Court. Checked against the Court's list of current
+ * and former judges (https://scc-csc.ca/about-apropos/judges-juges/list-liste/, 2026-11-13). Each
+ * entry stops applying once Wikidata catches up: `ended` only removes a judge Wikidata still shows
+ * as sitting, and `added` only adds one it lacks.
  */
 const SCC_OVERRIDES: { ended: Record<string, string>; added: Judge[] } = {
 	// Sheilah Martin left the Court on May 30, 2026.
@@ -404,8 +401,8 @@ async function matchMps(
 		elected2025,
 		"2025 winner",
 	);
-	// Fallback for new members whose Wikidata seat statement is missing or
-	// incomplete: a unique Canadian politician (or any MP) with exactly that name.
+	// Fallback for new members whose Wikidata seat statement is missing or incomplete: a unique
+	// Canadian politician (or any MP) with exactly that name.
 	if (missing.length) {
 		const names = [...new Set(missing.map((m) => m.seat.name))];
 		const rows = await sparql(`
@@ -490,10 +487,9 @@ async function imageInfo(files: string[], width: number): Promise<Map<string, Im
 }
 
 /**
- * Image downloads go one at a time with a pause between them. Commons
- * answers HTTP 429 for a thumbnail it won't render right now (often a large
- * original), so each file has fallbacks: the thumbnail at other standard
- * widths, then the original when it's small enough to fetch.
+ * Image downloads go one at a time with a pause between them. Commons answers HTTP 429 for a
+ * thumbnail it won't render right now (often a large original), so each file has fallbacks: the
+ * thumbnail at other standard widths, then the original when it's small enough to fetch.
  */
 const DOWNLOAD_GAP_MS = 1000;
 let gate: Promise<void> = Promise.resolve();
@@ -504,8 +500,8 @@ function candidates(ii: ImageInfo): string[] {
 	const original = ii.url.replace(/\?.*$/, "");
 	const thumb = ii.thumburl?.replace(/\?.*$/, "");
 	if (thumb && thumb !== original) urls.push(thumb);
-	// Originals are rate-limited much harder than thumbnails, so a small
-	// original is fetched as a thumbnail just under its own width.
+	// Originals are rate-limited much harder than thumbnails, so a small original is fetched as a
+	// thumbnail just under its own width.
 	const name = original.split("/").at(-1)!;
 	const base = original.replace("/commons/", "/commons/thumb/");
 	for (const w of [...THUMB_STEPS, 330, 250]) {

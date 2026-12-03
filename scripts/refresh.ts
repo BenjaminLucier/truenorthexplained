@@ -1,15 +1,13 @@
 /**
- * `pnpm refresh`: re-run every data script in dependency order, then show
- * what changed and what's still out of date.
+ * `pnpm refresh`: re-run every data script in dependency order, then show what changed and what's
+ * still out of date.
  *
- *   pnpm refresh                     everything
- *   pnpm refresh --only premiers,elections
- *   pnpm refresh --skip portraits    (e.g. when Commons is rate-limiting)
+ * pnpm refresh                     everything pnpm refresh --only premiers,elections pnpm refresh
+ * --skip portraits    (e.g. when Commons is rate-limiting)
  *
- * Each step's output goes to .refresh-logs/<step>.log (gitignored); a failed
- * step doesn't stop the rest unless a later step depends on it. Review the
- * result with `git diff` as usual: the scripts fail loudly when their sources
- * disagree, and the diff is where you check what changed.
+ * Each step's output goes to .refresh-logs/<step>.log (gitignored); a failed step doesn't stop the
+ * rest unless a later step depends on it. Review the result with `git diff` as usual: the scripts
+ * fail loudly when their sources disagree, and the diff is where you check what changed.
  */
 import { execFileSync, spawn } from "node:child_process";
 import { createWriteStream, mkdirSync } from "node:fs";
@@ -52,8 +50,8 @@ function run(step: Step, logDir: string): Promise<{ ok: boolean; ms: number; log
 	const log = `${logDir}/${step.id}.log`;
 	const out = createWriteStream(log);
 	const started = Date.now();
-	// Inside `pnpm run`, npm_execpath points at pnpm itself: a JS file for older
-	// pnpm (run it with this Node), a native binary for pnpm 12+ (run it as is).
+	// Inside `pnpm run`, npm_execpath points at pnpm itself: a JS file for older pnpm (run it with
+	// this Node), a native binary for pnpm 12+ (run it as is).
 	const pnpm = process.env["npm_execpath"];
 	const [cmd, args]: [string, string[]] = !pnpm
 		? ["pnpm", ["run", step.script]]

@@ -1,11 +1,10 @@
 /**
  * Tiny helpers for build-time SVG charts. No chart library.
  *
- * The charts stretch horizontally to fit any width while text stays at its
- * real size: the outer <svg> has no viewBox and places labels with percentage
- * x positions, and the plotted marks live in a nested <svg> that uses
- * `viewBox="0 0 1000 <height>"` with `preserveAspectRatio="none"`. Lines use
- * `vector-effect: non-scaling-stroke` so they stay crisp when stretched.
+ * The charts stretch horizontally to fit any width while text stays at its real size: the outer
+ * <svg> has no viewBox and places labels with percentage x positions, and the plotted marks live in
+ * a nested <svg> that uses `viewBox="0 0 1000 <height>"` with `preserveAspectRatio="none"`. Lines
+ * use `vector-effect: non-scaling-stroke` so they stay crisp when stretched.
  */
 
 /** Width of the inner plotting coordinate system. */
@@ -64,8 +63,8 @@ export function compact(n: number): string {
 }
 
 /**
- * One line of a `<tn-chart>` tooltip: a label, an optional value and an
- * optional colour key. See ARCHITECTURE.md, "Charts".
+ * One line of a `<tn-chart>` tooltip: a label, an optional value and an optional colour key. See
+ * ARCHITECTURE.md, "Charts".
  */
 export type TipRow = [label: string, value?: string | null, color?: string | null];
 

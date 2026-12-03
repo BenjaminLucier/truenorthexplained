@@ -1,7 +1,7 @@
 /**
- * Fixed reference tables shared by the data script (scripts/data/elections.ts)
- * and the typed loader (src/lib/elections.ts). Pure constants, no data imports,
- * so the script can use them before any dataset exists.
+ * Fixed reference tables shared by the data script (scripts/data/elections.ts) and the typed loader
+ * (src/lib/elections.ts). Pure constants, no data imports, so the script can use them before any
+ * dataset exists.
  */
 
 export const PARTY_KEYS = ["lpc", "cpc", "bq", "ndp", "gpc", "other"] as const;

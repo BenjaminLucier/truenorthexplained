@@ -1,8 +1,8 @@
 /**
  * Sätteri hast plugins for the site's markdown.
  *
- * Heading ids (`### Term {#slug}`) need no plugin: they come from Sätteri's
- * `attributes` feature, enabled in astro.config.ts.
+ * Heading ids (`### Term {#slug}`) need no plugin: they come from Sätteri's `attributes` feature,
+ * enabled in astro.config.ts.
  */
 import { createHash } from "node:crypto";
 import * as lucide from "lucide-static";
@@ -10,10 +10,9 @@ import { createMermaidRenderer, type MermaidRenderer } from "mermaid-isomorphic"
 import { defineHastPlugin, type HastContent } from "satteri";
 
 /**
- * Drops HTML comments so authoring notes such as `<!-- check: … -->`,
- * `<!-- visual: … -->` and `<!-- unverified link -->` never reach the
- * published HTML. Needs the `rawHtml` feature, which turns comments into
- * real comment nodes.
+ * Drops HTML comments so authoring notes such as `<!-- check: … -->`, `<!-- visual: … -->` and
+ * `<!-- unverified link -->` never reach the published HTML. Needs the `rawHtml` feature, which
+ * turns comments into real comment nodes.
  */
 export const stripComments = defineHastPlugin({
 	name: "tne-strip-comments",
@@ -60,15 +59,15 @@ const CALLOUTS = {
 type CalloutKind = keyof typeof CALLOUTS;
 
 /**
- * Turns GitHub-style alerts into callouts. Sätteri doesn't parse alerts itself,
- * so this looks for a blockquote whose first line is a marker:
+ * Turns GitHub-style alerts into callouts. Sätteri doesn't parse alerts itself, so this looks for a
+ * blockquote whose first line is a marker:
  *
  *     > [!NOTE]        → "Did you know?"
  *     > [!IMPORTANT]   → "Key point"
  *     > [!MYTH]        → "Common myth"
  *
- * The blockquote becomes <div class="callout callout-…" role="note"> with a
- * title line; the rest of its content is kept. Styled in global.css.
+ * The blockquote becomes <div class="callout callout-…" role="note"> with a title line; the rest of
+ * its content is kept. Styled in global.css.
  */
 export const callouts = defineHastPlugin({
 	name: "tne-callouts",

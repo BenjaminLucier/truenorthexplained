@@ -59,9 +59,9 @@ export interface Meta {
 }
 
 /**
- * Writes a dataset as { _meta, ...data }. `_meta.fetched` keeps its previous
- * value when nothing else in the file changed, so a re-run with no upstream
- * changes leaves the file byte-for-byte identical.
+ * Writes a dataset as { _meta, ...data }. `_meta.fetched` keeps its previous value when nothing
+ * else in the file changed, so a re-run with no upstream changes leaves the file byte-for-byte
+ * identical.
  */
 export async function writeDataset(
 	path: string,

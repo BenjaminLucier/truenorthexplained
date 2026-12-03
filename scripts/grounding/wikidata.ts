@@ -1,8 +1,8 @@
 /**
- * Structured reference datasets from Wikidata (CC0), via the SPARQL endpoint.
- * Writes src/data/wikidata/*.json, each with a `_meta` block and stable,
- * sorted output. Known Wikidata gaps are patched by the documented OVERRIDES
- * below, and sanity checks fail the run if the counts look wrong.
+ * Structured reference datasets from Wikidata (CC0), via the SPARQL endpoint. Writes
+ * src/data/wikidata/*.json, each with a `_meta` block and stable, sorted output. Known Wikidata
+ * gaps are patched by the documented OVERRIDES below, and sanity checks fail the run if the counts
+ * look wrong.
  */
 import { resolve } from "node:path";
 import { mediawiki, politeFetch } from "./http.ts";
@@ -43,18 +43,16 @@ const num = (s?: string) => (s === undefined ? null : Number(s));
 // ---------------------------------------------------------------------------
 
 /**
- * Federal parties a prime minister could belong to while in office, mapped to
- * a display name and a colour family. Any other party Wikidata lists for a PM
- * (provincial parties, or parties from before or after their time as PM) is
- * ignored. The colour families use the modern party tokens:
+ * Federal parties a prime minister could belong to while in office, mapped to a display name and a
+ * colour family. Any other party Wikidata lists for a PM (provincial parties, or parties from
+ * before or after their time as PM) is ignored. The colour families use the modern party tokens:
  *
  * - Liberal → party-lpc.
- * - Liberal-Conservative (1867–1873 label of Macdonald's coalition), the
- *   historical Conservative Party (1867–1942), the Unionist Party (Borden's
- *   1917 wartime coalition of Conservatives and pro-conscription Liberals,
- *   led and dominated by Conservatives), the Progressive Conservative Party
- *   (1942–2003) and today's Conservative Party (2003–) → party-cpc, because
- *   each is a direct predecessor of the next on the centre-right.
+ * - Liberal-Conservative (1867–1873 label of Macdonald's coalition), the historical Conservative
+ *   Party (1867–1942), the Unionist Party (Borden's 1917 wartime coalition of Conservatives and
+ *   pro-conscription Liberals, led and dominated by Conservatives), the Progressive Conservative
+ *   Party (1942–2003) and today's Conservative Party (2003–) → party-cpc, because each is a direct
+ *   predecessor of the next on the centre-right.
  */
 export const PARTIES: Record<string, { name: string; family: "lpc" | "cpc" }> = {
 	Q138345: { name: "Liberal", family: "lpc" },
@@ -66,17 +64,16 @@ export const PARTIES: Record<string, { name: string; family: "lpc" | "cpc" }> = 
 };
 
 /**
- * The four founding provinces have no start date on Canada's "contains
- * administrative territorial entity" (P150) statements. They joined at
- * Confederation, 1 July 1867 (Constitution Act, 1867, s. 5).
+ * The four founding provinces have no start date on Canada's "contains administrative territorial
+ * entity" (P150) statements. They joined at Confederation, 1 July 1867 (Constitution Act, 1867, s.
+ * 5).
  */
 const JOINED_AT_CONFEDERATION = new Set(["Q1904", "Q176", "Q1952", "Q1965"]);
 
 /**
- * Candidate largest cities. Wikidata has no "largest city" property, and a
- * query over every municipality times out, so we list the plausible
- * contenders by English Wikipedia title and let Wikidata's latest population
- * figures pick the winner.
+ * Candidate largest cities. Wikidata has no "largest city" property, and a query over every
+ * municipality times out, so we list the plausible contenders by English Wikipedia title and let
+ * Wikidata's latest population figures pick the winner.
  */
 const CITY_CANDIDATES: Record<string, string[]> = {
 	alberta: ["Calgary", "Edmonton"],
@@ -95,11 +92,10 @@ const CITY_CANDIDATES: Record<string, string[]> = {
 };
 
 /**
- * Wikidata's head-of-government (P6) statements often lag an election by
- * weeks or months. So the current premier is cross-checked against the
- * infobox of the English Wikipedia page for the office ("Premier of
- * Ontario"), which is updated within hours. When they disagree, Wikipedia
- * wins, and the dataset records what Wikidata said in `premier.check`.
+ * Wikidata's head-of-government (P6) statements often lag an election by weeks or months. So the
+ * current premier is cross-checked against the infobox of the English Wikipedia page for the office
+ * ("Premier of Ontario"), which is updated within hours. When they disagree, Wikipedia wins, and
+ * the dataset records what Wikidata said in `premier.check`.
  */
 const premierOffice = (name: string) =>
 	`Premier of ${name === "Northwest Territories" ? "the Northwest Territories" : name}`;
@@ -290,9 +286,9 @@ export async function wikipediaIncumbent(
 }
 
 /**
- * Keeps census figures when there are any: values tagged as census (P459 =
- * Q39825), or dated 1 January of a census year (1871, 1881 … 2016, 2021), since Wikidata
- * sometimes tags those with a more specific item. Mid-census estimates are only a fallback.
+ * Keeps census figures when there are any: values tagged as census (P459 = Q39825), or dated 1
+ * January of a census year (1871, 1881 … 2016, 2021), since Wikidata sometimes tags those with a
+ * more specific item. Mid-census estimates are only a fallback.
  */
 function censusFirst<T extends { date: string; method?: string | undefined }>(rows: T[]): T[] {
 	const isCensus = (r: T) =>
@@ -558,9 +554,9 @@ export async function runWikidata(manifest: Manifest): Promise<void> {
 		ggs.length >= 30 && ggs[0]?.qid === "Q333233",
 		`expected 30+ governors general from Monck, got ${ggs.length}`,
 	);
-	// Term dates where Wikidata differs from the Governor General's own list of former
-	// governors general (https://www.gg.ca/en/governor-general/former-governors-general,
-	// checked 2026-11-13). Each applies to the holder's only term.
+	// Term dates where Wikidata differs from the Governor General's own list of former governors
+	// general (https://www.gg.ca/en/governor-general/former-governors-general, checked 2026-11-13).
+	// Each applies to the holder's only term.
 	const GG_TERM_OVERRIDES: Record<string, Partial<Term>> = {
 		Q334392: { start: "1869-02-02" }, // Lisgar: Wikidata has 1868-11-14, the day Monck left
 		Q39168: { end: "1952-01-28" }, // Alexander of Tunis: Wikidata has 1952-02-28

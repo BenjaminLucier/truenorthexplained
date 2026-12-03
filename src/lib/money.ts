@@ -1,6 +1,6 @@
 /**
- * Typed access to the public-money datasets from `pnpm data:money`
- * (src/data/money/*.json), plus the inflation adjustment the charts share.
+ * Typed access to the public-money datasets from `pnpm data:money` (src/data/money/*.json), plus
+ * the inflation adjustment the charts share.
  */
 import financesJson from "../data/money/federal-finances.json";
 import ratesJson from "../data/money/interest-rates.json";

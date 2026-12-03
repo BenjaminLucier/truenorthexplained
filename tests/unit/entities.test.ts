@@ -1,8 +1,7 @@
 /**
- * The entity registry (src/lib/entities.ts), loaded from small fixture trees
- * written to a temporary folder (setProjectRoot points the loaders there), and
- * then once against the real content with invariants only: the content is
- * edited all the time, so no totals are pinned here.
+ * The entity registry (src/lib/entities.ts), loaded from small fixture trees written to a temporary
+ * folder (setProjectRoot points the loaders there), and then once against the real content with
+ * invariants only: the content is edited all the time, so no totals are pinned here.
  */
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";

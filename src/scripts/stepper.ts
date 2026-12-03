@@ -1,18 +1,16 @@
 /**
  * Shared behaviour for step-through widgets (bill-steps, election-to-government).
  *
- * Expected markup inside the element:
- *   [data-step]          one per step, in order (an <li> in the static <ol>)
- *   [data-step-title]    inside each step: short text for announcements
- *   [data-dot="n"]       optional buttons that jump to step n (0-based)
- *   [data-prev] [data-next] [data-position]
- *   [data-enhanced]      hidden until JavaScript runs (the controls)
- *   [data-live]          a polite live region
+ * Expected markup inside the element: [data-step]          one per step, in order (an <li> in the
+ * static <ol>) [data-step-title]    inside each step: short text for announcements [data-dot="n"]
+ * optional buttons that jump to step n (0-based) [data-prev] [data-next] [data-position]
+ * [data-enhanced]      hidden until JavaScript runs (the controls) [data-live]          a polite
+ * live region
  *
- * Without JavaScript every step stays visible, so the widget reads as an ordered list.
- * With it, the element gets [data-js] and the current step gets [data-current]. The
- * widget's CSS should stack the steps in one grid cell and hide the others with
- * `visibility: hidden` (which also removes them from the accessibility tree).
+ * Without JavaScript every step stays visible, so the widget reads as an ordered list. With it, the
+ * element gets [data-js] and the current step gets [data-current]. The widget's CSS should stack
+ * the steps in one grid cell and hide the others with `visibility: hidden` (which also removes them
+ * from the accessibility tree).
  */
 export class Stepper extends HTMLElement {
 	protected steps: HTMLElement[] = [];
@@ -76,8 +74,8 @@ export class Stepper extends HTMLElement {
 
 	protected render(announce: boolean) {
 		const total = this.steps.length;
-		// Every step stays in the layout (stacked in one grid cell, see the widget CSS) so the
-		// widget doesn't change height as the reader moves; only the current one is visible.
+		// Every step stays in the layout (stacked in one grid cell, see the widget CSS) so the widget
+		// doesn't change height as the reader moves; only the current one is visible.
 		this.steps.forEach((step, i) => {
 			const current = i === this.index;
 			if (current) step.dataset["current"] = "";

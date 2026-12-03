@@ -1,6 +1,6 @@
 /**
- * `pnpm data:demographics`: census series for the demographics page, from
- * Statistics Canada open data (Open Government Licence – Canada).
+ * `pnpm data:demographics`: census series for the demographics page, from Statistics Canada open
+ * data (Open Government Licence – Canada).
  *
  *   src/data/demographics/language.json       English, French and other mother
  *                                             tongues, 1951–2021 (15-10-0031)
@@ -17,10 +17,9 @@
  *                                             and gender, July 1, now and 50
  *                                             years earlier (17-10-0005)
  *
- * Small tables come as full-table CSV zips. Large ones are read cell by cell
- * through the Web Data Service (WDS), which serves any cube by coordinate.
- * Every dataset is cross-checked (totals add up, known values land in range)
- * and the script stops with an error if anything is off.
+ * Small tables come as full-table CSV zips. Large ones are read cell by cell through the Web Data
+ * Service (WDS), which serves any cube by coordinate. Every dataset is cross-checked (totals add
+ * up, known values land in range) and the script stops with an error if anything is off.
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -95,9 +94,9 @@ async function cells(
 			status: string;
 			object: { coordinate: string; vectorDataPoint: { refPer: string; value: number | null }[] };
 		}[];
-		// Answers don't come back in request order, so match them by coordinate.
-		// A cell the cube doesn't have (an empty combination) comes back FAILED and
-		// stays absent; `one` decides whether that's allowed.
+		// Answers don't come back in request order, so match them by coordinate. A cell the cube
+		// doesn't have (an empty combination) comes back FAILED and stays absent; `one` decides whether
+		// that's allowed.
 		const short = new Map(coords.slice(i, i + 100).map((c) => [pad(c), c]));
 		for (const r of json) {
 			if (r.status !== "SUCCESS") continue;
@@ -140,8 +139,8 @@ console.log("Mother tongue");
 		{ slug: "new-brunswick", name: "New Brunswick" },
 		{ slug: "ontario", name: "Ontario" },
 	];
-	// "Distributed": people who reported more than one mother tongue are shared
-	// out among them, so English + French + other = 100%.
+	// "Distributed": people who reported more than one mother tongue are shared out among them, so
+	// English + French + other = 100%.
 	const keep = rows.filter((r) => r["Multiple responses"] === "Distributed");
 	const val = (geo: string, year: string, tongue: string, stat: "Number" | "Percentage") => {
 		const r = keep.find(
@@ -204,7 +203,8 @@ console.log("Mother tongue");
 console.log("Immigrants by region of birth");
 {
 	const PID = "98100302";
-	// Dimensions: geography, citizenship, age, gender, statistic, place of birth, immigrant status/period.
+	// Dimensions: geography, citizenship, age, gender, statistic, place of birth, immigrant
+	// status/period.
 	const REGIONS = [
 		{ key: "europe", name: "Europe", ids: [77] },
 		{ key: "asia", name: "Asia", ids: [199] },
@@ -228,7 +228,8 @@ console.log("Immigrants by region of birth");
 		...[3, ...PERIODS.map((p) => p.id)].map((per) => coord(16, per)), // born outside Canada: the total
 	];
 	const data = await cells(PID, wanted);
-	// "Other" places of birth are tiny and some periods have no cell at all; the totals check still applies.
+	// "Other" places of birth are tiny and some periods have no cell at all; the totals check still
+	// applies.
 	const count = (r: (typeof REGIONS)[number], per: number) =>
 		r.ids.reduce((n, pob) => n + one(data, coord(pob, per), undefined, r.key === "other"), 0);
 	const periods = PERIODS.map((p) => {
@@ -385,7 +386,8 @@ console.log("Indigenous population");
 		slug,
 		name,
 		censuses: STATS.map(([s, year]) => {
-			// The two small residual groups are suppressed in a few places and years; the sum check still applies.
+			// The two small residual groups are suppressed in a few places and years; the sum check still
+			// applies.
 			const v = Object.fromEntries(
 				IDS.map((i) => [i.key, one(data, coord(g, s, i.id), undefined, i.id >= 7)]),
 			) as Record<string, number>;

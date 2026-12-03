@@ -7,11 +7,10 @@ export type Question = CollectionEntry<"quizzes">;
 export const href = (id: string) => (id === "home" ? "/" : `/${id}`);
 
 /**
- * Every page, with `{{fact}}` placeholders in its front-matter strings (title,
- * summary, and the home page's hero and ideas) resolved. Everything that
- * prints front matter gets its pages from here, so this is the one place that
- * happens. Not memoised: Astro already caches collections, and a module-level
- * cache would hide edits in dev.
+ * Every page, with `{{fact}}` placeholders in its front-matter strings (title, summary, and the
+ * home page's hero and ideas) resolved. Everything that prints front matter gets its pages from
+ * here, so this is the one place that happens. Not memoised: Astro already caches collections, and
+ * a module-level cache would hide edits in dev.
  */
 export async function allPages(): Promise<Page[]> {
 	return (await getCollection("pages")).map(withFacts);
@@ -124,8 +123,8 @@ export function tldrHtml(page: Page): string {
 }
 
 /**
- * The module key for a learn page id ("learn/crown/reserve-powers" → "crown"),
- * used as data-module="…" to pick up that module's colour tokens.
+ * The module key for a learn page id ("learn/crown/reserve-powers" → "crown"), used as
+ * data-module="…" to pick up that module's colour tokens.
  */
 export function moduleKey(id: string): string | undefined {
 	return id.match(/^learn\/([^/]+)/)?.[1];

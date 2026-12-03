@@ -1591,8 +1591,8 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         this.#idle = window.setTimeout(this.#onIdle, 160);
       });
 
-      // Drag to scroll with a mouse, with a short glide on release. Touch and
-      // pens keep native swiping.
+      // Drag to scroll with a mouse, with a short glide on release. Touch and pens keep native
+      // swiping.
       let drag: { x: number; left: number; id: number; moved: boolean; samples: { t: number; x: number }[] } | undefined;
       let glide = 0;
       const stopGlide = () => {
@@ -1799,15 +1799,15 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
         for (const other of this.#items) delete other.el.dataset["target"];
         it.el.dataset["target"] = "";
         this.#setCurrent(it);
-        // Bring the whole track on screen, then the event to its centre. On first load,
-        // wait until the browser has done its own jump to the fragment.
+        // Bring the whole track on screen, then the event to its centre. On first load, wait until
+        // the browser has done its own jump to the fragment.
         const go = () => {
           this.#track.scrollIntoView({ block: "center", behavior: initial ? "auto" : behavior() });
           this.#scrollToItem(it, !initial);
         };
         if (initial && document.readyState !== "complete") {
-          // If the reader starts scrolling the timeline before the page finishes
-          // loading, leave it where they put it rather than jumping afterwards.
+          // If the reader starts scrolling the timeline before the page finishes loading, leave it
+          // where they put it rather than jumping afterwards.
           let touched = false;
           const mark = () => (touched = true);
           for (const type of ["pointerdown", "wheel", "touchstart", "keydown"]) this.#track.addEventListener(type, mark, { once: true, passive: true });

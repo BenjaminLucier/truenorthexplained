@@ -1,5 +1,5 @@
-// SessionStart: one line on what may be out of date, so a session knows
-// whether to suggest /current-events. Never blocks the session.
+// SessionStart: one line on what may be out of date, so a session knows whether to suggest
+// /current-events. Never blocks the session.
 import { pnpm } from "./pnpm.mjs";
 
 const r = pnpm("freshness", "--summary");

@@ -1,21 +1,20 @@
 /**
- * `pnpm data:elections`: download election, Parliament and population data and
- * write the site's datasets.
+ * `pnpm data:elections`: download election, Parliament and population data and write the site's
+ * datasets.
  *
- *   src/data/elections/2025/ridings.json   every riding and candidate, 45th general election
- *   src/data/elections/2025/parties.json   party vote and seat totals, national and by province
- *   src/data/elections/2025/winners.json   compact per-riding winners keyed by FED number
- *   src/data/parliament/commons.json       current House of Commons members and vacancies
- *   src/data/parliament/senate.json        Senate seats by province and current senators
- *   src/data/parliament/seat-allocation.json  how the 343 Commons seats were allocated (2022)
- *   src/data/population/provinces.json     latest quarterly population estimates
+ * src/data/elections/2025/ridings.json   every riding and candidate, 45th general election
+ * src/data/elections/2025/parties.json   party vote and seat totals, national and by province
+ * src/data/elections/2025/winners.json   compact per-riding winners keyed by FED number
+ * src/data/parliament/commons.json       current House of Commons members and vacancies
+ * src/data/parliament/senate.json        Senate seats by province and current senators
+ * src/data/parliament/seat-allocation.json  how the 343 Commons seats were allocated (2022)
+ * src/data/population/provinces.json     latest quarterly population estimates
  *
- * Sources: Elections Canada (official voting results, 2023 electoral district
- * boundaries, 2022 seat allocation), House of Commons open data, Senate of
- * Canada, Statistics Canada table 17-10-0009-01.
+ * Sources: Elections Canada (official voting results, 2023 electoral district boundaries, 2022 seat
+ * allocation), House of Commons open data, Senate of Canada, Statistics Canada table 17-10-0009-01.
  *
- * The script cross-checks the sources against each other and fails loudly if
- * they disagree (district numbers, seat totals, constitutional Senate seats).
+ * The script cross-checks the sources against each other and fails loudly if they disagree
+ * (district numbers, seat totals, constitutional Senate seats).
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
@@ -702,7 +701,8 @@ const allocation = [...allocTable.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)]
 				total: n(rest.at(-1)),
 			};
 		}
-		// Provinces: population, [electoral quotient, first row only, spanning the column], initial, senatorial, grandfather, representation rule, total
+		// Provinces: population, [electoral quotient, first row only, spanning the column], initial,
+		// senatorial, grandfather, representation rule, total
 		if (rest.length === 7) quotient = n(rest.splice(1, 1)[0]);
 		if (rest.length !== 6)
 			throw new Error(`Seat allocation: unexpected row for ${code}: ${cells.join(" | ")}`);

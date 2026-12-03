@@ -212,7 +212,8 @@ import Icon from "./icon.astro";
       this.input.addEventListener("keydown", (e) => this.onInputKey(e));
       this.list.addEventListener("click", (e) => {
         if (!(e.target as Element).closest("a")) return;
-        // Following a result (possibly a #section on this page): don't send focus back to the opener.
+        // Following a result (possibly a #section on this page): don't send focus back to the
+        // opener.
         this.opener = null;
         this.dialog.close();
       });

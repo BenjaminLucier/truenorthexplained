@@ -1,13 +1,12 @@
 /**
- * One province's slice of the committed datasets, run through the pure
- * functions in src/lib/province-profile.ts. Build time only.
+ * One province's slice of the committed datasets, run through the pure functions in
+ * src/lib/province-profile.ts. Build time only.
  *
  *   const p = provinceProfile("quebec");
  *   p.population.takeaway   // "Quebec has 21.7% of Canada's people and …"
  *
- * Sections whose data doesn't cover the province come back null (language,
- * equalization history for the territories, the riding list for a one-seat
- * territory), so the widget can leave them out.
+ * Sections whose data doesn't cover the province come back null (language, equalization history for
+ * the territories, the riding list for a one-seat territory), so the widget can leave them out.
  */
 
 import { provinceFeatures, type TreatyProps, treatyFeatures } from "~/components/map/geo";

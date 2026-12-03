@@ -1,6 +1,6 @@
 /**
- * Party families point at colour tokens, and every colour token has a light
- * value, a dark value, and the same dark value in the no-JavaScript fallback
+ * Party families point at colour tokens, and every colour token has a light value, a dark value,
+ * and the same dark value in the no-JavaScript fallback
  * (`@media (prefers-color-scheme: dark) { :root:not([data-theme]) … }`).
  */
 import { readFileSync } from "node:fs";

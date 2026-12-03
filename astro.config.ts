@@ -23,10 +23,9 @@ export default defineConfig({
 				// Parse inline HTML into real nodes, so comments can be stripped.
 				rawHtml: true,
 			},
-			// `facts` runs first so Mermaid sees resolved text. `facts` and
-			// `entityLinks` carry a `cacheKey` (a hash of every fact value and
-			// entity home/name): it is part of this config, so Astro drops its
-			// cached markdown whenever one of them changes, even if no page did.
+			// `facts` runs first so Mermaid sees resolved text. `facts` and `entityLinks` carry a
+			// `cacheKey` (a hash of every fact value and entity home/name): it is part of this config, so
+			// Astro drops its cached markdown whenever one of them changes, even if no page did.
 			hastPlugins: [
 				facts,
 				entityLinks,

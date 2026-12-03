@@ -37,7 +37,8 @@ const provincesOnly = places.filter(
 	(p) => !["yukon", "northwest-territories", "nunavut"].includes(p.slug),
 );
 const topProvince = provincesOnly[0]!;
-// The note under the second chart names the top two; make sure they're still the territories it describes.
+// The note under the second chart names the top two; make sure they're still the territories it
+// describes.
 if (
 	places[0]!.slug !== "nunavut" ||
 	places[1]!.slug !== "northwest-territories" ||

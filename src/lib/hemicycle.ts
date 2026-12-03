@@ -1,11 +1,10 @@
 /**
  * Seat positions for a hemicycle (half-circle) seat chart, computed at build time.
  *
- * Seats sit on concentric arcs. Each row gets seats in proportion to its
- * length, so spacing stays even. Seats are then ordered by angle, left to
- * right, so that filling them in order gives each group a wedge. With an odd
- * number of seats the middle seat sits exactly on the vertical centre line,
- * which is where a majority line belongs.
+ * Seats sit on concentric arcs. Each row gets seats in proportion to its length, so spacing stays
+ * even. Seats are then ordered by angle, left to right, so that filling them in order gives each
+ * group a wedge. With an odd number of seats the middle seat sits exactly on the vertical centre
+ * line, which is where a majority line belongs.
  */
 
 export interface Seat {

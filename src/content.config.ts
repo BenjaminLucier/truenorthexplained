@@ -168,8 +168,8 @@ const glossary = defineCollection({
 				.string()
 				.refine((slug) => hasEntity(`term:${slug}`), { message: "No glossary term with this slug" })
 				.optional(),
-			// The pages that explain the term, in order: a site path, or { page, label } when the
-			// link text isn't the page's title.
+			// The pages that explain the term, in order: a site path, or { page, label } when the link
+			// text isn't the page's title.
 			see: z
 				.array(z.union([sitePath, z.object({ page: sitePath, label: z.string().min(1) }).strict()]))
 				.optional(),

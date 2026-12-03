@@ -1,6 +1,6 @@
 /**
- * `pnpm data:treaties`: download Crown–Indigenous Relations and Northern
- * Affairs Canada's treaty boundaries and build the TopoJSON the treaty map uses.
+ * `pnpm data:treaties`: download Crown–Indigenous Relations and Northern Affairs Canada's treaty
+ * boundaries and build the TopoJSON the treaty map uses.
  *
  *   src/data/geo/treaties.topo.json   (+ .meta.json)
  *     treaties   one feature per treaty (historic, pre-1975, and modern,
@@ -9,16 +9,14 @@
  *     outside    land not inside any historic treaty area, for the map's
  *                "not covered by a historic treaty" layer
  *
- * Sources (Open Government Licence – Canada): the "Historic treaties" and
- * "Modern treaties" datasets on open.canada.ca, read from their ArcGIS REST
- * distributions on geo.sac-isc.gc.ca. Each feature is requested on its own
- * with a 250 m server-side generalization, so no request is large.
+ * Sources (Open Government Licence – Canada): the "Historic treaties" and "Modern treaties"
+ * datasets on open.canada.ca, read from their ArcGIS REST distributions on geo.sac-isc.gc.ca. Each
+ * feature is requested on its own with a 250 m server-side generalization, so no request is large.
  *
- * The boundary data has a name, a short type and an id for each area, nothing
- * more. The map also shows who the parties were and links to a CIRNAC page,
- * so this script carries a small annotation table (ANNOTATIONS below), written
- * from CIRNAC's treaty pages. The script fails if a feature has no annotation
- * or an annotation matches no feature, so a change upstream can't slip by.
+ * The boundary data has a name, a short type and an id for each area, nothing more. The map also
+ * shows who the parties were and links to a CIRNAC page, so this script carries a small annotation
+ * table (ANNOTATIONS below), written from CIRNAC's treaty pages. The script fails if a feature has
+ * no annotation or an annotation matches no feature, so a change upstream can't slip by.
  *
  * Downloads go to a temporary folder (or GEO_CACHE=<dir> to keep them).
  */
@@ -508,12 +506,12 @@ try {
 	const unused = Object.keys(ANNOTATIONS).filter((t) => !seenTags.has(t));
 	if (unused.length) throw new Error(`Annotations match no feature: ${unused.join(", ")}`);
 
-	// Mapshaper's polygon tools build one planar topology per layer, which
-	// hands overlapping areas to just one feature, and treaties overlap (modern
-	// treaties sit inside historic ones). So each treaty is processed on its own.
+	// Mapshaper's polygon tools build one planar topology per layer, which hands overlapping areas to
+	// just one feature, and treaties overlap (modern treaties sit inside historic ones). So each
+	// treaty is processed on its own.
 	const land3347 = join(tmp, "land-3347.json");
-	// The province map's own land outline (already simplified), so treaty
-	// coastlines line up with the provinces drawn on top.
+	// The province map's own land outline (already simplified), so treaty coastlines line up with the
+	// provinces drawn on top.
 	await ms(
 		`-i "${resolve(OUT, "provinces.topo.json")}" name=land -dissolve2 -proj EPSG:3347 -o "${land3347}" format=geojson`,
 	);
@@ -537,8 +535,8 @@ try {
 		const src = join(tmp, `t-${id}.json`);
 		const dst = join(tmp, `t-${id}.out.json`);
 		await writeFile(src, JSON.stringify({ type: "FeatureCollection", features: parts }));
-		// Islands under 20 km² vanish at this scale, but a treaty that is small
-		// overall (a few reserves or a community) keeps its pieces and its detail.
+		// Islands under 20 km² vanish at this scale, but a treaty that is small overall (a few reserves
+		// or a community) keeps its pieces and its detail.
 		const area = Math.max(
 			...parts.flatMap((f) => polys(f.geometry as Geom).map((p) => ringArea(p[0]!))),
 		);

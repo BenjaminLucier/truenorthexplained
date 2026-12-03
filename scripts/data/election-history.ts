@@ -1,25 +1,21 @@
 /**
  * `pnpm data:election-history`: every federal general election since 1867.
  *
- *   src/data/elections/history.json
+ * src/data/elections/history.json
  *
- * For each election: date, House size, seats and vote share by party family,
- * the main parties' own results, turnout, the government that resulted
- * (party, prime minister, majority or minority) and the number of women
- * elected.
+ * For each election: date, House size, seats and vote share by party family, the main parties' own
+ * results, turnout, the government that resulted (party, prime minister, majority or minority) and
+ * the number of women elected.
  *
  * Sources:
- * - Elections Canada, "Voter Turnout at Federal Elections and Referendums":
- *   dates, electors, ballots cast and turnout (fetched live); and "A History
- *   of the Vote in Canada", which each milestone in who could vote is
- *   checked against.
- * - English Wikipedia (CC BY-SA 4.0), from the grounding corpus
- *   (grounding/wikipedia/*.wiki, listed in grounding/sources.yaml):
- *   "List of Canadian federal elections" (seats by party family, prime
- *   minister), each election's own page (infobox: party results and vote
- *   shares) and "List of women elected to Canadian Parliament" (women elected).
- *   The script refreshes the corpus first through the grounding script's
- *   Wikipedia step; pass --offline to use the pages already on disk.
+ * - Elections Canada, "Voter Turnout at Federal Elections and Referendums": dates, electors,
+ *   ballots cast and turnout (fetched live); and "A History of the Vote in Canada", which each
+ *   milestone in who could vote is checked against.
+ * - English Wikipedia (CC BY-SA 4.0), from the grounding corpus (grounding/wikipedia/*.wiki, listed
+ *   in grounding/sources.yaml): "List of Canadian federal elections" (seats by party family, prime
+ *   minister), each election's own page (infobox: party results and vote shares) and "List of women
+ *   elected to Canadian Parliament" (women elected). The script refreshes the corpus first through
+ *   the grounding script's Wikipedia step; pass --offline to use the pages already on disk.
  *
  * Party families are defined in src/lib/party-families.ts.
  *
@@ -269,11 +265,10 @@ if (listRows.length !== 45)
 	fail(`List of Canadian federal elections: expected 45 rows, found ${listRows.length}`);
 
 /**
- * Where the list table's columns go. The list groups some allied or
- * predecessor parties into the main columns as "+N" (or, for the Bloc and
- * NDP columns, in earlier years); we regroup them by our own families (see
- * src/lib/party-families.ts). Each "+N" is assigned by year so that a new
- * one fails the script instead of being guessed.
+ * Where the list table's columns go. The list groups some allied or predecessor parties into the
+ * main columns as "+N" (or, for the Bloc and NDP columns, in earlier years); we regroup them by our
+ * own families (see src/lib/party-families.ts). Each "+N" is assigned by year so that a new one
+ * fails the script instead of being guessed.
  */
 const LIB_EXTRA: Record<number, { family: FederalFamily; who: string }> = {
 	1926: { family: "progressive", who: "Liberal-Progressive" },
@@ -449,9 +444,9 @@ const NOTES: Record<number, string> = {
 // Build.
 
 /**
- * Small disagreements between two Wikipedia tables (a seat or two, usually an
- * MP whose label differs between sources) are recorded in `_meta.notes`; the
- * list's figure is used. Anything bigger fails the run.
+ * Small disagreements between two Wikipedia tables (a seat or two, usually an MP whose label
+ * differs between sources) are recorded in `_meta.notes`; the list's figure is used. Anything
+ * bigger fails the run.
  */
 const discrepancies: string[] = [];
 function disagree(year: number, what: string, size: number) {
@@ -644,7 +639,8 @@ for (const [i, row] of listRows.entries()) {
 			`${row.year}: ${after.pm.name}'s party family is ${pmFam}, the list's government is ${gov.family}`,
 		);
 
-	// Turnout cross-check. A bigger gap is allowed only where Elections Canada explains it in a footnote.
+	// Turnout cross-check. A bigger gap is allowed only where Elections Canada explains it in a
+	// footnote.
 	if (Math.abs(ecRow.turnout - row.turnout) > 1.5) {
 		if (!ecRow.turnoutNote)
 			fail(
@@ -661,9 +657,9 @@ for (const [i, row] of listRows.entries()) {
 	const w = row.year < 1921 ? 0 : womenElected(row.year, ecRow.date);
 	if (w > house) fail(`${row.year}: ${w} women elected in a House of ${house}`);
 
-	// Seats in the House, filled or not. Only 1867 differs: Kamouraska's election
-	// was called off, so the list counts the 180 members returned. The article
-	// gives the size of the first House; check it is one more.
+	// Seats in the House, filled or not. Only 1867 differs: Kamouraska's election was called off, so
+	// the list counts the 180 members returned. The article gives the size of the first House; check
+	// it is one more.
 	let seatsInHouse = house;
 	if (row.year === 1867) {
 		const first = /there were (\d+) MPs in the first House of Commons/.exec(

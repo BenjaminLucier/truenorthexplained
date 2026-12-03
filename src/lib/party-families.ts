@@ -1,11 +1,11 @@
 /**
- * Party families for the historical charts: how 150 years of federal and
- * provincial parties map onto a handful of colours. Pure constants, shared by
- * the data scripts (scripts/data/election-history.ts, scripts/data/premiers.ts)
- * and the widgets, so a party is classified the same way everywhere.
+ * Party families for the historical charts: how 150 years of federal and provincial parties map
+ * onto a handful of colours. Pure constants, shared by the data scripts
+ * (scripts/data/election-history.ts, scripts/data/premiers.ts) and the widgets, so a party is
+ * classified the same way everywhere.
  *
- * Each family's colour is a design token in src/styles/global.css (data
- * colours section), with a light and a dark value.
+ * Each family's colour is a design token in src/styles/global.css (data colours section), with a
+ * light and a dark value.
  */
 
 // ---------------------------------------------------------------------------
@@ -37,25 +37,22 @@ export interface FamilyInfo {
  * Federal families, in stacking order (bottom to top in the seat chart).
  *
  * Choices, documented on the page too:
- * - Conservative family: the Conservative and Liberal-Conservative parties
- *   (1867–1942), the Unionists (1917), the National Government label (1940),
- *   the Progressive Conservatives (1942–2003), Reform (1987–2000), the
- *   Canadian Alliance (2000–2003) and today's Conservative Party (2003–).
- *   Same rule as the prime-ministers data (scripts/grounding/wikidata.ts),
- *   extended to Reform and the Alliance, which merged with the PCs in 2003.
- * - Liberal family: the Liberal Party itself, including the anti-conscription
- *   Laurier Liberals of 1917. Liberal-Progressives (1926–1953) go with the
- *   Progressives, the movement they came from, and the Independent Liberals
- *   elected in 1945 go with "other", so the Liberal bar is always the party's
- *   own seats and can be read against the majority line.
- * - Progressive family: the Progressive Party, United Farmers MPs and
- *   Liberal-Progressives.
- * - Social Credit family: Social Credit, New Democracy (its 1940 label) and the
- *   Ralliement créditiste.
- * - CCF/NDP family: the Co-operative Commonwealth Federation (1932–1961) and
- *   the New Democratic Party. Earlier Labour MPs count as "other".
- * - Bloc Québécois (1991–). The Anti-Confederation Party (1867) and the Bloc
- *   populaire (1945) count as "other".
+ * - Conservative family: the Conservative and Liberal-Conservative parties (1867–1942), the
+ *   Unionists (1917), the National Government label (1940), the Progressive Conservatives
+ *   (1942–2003), Reform (1987–2000), the Canadian Alliance (2000–2003) and today's Conservative
+ *   Party (2003–). Same rule as the prime-ministers data (scripts/grounding/wikidata.ts), extended
+ *   to Reform and the Alliance, which merged with the PCs in 2003.
+ * - Liberal family: the Liberal Party itself, including the anti-conscription Laurier Liberals
+ *   of 1917. Liberal-Progressives (1926–1953) go with the Progressives, the movement they came
+ *   from, and the Independent Liberals elected in 1945 go with "other", so the Liberal bar is
+ *   always the party's own seats and can be read against the majority line.
+ * - Progressive family: the Progressive Party, United Farmers MPs and Liberal-Progressives.
+ * - Social Credit family: Social Credit, New Democracy (its 1940 label) and the Ralliement
+ *   créditiste.
+ * - CCF/NDP family: the Co-operative Commonwealth Federation (1932–1961) and the New Democratic
+ *   Party. Earlier Labour MPs count as "other".
+ * - Bloc Québécois (1991–). The Anti-Confederation Party (1867) and the Bloc populaire (1945) count
+ *   as "other".
  */
 export const FEDERAL: Record<FederalFamily, FamilyInfo> = {
 	lpc: { label: "Liberal", covers: "Liberal Party", color: "var(--tn-party-lpc)" },
@@ -91,9 +88,9 @@ export const FEDERAL: Record<FederalFamily, FamilyInfo> = {
 };
 
 /**
- * Party keys used by Wikipedia's {{Canadian party colour|CA|<key>}} template
- * in election infoboxes, mapped to a display name and a family. An unknown key
- * fails the data script, so a new party is always classified on purpose.
+ * Party keys used by Wikipedia's {{Canadian party colour|CA|<key>}} template in election infoboxes,
+ * mapped to a display name and a family. An unknown key fails the data script, so a new party is
+ * always classified on purpose.
  */
 export const FEDERAL_PARTY_KEYS: Record<string, { name: string; family: FederalFamily }> = {
 	Liberal: { name: "Liberal", family: "lpc" },
@@ -145,35 +142,30 @@ export const PROVINCIAL_FAMILIES = [
 export type ProvincialFamily = (typeof PROVINCIAL_FAMILIES)[number];
 
 /**
- * Provincial parties are separate organizations from the federal ones, even
- * when they share a name, so the families describe where a party sits rather
- * than who it's affiliated with:
+ * Provincial parties are separate organizations from the federal ones, even when they share a name,
+ * so the families describe where a party sits rather than who it's affiliated with:
  *
- * - Liberal: each province's Liberal party, until 1991 in British Columbia
- *   (see coalition).
- * - Conservative: Conservative, Liberal-Conservative and Progressive
- *   Conservative parties, Alberta's United Conservative Party (the 2017 merger
- *   of the PCs and Wildrose) and the Yukon Party (the Yukon PCs, renamed in
- *   1991).
- * - Centre-right coalition: parties built to unite the centre-right against
- *   the NDP that aren't the old Conservative party: the BC Liberals (from 1991,
- *   when the party was rebuilt as a free-enterprise coalition; renamed BC
- *   United in 2023) and the Saskatchewan Party (founded 1997 by PC and Liberal
- *   MLAs).
- * - Farmer / Progressive: the United Farmers of Ontario and of Alberta, and
- *   Manitoba's Progressives and Liberal-Progressives.
+ * - Liberal: each province's Liberal party, until 1991 in British Columbia (see coalition).
+ * - Conservative: Conservative, Liberal-Conservative and Progressive Conservative parties,
+ *   Alberta's United Conservative Party (the 2017 merger of the PCs and Wildrose) and the Yukon
+ *   Party (the Yukon PCs, renamed in 1991).
+ * - Centre-right coalition: parties built to unite the centre-right against the NDP that aren't the
+ *   old Conservative party: the BC Liberals (from 1991, when the party was rebuilt as a
+ *   free-enterprise coalition; renamed BC United in 2023) and the Saskatchewan Party (founded 1997
+ *   by PC and Liberal MLAs).
+ * - Farmer / Progressive: the United Farmers of Ontario and of Alberta, and Manitoba's Progressives
+ *   and Liberal-Progressives.
  * - Social Credit: Alberta and British Columbia Social Credit.
  * - CCF/NDP: the CCF and the NDP.
- * - Sovereigntist: the Parti Québécois, coloured like the Bloc Québécois,
- *   which the PQ helped found.
- * - Quebec autonomist: the Union Nationale (1935–1989) and the Coalition
- *   Avenir Québec (2011–), nationalist parties of the centre-right that seek
- *   more powers for Quebec within Canada.
- * - Non-partisan: consensus government (Northwest Territories since 1905 in
- *   practice, Nunavut) and the years before party lines formed (British
- *   Columbia before 1903, the North-West Territories before 1905).
- * - Other: Confederation-era governments that predate the party system: New
- *   Brunswick's pro-Confederation coalition and Nova Scotia's Anti-Confederates.
+ * - Sovereigntist: the Parti Québécois, coloured like the Bloc Québécois, which the PQ helped
+ *   found.
+ * - Quebec autonomist: the Union Nationale (1935–1989) and the Coalition Avenir Québec (2011–),
+ *   nationalist parties of the centre-right that seek more powers for Quebec within Canada.
+ * - Non-partisan: consensus government (Northwest Territories since 1905 in practice, Nunavut) and
+ *   the years before party lines formed (British Columbia before 1903, the North-West Territories
+ *   before 1905).
+ * - Other: Confederation-era governments that predate the party system: New Brunswick's
+ *   pro-Confederation coalition and Nova Scotia's Anti-Confederates.
  */
 export const PROVINCIAL: Record<ProvincialFamily, FamilyInfo> = {
 	lpc: { label: "Liberal", covers: "Provincial Liberal parties", color: "var(--tn-party-lpc)" },

@@ -1,13 +1,12 @@
 /**
- * Facts in markdown: `{{commons.seats}}` and `{{commons.seats|raw}}` in text
- * become the value from src/lib/facts.ts.
+ * Facts in markdown: `{{commons.seats}}` and `{{commons.seats|raw}}` in text become the value from
+ * src/lib/facts.ts.
  *
- * Runs first in the plugin list (astro.config.ts), so Mermaid sources see the
- * resolved text: the diagram's id hash is computed from what is drawn. Inline
- * code and non-Mermaid code blocks are left alone, so pages can show the
- * syntax itself. Placeholders in headings aren't supported: `{…}` after a
- * heading is read as attributes. In Mermaid, `{{…}}` always means a fact, so
- * hexagon nodes (`A{{text}}`) can't be used.
+ * Runs first in the plugin list (astro.config.ts), so Mermaid sources see the resolved text: the
+ * diagram's id hash is computed from what is drawn. Inline code and non-Mermaid code blocks are
+ * left alone, so pages can show the syntax itself. Placeholders in headings aren't supported: `{…}`
+ * after a heading is read as attributes. In Mermaid, `{{…}}` always means a fact, so hexagon nodes
+ * (`A{{text}}`) can't be used.
  *
  * An unknown key fails the build, naming the file.
  */

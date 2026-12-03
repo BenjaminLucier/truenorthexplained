@@ -1,8 +1,8 @@
 /**
  * Typed access to src/data/portraits.json, written by `pnpm data:portraits`
- * (scripts/data/portraits.ts): photo credits keyed by Wikidata QID, the
- * current Supreme Court bench, and which Wikidata person holds each seat.
- * The images themselves are public/portraits/<qid>-96.webp and -240.webp.
+ * (scripts/data/portraits.ts): photo credits keyed by Wikidata QID, the current Supreme Court
+ * bench, and which Wikidata person holds each seat. The images themselves are
+ * public/portraits/<qid>-96.webp and -240.webp.
  */
 import data from "../data/portraits.json";
 import type { DatasetMeta } from "./reference";

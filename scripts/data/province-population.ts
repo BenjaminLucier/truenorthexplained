@@ -1,11 +1,10 @@
 /**
- * Population of each province at the latest general census, from Statistics Canada
- * table 98-10-0001-01. Used by the amending-formula widget: the 7/50 rule counts
- * "at least fifty per cent of the population of all the provinces" according to
- * "the then latest general census" (Constitution Act, 1982, s. 38(1)(b)).
+ * Population of each province at the latest general census, from Statistics Canada table
+ * 98-10-0001-01. Used by the amending-formula widget: the 7/50 rule counts "at least fifty per cent
+ * of the population of all the provinces" according to "the then latest general census"
+ * (Constitution Act, 1982, s. 38(1)(b)).
  *
- * Run: pnpm data:population
- * Writes: src/data/population/census-2021.json
+ * Run: pnpm data:population Writes: src/data/population/census-2021.json
  */
 import { mkdir, writeFile } from "node:fs/promises";
 import { parse } from "csv-parse/sync";

@@ -1,8 +1,7 @@
 /**
- * The `facts` and `entityLinks` hast plugins (src/plugins/), run through
- * Sätteri with the site's markdown features, and inlineMarkdown() which wraps
- * them for one-line YAML text. Uses the real registry, with stable historical
- * ids only.
+ * The `facts` and `entityLinks` hast plugins (src/plugins/), run through Sätteri with the site's
+ * markdown features, and inlineMarkdown() which wraps them for one-line YAML text. Uses the real
+ * registry, with stable historical ids only.
  */
 import { markdownToHtml } from "satteri";
 import { describe, expect, it } from "vitest";

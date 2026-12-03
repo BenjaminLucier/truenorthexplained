@@ -1,16 +1,15 @@
 /**
  * `pnpm sources`: every external link the site cites (src/lib/sources.ts).
  *
- *   pnpm sources                     counts by host
- *   pnpm sources --list              every link and where it's cited
- *   pnpm sources --check             fetch each link and report what isn't ok
- *   pnpm sources --check --host canada.ca,parl.ca   only these hosts (suffix match)
- *   pnpm sources --check --json      machine-readable results on stdout
+ * pnpm sources                     counts by host pnpm sources --list              every link and
+ * where it's cited pnpm sources --check             fetch each link and report what isn't ok pnpm
+ * sources --check --host canada.ca,parl.ca   only these hosts (suffix match) pnpm sources --check
+ * --json      machine-readable results on stdout
  *
- * Checking is polite: one generic User-Agent, at most 8 requests in flight and
- * 2 per host, HEAD first and GET when HEAD isn't allowed. Hosts known to block
- * automated requests (BLOCKING_HOSTS) are not fetched at all; they're listed
- * for a person to check in a browser. Never work around a bot check.
+ * Checking is polite: one generic User-Agent, at most 8 requests in flight and 2 per host, HEAD
+ * first and GET when HEAD isn't allowed. Hosts known to block automated requests (BLOCKING_HOSTS)
+ * are not fetched at all; they're listed for a person to check in a browser. Never work around a
+ * bot check.
  *
  * Exits 0 unless --strict is given and something is broken.
  */
@@ -64,8 +63,8 @@ async function check(link: SourceLink): Promise<Result> {
 			error: "host blocks automated checks; check in a browser",
 		};
 	try {
-		// Many servers answer HEAD wrongly (405, 403, 404, 5xx, even a redirect
-		// loop); GET is the real answer.
+		// Many servers answer HEAD wrongly (405, 403, 404, 5xx, even a redirect loop); GET is the real
+		// answer.
 		const head = await fetchOnce(link.url, "HEAD").catch(() => undefined);
 		const r = head && head.code < 400 ? head : await fetchOnce(link.url, "GET");
 		return {

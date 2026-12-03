@@ -1,11 +1,10 @@
 /**
- * Glossary definitions (Astro side), from the `glossary` collection: one file
- * per term in content/glossary/<slug>.en.md (see src/lib/glossary-terms.ts and
- * ARCHITECTURE.md, "Glossary"). Used by the popovers on content pages and by
- * the A–Z list on /glossary (src/widgets/glossary).
+ * Glossary definitions (Astro side), from the `glossary` collection: one file per term in
+ * content/glossary/<slug>.en.md (see src/lib/glossary-terms.ts and ARCHITECTURE.md, "Glossary").
+ * Used by the popovers on content pages and by the A–Z list on /glossary (src/widgets/glossary).
  *
- * An alias entry (`alias_of`) has no definition of its own: the popover shows
- * the target's, and the A–Z list shows "See <target>".
+ * An alias entry (`alias_of`) has no definition of its own: the popover shows the target's, and the
+ * A–Z list shows "See <target>".
  */
 import { type CollectionEntry, getCollection } from "astro:content";
 import { compareTerms, displayTerm, letterOf } from "./glossary-terms";

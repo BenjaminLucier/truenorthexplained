@@ -1,7 +1,7 @@
 /**
- * The glossary: definition popovers on content pages, the `/glossary#slug`
- * anchors every glossary link relies on, the filter box and search.
- * Like interactions.spec.ts, every test also fails on console errors and bad requests.
+ * The glossary: definition popovers on content pages, the `/glossary#slug` anchors every glossary
+ * link relies on, the filter box and search. Like interactions.spec.ts, every test also fails on
+ * console errors and bad requests.
  */
 import { readdirSync } from "node:fs";
 import { join } from "node:path";
@@ -120,7 +120,8 @@ test("glossary filter narrows the list and Escape clears it", async ({ page }) =
 test("search finds a word that only the glossary uses", async ({ page }) => {
 	await page.goto("/");
 	await page.locator("[data-search-open]:visible").first().click();
-	// "Fourteen" appears only in the definition of "Douglas Treaties" (the glossary widget's content).
+	// "Fourteen" appears only in the definition of "Douglas Treaties" (the glossary widget's
+	// content).
 	await page.locator("#search-input").fill("fourteen");
 	const results = page.locator("#search-results [role=option] a");
 	await expect(results.first()).toBeVisible();

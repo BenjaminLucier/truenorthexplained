@@ -1,12 +1,10 @@
 /**
- * Backlinks and related pages (Astro side). See ARCHITECTURE.md, "Backlinks
- * and related pages".
+ * Backlinks and related pages (Astro side). See ARCHITECTURE.md, "Backlinks and related pages".
  *
- * One index per build, from every page's `about` front matter and the
- * `data-entity` attributes the entityLinks plugin puts in its rendered HTML.
- * In dev it is rebuilt on each call, so edits show up (it's cheap: one regex
- * pass over the rendered pages). The ranking itself is the pure rankRelated()
- * in src/lib/related.ts.
+ * One index per build, from every page's `about` front matter and the `data-entity` attributes the
+ * entityLinks plugin puts in its rendered HTML. In dev it is rebuilt on each call, so edits show up
+ * (it's cheap: one regex pass over the rendered pages). The ranking itself is the pure
+ * rankRelated() in src/lib/related.ts.
  */
 import {
 	allEntities,
@@ -69,8 +67,8 @@ async function buildIndex(): Promise<SemanticIndex> {
 		aboutOrHome.set(page.id, [...(page.data.about ?? [])]);
 		const html = page.rendered?.html ?? "";
 		links.set(page.id, linkedEntityIds(html));
-		// A placeholder the facts plugin couldn't see (split across nodes, say) would
-		// otherwise reach readers as "{{…}}". Code is allowed to show the syntax.
+		// A placeholder the facts plugin couldn't see (split across nodes, say) would otherwise reach
+		// readers as "{{…}}". Code is allowed to show the syntax.
 		const leftover = html.replace(/<code\b[\s\S]*?<\/code>/g, "").match(/\{\{[^{}\n]*\}\}/);
 		if (leftover)
 			throw new Error(
@@ -100,9 +98,8 @@ export async function pagesAbout(id: string): Promise<Page[]> {
 }
 
 /**
- * What refers to an entity: pages that link to it (`data-entity`, or a plain
- * `/glossary#slug` link for a term), and other
- * entities that list it in `people`, `entities` or `sections` (so timeline
+ * What refers to an entity: pages that link to it (`data-entity`, or a plain `/glossary#slug` link
+ * for a term), and other entities that list it in `people`, `entities` or `sections` (so timeline
  * events naming a person or a case count; see also eventsFor()).
  */
 export async function mentions(id: string): Promise<{ pages: Page[]; entities: Entity[] }> {
@@ -123,10 +120,10 @@ export async function mentions(id: string): Promise<{ pages: Page[]; entities: E
 }
 
 /**
- * Timeline events that mention an entity or a page, in date order. For an entity id
- * (`person:…`, `case:…`): events that list it in `people` or `entities`. For a page id
- * (`learn/crown/reserve-powers`): events that list the page in `pages`. Synchronous:
- * events are read from the registry, not from rendered pages.
+ * Timeline events that mention an entity or a page, in date order. For an entity id (`person:…`,
+ * `case:…`): events that list it in `people` or `entities`. For a page id
+ * (`learn/crown/reserve-powers`): events that list the page in `pages`. Synchronous: events are
+ * read from the registry, not from rendered pages.
  */
 export function eventsFor(entityOrPageId: string): Event[] {
 	if (ENTITY_ID_RE.test(entityOrPageId)) getEntity(entityOrPageId);
@@ -144,11 +141,10 @@ export interface RelatedPage {
 }
 
 /**
- * Pages related to this one: pages about the entities it links to, then pages
- * that share or link to what it's about. A page counts as "about" the entities
- * in its `about` front matter and the entities whose home is on it. Leaves out
- * the page itself, hub pages, its module's main page and its neighbours in the
- * reading order (already linked from the page). Hub pages get no suggestions.
+ * Pages related to this one: pages about the entities it links to, then pages that share or link to
+ * what it's about. A page counts as "about" the entities in its `about` front matter and the
+ * entities whose home is on it. Leaves out the page itself, hub pages, its module's main page and
+ * its neighbours in the reading order (already linked from the page). Hub pages get no suggestions.
  */
 export async function relatedPages(page: Page, limit = 4): Promise<RelatedPage[]> {
 	const idx = await index();

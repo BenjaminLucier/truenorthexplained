@@ -1,15 +1,15 @@
 /**
  * Every external link the site cites, and where it's cited.
  *
- * `pnpm sources` (scripts/sources.ts) lists them and, with `--check`, fetches
- * each one. The collection here is pure file reading so it can be tested:
+ * `pnpm sources` (scripts/sources.ts) lists them and, with `--check`, fetches each one. The
+ * collection here is pure file reading so it can be tested:
  *
  * - markdown links `[text](https://…)` in content/**\/*.md, with line numbers
- * - any http(s) URL in content/facts.yaml and content/entities/*.yaml
- *   (`url:` fields, `sources:` lists, and URLs inside `source:` strings)
+ * - any http(s) URL in content/facts.yaml and content/entities/*.yaml (`url:` fields, `sources:`
+ *   lists, and URLs inside `source:` strings)
  *
- * A link marked `<!-- unverified link -->` on the same line is flagged, so a
- * check that now succeeds can drop the marker.
+ * A link marked `<!-- unverified link -->` on the same line is flagged, so a check that now
+ * succeeds can drop the marker.
  */
 import { readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -93,9 +93,9 @@ export function collectSources(root = projectRoot()): SourceLink[] {
 }
 
 /**
- * Hosts that refuse automated requests (403, a bot challenge or a CAPTCHA).
- * Their links are reported as "blocked", for a person to check in a browser,
- * never retried another way. Keep in step with STYLE.md, "Sources".
+ * Hosts that refuse automated requests (403, a bot challenge or a CAPTCHA). Their links are
+ * reported as "blocked", for a person to check in a browser, never retried another way. Keep in
+ * step with STYLE.md, "Sources".
  */
 export const BLOCKING_HOSTS = [
 	"lop.parl.ca",
@@ -114,9 +114,8 @@ export const BLOCKING_HOSTS = [
 export type CheckStatus = "ok" | "moved" | "broken" | "blocked" | "error";
 
 /**
- * Sorts one fetch result. `finalUrl` is where redirects ended; a redirect to
- * another path (not just http→https or a trailing slash) is "moved", since the
- * cited page may no longer say what it said.
+ * Sorts one fetch result. `finalUrl` is where redirects ended; a redirect to another path (not just
+ * http→https or a trailing slash) is "moved", since the cited page may no longer say what it said.
  */
 export function classify(url: string, status: number | null, finalUrl?: string): CheckStatus {
 	if (status === null) return "error";

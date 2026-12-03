@@ -5,8 +5,8 @@
  *   data-source="cases"   the cases in content/entities/cases.yaml whose home is on
  *                         the current page (the landmark-cases page)
  *
- * Pure functions: the registry lookups, page titles and the inline-markdown
- * renderer come in through `Lookup`, so tests can run them directly.
+ * Pure functions: the registry lookups, page titles and the inline-markdown renderer come in
+ * through `Lookup`, so tests can run them directly.
  */
 import type { Case, Entity, Era, Event } from "~/lib/entities";
 import {
@@ -53,8 +53,8 @@ const escapeHtml = (s: string) =>
 const pathOf = (href: string) => href.replace(/[#?].*$/, "").replace(/(.)\/$/, "$1");
 
 /**
- * The id an era heading had when the eras were `## Era` headings in the markdown
- * ("Building the country (1867–1923)" → "building-the-country-18671923").
+ * The id an era heading had when the eras were `## Era` headings in the markdown ("Building the
+ * country (1867–1923)" → "building-the-country-18671923").
  */
 export function legacyEraId(title: string): string {
 	return title
@@ -65,8 +65,8 @@ export function legacyEraId(title: string): string {
 }
 
 /**
- * Group keys for an event: its module (explicit, else the first `/learn/…` page),
- * then the module (or "provinces") of every page it links to. The first sets the colour.
+ * Group keys for an event: its module (explicit, else the first `/learn/…` page), then the module
+ * (or "provinces") of every page it links to. The first sets the colour.
  */
 export function eventGroups(e: Pick<Event, "module" | "pages">): string[] {
 	const fromPages = e.pages.map((p) => groupForHref(p.page)).filter((g): g is string => !!g);
@@ -114,9 +114,9 @@ export function eventItem(e: Event, look: Lookup): TimelineEvent {
 }
 
 /**
- * Events grouped into their eras (in the order of `eras`, empty eras left out), sorted
- * by year, keeping file order within a year. Each card also carries the anchor it had
- * when the timeline was a markdown list (anchorBase of its text), so old links work.
+ * Events grouped into their eras (in the order of `eras`, empty eras left out), sorted by year,
+ * keeping file order within a year. Each card also carries the anchor it had when the timeline was
+ * a markdown list (anchorBase of its text), so old links work.
  */
 export function eventEras(events: Event[], eras: Era[], look: Lookup): TimelineEra[] {
 	const out: TimelineEra[] = eras.map((era) => {
@@ -139,9 +139,9 @@ export function eventEras(events: Event[], eras: Era[], look: Lookup): TimelineE
 }
 
 /**
- * Cases as timeline cards: the case name (linking to its write-up, a `#id` link when
- * that is on `pagePath`), its holding, and its `tag` for the Charter grouping. Ids are
- * derived as for table rows (`event-1986-r-v-oakes`), as when the cases were a table.
+ * Cases as timeline cards: the case name (linking to its write-up, a `#id` link when that is on
+ * `pagePath`), its holding, and its `tag` for the Charter grouping. Ids are derived as for table
+ * rows (`event-1986-r-v-oakes`), as when the cases were a table.
  */
 export function caseEras(cases: Case[], look: Lookup, pagePath: string): TimelineEra[] {
 	const here = pathOf(pagePath);

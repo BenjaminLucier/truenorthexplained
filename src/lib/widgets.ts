@@ -7,9 +7,9 @@
  *     <tn-widget name="power-sorter" data-set="federalism"></tn-widget>
  *
  * The page route splits the rendered HTML at each placeholder and renders
- * src/widgets/<name>/index.astro in its place, passing the other attributes
- * as string props (data-set="x" → set="x"). A placeholder can also wrap
- * markdown, which reaches the widget as rendered HTML in a `content` prop:
+ * src/widgets/<name>/index.astro in its place, passing the other attributes as string props
+ * (data-set="x" → set="x"). A placeholder can also wrap markdown, which reaches the widget as
+ * rendered HTML in a `content` prop:
  *
  *     <tn-widget name="timeline">
  *
@@ -19,10 +19,9 @@
  *
  *     </tn-widget>
  *
- * (Leave a blank line after the opening tag and before the closing one, so
- * the markdown inside is parsed.) Widgets are ordinary Astro
- * components, so they render real HTML at build time and add behaviour with
- * a <script> (usually a custom element).
+ * (Leave a blank line after the opening tag and before the closing one, so the markdown inside is
+ * parsed.) Widgets are ordinary Astro components, so they render real HTML at build time and add
+ * behaviour with a <script> (usually a custom element).
  */
 
 export type Chunk =

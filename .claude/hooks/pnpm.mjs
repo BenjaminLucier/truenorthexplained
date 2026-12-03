@@ -1,5 +1,5 @@
-// Runs a pnpm script from a Claude Code hook with the project's Node version
-// (.nvmrc via fnm when it's installed; otherwise whatever node is on PATH).
+// Runs a pnpm script from a Claude Code hook with the project's Node version (.nvmrc via fnm when
+// it's installed; otherwise whatever node is on PATH).
 import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";

@@ -1,11 +1,10 @@
 /**
- * The project root, for plain-Node modules that read files at build time
- * (src/lib/entities.ts, src/lib/facts.ts).
+ * The project root, for plain-Node modules that read files at build time (src/lib/entities.ts,
+ * src/lib/facts.ts).
  *
- * Those modules run from the Astro config, from tsx scripts, from vitest and,
- * bundled, from the prerender chunks under dist/. So rather than trusting one
- * relative path, walk up from this file (then from the working directory)
- * until a folder holds both package.json and content/.
+ * Those modules run from the Astro config, from tsx scripts, from vitest and, bundled, from the
+ * prerender chunks under dist/. So rather than trusting one relative path, walk up from this file
+ * (then from the working directory) until a folder holds both package.json and content/.
  */
 import { existsSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
@@ -40,9 +39,9 @@ export function projectRoot(): string {
 }
 
 /**
- * Points projectRoot() (and so every loader that reads through fromRoot) at
- * another folder, for tests with fixture data; no argument goes back to
- * finding the root as usual. Call resetEntities()/resetFacts() after it.
+ * Points projectRoot() (and so every loader that reads through fromRoot) at another folder, for
+ * tests with fixture data; no argument goes back to finding the root as usual. Call
+ * resetEntities()/resetFacts() after it.
  */
 export function setProjectRoot(dir?: string): void {
 	cached = dir === undefined ? undefined : resolve(dir);

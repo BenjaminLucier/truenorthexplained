@@ -275,8 +275,8 @@
 
       this.addEventListener("pointermove", (e) => {
         if (e.pointerType !== "mouse") {
-          // A finger or pen dragging across the chart (touch events stay
-          // targeted at the first element, so look under the point).
+          // A finger or pen dragging across the chart (touch events stay targeted at the first
+          // element, so look under the point).
           const stop = e.buttons ? stopAt(e.clientX, e.clientY) : null;
           if (stop) show(stop);
           return;
@@ -300,8 +300,8 @@
       const focus = (stop: Stop | undefined) => {
         if (!stop) return;
         for (const s of all) s.setAttribute("tabindex", s === stop ? "0" : "-1");
-        // A chart that scrolls sideways (a long timeline strip) brings the stop into
-        // view first, so the tooltip that focusing shows lands next to it.
+        // A chart that scrolls sideways (a long timeline strip) brings the stop into view first, so
+        // the tooltip that focusing shows lands next to it.
         for (let el = stop.parentElement; el && el !== this; el = el.parentElement) {
           if (el.scrollWidth <= el.clientWidth + 1) continue;
           const box = el.getBoundingClientRect();

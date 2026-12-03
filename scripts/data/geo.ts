@@ -1,30 +1,26 @@
 /**
- * `pnpm data:geo`: download boundary files and build
- * the TopoJSON the maps use.
+ * `pnpm data:geo`: download boundary files and build the TopoJSON the maps use.
  *
- *   src/data/geo/provinces.topo.json      13 provinces and territories (+ .meta.json)
- *   src/data/geo/ridings.topo.json        343 federal electoral districts (+ .meta.json)
+ * src/data/geo/provinces.topo.json      13 provinces and territories (+ .meta.json)
+ * src/data/geo/ridings.topo.json        343 federal electoral districts (+ .meta.json)
  *
  * Sources (all Open Government Licence – Canada):
  *
- * - Provinces: Statistics Canada's 2021 Census cartographic boundary file
- *   (lpr_000b21a, shoreline-clipped). If the shapefile has been downloaded by
- *   hand into data/lpr_000b21a_e/ (or GEO_PROVINCES points at a .shp), that
- *   official file is used. Otherwise it's read from Statistics Canada's own
- *   ArcGIS REST service for the same file. The zip downloads on www12.statcan.gc.ca sit
- *   behind a Cloudflare browser challenge that blocks scripts, while the REST
- *   service (listed on open.canada.ca as a distribution of the same dataset)
- *   doesn't. Each province is requested on its own with a 50 m server-side
- *   generalization, because the full-resolution Arctic geometry times out.
- * - Ridings: Elections Canada's boundary file for the 343 districts of the 2023
- *   Representation Order. Statistics Canada doesn't publish a 2023-order
- *   cartographic file outside www12, so the districts are clipped to the
- *   provinces' cartographic outline here, which gives the same shoreline-clipped
- *   result.
+ * - Provinces: Statistics Canada's 2021 Census cartographic boundary file (lpr_000b21a,
+ *   shoreline-clipped). If the shapefile has been downloaded by hand into data/lpr_000b21a_e/ (or
+ *   GEO_PROVINCES points at a .shp), that official file is used. Otherwise it's read from
+ *   Statistics Canada's own ArcGIS REST service for the same file. The zip downloads on
+ *   www12.statcan.gc.ca sit behind a Cloudflare browser challenge that blocks scripts, while the
+ *   REST service (listed on open.canada.ca as a distribution of the same dataset) doesn't. Each
+ *   province is requested on its own with a 50 m server-side generalization, because the
+ *   full-resolution Arctic geometry times out.
+ * - Ridings: Elections Canada's boundary file for the 343 districts of the 2023 Representation
+ *   Order. Statistics Canada doesn't publish a 2023-order cartographic file outside www12, so the
+ *   districts are clipped to the provinces' cartographic outline here, which gives the same
+ *   shoreline-clipped result.
  * - Population: Statistics Canada table 17-10-0009-01, quarterly estimates.
  *
- * Downloads go to a temporary folder, which is deleted afterwards. Only the
- * outputs are committed.
+ * Downloads go to a temporary folder, which is deleted afterwards. Only the outputs are committed.
  */
 import { mkdir, mkdtemp, readFile, rm, stat, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -126,11 +122,10 @@ try {
 
 	const slugMap = JSON.stringify(PROVINCES).replace(/"/g, "'");
 	const prOut = join(OUT, "provinces.topo.json");
-	// Islands and lakes under 150 km² vanish at this scale anyway. sliver-control=0
-	// makes the lake filter use plain area: the default shape-aware threshold
-	// treats Prince Edward Island's crescent as a sliver. (Snapping to
-	// repair the separately generalized borders does more harm than good: the
-	// borders already line up, and snapping merges nearby Arctic islands.)
+	// Islands and lakes under 150 km² vanish at this scale anyway. sliver-control=0 makes the lake
+	// filter use plain area: the default shape-aware threshold treats Prince Edward Island's crescent
+	// as a sliver. (Snapping to repair the separately generalized borders does more harm than good:
+	// the borders already line up, and snapping merges nearby Arctic islands.)
 	await ms(
 		[
 			`-i "${prRaw}" name=provinces`,
@@ -193,9 +188,8 @@ try {
 	const prj = shp.replace(/\.shp$/i, ".prj");
 
 	const ridingsOut = join(OUT, "ridings.topo.json");
-	// Pass 1: clip the districts (which extend over lakes and the sea) to the
-	// cartographic land outline. Both inputs are in Statistics Canada Lambert, so
-	// this happens in metres.
+	// Pass 1: clip the districts (which extend over lakes and the sea) to the cartographic land
+	// outline. Both inputs are in Statistics Canada Lambert, so this happens in metres.
 	const clipped = join(tmp, "ridings-clipped.shp");
 	await ms(
 		[
@@ -209,11 +203,10 @@ try {
 			`-o "${clipped}" target=ridings`,
 		].join(" "),
 	);
-	// Pass 2: simplify in proportion to each district's size. A downtown riding of
-	// a few km² keeps detail down to about 80 m for city insets, while Nunavut is
-	// simplified at 6 km. Islands smaller than 0.2% of their district (and under
-	// 2 km² everywhere) are dropped, which removes thousands of Arctic islets
-	// without touching any district's main area.
+	// Pass 2: simplify in proportion to each district's size. A downtown riding of a few km² keeps
+	// detail down to about 80 m for city insets, while Nunavut is simplified at 6 km. Islands smaller
+	// than 0.2% of their district (and under 2 km² everywhere) are dropped, which removes thousands
+	// of Arctic islets without touching any district's main area.
 	const interval = "Math.min(Math.max(Math.sqrt(ra) / 45, 80), 6000)";
 	await ms(
 		[

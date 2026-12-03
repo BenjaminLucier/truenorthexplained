@@ -1,6 +1,6 @@
 /**
- * Glossary term files: content/glossary/<slug>.en.md, one per term.
- * See ARCHITECTURE.md, "Glossary".
+ * Glossary term files: content/glossary/<slug>.en.md, one per term. See ARCHITECTURE.md,
+ * "Glossary".
  *
  *   ---
  *   term: Royal assent            # the term as shown (required)
@@ -12,12 +12,11 @@
  *       label: Consensus government            # isn't the page's title
  *   ---
  *
- *   The definition: one paragraph of normal markdown (entity links, {{facts}}).
+ * The definition: one paragraph of normal markdown (entity links, {{facts}}).
  *
- * Plain Node (node:fs and yaml, no `astro:` imports), like src/lib/entities.ts:
- * the entity registry reads term names from here, and scripts/validate.ts and
- * the unit tests use the parser and checks. On the Astro side the same files
- * are the `glossary` collection (src/content.config.ts).
+ * Plain Node (node:fs and yaml, no `astro:` imports), like src/lib/entities.ts: the entity registry
+ * reads term names from here, and scripts/validate.ts and the unit tests use the parser and checks.
+ * On the Astro side the same files are the `glossary` collection (src/content.config.ts).
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { parse } from "yaml";
@@ -143,9 +142,8 @@ export function parseTermFile(
 }
 
 /**
- * Checks across terms: duplicate slugs, `alias_of` pointing at a missing term
- * or at another alias, and (with `validPaths`, site paths without the leading
- * slash) `see` pages that don't exist.
+ * Checks across terms: duplicate slugs, `alias_of` pointing at a missing term or at another alias,
+ * and (with `validPaths`, site paths without the leading slash) `see` pages that don't exist.
  */
 export function checkTerms(terms: TermFile[], validPaths?: Set<string>): string[] {
 	const out: string[] = [];
@@ -213,10 +211,10 @@ const ABBREVIATIONS = new Set([
 ]);
 
 /**
- * The first sentence of a definition (inline markdown), for the term's entity
- * summary. A sentence ends at `.`, `!` or `?` (plus closing quotes, brackets or
- * emphasis) followed by a space and a capital, unless the word before the dot is
- * an abbreviation ("v.", "s.", "e.g.") or a single letter (an initial).
+ * The first sentence of a definition (inline markdown), for the term's entity summary. A sentence
+ * ends at `.`, `!` or `?` (plus closing quotes, brackets or emphasis) followed by a space and a
+ * capital, unless the word before the dot is an abbreviation ("v.", "s.", "e.g.") or a single
+ * letter (an initial).
  */
 export function firstSentence(markdown: string): string {
 	const text = markdown.replace(/\s+/g, " ").trim();
@@ -232,10 +230,9 @@ export function firstSentence(markdown: string): string {
 }
 
 /**
- * A term as displayed: straight quotes made typographic, as the markdown
- * renderer does for headings and definitions ("Prime Minister's Office" →
- * "Prime Minister’s Office"). The front matter keeps the plain text, which is
- * also the entity name.
+ * A term as displayed: straight quotes made typographic, as the markdown renderer does for headings
+ * and definitions ("Prime Minister's Office" → "Prime Minister’s Office"). The front matter keeps
+ * the plain text, which is also the entity name.
  */
 export const displayTerm = (term: string): string =>
 	term

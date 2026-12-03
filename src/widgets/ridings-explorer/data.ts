@@ -1,7 +1,7 @@
 /**
- * Build-time join of the 2025 results, the current House and the riding
- * geometry, shared by the ridings-explorer widget, the riding-share-map widget
- * and the static data endpoints in src/pages/data/.
+ * Build-time join of the 2025 results, the current House and the riding geometry, shared by the
+ * ridings-explorer widget, the riding-share-map widget and the static data endpoints in
+ * src/pages/data/.
  */
 import {
 	commons,
@@ -17,9 +17,9 @@ import { elected2025Qids, memberQids, photoCredit, portraitFor } from "~/lib/por
 export const ELECTION_DATE = "2025-04-28";
 
 /**
- * A person's portrait, from `pnpm data:portraits`: the files are
- * /portraits/<qid>-96.webp and -240.webp; `credit` is "Photo: <author>, <licence>".
- * Absent when there's no free photo, and the panel draws the empty portrait.
+ * A person's portrait, from `pnpm data:portraits`: the files are /portraits/<qid>-96.webp and
+ * -240.webp; `credit` is "Photo: <author>, <licence>". Absent when there's no free photo, and the
+ * panel draws the empty portrait.
  */
 export interface Photo {
 	qid: string;
@@ -58,8 +58,8 @@ export interface RidingResult {
 	electors: number;
 	validVotes: number;
 	/**
-	 * The winner's share of valid votes, unrounded (from the votes), so counts
-	 * against 40% and 50% are exact: Elections Canada's "50.0" can be 49.96.
+	 * The winner's share of valid votes, unrounded (from the votes), so counts against 40% and 50%
+	 * are exact: Elections Canada's "50.0" can be 49.96.
 	 */
 	winnerShare: number;
 	candidates: CandidateRow[];
@@ -85,10 +85,10 @@ function nowFor(fed: number, party: PartyKey): NowStatus | undefined {
 	if (vacant.has(fed)) return { kind: "vacant" };
 	const m = members.get(fed);
 	if (!m) return { kind: "vacant" };
-	// The House lists the start of each member's current membership. A later
-	// date means someone new won the seat; the same date with a new party means
-	// the member changed caucus. (Names are spelled differently between Elections
-	// Canada and the House, "Hon." and middle names, so they can't be compared.)
+	// The House lists the start of each member's current membership. A later date means someone new
+	// won the seat; the same date with a new party means the member changed caucus. (Names are
+	// spelled differently between Elections Canada and the House, "Hon." and middle names, so they
+	// can't be compared.)
 	const photo = photoOf(memberQids[String(fed)]);
 	if (m.since > ELECTION_DATE)
 		return { kind: "new", name: cleanName(m.name), party: m.party, since: m.since, photo };

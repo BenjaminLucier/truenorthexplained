@@ -71,7 +71,8 @@ const recent = elections.filter((e) => e.year >= 2004);
 const recentMin = recent.filter((e) => e.government.type === "minority").length;
 const lede = `Only the Liberals and Conservatives have ever formed a government. ${minorities.length} of ${n} elections left the winner short of a majority, and ${recentMin} of the ${recent.length} since 2004 did.`;
 
-// Annotations: the biggest majority, and each smaller family's best result where it took 15% of the seats or more.
+// Annotations: the biggest majority, and each smaller family's best result where it took 15% of the
+// seats or more.
 const biggest = elections.reduce((a, b) =>
 	b.government.seats / b.houseSize > a.government.seats / a.houseSize ? b : a,
 );

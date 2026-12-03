@@ -1,7 +1,7 @@
 /**
- * A minimal .xlsx reader: enough to pull numbers and labels out of a
- * government workbook without a spreadsheet library. An .xlsx file is a zip
- * of XML parts; this reads the shared strings and one worksheet into a grid.
+ * A minimal .xlsx reader: enough to pull numbers and labels out of a government workbook without a
+ * spreadsheet library. An .xlsx file is a zip of XML parts; this reads the shared strings and one
+ * worksheet into a grid.
  */
 import { strFromU8, unzipSync } from "fflate";
 

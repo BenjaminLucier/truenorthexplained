@@ -1,7 +1,6 @@
 /**
- * The facts registry (src/lib/facts.ts): formatting and placeholders, and
- * invariants between the facts and the datasets they come from. Facts are
- * added all the time, so no totals are pinned.
+ * The facts registry (src/lib/facts.ts): formatting and placeholders, and invariants between the
+ * facts and the datasets they come from. Facts are added all the time, so no totals are pinned.
  */
 import { describe, expect, it } from "vitest";
 import indigenous from "~/data/demographics/indigenous.json";

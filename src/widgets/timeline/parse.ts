@@ -1,12 +1,11 @@
 /**
- * Timeline data: the shapes the timeline widget renders, the table parser
- * (a markdown table wrapped by <tn-widget name="timeline">, as on the
- * notwithstanding-clause page) and the anchor ids.
+ * Timeline data: the shapes the timeline widget renders, the table parser (a markdown table wrapped
+ * by <tn-widget name="timeline">, as on the notwithstanding-clause page) and the anchor ids.
  *
  * The other sources (event and case entities) are mapped in ./entities.ts.
  *
- * A table: the first column is the year (a single year or a range like
- * 1982–1987); other columns are picked by their header text.
+ * A table: the first column is the year (a single year or a range like 1982–1987); other columns
+ * are picked by their header text.
  */
 
 export interface TimelineLink {
@@ -167,11 +166,11 @@ export function sortEras(eras: TimelineEra[]): TimelineEra[] {
 }
 
 /**
- * The readable anchor this widget has always derived for an event: "event-", its year
- * and a few words from its title, its tag or its text ("event-1986-r-v-oakes",
- * "event-2022-ontario"), before de-duplication (see uniqueIds). Table rows and cases
- * still use it as their id; for event entities it is kept as an extra anchor, because
- * the timeline used these ids before events had ids of their own.
+ * The readable anchor this widget has always derived for an event: "event-", its year and a few
+ * words from its title, its tag or its text ("event-1986-r-v-oakes", "event-2022-ontario"), before
+ * de-duplication (see uniqueIds). Table rows and cases still use it as their id; for event entities
+ * it is kept as an extra anchor, because the timeline used these ids before events had ids of their
+ * own.
  */
 export function anchorBase(e: {
 	year: number;
@@ -207,8 +206,8 @@ export function finish(eras: TimelineEra[]): TimelineEra[] {
 }
 
 /**
- * Charter grouping: sorts "s. 2(b), s. 33" style references into the parts of
- * the Charter they belong to.
+ * Charter grouping: sorts "s. 2(b), s. 33" style references into the parts of the Charter they
+ * belong to.
  */
 export const charterParts: { key: string; label: string; test: (n: number) => boolean }[] = [
 	{ key: "limits", label: "Reasonable limits (s. 1)", test: (n) => n === 1 },

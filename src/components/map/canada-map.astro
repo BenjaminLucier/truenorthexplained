@@ -170,15 +170,15 @@ if (bounds)
 		[width + 2, height + 2],
 	]);
 
-// A feature too small to survive rounding (a downtown riding on a national
-// map) is retried with more decimals, so every feature still gets a path.
+// A feature too small to survive rounding (a downtown riding on a national map) is retried with
+// more decimals, so every feature still gets a path.
 const paths = [0, 1, 2].map((extra) =>
 	pathData(projection, precision + extra, minArea / 4 ** extra, tolerance / 4 ** extra),
 );
 const path = (f: MapFeature) => paths.reduce((d, p) => d || p(f), "");
-// For an inset, a cheap pre-filter on a generously widened box (the view is a
-// projected rectangle, so it shows a little more than the lon/lat box near the
-// corners). The clip extent then drops anything that's still off-screen.
+// For an inset, a cheap pre-filter on a generously widened box (the view is a projected rectangle,
+// so it shows a little more than the lon/lat box near the corners). The clip extent then drops
+// anything that's still off-screen.
 const widened = (b: Bounds): Bounds => {
 	const dx = (b[2] - b[0]) / 2;
 	const dy = (b[3] - b[1]) / 2;

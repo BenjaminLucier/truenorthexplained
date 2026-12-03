@@ -1,7 +1,7 @@
 /**
- * The pure calculations and takeaway sentences behind the province "In
- * numbers" profiles (src/lib/province-profile.ts), with hand-built inputs and
- * edge cases, then the real datasets for all 13 provinces and territories.
+ * The pure calculations and takeaway sentences behind the province "In numbers" profiles
+ * (src/lib/province-profile.ts), with hand-built inputs and edge cases, then the real datasets for
+ * all 13 provinces and territories.
  *
  * The rule under test: a takeaway says only what its inputs show.
  */

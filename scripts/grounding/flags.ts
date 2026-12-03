@@ -1,9 +1,8 @@
 /**
- * Flags of Canada and the 13 provinces and territories, from the flag image
- * (P41) on each Wikidata item. SVGs are downloaded from Wikimedia Commons,
- * stripped of metadata and editor cruft, and saved to public/flags/<slug>.svg.
- * Licence and author come from the Commons API (extmetadata) and go to
- * src/data/flags.json for the credits page.
+ * Flags of Canada and the 13 provinces and territories, from the flag image (P41) on each Wikidata
+ * item. SVGs are downloaded from Wikimedia Commons, stripped of metadata and editor cruft, and
+ * saved to public/flags/<slug>.svg. Licence and author come from the Commons API (extmetadata) and
+ * go to src/data/flags.json for the credits page.
  */
 
 import { createHash } from "node:crypto";
@@ -93,14 +92,16 @@ export function cleanSvg(svg: string): string {
 		const trimmed = v.replace(/-?(?:\d+\.?\d*|\.\d+)(?:e[-+]?\d+)?/gi, (n) => {
 			if (/e/i.test(n) || !/\.\d{4,}/.test(n)) return n;
 			const r = String(Number(Number(n).toFixed(3)));
-			// Keep a leading "." form if the source used one, so the token can't merge with its neighbour.
+			// Keep a leading "." form if the source used one, so the token can't merge with its
+			// neighbour.
 			if (!n.startsWith(".")) return r;
 			// ".99999" rounds to "1": add a separator so it can't fuse with a preceding number.
 			return r.includes(".") ? r.replace(/^0\./, ".") : ` ${r}`;
 		});
 		return ` ${attr}="${trimmed}"`;
 	});
-	// Give the root a viewBox so the flag scales when sized with CSS (an <img> with no viewBox clips instead).
+	// Give the root a viewBox so the flag scales when sized with CSS (an <img> with no viewBox clips
+	// instead).
 	s = s.replace(/<svg\b[^>]*>/, (tag) => {
 		if (/\sviewBox=/.test(tag)) return tag;
 		const w = tag.match(/\swidth="([\d.]+)(?:px)?"/)?.[1];

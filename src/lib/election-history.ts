@@ -1,8 +1,8 @@
 /**
  * Typed access to the historical datasets: every federal general election
- * (src/data/elections/history.json, `pnpm data:election-history`) and every
- * provincial and territorial premier (src/data/wikidata/premiers.json,
- * `pnpm data:premiers`), plus small helpers shared by their charts.
+ * (src/data/elections/history.json, `pnpm data:election-history`) and every provincial and
+ * territorial premier (src/data/wikidata/premiers.json, `pnpm data:premiers`), plus small helpers
+ * shared by their charts.
  */
 import historyData from "../data/elections/history.json";
 import premierData from "../data/wikidata/premiers.json";
@@ -147,7 +147,8 @@ export function largest(e: Election): FederalFamily {
 // mapped onto the 0–1000 plotting width of src/lib/charts.ts.
 
 export const X0 = 1867;
-// floor + 1 rather than ceil: on January 1 the fraction is whole, and ceil would end the axis today.
+// floor + 1 rather than ceil: on January 1 the fraction is whole, and ceil would end the axis
+// today.
 export const X1 = Math.floor(today) + 1;
 export const xOf = (yearFrac: number) => ((yearFrac - X0) / (X1 - X0)) * 1000;
 export const xOfDate = (iso: string) => xOf(yearFraction(iso));

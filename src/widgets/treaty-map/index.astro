@@ -33,8 +33,8 @@ const modern = props.filter((p) => p.era === "modern");
 if (historic.length < 10 || modern.length < 20)
 	throw new Error("treaty-map: the treaty data looks incomplete");
 
-// Share of Canada's land inside a historic treaty area (spherical areas, so
-// the projection doesn't distort it).
+// Share of Canada's land inside a historic treaty area (spherical areas, so the projection doesn't
+// distort it).
 const landArea = provinces.reduce((a, f) => a + geoArea(f), 0);
 const outsideArea = outside.reduce((a, f) => a + geoArea(f), 0);
 const historicShare = Math.round(100 * (1 - outsideArea / landArea));

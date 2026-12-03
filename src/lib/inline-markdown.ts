@@ -1,8 +1,7 @@
 /**
- * Renders one line of inline markdown from the entity YAML (an event's `text`,
- * a case's `holding`) the way content pages render: smart punctuation, `{{fact}}`
- * placeholders and `[text](type:slug)` entity links, external-link marking.
- * Returns inline HTML without the wrapping paragraph.
+ * Renders one line of inline markdown from the entity YAML (an event's `text`, a case's `holding`)
+ * the way content pages render: smart punctuation, `{{fact}}` placeholders and `[text](type:slug)`
+ * entity links, external-link marking. Returns inline HTML without the wrapping paragraph.
  *
  * Plain Node (Sätteri plus the site's own hast plugins), so tests can use it.
  */

@@ -1,10 +1,9 @@
 /**
  * The page sweep: every built page, at phone and desktop width, in both themes.
  *
- * Fails on console errors, uncaught exceptions, failed or 4xx/5xx requests,
- * requests to other hosts, horizontal overflow, and axe violations of impact
- * "serious" or "critical". Each failure names the page, viewport, theme, and
- * the rule and selector involved.
+ * Fails on console errors, uncaught exceptions, failed or 4xx/5xx requests, requests to other
+ * hosts, horizontal overflow, and axe violations of impact "serious" or "critical". Each failure
+ * names the page, viewport, theme, and the rule and selector involved.
  */
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
@@ -17,17 +16,16 @@ const VIEWPORTS = [
 const THEMES: Theme[] = ["light", "dark"];
 
 /**
- * Deliberate, narrow axe exclusions. Each entry is a rule id and the selectors
- * it is not checked against, with the reason. Keep this list short.
+ * Deliberate, narrow axe exclusions. Each entry is a rule id and the selectors it is not checked
+ * against, with the reason. Keep this list short.
  */
 const AXE_EXCLUDE: { rule: string; selector: string; why: string }[] = [];
 
-// One page in one setting: load, settle, measure overflow, run axe. The heaviest
-// pages (quizzes, glossary, the money pages) take about 10s with 8 workers on an
-// idle machine, and axe's time grows with the DOM, so a loaded machine can push
-// them past Playwright's default 30s. 60s leaves room for that while a page that
-// genuinely hangs still fails well within a CI job. Failures are real failures:
-// only CI retries (playwright.config.ts), and a retried pass is reported as flaky.
+// One page in one setting: load, settle, measure overflow, run axe. The heaviest pages (quizzes,
+// glossary, the money pages) take about 10s with 8 workers on an idle machine, and axe's time grows
+// with the DOM, so a loaded machine can push them past Playwright's default 30s. 60s leaves room
+// for that while a page that genuinely hangs still fails well within a CI job. Failures are real
+// failures: only CI retries (playwright.config.ts), and a retried pass is reported as flaky.
 test.describe.configure({ timeout: 60_000 });
 
 for (const path of builtPages()) {
@@ -42,10 +40,9 @@ for (const path of builtPages()) {
 				});
 
 				await page.goto(path, { waitUntil: "load" });
-				// Let fonts load, and jump entrance animations and transitions to their
-				// end state, so axe measures colours as they end up rather than mid-fade.
-				// finish() rather than awaiting `finished`: no waiting on a busy machine,
-				// and a paused animation can't hang the test.
+				// Let fonts load, and jump entrance animations and transitions to their end state, so axe
+				// measures colours as they end up rather than mid-fade. finish() rather than awaiting
+				// `finished`: no waiting on a busy machine, and a paused animation can't hang the test.
 				await page.evaluate(async () => {
 					await document.fonts.ready;
 					await new Promise((r) => requestAnimationFrame(r));

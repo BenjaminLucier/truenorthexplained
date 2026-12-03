@@ -1,8 +1,7 @@
 /**
- * The timeline built from event and case entities: deep links (new ids and the
- * older derived anchors), links from an event card to the people involved, and
- * case homes on the landmark-cases page. Like interactions.spec.ts, every test
- * also fails on console errors and bad requests.
+ * The timeline built from event and case entities: deep links (new ids and the older derived
+ * anchors), links from an event card to the people involved, and case homes on the landmark-cases
+ * page. Like interactions.spec.ts, every test also fails on console errors and bad requests.
  */
 import { expect, type Page, test } from "@playwright/test";
 import { getEntity } from "~/lib/entities";

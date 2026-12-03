@@ -1,8 +1,8 @@
 /**
- * The "empty portrait" drawn when there's no free photo of someone: a head
- * and shoulders in the strong border colour on a sunken background. Shared
- * by src/components/portrait.astro and client scripts (the ridings explorer)
- * so both draw exactly the same thing. Static markup only, no user input.
+ * The "empty portrait" drawn when there's no free photo of someone: a head and shoulders in the
+ * strong border colour on a sunken background. Shared by src/components/portrait.astro and client
+ * scripts (the ridings explorer) so both draw exactly the same thing. Static markup only, no user
+ * input.
  */
 export const SILHOUETTE_SVG =
 	'<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" class="portrait-silhouette">' +

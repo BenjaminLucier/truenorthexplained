@@ -1,23 +1,21 @@
 /**
  * The numbers behind each province and territory page's "In numbers" profile
- * (src/widgets/province-profile), and the one-sentence takeaway written for
- * each chart.
+ * (src/widgets/province-profile), and the one-sentence takeaway written for each chart.
  *
  * Two layers:
  *
- * - **Pure functions** (`populationShares`, `populationTakeaway`,
- *   `electionTakeaway`, `treatyOverlaps`…) take plain values and return plain
- *   values. They never read a dataset themselves, so they can be unit-tested
- *   with made-up inputs, including the awkward ones: a territory with one seat,
- *   a province that never received equalization, a tie, a missing series.
- * - **`provinceProfile(slug)`** gathers this province's slice of the committed
- *   datasets (through the typed accessors in reference.ts, elections.ts,
- *   money.ts and election-history.ts) and runs the pure functions over it.
+ * - **Pure functions** (`populationShares`, `populationTakeaway`, `electionTakeaway`,
+ *   `treatyOverlaps`…) take plain values and return plain values. They never read a dataset
+ *   themselves, so they can be unit-tested with made-up inputs, including the awkward ones: a
+ *   territory with one seat, a province that never received equalization, a tie, a missing series.
+ * - **`provinceProfile(slug)`** gathers this province's slice of the committed datasets (through
+ *   the typed accessors in reference.ts, elections.ts, money.ts and election-history.ts) and runs
+ *   the pure functions over it.
  *
  * No `astro:` imports: this runs under Astro, tsx and vitest alike.
  *
- * Takeaways follow one rule: say only what the numbers show. Where a
- * comparison is too close to call, they say so instead of picking a side.
+ * Takeaways follow one rule: say only what the numbers show. Where a comparison is too close to
+ * call, they say so instead of picking a side.
  */
 import { type GeoProjection, geoBounds, geoConicConformal } from "d3-geo";
 import type { Feature, MultiPolygon, Polygon } from "geojson";
@@ -60,15 +58,16 @@ export const about = (n: number) => num(round3(n));
 /** A percentage with one decimal, or two under 1%: 38.9%, 0.29%. */
 export const pct = (v: number) => `${v.toFixed(Math.abs(v) < 0.995 && v !== 0 ? 2 : 1)}%`;
 /**
- * A share of the vote for a riding winner, from the raw votes: 31,095 of 62,240 → 49.96…
- * Use this rather than Elections Canada's one-decimal share whenever the 50% line matters,
- * since a published "50.0" can be just under or just over half.
+ * A share of the vote for a riding winner, from the raw votes: 31,095 of 62,240 → 49.96… Use this
+ * rather than Elections Canada's one-decimal share whenever the 50% line matters, since a published
+ * "50.0" can be just under or just over half.
  */
 export const voteShare = (votes: number, validVotes: number) =>
 	validVotes > 0 ? (100 * votes) / validVotes : 0;
 /**
- * A winner's share with one decimal, or more when one decimal would print "50.0%" for a share
- * that is not exactly half, so the figure never contradicts "less than" or "more than half": 49.96%, 50.05%, 50.0%.
+ * A winner's share with one decimal, or more when one decimal would print "50.0%" for a share that
+ * is not exactly half, so the figure never contradicts "less than" or "more than half": 49.96%,
+ * 50.05%, 50.0%.
  */
 export function winnerPct(v: number): string {
 	let d = 1;
@@ -263,8 +262,8 @@ export function sortParties<T extends PartyResult>(parties: T[]): T[] {
 }
 
 /**
- * "The Liberals won 69 of Ontario's 122 seats with 49.0% of the vote; the Conservatives won 53 with 43.8%."
- * Handles one-seat territories, sweeps, ties and a seat winner that lost the popular vote.
+ * "The Liberals won 69 of Ontario's 122 seats with 49.0% of the vote; the Conservatives won 53 with
+ * 43.8%." Handles one-seat territories, sweeps, ties and a seat winner that lost the popular vote.
  */
 export function electionTakeaway(name: string, parties: PartyResult[], totalSeats: number): string {
 	const ranked = sortParties(parties);
@@ -409,8 +408,8 @@ export function averagePerPerson(rows: TransferRow[]): Omit<PerPerson, "province
 }
 
 /**
- * "In 2026-27, Quebec gets about $3,300 per person in major federal transfers, $1,500 of it equalization,
- * compared with an average of $2,300 across the provinces."
+ * "In 2026-27, Quebec gets about $3,300 per person in major federal transfers, $1,500 of it
+ * equalization, compared with an average of $2,300 across the provinces."
  */
 export function transfersTakeaway(
 	name: string,
@@ -526,9 +525,8 @@ const dayDiff = (a: string, b: string) =>
 	Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86_400_000);
 
 /**
- * Consecutive terms of the same party merged into runs. A gap of under 400
- * days between terms (a caretaker, a vacancy) doesn't break a run.
- * Non-partisan terms are left out.
+ * Consecutive terms of the same party merged into runs. A gap of under 400 days between terms (a
+ * caretaker, a vacancy) doesn't break a run. Non-partisan terms are left out.
  */
 export function governmentRuns(terms: PremierTermLite[], today: string): GovernmentRun[] {
 	const out: GovernmentRun[] = [];
@@ -699,17 +697,16 @@ export interface TreatyOverlapResult<P> {
 }
 
 /**
- * Which treaty areas overlap a province, worked out by sampling: the boundary
- * data has no province field. Points are laid on a grid (in km, on a Lambert
- * conformal conic) over each treaty, and over the province for its coverage.
+ * Which treaty areas overlap a province, worked out by sampling: the boundary data has no province
+ * field. Points are laid on a grid (in km, on a Lambert conformal conic) over each treaty, and over
+ * the province for its coverage.
  *
- * Treaty areas and province outlines were simplified separately, so their
- * shared borders don't line up exactly: a treaty that ends at a provincial
- * border can show a thin sliver on the far side. A sample therefore only
- * counts for the province when it lies at least `edgeKm` inside it, and a
- * treaty is listed only when at least `minKm2` of it is that far inside (or,
- * for small treaties, at least half of it is in the province at all).
- * Results are approximate: within a few per cent for large areas.
+ * Treaty areas and province outlines were simplified separately, so their shared borders don't line
+ * up exactly: a treaty that ends at a provincial border can show a thin sliver on the far side. A
+ * sample therefore only counts for the province when it lies at least `edgeKm` inside it, and a
+ * treaty is listed only when at least `minKm2` of it is that far inside (or, for small treaties, at
+ * least half of it is in the province at all). Results are approximate: within a few per cent for
+ * large areas.
  */
 export function treatyOverlaps<P>(
 	province: PolyFeature,
@@ -808,7 +805,8 @@ export function shareWords(v: number): string {
 }
 
 /**
- * "Seven treaty areas overlap Ontario, all of them historic; together they cover almost all of its land."
+ * "Seven treaty areas overlap Ontario, all of them historic; together they cover almost all of its
+ * land."
  */
 export function treatiesTakeaway(
 	name: string,

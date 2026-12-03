@@ -1,9 +1,9 @@
 /**
- * "Find my riding", entirely in the browser. Loaded on demand by the ridings
- * explorer when the reader asks for it, together with /data/ridings.topo.json.
+ * "Find my riding", entirely in the browser. Loaded on demand by the ridings explorer when the
+ * reader asks for it, together with /data/ridings.topo.json.
  *
- * The reader's position is only ever compared with the downloaded boundaries
- * here. It is never sent anywhere.
+ * The reader's position is only ever compared with the downloaded boundaries here. It is never sent
+ * anywhere.
  */
 
 import type { MultiPolygon, Polygon, Position } from "geojson";

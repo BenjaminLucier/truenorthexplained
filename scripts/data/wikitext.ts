@@ -1,8 +1,7 @@
 /**
- * Just enough wikitext handling to read tables and infoboxes from the
- * grounding corpus (grounding/wikipedia/*.wiki). Not a general parser: it
- * removes references and comments, resolves links to their text, and lets the
- * caller rewrite templates innermost-first.
+ * Just enough wikitext handling to read tables and infoboxes from the grounding corpus
+ * (grounding/wikipedia/*.wiki). Not a general parser: it removes references and comments, resolves
+ * links to their text, and lets the caller rewrite templates innermost-first.
  */
 
 /** A template call: its name and positional/named arguments (trimmed). */
@@ -23,8 +22,8 @@ export function clean(text: string): string {
 }
 
 /**
- * Rewrites every template, innermost first, with `fn`. Return a string to
- * replace the template, or undefined to drop it.
+ * Rewrites every template, innermost first, with `fn`. Return a string to replace the template, or
+ * undefined to drop it.
  */
 export function rewriteTemplates(text: string, fn: (t: Template) => string | undefined): string {
 	const innermost = /\{\{([^{}]*)\}\}/;
@@ -61,8 +60,8 @@ export function plain(s: string): string {
 }
 
 /**
- * The fields of the first `{{Infobox <kind>` in a page, as raw values (before
- * any template rewriting), keyed by field name.
+ * The fields of the first `{{Infobox <kind>` in a page, as raw values (before any template
+ * rewriting), keyed by field name.
  */
 export function infobox(wikitext: string, kind: string): Record<string, string> {
 	const start = wikitext.indexOf(`{{Infobox ${kind}`);
@@ -79,9 +78,9 @@ export function templateCalls(wikitext: string, name: string): Record<string, st
 }
 
 function fieldsFrom(text: string): Record<string, string> {
-	// Line-based, because these templates are one field per line and a stray
-	// unbalanced template in one field (it happens) shouldn't swallow the rest.
-	// The call ends at the first line that is just "}}".
+	// Line-based, because these templates are one field per line and a stray unbalanced template in
+	// one field (it happens) shouldn't swallow the rest. The call ends at the first line that is just
+	// "}}".
 	const lines = text
 		.replace(/<!--[\s\S]*?-->/g, "")
 		.split("\n")
@@ -113,9 +112,9 @@ export function tableRows(wikitext: string, marker: string): string[] {
 }
 
 /**
- * Splits a table row into cells. Cells start with "|" or "!" at the start of a
- * line, and "||" or "!!" separate cells on one line. A cell's attributes
- * ("style=… | value") are dropped. `header` marks cells that began with "!".
+ * Splits a table row into cells. Cells start with "|" or "!" at the start of a line, and "||" or
+ * "!!" separate cells on one line. A cell's attributes ("style=… | value") are dropped. `header`
+ * marks cells that began with "!".
  */
 export function cells(row: string): { text: string; header: boolean }[] {
 	const out: { text: string; header: boolean }[] = [];

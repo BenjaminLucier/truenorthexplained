@@ -3,25 +3,24 @@
  *
  * Five checks, all warnings (staleness never fails a build):
  *
- * - **Datasets.** Every generated file under src/data records when it was
- *   fetched (`_meta.fetched`, or `fetched` in a `*.meta.json`). Each belongs to
- *   a refresh script with a maximum age that suits how fast it changes:
- *   office-holders a month, budgets and rates a quarter, census data a year.
- * - **Facts.** Entries in content/facts.yaml carry `asOf`; ones older than
- *   FACT_MAX_DAYS need re-checking against their source.
- * - **Timeline.** The newest event in content/entities/events.yaml, so a
- *   timeline that stopped a year ago shows up.
- * - **Watchlist.** content/watchlist.yaml lists known upcoming changes (a
- *   premier being sworn in, a court decision, a bill), each with a date to
- *   check by and what to do then.
- * - **Dated phrases.** "As of 2025"-style phrases in content written by hand,
- *   which go stale silently. Prefer a `{{fact}}` placeholder.
+ * - **Datasets.** Every generated file under src/data records when it was fetched (`_meta.fetched`,
+ *   or `fetched` in a `*.meta.json`). Each belongs to a refresh script with a maximum age that
+ *   suits how fast it changes: office-holders a month, budgets and rates a quarter, census data a
+ *   year.
+ * - **Facts.** Entries in content/facts.yaml carry `asOf`; ones older than FACT_MAX_DAYS need
+ *   re-checking against their source.
+ * - **Timeline.** The newest event in content/entities/events.yaml, so a timeline that stopped a
+ *   year ago shows up.
+ * - **Watchlist.** content/watchlist.yaml lists known upcoming changes (a premier being sworn in, a
+ *   court decision, a bill), each with a date to check by and what to do then.
+ * - **Dated phrases.** "As of 2025"-style phrases in content written by hand, which go stale
+ *   silently. Prefer a `{{fact}}` placeholder.
  *
- * `pnpm freshness` prints the full report; `pnpm validate` prints a summary
- * line; `pnpm refresh` prints it after re-running the data scripts.
+ * `pnpm freshness` prints the full report; `pnpm validate` prints a summary line; `pnpm refresh`
+ * prints it after re-running the data scripts.
  *
- * Plain Node, like src/lib/facts.ts. The pure functions take their inputs so
- * they can be tested; `freshnessReport()` reads the project.
+ * Plain Node, like src/lib/facts.ts. The pure functions take their inputs so they can be tested;
+ * `freshnessReport()` reads the project.
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
@@ -120,8 +119,8 @@ export function today(): Date {
 }
 
 /**
- * "2026", "2026-06" or "2026-06-08" to a UTC date. A bare year or month is
- * read as its last day, so "2025" isn't flagged as stale in early 2025.
+ * "2026", "2026-06" or "2026-06-08" to a UTC date. A bare year or month is read as its last day, so
+ * "2025" isn't flagged as stale in early 2025.
  */
 export function parseDate(value: string | number | Date): Date {
 	if (value instanceof Date) return value;
