@@ -503,6 +503,7 @@
 	display: none;
 }
 
+/* biome-ignore-start lint/complexity/noImportantStyles: Mermaid writes inline styles, which only !important overrides */
 .prose-tn svg[id^="mermaid"] {
 	@apply mx-auto my-8 block h-auto max-w-full;
 	font-family: var(--font-sans) !important;
@@ -532,6 +533,7 @@
 	fill: var(--tn-text-muted) !important;
 	stroke: var(--tn-text-muted) !important;
 }
+/* biome-ignore-end lint/complexity/noImportantStyles: see above */
 
 /* ------------------------------------------------------------------------
    Quiz answer options (shared so 179 questions don't repeat long class lists)

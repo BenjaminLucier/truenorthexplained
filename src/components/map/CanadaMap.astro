@@ -68,8 +68,10 @@ export interface MapItem {
 }
 
 interface Props {
+	// biome-ignore lint/suspicious/noExplicitAny: any layer's features; `item` reads their properties
 	features: MapFeature<any>[];
 	/** How to draw each feature. Defaults to a plain, unlabelled path. */
+	// biome-ignore lint/suspicious/noExplicitAny: as for `features`
 	item?: (feature: MapFeature<any>, index: number) => MapItem;
 	/** Accessible title. Required: every map needs a name. */
 	title: string;

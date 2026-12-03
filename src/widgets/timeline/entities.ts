@@ -161,7 +161,9 @@ export function caseEras(cases: Case[], look: Lookup, pagePath: string): Timelin
 		};
 	});
 	const eras = sortEras([{ events }]);
-	uniqueIds(events.map(anchorBase)).forEach((id, i) => (events[i]!.id = id));
+	uniqueIds(events.map(anchorBase)).forEach((id, i) => {
+		events[i]!.id = id;
+	});
 	return eras;
 }
 

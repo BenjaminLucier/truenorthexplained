@@ -106,6 +106,7 @@ const markers = INSETS.map((i) => {
 
 const partyName = (k: PartyKey) => (k === "other" ? "Other" : PARTIES[k].en);
 
+// biome-ignore lint/suspicious/noExplicitAny: riding properties come from the TopoJSON as is
 const riding = (f: MapFeature<any>) => {
 	const fed = f.properties.fed as number;
 	const r = resultByFed.get(fed);

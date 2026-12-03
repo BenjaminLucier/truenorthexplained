@@ -267,8 +267,10 @@ class Fields {
 			return undefined;
 		}
 		if (typeof v === "number") return String(v);
-		if (typeof v !== "string" || v.trim() === "")
-			return (this.bad(key, "a non-empty string"), undefined);
+		if (typeof v !== "string" || v.trim() === "") {
+			this.bad(key, "a non-empty string");
+			return undefined;
+		}
 		return v.trim();
 	}
 	num(key: string, required = false): number | undefined {
@@ -277,8 +279,10 @@ class Fields {
 			if (required) this.problems.add(this.file, this.id, `missing required field "${key}"`);
 			return undefined;
 		}
-		if (typeof v !== "number" || !Number.isInteger(v))
-			return (this.bad(key, "a whole number"), undefined);
+		if (typeof v !== "number" || !Number.isInteger(v)) {
+			this.bad(key, "a whole number");
+			return undefined;
+		}
 		return v;
 	}
 	strs(key: string): string[] {
@@ -292,16 +296,18 @@ class Fields {
 	}
 	page(key: string, required = false): string | undefined {
 		const v = this.str(key, required);
-		if (v !== undefined && !/^\/[^\s]*$/.test(v))
-			return (
-				this.bad(key, 'a site path starting with "/" (e.g. "/learn/crown#oaths")'), undefined
-			);
+		if (v !== undefined && !/^\/[^\s]*$/.test(v)) {
+			this.bad(key, 'a site path starting with "/" (e.g. "/learn/crown#oaths")');
+			return undefined;
+		}
 		return v;
 	}
 	url(key: string): string | undefined {
 		const v = this.str(key);
-		if (v !== undefined && !/^https?:\/\/\S+$/.test(v))
-			return (this.bad(key, "an http(s) URL"), undefined);
+		if (v !== undefined && !/^https?:\/\/\S+$/.test(v)) {
+			this.bad(key, "an http(s) URL");
+			return undefined;
+		}
 		return v;
 	}
 	/** A year (1926) or an ISO date ("1926", "1926-06", "1926-06-28"). */
@@ -314,8 +320,10 @@ class Fields {
 		// YAML parses an unquoted 1926-06-28 as a string with the default schema, but be safe with Dates.
 		const s = v instanceof Date ? v.toISOString().slice(0, 10) : String(v);
 		const m = s.match(/^(\d{4})(?:-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?)?$/);
-		if (!m)
-			return (this.bad(key, 'a year (1926) or an ISO date ("1926-06" or "1926-06-28")'), undefined);
+		if (!m) {
+			this.bad(key, 'a year (1926) or an ISO date ("1926-06" or "1926-06-28")');
+			return undefined;
+		}
 		return { date: s, year: Number(m[1]) };
 	}
 }

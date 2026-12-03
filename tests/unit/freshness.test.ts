@@ -69,8 +69,11 @@ describe("watchlist", () => {
 	it("reports missing fields, bad dates and duplicate ids", () => {
 		const { errors } = checkWatchlist({
 			items: [
+				// biome-ignore lint/suspicious/noThenProperty: the watchlist field is named `then`
 				{ id: "a", what: "x", checkBy: "2026-12-01", then: "y" },
+				// biome-ignore lint/suspicious/noThenProperty: the watchlist field is named `then`
 				{ id: "a", what: "x", checkBy: "2026-12-01", then: "y" },
+				// biome-ignore lint/suspicious/noThenProperty: the watchlist field is named `then`
 				{ id: "b", what: "x", checkBy: "next spring", then: "y" },
 				{ id: "c", what: "x", checkBy: "2026-12-01" },
 			],

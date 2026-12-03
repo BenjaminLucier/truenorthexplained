@@ -200,7 +200,9 @@ export function uniqueIds(bases: string[]): string[] {
 /** Sorts the eras and gives every event its derived anchor as its id. */
 export function finish(eras: TimelineEra[]): TimelineEra[] {
 	const events = sortEras(eras).flatMap((e) => e.events);
-	uniqueIds(events.map(anchorBase)).forEach((id, i) => (events[i]!.id = id));
+	uniqueIds(events.map(anchorBase)).forEach((id, i) => {
+		events[i]!.id = id;
+	});
 	return eras;
 }
 

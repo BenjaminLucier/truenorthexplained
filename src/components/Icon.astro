@@ -12,6 +12,7 @@ interface Props {
 }
 
 const { name, class: className = "size-5", label } = Astro.props;
+// biome-ignore lint/performance/noDynamicNamespaceImportAccess: the icon is picked by name at build time
 const raw = icons[name] as unknown as string;
 if (typeof raw !== "string") throw new Error(`Unknown icon "${String(name)}"`);
 

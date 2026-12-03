@@ -87,7 +87,8 @@ function bySlug(rows: Rec[], year: (r: Rec) => number): Record<string, Point[]> 
 		const slug = slugOf.get(r["GEO"]!);
 		const v = value(r);
 		if (!slug || v === null) continue;
-		(out[slug] ??= []).push({ year: year(r), value: v });
+		out[slug] ??= [];
+		out[slug].push({ year: year(r), value: v });
 	}
 	for (const k of Object.keys(out)) sortPoints(out[k]!);
 	return out;

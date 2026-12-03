@@ -12,7 +12,7 @@
 import { relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineHastPlugin } from "satteri";
-import { entityDigest, getEntity, isEntityType } from "../lib/entities";
+import { type Entity, entityDigest, getEntity, isEntityType } from "../lib/entities";
 import { projectRoot } from "../lib/project-root";
 
 const PREFIX = /^([a-z]+):/;
@@ -31,7 +31,7 @@ export const entityLinks = defineHastPlugin({
 			const href = String(node.properties?.href ?? "");
 			const type = href.match(PREFIX)?.[1];
 			if (!type || !isEntityType(type)) return;
-			let entity;
+			let entity: Entity;
 			try {
 				entity = getEntity(href);
 			} catch (e) {

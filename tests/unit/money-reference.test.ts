@@ -50,7 +50,7 @@ describe("money formatting", () => {
 		expect(formatSignedPct(0)).toBe("0.0%");
 		expect(formatSignedPct(-0.04)).toBe("0.0%");
 		expect(formatPct(-1.25, 2)).toBe("−1.25%");
-		expect(formatPct(3.14159)).toBe("3.1%");
+		expect(formatPct(4.14159)).toBe("4.1%");
 		expect(formatPct(-0.04)).toBe("0.0%");
 	});
 	it("months and days", () => {

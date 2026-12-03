@@ -24,7 +24,8 @@ const KEY = "__tnIds";
 
 export function uniqueId(astro: { locals: object }, prefix: string, from?: string): string {
 	const locals = astro.locals as Record<string, unknown>;
-	const seen = (locals[KEY] ??= new Map<string, number>()) as Map<string, number>;
+	locals[KEY] ??= new Map<string, number>();
+	const seen = locals[KEY] as Map<string, number>;
 	const slug = from ? slugify(from) : "";
 	const base = slug ? `${prefix}-${slug}` : prefix;
 	const n = (seen.get(base) ?? 0) + 1;

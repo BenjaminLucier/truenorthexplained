@@ -74,8 +74,11 @@ function party(
 	names: string[],
 	range: { from?: string; until?: string } = {},
 ) {
-	for (const n of [label, ...names])
-		(PARTIES[n.toLowerCase()] ??= []).push({ family, label, ...range });
+	for (const n of [label, ...names]) {
+		const key = n.toLowerCase();
+		PARTIES[key] ??= [];
+		PARTIES[key].push({ family, label, ...range });
+	}
 }
 // Liberal
 party("lpc", "Ontario Liberal", ["Ontario Liberal Party"]);

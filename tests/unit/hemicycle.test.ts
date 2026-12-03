@@ -97,6 +97,6 @@ describe("r2", () => {
 	it("rounds to two decimals", () => {
 		expect(r2(1.23456)).toBe(1.23);
 		expect(r2(2.5)).toBe(2.5);
-		expect(r2(-3.14159)).toBe(-3.14);
+		expect(r2(-4.14159)).toBe(-4.14);
 	});
 });

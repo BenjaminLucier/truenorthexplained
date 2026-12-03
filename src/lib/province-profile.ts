@@ -602,6 +602,7 @@ export function premiersTakeaway(
 // 5. Treaty areas
 // ---------------------------------------------------------------------------
 
+// biome-ignore lint/suspicious/noExplicitAny: properties differ per layer and aren't read here
 type PolyFeature = Feature<Polygon | MultiPolygon, any>;
 
 interface Ring {

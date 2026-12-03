@@ -32,7 +32,7 @@ export type Chunk =
 const PLACEHOLDER = /<tn-widget\b([^>]*)>([\s\S]*?)<\/tn-widget>/g;
 const ATTR = /([\w-]+)\s*=\s*"([^"]*)"/g;
 
-const unescape = (s: string) =>
+const unescapeHtml = (s: string) =>
 	s
 		.replace(/&quot;/g, '"')
 		.replace(/&#39;/g, "'")
@@ -51,10 +51,10 @@ export function splitWidgets(html: string): Chunk[] {
 		let name = "";
 		for (const [, key, value] of (match[1] ?? "").matchAll(ATTR)) {
 			if (!key) continue;
-			if (key === "name") name = unescape(value ?? "");
+			if (key === "name") name = unescapeHtml(value ?? "");
 			else
 				props[key.replace(/^data-/, "").replace(/-([a-z])/g, (_, c: string) => c.toUpperCase())] =
-					unescape(value ?? "");
+					unescapeHtml(value ?? "");
 		}
 		if (!name) throw new Error(`<tn-widget> without a name: ${match[0]}`);
 		const content = (match[2] ?? "").trim();

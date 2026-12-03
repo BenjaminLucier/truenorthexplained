@@ -148,7 +148,9 @@ describe("election history helpers", () => {
 
 describe("election history data", () => {
 	it("is in order, numbered from 1", () => {
-		elections.forEach((e, i) => expect(e.number).toBe(i + 1));
+		elections.forEach((e, i) => {
+			expect(e.number).toBe(i + 1);
+		});
 		for (let i = 1; i < elections.length; i++)
 			expect(elections[i]!.date > elections[i - 1]!.date).toBe(true);
 	});

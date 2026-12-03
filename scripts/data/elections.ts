@@ -303,6 +303,7 @@ check(
 const popFile = Object.entries(unzipSync(popZip, { filter: (f) => f.name === "17100009.csv" }))[0];
 if (!popFile) throw new Error("17100009.csv missing from Statistics Canada zip");
 const popRows = csv(strFromU8(popFile[1]));
+// biome-ignore lint/complexity/useMathMinMax: these are date strings, not numbers
 const latest = popRows.reduce((m, r) => (r["REF_DATE"]! > m ? r["REF_DATE"]! : m), "");
 const latestRows = popRows.filter((r) => r["REF_DATE"] === latest);
 const canadaPop = num(latestRows.find((r) => r["GEO"] === "Canada")!["VALUE"]!);
@@ -420,7 +421,7 @@ const byFed = new Map(ridings.map((r) => [r.fed, r]));
 function currentName(fed: number): { en: string; fr: string } {
 	const b = feds.get(fed);
 	const r = byFed.get(fed)!;
-	if (!b || !b.en || !b.fr || b.en.includes(",") || b.fr.includes(","))
+	if (!b?.en || !b.fr || b.en.includes(",") || b.fr.includes(","))
 		return { en: r.nameEn, fr: r.nameFr };
 	return { en: b.en, fr: b.fr };
 }

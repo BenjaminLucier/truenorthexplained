@@ -89,12 +89,14 @@ let outsideCache: MapFeature[] | undefined;
 
 /** The 13 provinces and territories, sorted by PRUID (east to west, then the North). */
 export function provinceFeatures(): MapFeature<ProvinceProps>[] {
-	return (provinceCache ??= toFeatures<ProvinceProps>(provincesTopo, "provinces"));
+	provinceCache ??= toFeatures<ProvinceProps>(provincesTopo, "provinces");
+	return provinceCache;
 }
 
 /** The 343 federal electoral districts, sorted by district number. */
 export function ridingFeatures(): MapFeature<RidingProps>[] {
-	return (ridingCache ??= toFeatures<RidingProps>(ridingsTopo, "ridings"));
+	ridingCache ??= toFeatures<RidingProps>(ridingsTopo, "ridings");
+	return ridingCache;
 }
 
 /** Latest quarterly population estimate per province slug (plus "canada"), and its reference date. */
@@ -109,12 +111,14 @@ export const populationPeriod: string = populationData.refDate;
 
 /** Historic treaties by year, then modern treaties by year (a treaty drawn as two areas is one feature). */
 export function treatyFeatures(): MapFeature<TreatyProps>[] {
-	return (treatyCache ??= toFeatures<TreatyProps>(treatiesTopo, "treaties"));
+	treatyCache ??= toFeatures<TreatyProps>(treatiesTopo, "treaties");
+	return treatyCache;
 }
 
 /** Land outside every historic treaty area. Not an official layer: see treaties.topo.meta.json. */
 export function outsideHistoricTreaties(): MapFeature[] {
-	return (outsideCache ??= toFeatures(treatiesTopo, "outside"));
+	outsideCache ??= toFeatures(treatiesTopo, "outside");
+	return outsideCache;
 }
 
 /**

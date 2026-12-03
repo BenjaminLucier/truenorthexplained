@@ -85,6 +85,7 @@ function millions(n: number): string {
 	return (Math.round(n / 1000) * 1000).toLocaleString("en-CA");
 }
 
+// biome-ignore lint/suspicious/noExplicitAny: parsed JSON of several shapes, checked where it's read
 type Json = Record<string, any>;
 const readJson = (rel: string): Json => JSON.parse(readFileSync(fromRoot(rel), "utf8")) as Json;
 

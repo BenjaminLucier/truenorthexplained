@@ -25,6 +25,7 @@ const rows = now.groups
 				menN: g.men,
 				womenN: g.women,
 			},
+			// biome-ignore lint/suspicious/noThenProperty: "then" vs "now", a plain data object
 			then: {
 				men: share(t.men, then.total),
 				women: share(t.women, then.total),

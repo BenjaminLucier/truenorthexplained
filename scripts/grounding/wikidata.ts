@@ -177,7 +177,9 @@ async function holders(position: string, since?: string): Promise<Holder[]> {
 	const list = [...people.values()];
 	for (const h of list) h.terms.sort(byKey((t) => t.start));
 	list.sort(byKey((h) => h.terms[0]!.start));
-	list.forEach((h, i) => (h.ordinal = i + 1));
+	list.forEach((h, i) => {
+		h.ordinal = i + 1;
+	});
 	return list;
 }
 

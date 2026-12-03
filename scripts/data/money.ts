@@ -517,10 +517,9 @@ const cpiAnnual = cpiRows
 	.map((r) => ({ year: Number(r["REF_DATE"]), index: Number(r["VALUE"]) }))
 	.sort((a, b) => a.year - b.year);
 check(cpiAnnual[0]?.year === 1914, `Annual CPI should start in 1914, starts ${cpiAnnual[0]?.year}`);
-cpiAnnual.forEach(
-	(p, i) =>
-		i && check(p.year === cpiAnnual[i - 1]!.year + 1, `Annual CPI has a gap before ${p.year}`),
-);
+cpiAnnual.forEach((p, i) => {
+	if (i) check(p.year === cpiAnnual[i - 1]!.year + 1, `Annual CPI has a gap before ${p.year}`);
+});
 check(
 	cpiAnnual.find((p) => p.year === 2002)?.index === 100,
 	"CPI should be 100 in 2002 (2002=100)",
