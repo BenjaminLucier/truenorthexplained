@@ -7,7 +7,7 @@
  *
  *   <tn-widget name="premiers-ribbon"></tn-widget>
  *
- * The ribbon itself (Ribbon.astro) and its table (RibbonTable.astro) are
+ * The ribbon itself (ribbon.astro) and its table (ribbon-table.astro) are
  * shared with the province profile, which draws one province's row.
  *
  * Palette (src/lib/party-families.ts, tokens in src/styles/global.css):
@@ -19,12 +19,12 @@
  * non-partisan or consensus government. Hatching marks years with no
  * premier or government leader.
  */
-import ChartCard from "../../components/charts/ChartCard.astro";
+import ChartCard from "../../components/charts/chart-card.astro";
 import { buildDate, PROVINCIAL, type ProvincialFamily } from "../../lib/election-history";
 import { uniqueId } from "../../lib/ids";
 import { governmentRuns, longestRun, runYears } from "../../lib/province-profile";
-import Ribbon from "./Ribbon.astro";
-import RibbonTable from "./RibbonTable.astro";
+import Ribbon from "./ribbon.astro";
+import RibbonTable from "./ribbon-table.astro";
 import { governmentsFor, RIBBON_ORDER } from "./rows";
 
 const id = uniqueId(Astro, "premiers", "ribbon");

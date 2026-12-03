@@ -17,7 +17,7 @@
  */
 import { geoBounds, geoPath } from "d3-geo";
 import type { Feature, FeatureCollection } from "geojson";
-import CanadaMap from "../../components/map/CanadaMap.astro";
+import CanadaMap from "../../components/map/canada-map.astro";
 import {
 	canadaProjection,
 	INSETS,
@@ -981,7 +981,7 @@ const rowsHtml = sorted
   }
   const nameOf = (fed: number) => document.querySelector(`#r-${fed} th`)?.textContent?.trim() ?? "";
   const dot = (party: string) => h("span", { class: "re-dot", style: `--swatch:var(--tn-party-${party})`, "aria-hidden": "true" });
-  /** The same markup as components/Portrait.astro: a photo, or the empty portrait when there's none. */
+  /** The same markup as components/portrait.astro: a photo, or the empty portrait when there's none. */
   function portrait(photo: Photo | undefined, name: string, size: number) {
     const frame = h("span", { class: "tn-portrait", style: `--portrait-size:${size}px` });
     if (photo) {

@@ -125,11 +125,11 @@ live in `src/components/charts/`:
 
 | File | What it is |
 |---|---|
-| `ChartCard.astro` | The card round every chart: title, lede, the chart (default slot), a "Show the data" table (`table` slot) and the sources. |
-| `Legend.astro` | The one legend: `items` of `{ label, color, kind }`, where `kind` is `swatch` (default), `light`, `outline`, `line`, `dash`, `dot`, `band` or `shade`. `size="sm"` for a larger legend. |
-| `ChartTip.astro` | The one tooltip: the `<tn-chart>` custom element, its tooltip box and styles. |
-| `SeriesChart.astro` | Lines, bars, bands and notes over a numeric x axis. Its `hover` prop adds a crosshair tooltip. |
-| `TimePlot.astro` | The frame for election-history charts (1867 to today on `xOf`). |
+| `chart-card.astro` | The card round every chart: title, lede, the chart (default slot), a "Show the data" table (`table` slot) and the sources. |
+| `legend.astro` | The one legend: `items` of `{ label, color, kind }`, where `kind` is `swatch` (default), `light`, `outline`, `line`, `dash`, `dot`, `band` or `shade`. `size="sm"` for a larger legend. |
+| `chart-tip.astro` | The one tooltip: the `<tn-chart>` custom element, its tooltip box and styles. |
+| `series-chart.astro` | Lines, bars, bands and notes over a numeric x axis. Its `hover` prop adds a crosshair tooltip. |
+| `time-plot.astro` | The frame for election-history charts (1867 to today on `xOf`). |
 
 `src/lib/charts.ts` has the scales and path helpers, plus `tipRows` and `formatValue`
 for tooltips. Colours are tokens (`var(--tn-data-cat-1)`, `var(--tn-party-lpc)`…).
@@ -173,8 +173,8 @@ mark each hoverable thing (a bar, a column, a point's hit area) as a *stop* with
   outline, so style `:focus-visible` or `.is-active` for them; HTML stops keep the
   site's focus ring.
 
-`src/components/reference/LineChart.astro` (static population lines) and
-`TermTimeline.astro` (terms as links) predate this and have no tooltips. For a new
+`src/components/reference/line-chart.astro` (static population lines) and
+`term-timeline.astro` (terms as links) predate this and have no tooltips. For a new
 chart over time, use `SeriesChart` with `hover`.
 
 ### Province profiles

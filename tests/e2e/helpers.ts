@@ -44,7 +44,7 @@ export type Theme = "light" | "dark";
 
 /**
  * Sets the theme the way a visitor's choice is stored (localStorage "tne-theme",
- * read by src/components/ThemeScript.astro before first paint), and emulates the
+ * read by src/components/theme-script.astro before first paint), and emulates the
  * matching OS colour scheme.
  */
 export async function useTheme(page: Page, theme: Theme): Promise<void> {

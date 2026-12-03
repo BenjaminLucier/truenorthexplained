@@ -1,7 +1,7 @@
 import { t } from "../i18n/en";
 import { onProgress, scoreFor } from "./progress";
 
-/** Progress ring for a set of question ids (see ProgressRing.astro). */
+/** Progress ring for a set of question ids (see progress-ring.astro). */
 class QuizRing extends HTMLElement {
 	connectedCallback() {
 		this.render();

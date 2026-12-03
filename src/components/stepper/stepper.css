@@ -1,6 +1,6 @@
 /*
  * Shared styles for step-through widgets (see src/scripts/stepper.ts).
- * Imported by StepperControls.astro, so any widget that uses the controls gets them.
+ * Imported by stepper-controls.astro, so any widget that uses the controls gets them.
  * The widget's root element carries the .tn-stepper class.
  */
 @reference "../../styles/global.css";

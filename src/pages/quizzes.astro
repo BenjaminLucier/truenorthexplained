@@ -1,10 +1,10 @@
 ---
 import { getCollection } from "astro:content";
-import Icon from "../components/Icon.astro";
-import QuizQuestion from "../components/quiz/QuizQuestion.astro";
-import QuizSummary from "../components/quiz/QuizSummary.astro";
+import Icon from "../components/icon.astro";
+import QuizQuestion from "../components/quiz/quiz-question.astro";
+import QuizSummary from "../components/quiz/quiz-summary.astro";
 import { t } from "../i18n/en";
-import BaseLayout from "../layouts/BaseLayout.astro";
+import BaseLayout from "../layouts/base-layout.astro";
 import { modules, provinces } from "../lib/site";
 
 const questions = (await getCollection("quizzes")).sort((a, b) => a.id.localeCompare(b.id));

@@ -8,7 +8,7 @@
  *   outsideHistoricTreaties()  land outside every historic treaty area (same file)
  *   INSETS               lon/lat boxes for the dense cities, for <CanadaMap bounds=…>
  *
- * See CanadaMap.astro for the component and examples.
+ * See canada-map.astro for the component and examples.
  */
 import {
 	type GeoProjection,

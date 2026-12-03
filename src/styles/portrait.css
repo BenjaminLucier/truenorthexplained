@@ -1,5 +1,5 @@
 /*
- * Portrait frames, shared by src/components/Portrait.astro and the ridings
+ * Portrait frames, shared by src/components/portrait.astro and the ridings
  * explorer (which builds its portraits on the client). Size the frame with
  * `--portrait-size` (defaults to 3rem).
  *

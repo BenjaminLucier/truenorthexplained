@@ -11,9 +11,9 @@
  *
  * The last five are separate components in this folder, with data from
  * src/data/demographics/ (`pnpm data:demographics`) and hover details through
- * `<tn-chart>` (src/components/charts/ChartTip.astro).
+ * `<tn-chart>` (src/components/charts/chart-tip.astro).
  */
-import LineChart from "../../components/reference/LineChart.astro";
+import LineChart from "../../components/reference/line-chart.astro";
 import { compact, niceMax, PLOT_W, pct, scale } from "../../lib/charts";
 import {
 	age,
@@ -23,11 +23,11 @@ import {
 	type Point,
 	population,
 } from "../../lib/reference";
-import AgePyramid from "./AgePyramid.astro";
-import ImmigrantOrigins from "./ImmigrantOrigins.astro";
-import Indigenous from "./Indigenous.astro";
-import Language from "./Language.astro";
-import UrbanRural from "./UrbanRural.astro";
+import AgePyramid from "./age-pyramid.astro";
+import ImmigrantOrigins from "./immigrant-origins.astro";
+import Indigenous from "./indigenous.astro";
+import Language from "./language.astro";
+import UrbanRural from "./urban-rural.astro";
 
 interface Props {
 	chart:

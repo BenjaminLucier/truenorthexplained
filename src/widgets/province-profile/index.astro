@@ -21,12 +21,12 @@ import { provinceProfile } from "./data";
  * Each chart's lede is a takeaway sentence written from the numbers by the
  * pure functions in src/lib/province-profile.ts. data.ts gathers the data.
  */
-import Election from "./Election.astro";
-import Language from "./Language.astro";
-import Population from "./Population.astro";
-import Premiers from "./Premiers.astro";
-import Transfers from "./Transfers.astro";
-import Treaties from "./Treaties.astro";
+import Election from "./election.astro";
+import Language from "./language.astro";
+import Population from "./population.astro";
+import Premiers from "./premiers.astro";
+import Transfers from "./transfers.astro";
+import Treaties from "./treaties.astro";
 
 interface Props {
 	/** Page slug of the province or territory, e.g. "quebec". */
@@ -139,7 +139,7 @@ const idOf = (key: string) => `in-numbers-${key}`;
   .pp section > figure:first-of-type {
     margin-top: 1rem;
   }
-  /* Population.astro */
+  /* population.astro */
   .pp-bar {
     transition: opacity 120ms ease-out;
   }
@@ -151,7 +151,7 @@ const idOf = (key: string) => `in-numbers-${key}`;
       transition: none;
     }
   }
-  /* Election.astro */
+  /* election.astro */
   .pp-seat {
     background: var(--c);
   }
@@ -171,7 +171,7 @@ const idOf = (key: string) => `in-numbers-${key}`;
       transition: none;
     }
   }
-  /* Transfers.astro */
+  /* transfers.astro */
   .pp-seg {
     transition: opacity 120ms ease-out;
   }
