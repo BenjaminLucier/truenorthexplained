@@ -4,3 +4,9 @@ allowBuilds:
   # Optional native add-ons pulled in by mapshaper; not needed for our use.
   better-sqlite3: false
   msgpackr-extract: false
+
+overrides:
+  # GHSA-rj75-hqrm-r3gf: @tailwindcss/typography pins the vulnerable 6.0.10.
+  '@tailwindcss/typography>postcss-selector-parser': 6.1.6
+  # GHSA-238p-pmpm-9mq7: mermaid 11 and mermaid-isomorphic still ask for ^0.16.
+  katex: ^0.18.2
