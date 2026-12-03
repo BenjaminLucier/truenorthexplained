@@ -54,8 +54,13 @@ e2e-only *args:
 e2e-report:
     pnpm exec playwright show-report
 
-# Static checks: types and content (no formatter or linter yet)
+# Biome (formatting and lint), then type-check and validate content
 lint: typecheck validate
+    pnpm lint
+
+# Format with Biome and apply its safe fixes
+fmt:
+    pnpm fmt
 
 # Run `just setup` first on a fresh clone.
 [doc("The full gate, in CI's order: types, content, unit tests, build, browser tests")]
@@ -67,8 +72,8 @@ review:
 
 # Names: geo, elections, election-history, money, premiers, population, treaties, demographics,
 # portraits (the data:* scripts in package.json).
-[doc("Re-download one dataset, e.g. `just data geo`")]
-data name:
+[doc("Re-download one dataset into src/data, e.g. `just generate geo`")]
+generate name:
     pnpm data:{{name}}
 
 # Re-download the grounding corpus; e.g. `just grounding --only wikidata,flags`
