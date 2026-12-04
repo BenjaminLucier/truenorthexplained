@@ -11,183 +11,183 @@
    names below, so classes read like bg-surface, text-primary, border-subtle.
    ------------------------------------------------------------------------ */
 :root {
-  color-scheme: light;
-  --tn-bg: #fbfaf8;
-  --tn-surface: #ffffff;
-  --tn-surface-muted: #f4f1ec;
-  --tn-surface-sunken: #ece8e1;
-  --tn-text-primary: #1c1917;
-  --tn-text-secondary: #44403c;
-  --tn-text-muted: #6f6964;
-  --tn-border: #e6e1da;
-  --tn-border-strong: #cfc8be;
-  --tn-accent: #c8102e;
-  --tn-accent-hover: #a30d25;
-  --tn-accent-soft: #fbe9ec;
-  --tn-accent-contrast: #ffffff;
-  --tn-success: #1f7a4d;
-  --tn-success-soft: #e5f3eb;
-  --tn-danger: #b42318;
-  --tn-danger-soft: #fdecea;
-  --tn-focus: #c8102e;
+	color-scheme: light;
+	--tn-bg: #fbfaf8;
+	--tn-surface: #ffffff;
+	--tn-surface-muted: #f4f1ec;
+	--tn-surface-sunken: #ece8e1;
+	--tn-text-primary: #1c1917;
+	--tn-text-secondary: #44403c;
+	--tn-text-muted: #6f6964;
+	--tn-border: #e6e1da;
+	--tn-border-strong: #cfc8be;
+	--tn-accent: #c8102e;
+	--tn-accent-hover: #a30d25;
+	--tn-accent-soft: #fbe9ec;
+	--tn-accent-contrast: #ffffff;
+	--tn-success: #1f7a4d;
+	--tn-success-soft: #e5f3eb;
+	--tn-danger: #b42318;
+	--tn-danger-soft: #fdecea;
+	--tn-focus: #c8102e;
 
-  /* Data colours: federal parties (maps, seat charts). Not for UI chrome. */
-  --tn-party-lpc: #d71920;
-  --tn-party-cpc: #1a4782;
-  --tn-party-ndp: #f37021;
-  --tn-party-bq: #0088ce;
-  --tn-party-gpc: #3d9b35;
-  --tn-party-other: #8a8580;
+	/* Data colours: federal parties (maps, seat charts). Not for UI chrome. */
+	--tn-party-lpc: #d71920;
+	--tn-party-cpc: #1a4782;
+	--tn-party-ndp: #f37021;
+	--tn-party-bq: #0088ce;
+	--tn-party-gpc: #3d9b35;
+	--tn-party-other: #8a8580;
 
-  /* Data colours: historical party families (election history, premiers).
+	/* Data colours: historical party families (election history, premiers).
      See src/lib/party-families.ts for what each one covers. */
-  --tn-party-progressive: #c29a2e;
-  --tn-party-socred: #2f9e83;
-  --tn-party-autonomist: #14635f;
-  --tn-party-coalition: #7d4e9e;
-  --tn-party-nonpartisan: #c4bdb3;
+	--tn-party-progressive: #c29a2e;
+	--tn-party-socred: #2f9e83;
+	--tn-party-autonomist: #14635f;
+	--tn-party-coalition: #7d4e9e;
+	--tn-party-nonpartisan: #c4bdb3;
 
-  /* Data colours: sequential scale (maps, charts). Step 1 is closest to the
+	/* Data colours: sequential scale (maps, charts). Step 1 is closest to the
      background, step 6 stands out most. Not for UI chrome. */
-  --tn-data-seq-1: #dbe9f0;
-  --tn-data-seq-2: #b0d2e2;
-  --tn-data-seq-3: #7fb4cf;
-  --tn-data-seq-4: #4f93b9;
-  --tn-data-seq-5: #2c709d;
-  --tn-data-seq-6: #154d76;
+	--tn-data-seq-1: #dbe9f0;
+	--tn-data-seq-2: #b0d2e2;
+	--tn-data-seq-3: #7fb4cf;
+	--tn-data-seq-4: #4f93b9;
+	--tn-data-seq-5: #2c709d;
+	--tn-data-seq-6: #154d76;
 
-  /* Data colours: categorical series (money and economy charts). Assign in this
+	/* Data colours: categorical series (money and economy charts). Assign in this
      order, never cycled: the order keeps neighbours apart for colour-blind
      readers. --tn-data-band shades a target range behind a chart. Not for UI chrome. */
-  --tn-data-cat-1: #2a78d6;
-  --tn-data-cat-2: #eb6834;
-  --tn-data-cat-3: #1baf7a;
-  --tn-data-cat-4: #eda100;
-  --tn-data-cat-5: #e87ba4;
-  --tn-data-cat-6: #008300;
-  --tn-data-cat-7: #6250d6;
-  --tn-data-cat-8: #e34948;
-  --tn-data-band: #dcefe3;
+	--tn-data-cat-1: #2a78d6;
+	--tn-data-cat-2: #eb6834;
+	--tn-data-cat-3: #1baf7a;
+	--tn-data-cat-4: #eda100;
+	--tn-data-cat-5: #e87ba4;
+	--tn-data-cat-6: #008300;
+	--tn-data-cat-7: #6250d6;
+	--tn-data-cat-8: #e34948;
+	--tn-data-band: #dcefe3;
 
-  /* Data colours: treaty map areas. Historic (pre-1975) and modern treaties,
+	/* Data colours: treaty map areas. Historic (pre-1975) and modern treaties,
      plus a paler historic tint for the Peace and Friendship Treaties, which
      did not surrender land. */
-  --tn-data-treaty-historic: #f19d78;
-  --tn-data-treaty-pf: #f8d2bf;
-  --tn-data-treaty-modern: #5b9be6;
+	--tn-data-treaty-historic: #f19d78;
+	--tn-data-treaty-pf: #f8d2bf;
+	--tn-data-treaty-modern: #5b9be6;
 }
 
 [data-theme="dark"] {
-  color-scheme: dark;
-  --tn-bg: #111316;
-  --tn-surface: #181b1f;
-  --tn-surface-muted: #1f2328;
-  --tn-surface-sunken: #0c0e10;
-  --tn-text-primary: #f3f2ef;
-  --tn-text-secondary: #d2d0cb;
-  --tn-text-muted: #a19e98;
-  --tn-border: #2b3036;
-  --tn-border-strong: #3d434a;
-  --tn-accent: #ff6b75;
-  --tn-accent-hover: #ff8a92;
-  --tn-accent-soft: #3b1c20;
-  --tn-accent-contrast: #1a0b0d;
-  --tn-success: #5fd39a;
-  --tn-success-soft: #15302a;
-  --tn-danger: #ff8b80;
-  --tn-danger-soft: #3a1d1b;
-  --tn-focus: #ff6b75;
+	color-scheme: dark;
+	--tn-bg: #111316;
+	--tn-surface: #181b1f;
+	--tn-surface-muted: #1f2328;
+	--tn-surface-sunken: #0c0e10;
+	--tn-text-primary: #f3f2ef;
+	--tn-text-secondary: #d2d0cb;
+	--tn-text-muted: #a19e98;
+	--tn-border: #2b3036;
+	--tn-border-strong: #3d434a;
+	--tn-accent: #ff6b75;
+	--tn-accent-hover: #ff8a92;
+	--tn-accent-soft: #3b1c20;
+	--tn-accent-contrast: #1a0b0d;
+	--tn-success: #5fd39a;
+	--tn-success-soft: #15302a;
+	--tn-danger: #ff8b80;
+	--tn-danger-soft: #3a1d1b;
+	--tn-focus: #ff6b75;
 
-  --tn-party-lpc: #f0505a;
-  --tn-party-cpc: #5b8fd6;
-  --tn-party-ndp: #ff8c42;
-  --tn-party-bq: #3cb4e6;
-  --tn-party-gpc: #5cbf52;
-  --tn-party-other: #a19e98;
-  --tn-party-progressive: #d9a845;
-  --tn-party-socred: #4cc4a6;
-  --tn-party-autonomist: #2b8c87;
-  --tn-party-coalition: #c47fc0;
-  --tn-party-nonpartisan: #5a554f;
+	--tn-party-lpc: #f0505a;
+	--tn-party-cpc: #5b8fd6;
+	--tn-party-ndp: #ff8c42;
+	--tn-party-bq: #3cb4e6;
+	--tn-party-gpc: #5cbf52;
+	--tn-party-other: #a19e98;
+	--tn-party-progressive: #d9a845;
+	--tn-party-socred: #4cc4a6;
+	--tn-party-autonomist: #2b8c87;
+	--tn-party-coalition: #c47fc0;
+	--tn-party-nonpartisan: #5a554f;
 
-  --tn-data-seq-1: #1c3340;
-  --tn-data-seq-2: #22495e;
-  --tn-data-seq-3: #2a6580;
-  --tn-data-seq-4: #3b86a6;
-  --tn-data-seq-5: #62a9c8;
-  --tn-data-seq-6: #9ccfe4;
+	--tn-data-seq-1: #1c3340;
+	--tn-data-seq-2: #22495e;
+	--tn-data-seq-3: #2a6580;
+	--tn-data-seq-4: #3b86a6;
+	--tn-data-seq-5: #62a9c8;
+	--tn-data-seq-6: #9ccfe4;
 
-  --tn-data-cat-1: #3987e5;
-  --tn-data-cat-2: #d95926;
-  --tn-data-cat-3: #199e70;
-  --tn-data-cat-4: #c98500;
-  --tn-data-cat-5: #d55181;
-  --tn-data-cat-6: #008300;
-  --tn-data-cat-7: #9085e9;
-  --tn-data-cat-8: #e66767;
-  --tn-data-band: #1b3427;
+	--tn-data-cat-1: #3987e5;
+	--tn-data-cat-2: #d95926;
+	--tn-data-cat-3: #199e70;
+	--tn-data-cat-4: #c98500;
+	--tn-data-cat-5: #d55181;
+	--tn-data-cat-6: #008300;
+	--tn-data-cat-7: #9085e9;
+	--tn-data-cat-8: #e66767;
+	--tn-data-band: #1b3427;
 
-  --tn-data-treaty-historic: #a9532f;
-  --tn-data-treaty-pf: #5e3424;
-  --tn-data-treaty-modern: #2f6db8;
+	--tn-data-treaty-historic: #a9532f;
+	--tn-data-treaty-pf: #5e3424;
+	--tn-data-treaty-modern: #2f6db8;
 }
 
 /* No-JavaScript fallback: follow the system setting. */
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) {
-    color-scheme: dark;
-    --tn-bg: #111316;
-    --tn-surface: #181b1f;
-    --tn-surface-muted: #1f2328;
-    --tn-surface-sunken: #0c0e10;
-    --tn-text-primary: #f3f2ef;
-    --tn-text-secondary: #d2d0cb;
-    --tn-text-muted: #a19e98;
-    --tn-border: #2b3036;
-    --tn-border-strong: #3d434a;
-    --tn-accent: #ff6b75;
-    --tn-accent-hover: #ff8a92;
-    --tn-accent-soft: #3b1c20;
-    --tn-accent-contrast: #1a0b0d;
-    --tn-success: #5fd39a;
-    --tn-success-soft: #15302a;
-    --tn-danger: #ff8b80;
-    --tn-danger-soft: #3a1d1b;
-    --tn-focus: #ff6b75;
+	:root:not([data-theme]) {
+		color-scheme: dark;
+		--tn-bg: #111316;
+		--tn-surface: #181b1f;
+		--tn-surface-muted: #1f2328;
+		--tn-surface-sunken: #0c0e10;
+		--tn-text-primary: #f3f2ef;
+		--tn-text-secondary: #d2d0cb;
+		--tn-text-muted: #a19e98;
+		--tn-border: #2b3036;
+		--tn-border-strong: #3d434a;
+		--tn-accent: #ff6b75;
+		--tn-accent-hover: #ff8a92;
+		--tn-accent-soft: #3b1c20;
+		--tn-accent-contrast: #1a0b0d;
+		--tn-success: #5fd39a;
+		--tn-success-soft: #15302a;
+		--tn-danger: #ff8b80;
+		--tn-danger-soft: #3a1d1b;
+		--tn-focus: #ff6b75;
 
-    --tn-data-seq-1: #1c3340;
-    --tn-data-seq-2: #22495e;
-    --tn-data-seq-3: #2a6580;
-    --tn-data-seq-4: #3b86a6;
-    --tn-data-seq-5: #62a9c8;
-    --tn-data-seq-6: #9ccfe4;
+		--tn-data-seq-1: #1c3340;
+		--tn-data-seq-2: #22495e;
+		--tn-data-seq-3: #2a6580;
+		--tn-data-seq-4: #3b86a6;
+		--tn-data-seq-5: #62a9c8;
+		--tn-data-seq-6: #9ccfe4;
 
-    --tn-data-cat-1: #3987e5;
-    --tn-data-cat-2: #d95926;
-    --tn-data-cat-3: #199e70;
-    --tn-data-cat-4: #c98500;
-    --tn-data-cat-5: #d55181;
-    --tn-data-cat-6: #008300;
-    --tn-data-cat-7: #9085e9;
-    --tn-data-cat-8: #e66767;
-    --tn-data-band: #1b3427;
+		--tn-data-cat-1: #3987e5;
+		--tn-data-cat-2: #d95926;
+		--tn-data-cat-3: #199e70;
+		--tn-data-cat-4: #c98500;
+		--tn-data-cat-5: #d55181;
+		--tn-data-cat-6: #008300;
+		--tn-data-cat-7: #9085e9;
+		--tn-data-cat-8: #e66767;
+		--tn-data-band: #1b3427;
 
-    --tn-data-treaty-historic: #a9532f;
-    --tn-data-treaty-pf: #5e3424;
-    --tn-data-treaty-modern: #2f6db8;
+		--tn-data-treaty-historic: #a9532f;
+		--tn-data-treaty-pf: #5e3424;
+		--tn-data-treaty-modern: #2f6db8;
 
-    --tn-party-lpc: #f0505a;
-    --tn-party-cpc: #5b8fd6;
-    --tn-party-ndp: #ff8c42;
-    --tn-party-bq: #3cb4e6;
-    --tn-party-gpc: #5cbf52;
-    --tn-party-other: #a19e98;
-    --tn-party-progressive: #d9a845;
-    --tn-party-socred: #4cc4a6;
-    --tn-party-autonomist: #2b8c87;
-    --tn-party-coalition: #c47fc0;
-    --tn-party-nonpartisan: #5a554f;
-  }
+		--tn-party-lpc: #f0505a;
+		--tn-party-cpc: #5b8fd6;
+		--tn-party-ndp: #ff8c42;
+		--tn-party-bq: #3cb4e6;
+		--tn-party-gpc: #5cbf52;
+		--tn-party-other: #a19e98;
+		--tn-party-progressive: #d9a845;
+		--tn-party-socred: #4cc4a6;
+		--tn-party-autonomist: #2b8c87;
+		--tn-party-coalition: #c47fc0;
+		--tn-party-nonpartisan: #5a554f;
+	}
 }
 
 /* ------------------------------------------------------------------------
@@ -201,297 +201,297 @@
    fall back to the accent.
    ------------------------------------------------------------------------ */
 :root {
-  --tn-module-big-picture: oklch(0.47 0.12 232);
-  --tn-module-big-picture-soft: oklch(0.95 0.035 232);
-  --tn-module-constitution: oklch(0.47 0.12 75);
-  --tn-module-constitution-soft: oklch(0.95 0.035 75);
-  --tn-module-crown: oklch(0.47 0.12 295);
-  --tn-module-crown-soft: oklch(0.95 0.035 295);
-  --tn-module-parliament: oklch(0.47 0.12 140);
-  --tn-module-parliament-soft: oklch(0.95 0.035 140);
-  --tn-module-elections: oklch(0.47 0.12 200);
-  --tn-module-elections-soft: oklch(0.95 0.035 200);
-  --tn-module-federalism: oklch(0.47 0.12 45);
-  --tn-module-federalism-soft: oklch(0.95 0.035 45);
-  --tn-module-government: oklch(0.47 0.12 262);
-  --tn-module-government-soft: oklch(0.95 0.035 262);
-  --tn-module-law: oklch(0.47 0.12 330);
-  --tn-module-law-soft: oklch(0.95 0.035 330);
-  --tn-module-charter: oklch(0.47 0.12 170);
-  --tn-module-charter-soft: oklch(0.95 0.035 170);
-  --tn-module-indigenous: oklch(0.47 0.12 105);
-  --tn-module-indigenous-soft: oklch(0.95 0.035 105);
+	--tn-module-big-picture: oklch(0.47 0.12 232);
+	--tn-module-big-picture-soft: oklch(0.95 0.035 232);
+	--tn-module-constitution: oklch(0.47 0.12 75);
+	--tn-module-constitution-soft: oklch(0.95 0.035 75);
+	--tn-module-crown: oklch(0.47 0.12 295);
+	--tn-module-crown-soft: oklch(0.95 0.035 295);
+	--tn-module-parliament: oklch(0.47 0.12 140);
+	--tn-module-parliament-soft: oklch(0.95 0.035 140);
+	--tn-module-elections: oklch(0.47 0.12 200);
+	--tn-module-elections-soft: oklch(0.95 0.035 200);
+	--tn-module-federalism: oklch(0.47 0.12 45);
+	--tn-module-federalism-soft: oklch(0.95 0.035 45);
+	--tn-module-government: oklch(0.47 0.12 262);
+	--tn-module-government-soft: oklch(0.95 0.035 262);
+	--tn-module-law: oklch(0.47 0.12 330);
+	--tn-module-law-soft: oklch(0.95 0.035 330);
+	--tn-module-charter: oklch(0.47 0.12 170);
+	--tn-module-charter-soft: oklch(0.95 0.035 170);
+	--tn-module-indigenous: oklch(0.47 0.12 105);
+	--tn-module-indigenous-soft: oklch(0.95 0.035 105);
 }
 
 [data-theme="dark"] {
-  --tn-module-big-picture: oklch(0.8 0.1 232);
-  --tn-module-big-picture-soft: oklch(0.3 0.05 232);
-  --tn-module-constitution: oklch(0.8 0.1 75);
-  --tn-module-constitution-soft: oklch(0.3 0.05 75);
-  --tn-module-crown: oklch(0.8 0.1 295);
-  --tn-module-crown-soft: oklch(0.3 0.05 295);
-  --tn-module-parliament: oklch(0.8 0.1 140);
-  --tn-module-parliament-soft: oklch(0.3 0.05 140);
-  --tn-module-elections: oklch(0.8 0.1 200);
-  --tn-module-elections-soft: oklch(0.3 0.05 200);
-  --tn-module-federalism: oklch(0.8 0.1 45);
-  --tn-module-federalism-soft: oklch(0.3 0.05 45);
-  --tn-module-government: oklch(0.8 0.1 262);
-  --tn-module-government-soft: oklch(0.3 0.05 262);
-  --tn-module-law: oklch(0.8 0.1 330);
-  --tn-module-law-soft: oklch(0.3 0.05 330);
-  --tn-module-charter: oklch(0.8 0.1 170);
-  --tn-module-charter-soft: oklch(0.3 0.05 170);
-  --tn-module-indigenous: oklch(0.8 0.1 105);
-  --tn-module-indigenous-soft: oklch(0.3 0.05 105);
+	--tn-module-big-picture: oklch(0.8 0.1 232);
+	--tn-module-big-picture-soft: oklch(0.3 0.05 232);
+	--tn-module-constitution: oklch(0.8 0.1 75);
+	--tn-module-constitution-soft: oklch(0.3 0.05 75);
+	--tn-module-crown: oklch(0.8 0.1 295);
+	--tn-module-crown-soft: oklch(0.3 0.05 295);
+	--tn-module-parliament: oklch(0.8 0.1 140);
+	--tn-module-parliament-soft: oklch(0.3 0.05 140);
+	--tn-module-elections: oklch(0.8 0.1 200);
+	--tn-module-elections-soft: oklch(0.3 0.05 200);
+	--tn-module-federalism: oklch(0.8 0.1 45);
+	--tn-module-federalism-soft: oklch(0.3 0.05 45);
+	--tn-module-government: oklch(0.8 0.1 262);
+	--tn-module-government-soft: oklch(0.3 0.05 262);
+	--tn-module-law: oklch(0.8 0.1 330);
+	--tn-module-law-soft: oklch(0.3 0.05 330);
+	--tn-module-charter: oklch(0.8 0.1 170);
+	--tn-module-charter-soft: oklch(0.3 0.05 170);
+	--tn-module-indigenous: oklch(0.8 0.1 105);
+	--tn-module-indigenous-soft: oklch(0.3 0.05 105);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) {
-    --tn-module-big-picture: oklch(0.8 0.1 232);
-    --tn-module-big-picture-soft: oklch(0.3 0.05 232);
-    --tn-module-constitution: oklch(0.8 0.1 75);
-    --tn-module-constitution-soft: oklch(0.3 0.05 75);
-    --tn-module-crown: oklch(0.8 0.1 295);
-    --tn-module-crown-soft: oklch(0.3 0.05 295);
-    --tn-module-parliament: oklch(0.8 0.1 140);
-    --tn-module-parliament-soft: oklch(0.3 0.05 140);
-    --tn-module-elections: oklch(0.8 0.1 200);
-    --tn-module-elections-soft: oklch(0.3 0.05 200);
-    --tn-module-federalism: oklch(0.8 0.1 45);
-    --tn-module-federalism-soft: oklch(0.3 0.05 45);
-    --tn-module-government: oklch(0.8 0.1 262);
-    --tn-module-government-soft: oklch(0.3 0.05 262);
-    --tn-module-law: oklch(0.8 0.1 330);
-    --tn-module-law-soft: oklch(0.3 0.05 330);
-    --tn-module-charter: oklch(0.8 0.1 170);
-    --tn-module-charter-soft: oklch(0.3 0.05 170);
-    --tn-module-indigenous: oklch(0.8 0.1 105);
-    --tn-module-indigenous-soft: oklch(0.3 0.05 105);
-  }
+	:root:not([data-theme]) {
+		--tn-module-big-picture: oklch(0.8 0.1 232);
+		--tn-module-big-picture-soft: oklch(0.3 0.05 232);
+		--tn-module-constitution: oklch(0.8 0.1 75);
+		--tn-module-constitution-soft: oklch(0.3 0.05 75);
+		--tn-module-crown: oklch(0.8 0.1 295);
+		--tn-module-crown-soft: oklch(0.3 0.05 295);
+		--tn-module-parliament: oklch(0.8 0.1 140);
+		--tn-module-parliament-soft: oklch(0.3 0.05 140);
+		--tn-module-elections: oklch(0.8 0.1 200);
+		--tn-module-elections-soft: oklch(0.3 0.05 200);
+		--tn-module-federalism: oklch(0.8 0.1 45);
+		--tn-module-federalism-soft: oklch(0.3 0.05 45);
+		--tn-module-government: oklch(0.8 0.1 262);
+		--tn-module-government-soft: oklch(0.3 0.05 262);
+		--tn-module-law: oklch(0.8 0.1 330);
+		--tn-module-law-soft: oklch(0.3 0.05 330);
+		--tn-module-charter: oklch(0.8 0.1 170);
+		--tn-module-charter-soft: oklch(0.3 0.05 170);
+		--tn-module-indigenous: oklch(0.8 0.1 105);
+		--tn-module-indigenous-soft: oklch(0.3 0.05 105);
+	}
 }
 
 [data-module="big-picture"] {
-  --tn-mod: var(--tn-module-big-picture);
-  --tn-mod-soft: var(--tn-module-big-picture-soft);
+	--tn-mod: var(--tn-module-big-picture);
+	--tn-mod-soft: var(--tn-module-big-picture-soft);
 }
 [data-module="constitution"] {
-  --tn-mod: var(--tn-module-constitution);
-  --tn-mod-soft: var(--tn-module-constitution-soft);
+	--tn-mod: var(--tn-module-constitution);
+	--tn-mod-soft: var(--tn-module-constitution-soft);
 }
 [data-module="crown"] {
-  --tn-mod: var(--tn-module-crown);
-  --tn-mod-soft: var(--tn-module-crown-soft);
+	--tn-mod: var(--tn-module-crown);
+	--tn-mod-soft: var(--tn-module-crown-soft);
 }
 [data-module="parliament"] {
-  --tn-mod: var(--tn-module-parliament);
-  --tn-mod-soft: var(--tn-module-parliament-soft);
+	--tn-mod: var(--tn-module-parliament);
+	--tn-mod-soft: var(--tn-module-parliament-soft);
 }
 [data-module="elections"] {
-  --tn-mod: var(--tn-module-elections);
-  --tn-mod-soft: var(--tn-module-elections-soft);
+	--tn-mod: var(--tn-module-elections);
+	--tn-mod-soft: var(--tn-module-elections-soft);
 }
 [data-module="federalism"] {
-  --tn-mod: var(--tn-module-federalism);
-  --tn-mod-soft: var(--tn-module-federalism-soft);
+	--tn-mod: var(--tn-module-federalism);
+	--tn-mod-soft: var(--tn-module-federalism-soft);
 }
 [data-module="government"] {
-  --tn-mod: var(--tn-module-government);
-  --tn-mod-soft: var(--tn-module-government-soft);
+	--tn-mod: var(--tn-module-government);
+	--tn-mod-soft: var(--tn-module-government-soft);
 }
 [data-module="law"] {
-  --tn-mod: var(--tn-module-law);
-  --tn-mod-soft: var(--tn-module-law-soft);
+	--tn-mod: var(--tn-module-law);
+	--tn-mod-soft: var(--tn-module-law-soft);
 }
 [data-module="charter"] {
-  --tn-mod: var(--tn-module-charter);
-  --tn-mod-soft: var(--tn-module-charter-soft);
+	--tn-mod: var(--tn-module-charter);
+	--tn-mod-soft: var(--tn-module-charter-soft);
 }
 [data-module="indigenous"] {
-  --tn-mod: var(--tn-module-indigenous);
-  --tn-mod-soft: var(--tn-module-indigenous-soft);
+	--tn-mod: var(--tn-module-indigenous);
+	--tn-mod-soft: var(--tn-module-indigenous-soft);
 }
 
 @theme {
-  /* Only semantic colours exist: the default palette is switched off. */
-  --color-*: initial;
-  --color-transparent: transparent;
-  --color-current: currentColor;
-  --color-bg: var(--tn-bg);
-  --color-surface: var(--tn-surface);
-  --color-surface-muted: var(--tn-surface-muted);
-  --color-surface-sunken: var(--tn-surface-sunken);
-  --color-primary: var(--tn-text-primary);
-  --color-secondary: var(--tn-text-secondary);
-  --color-muted: var(--tn-text-muted);
-  --color-subtle: var(--tn-border);
-  --color-strong: var(--tn-border-strong);
-  --color-accent: var(--tn-accent);
-  --color-accent-hover: var(--tn-accent-hover);
-  --color-accent-soft: var(--tn-accent-soft);
-  --color-accent-contrast: var(--tn-accent-contrast);
-  --color-success: var(--tn-success);
-  --color-success-soft: var(--tn-success-soft);
-  --color-danger: var(--tn-danger);
-  --color-danger-soft: var(--tn-danger-soft);
-  --color-focus: var(--tn-focus);
-  --color-party-lpc: var(--tn-party-lpc);
-  --color-party-cpc: var(--tn-party-cpc);
-  --color-party-ndp: var(--tn-party-ndp);
-  --color-party-bq: var(--tn-party-bq);
-  --color-party-gpc: var(--tn-party-gpc);
-  --color-party-other: var(--tn-party-other);
-  --color-party-progressive: var(--tn-party-progressive);
-  --color-party-socred: var(--tn-party-socred);
-  --color-party-autonomist: var(--tn-party-autonomist);
-  --color-party-coalition: var(--tn-party-coalition);
-  --color-party-nonpartisan: var(--tn-party-nonpartisan);
-  --color-data-seq-1: var(--tn-data-seq-1);
-  --color-data-seq-2: var(--tn-data-seq-2);
-  --color-data-seq-3: var(--tn-data-seq-3);
-  --color-data-seq-4: var(--tn-data-seq-4);
-  --color-data-seq-5: var(--tn-data-seq-5);
-  --color-data-seq-6: var(--tn-data-seq-6);
-  --color-data-cat-1: var(--tn-data-cat-1);
-  --color-data-cat-2: var(--tn-data-cat-2);
-  --color-data-cat-3: var(--tn-data-cat-3);
-  --color-data-cat-4: var(--tn-data-cat-4);
-  --color-data-cat-5: var(--tn-data-cat-5);
-  --color-data-cat-6: var(--tn-data-cat-6);
-  --color-data-cat-7: var(--tn-data-cat-7);
-  --color-data-cat-8: var(--tn-data-cat-8);
-  --color-data-band: var(--tn-data-band);
-  --color-data-treaty-historic: var(--tn-data-treaty-historic);
-  --color-data-treaty-pf: var(--tn-data-treaty-pf);
-  --color-data-treaty-modern: var(--tn-data-treaty-modern);
+	/* Only semantic colours exist: the default palette is switched off. */
+	--color-*: initial;
+	--color-transparent: transparent;
+	--color-current: currentColor;
+	--color-bg: var(--tn-bg);
+	--color-surface: var(--tn-surface);
+	--color-surface-muted: var(--tn-surface-muted);
+	--color-surface-sunken: var(--tn-surface-sunken);
+	--color-primary: var(--tn-text-primary);
+	--color-secondary: var(--tn-text-secondary);
+	--color-muted: var(--tn-text-muted);
+	--color-subtle: var(--tn-border);
+	--color-strong: var(--tn-border-strong);
+	--color-accent: var(--tn-accent);
+	--color-accent-hover: var(--tn-accent-hover);
+	--color-accent-soft: var(--tn-accent-soft);
+	--color-accent-contrast: var(--tn-accent-contrast);
+	--color-success: var(--tn-success);
+	--color-success-soft: var(--tn-success-soft);
+	--color-danger: var(--tn-danger);
+	--color-danger-soft: var(--tn-danger-soft);
+	--color-focus: var(--tn-focus);
+	--color-party-lpc: var(--tn-party-lpc);
+	--color-party-cpc: var(--tn-party-cpc);
+	--color-party-ndp: var(--tn-party-ndp);
+	--color-party-bq: var(--tn-party-bq);
+	--color-party-gpc: var(--tn-party-gpc);
+	--color-party-other: var(--tn-party-other);
+	--color-party-progressive: var(--tn-party-progressive);
+	--color-party-socred: var(--tn-party-socred);
+	--color-party-autonomist: var(--tn-party-autonomist);
+	--color-party-coalition: var(--tn-party-coalition);
+	--color-party-nonpartisan: var(--tn-party-nonpartisan);
+	--color-data-seq-1: var(--tn-data-seq-1);
+	--color-data-seq-2: var(--tn-data-seq-2);
+	--color-data-seq-3: var(--tn-data-seq-3);
+	--color-data-seq-4: var(--tn-data-seq-4);
+	--color-data-seq-5: var(--tn-data-seq-5);
+	--color-data-seq-6: var(--tn-data-seq-6);
+	--color-data-cat-1: var(--tn-data-cat-1);
+	--color-data-cat-2: var(--tn-data-cat-2);
+	--color-data-cat-3: var(--tn-data-cat-3);
+	--color-data-cat-4: var(--tn-data-cat-4);
+	--color-data-cat-5: var(--tn-data-cat-5);
+	--color-data-cat-6: var(--tn-data-cat-6);
+	--color-data-cat-7: var(--tn-data-cat-7);
+	--color-data-cat-8: var(--tn-data-cat-8);
+	--color-data-band: var(--tn-data-band);
+	--color-data-treaty-historic: var(--tn-data-treaty-historic);
+	--color-data-treaty-pf: var(--tn-data-treaty-pf);
+	--color-data-treaty-modern: var(--tn-data-treaty-modern);
 
-  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+	--font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
 
-  --radius-card: 0.875rem;
-  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 16px rgb(0 0 0 / 0.04);
+	--radius-card: 0.875rem;
+	--shadow-card: 0 1px 2px rgb(0 0 0 / 0.04), 0 4px 16px rgb(0 0 0 / 0.04);
 }
 
 /* Module colours (see above). `inline` so utilities read --tn-mod where they're used. */
 @theme inline {
-  --color-module: var(--tn-mod, var(--tn-accent));
-  --color-module-soft: var(--tn-mod-soft, var(--tn-accent-soft));
+	--color-module: var(--tn-mod, var(--tn-accent));
+	--color-module-soft: var(--tn-mod-soft, var(--tn-accent-soft));
 }
 
 /* ------------------------------------------------------------------------
    Base
    ------------------------------------------------------------------------ */
 @layer base {
-  html {
-    @apply bg-bg text-primary antialiased;
-    font-feature-settings: "cv11", "ss01";
-    scroll-padding-top: 5rem;
-  }
-  body {
-    @apply min-h-dvh;
-  }
-  :focus-visible {
-    @apply outline-2 outline-offset-2 outline-focus;
-  }
-  ::selection {
-    @apply bg-accent-soft text-primary;
-  }
+	html {
+		@apply bg-bg text-primary antialiased;
+		font-feature-settings: "cv11", "ss01";
+		scroll-padding-top: 5rem;
+	}
+	body {
+		@apply min-h-dvh;
+	}
+	:focus-visible {
+		@apply outline-2 outline-offset-2 outline-focus;
+	}
+	::selection {
+		@apply bg-accent-soft text-primary;
+	}
 }
 
 /* ------------------------------------------------------------------------
    Long-form content ("prose"), mapped to our tokens
    ------------------------------------------------------------------------ */
 .prose-tn {
-  --tw-prose-body: var(--tn-text-secondary);
-  --tw-prose-headings: var(--tn-text-primary);
-  --tw-prose-lead: var(--tn-text-secondary);
-  --tw-prose-links: var(--tn-accent);
-  --tw-prose-bold: var(--tn-text-primary);
-  --tw-prose-counters: var(--tn-text-muted);
-  --tw-prose-bullets: var(--tn-border-strong);
-  --tw-prose-hr: var(--tn-border);
-  --tw-prose-quotes: var(--tn-text-primary);
-  --tw-prose-quote-borders: var(--tn-accent);
-  --tw-prose-captions: var(--tn-text-muted);
-  --tw-prose-code: var(--tn-text-primary);
-  --tw-prose-pre-code: var(--tn-text-primary);
-  --tw-prose-pre-bg: var(--tn-surface-muted);
-  --tw-prose-th-borders: var(--tn-border-strong);
-  --tw-prose-td-borders: var(--tn-border);
+	--tw-prose-body: var(--tn-text-secondary);
+	--tw-prose-headings: var(--tn-text-primary);
+	--tw-prose-lead: var(--tn-text-secondary);
+	--tw-prose-links: var(--tn-accent);
+	--tw-prose-bold: var(--tn-text-primary);
+	--tw-prose-counters: var(--tn-text-muted);
+	--tw-prose-bullets: var(--tn-border-strong);
+	--tw-prose-hr: var(--tn-border);
+	--tw-prose-quotes: var(--tn-text-primary);
+	--tw-prose-quote-borders: var(--tn-accent);
+	--tw-prose-captions: var(--tn-text-muted);
+	--tw-prose-code: var(--tn-text-primary);
+	--tw-prose-pre-code: var(--tn-text-primary);
+	--tw-prose-pre-bg: var(--tn-surface-muted);
+	--tw-prose-th-borders: var(--tn-border-strong);
+	--tw-prose-td-borders: var(--tn-border);
 
-  & a {
-    @apply font-medium underline decoration-accent/40 underline-offset-3 transition-colors hover:text-accent-hover hover:decoration-accent;
-  }
-  & a[data-external]::after {
-    content: "↗";
-    @apply ms-0.5 inline-block text-[0.8em] no-underline opacity-60;
-  }
-  & h2 {
-    @apply mt-12 border-t border-subtle pt-8 tracking-tight;
-  }
-  & h2:first-child {
-    @apply mt-0 border-t-0 pt-0;
-  }
-  & h3 {
-    @apply tracking-tight;
-  }
-  & blockquote {
-    @apply rounded-e-lg bg-accent-soft/60 py-1 not-italic;
-  }
-  & blockquote p::before,
-  & blockquote p::after {
-    content: none;
-  }
-  /* Callouts: `> [!NOTE]`, `> [!IMPORTANT]`, `> [!MYTH]` (see src/plugins/markdown.ts and STYLE.md). */
-  & .callout {
-    @apply my-7 rounded-lg border border-s-4 px-5 py-4;
-  }
-  & .callout > :last-child {
-    @apply mb-0;
-  }
-  & .callout > p:nth-child(2) {
-    @apply mt-0;
-  }
-  & .callout-title {
-    @apply mt-0 mb-1.5 flex items-center gap-2 text-xs font-semibold tracking-wide uppercase;
-  }
-  & .callout-title svg {
-    @apply size-4 shrink-0;
-  }
-  /* "Did you know?" follows the page's module colour (accent elsewhere). */
-  & .callout-note {
-    @apply border-subtle border-s-module bg-module-soft/60;
-  }
-  & .callout-note .callout-title {
-    @apply text-module;
-  }
-  & .callout-important {
-    @apply border-subtle border-s-accent bg-surface;
-  }
-  & .callout-important .callout-title {
-    @apply text-accent;
-  }
-  & .callout-myth {
-    @apply border-subtle border-s-danger bg-danger-soft/50;
-  }
-  & .callout-myth .callout-title {
-    @apply text-danger;
-  }
-  & .table-wrap {
-    @apply my-6 overflow-x-auto rounded-lg border border-subtle;
-  }
-  & .table-wrap table {
-    @apply my-0 text-sm;
-  }
-  & .table-wrap th {
-    @apply bg-surface-muted px-3 py-2 text-start;
-  }
-  & .table-wrap td {
-    @apply px-3 py-2 align-top;
-  }
-  & .table-wrap th:first-child,
-  & .table-wrap td:first-child {
-    @apply ps-4;
-  }
+	& a {
+		@apply font-medium underline decoration-accent/40 underline-offset-3 transition-colors hover:text-accent-hover hover:decoration-accent;
+	}
+	& a[data-external]::after {
+		content: "↗";
+		@apply ms-0.5 inline-block text-[0.8em] no-underline opacity-60;
+	}
+	& h2 {
+		@apply mt-12 border-t border-subtle pt-8 tracking-tight;
+	}
+	& h2:first-child {
+		@apply mt-0 border-t-0 pt-0;
+	}
+	& h3 {
+		@apply tracking-tight;
+	}
+	& blockquote {
+		@apply rounded-e-lg bg-accent-soft/60 py-1 not-italic;
+	}
+	& blockquote p::before,
+	& blockquote p::after {
+		content: none;
+	}
+	/* Callouts: `> [!NOTE]`, `> [!IMPORTANT]`, `> [!MYTH]` (see src/plugins/markdown.ts and STYLE.md). */
+	& .callout {
+		@apply my-7 rounded-lg border border-s-4 px-5 py-4;
+	}
+	& .callout > :last-child {
+		@apply mb-0;
+	}
+	& .callout > p:nth-child(2) {
+		@apply mt-0;
+	}
+	& .callout-title {
+		@apply mt-0 mb-1.5 flex items-center gap-2 text-xs font-semibold tracking-wide uppercase;
+	}
+	& .callout-title svg {
+		@apply size-4 shrink-0;
+	}
+	/* "Did you know?" follows the page's module colour (accent elsewhere). */
+	& .callout-note {
+		@apply border-subtle border-s-module bg-module-soft/60;
+	}
+	& .callout-note .callout-title {
+		@apply text-module;
+	}
+	& .callout-important {
+		@apply border-subtle border-s-accent bg-surface;
+	}
+	& .callout-important .callout-title {
+		@apply text-accent;
+	}
+	& .callout-myth {
+		@apply border-subtle border-s-danger bg-danger-soft/50;
+	}
+	& .callout-myth .callout-title {
+		@apply text-danger;
+	}
+	& .table-wrap {
+		@apply my-6 overflow-x-auto rounded-lg border border-subtle;
+	}
+	& .table-wrap table {
+		@apply my-0 text-sm;
+	}
+	& .table-wrap th {
+		@apply bg-surface-muted px-3 py-2 text-start;
+	}
+	& .table-wrap td {
+		@apply px-3 py-2 align-top;
+	}
+	& .table-wrap th:first-child,
+	& .table-wrap td:first-child {
+		@apply ps-4;
+	}
 }
 
 /* ------------------------------------------------------------------------
@@ -500,63 +500,67 @@
    ------------------------------------------------------------------------ */
 /* Key/value tables written with a blank header row (`| | |`): hide the empty header. */
 .prose-tn thead:not(:has(th:not(:empty))) {
-  display: none;
+	display: none;
 }
 
+/* biome-ignore-start lint/complexity/noImportantStyles: Mermaid writes inline styles, which only !important overrides */
 .prose-tn svg[id^="mermaid"] {
-  @apply mx-auto my-8 block h-auto max-w-full;
-  font-family: var(--font-sans) !important;
+	@apply mx-auto my-8 block h-auto max-w-full;
+	font-family: var(--font-sans) !important;
 }
-.prose-tn svg[id^="mermaid"] :is(.node rect, .node polygon, .node circle, .node path, .label-container) {
-  fill: var(--tn-surface) !important;
-  stroke: var(--tn-border-strong) !important;
+.prose-tn
+	svg[id^="mermaid"]
+	:is(.node rect, .node polygon, .node circle, .node path, .label-container) {
+	fill: var(--tn-surface) !important;
+	stroke: var(--tn-border-strong) !important;
 }
 .prose-tn svg[id^="mermaid"] :is(.cluster rect) {
-  fill: var(--tn-surface-muted) !important;
-  stroke: var(--tn-border) !important;
+	fill: var(--tn-surface-muted) !important;
+	stroke: var(--tn-border) !important;
 }
 .prose-tn svg[id^="mermaid"] :is(.nodeLabel, .edgeLabel, .label, text, span, p) {
-  color: var(--tn-text-primary) !important;
-  fill: var(--tn-text-primary) !important;
+	color: var(--tn-text-primary) !important;
+	fill: var(--tn-text-primary) !important;
 }
 .prose-tn svg[id^="mermaid"] :is(.edgeLabel, .edgeLabel *, .edgeLabel rect, .labelBkg) {
-  background-color: var(--tn-bg) !important;
-  fill: var(--tn-bg) !important;
+	background-color: var(--tn-bg) !important;
+	fill: var(--tn-bg) !important;
 }
 .prose-tn svg[id^="mermaid"] :is(.flowchart-link, .edgePath path, path.relation) {
-  stroke: var(--tn-text-muted) !important;
+	stroke: var(--tn-text-muted) !important;
 }
 .prose-tn svg[id^="mermaid"] :is(marker path, .arrowheadPath, .arrowMarkerPath) {
-  fill: var(--tn-text-muted) !important;
-  stroke: var(--tn-text-muted) !important;
+	fill: var(--tn-text-muted) !important;
+	stroke: var(--tn-text-muted) !important;
 }
+/* biome-ignore-end lint/complexity/noImportantStyles: see above */
 
 /* ------------------------------------------------------------------------
    Quiz answer options (shared so 179 questions don't repeat long class lists)
    ------------------------------------------------------------------------ */
 @layer components {
-  .quiz-option {
-    @apply flex cursor-pointer items-start gap-3 rounded-lg border border-subtle px-4 py-3 text-secondary transition-colors hover:border-strong;
-  }
-  .quiz-option input {
-    @apply mt-1 accent-accent;
-  }
-  .quiz-option:has(:checked) {
-    @apply border-accent bg-accent-soft text-primary;
-  }
-  .quiz-option[data-state="correct"] {
-    @apply border-success bg-success-soft text-primary;
-  }
-  .quiz-option[data-state="incorrect"] {
-    @apply border-danger bg-danger-soft;
-  }
-  .quiz-mark {
-    @apply hidden size-5 shrink-0;
-  }
-  .quiz-option[data-state="correct"] .quiz-mark-correct {
-    @apply block text-success;
-  }
-  .quiz-option[data-state="incorrect"] .quiz-mark-incorrect {
-    @apply block text-danger;
-  }
+	.quiz-option {
+		@apply flex cursor-pointer items-start gap-3 rounded-lg border border-subtle px-4 py-3 text-secondary transition-colors hover:border-strong;
+	}
+	.quiz-option input {
+		@apply mt-1 accent-accent;
+	}
+	.quiz-option:has(:checked) {
+		@apply border-accent bg-accent-soft text-primary;
+	}
+	.quiz-option[data-state="correct"] {
+		@apply border-success bg-success-soft text-primary;
+	}
+	.quiz-option[data-state="incorrect"] {
+		@apply border-danger bg-danger-soft;
+	}
+	.quiz-mark {
+		@apply hidden size-5 shrink-0;
+	}
+	.quiz-option[data-state="correct"] .quiz-mark-correct {
+		@apply block text-success;
+	}
+	.quiz-option[data-state="incorrect"] .quiz-mark-incorrect {
+		@apply block text-danger;
+	}
 }

@@ -1,19 +1,21 @@
 ---
 import { getCollection } from "astro:content";
-import BaseLayout from "../layouts/BaseLayout.astro";
-import Icon from "../components/Icon.astro";
-import QuizQuestion from "../components/quiz/QuizQuestion.astro";
-import QuizSummary from "../components/quiz/QuizSummary.astro";
-import { modules, provinces } from "../lib/site";
+import Icon from "../components/icon.astro";
+import QuizQuestion from "../components/quiz/quiz-question.astro";
+import QuizSummary from "../components/quiz/quiz-summary.astro";
 import { t } from "../i18n/en";
+import BaseLayout from "../layouts/base-layout.astro";
+import { modules, provinces } from "../lib/site";
 
 const questions = (await getCollection("quizzes")).sort((a, b) => a.id.localeCompare(b.id));
 const mods = await modules();
 const provs = await provinces();
 const inScope = (scope: string) =>
-  questions.filter((q) => q.data.pages.some((p) => p === scope || p.startsWith(`${scope}/`))).map((q) => q.id);
+	questions
+		.filter((q) => q.data.pages.some((p) => p === scope || p.startsWith(`${scope}/`)))
+		.map((q) => q.id);
 const selectClass =
-  "w-full rounded-lg border border-strong bg-surface px-3 py-2.5 text-primary focus-visible:outline-2 focus-visible:outline-focus";
+	"w-full rounded-lg border border-strong bg-surface px-3 py-2.5 text-primary focus-visible:outline-2 focus-visible:outline-focus";
 ---
 
 <BaseLayout title={t.hub.title} description={t.hub.lede}>
@@ -114,8 +116,8 @@ const selectClass =
       const progress = readProgress();
       let visible = 0;
       for (const el of this.querySelectorAll<HTMLElement>("quiz-question")) {
-        const pages = (el.dataset.pages ?? "").split(" ");
-        const attempt = progress[el.dataset.id ?? ""];
+        const pages = (el.dataset["pages"] ?? "").split(" ");
+        const attempt = progress[el.dataset["id"] ?? ""];
         const inScope = !scope || pages.some((p) => p === scope || p.startsWith(`${scope}/`));
         const passes =
           show === "all" || (show === "unanswered" && !attempt) || (show === "missed" && attempt && !attempt.correct);

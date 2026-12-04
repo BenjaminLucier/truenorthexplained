@@ -1,11 +1,21 @@
 {
-  "extends": "astro/tsconfigs/strict",
-  "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["dist", "node_modules"],
-  "compilerOptions": {
-    "noUncheckedIndexedAccess": true,
-    "types": ["node"]
-  },
-  // Type-checks .astro files under TypeScript 7.1 (replaces `astro check`).
-  "contentMappers": [{ "package": "@astrojs/ts-content-mapper", "extensions": [".astro"] }]
+	"extends": "./tsconfig.base.json",
+	"include": [".astro/types.d.ts", "**/*"],
+	"exclude": ["dist", "node_modules"],
+	"compilerOptions": {
+		// What Astro's own tsconfig presets add for .astro files and their imports.
+		"jsx": "preserve",
+		"allowJs": true,
+		"esModuleInterop": true,
+		// Scripts and tests import siblings by their real `.ts` names.
+		"allowImportingTsExtensions": true,
+		"types": ["node"],
+		"paths": { "~/*": ["./src/*"] },
+		// Off only because Astro's own ClientRouter.astro (node_modules/astro/components) is checked
+		// through Astro's types, skipLibCheck doesn't cover .astro files, and it reads `dataset.x`.
+		// The site's code still uses bracket access for index signatures.
+		"noPropertyAccessFromIndexSignature": false
+	},
+	// Type-checks .astro files under TypeScript 7.1 (replaces `astro check`).
+	"contentMappers": [{ "package": "@astrojs/ts-content-mapper", "extensions": [".astro"] }]
 }

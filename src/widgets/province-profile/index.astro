@@ -1,4 +1,5 @@
 ---
+import { provinceProfile } from "./data";
 /**
  * "In numbers": a data profile of one province or territory, computed at
  * build time from the datasets the rest of the site already uses.
@@ -20,17 +21,16 @@
  * Each chart's lede is a takeaway sentence written from the numbers by the
  * pure functions in src/lib/province-profile.ts. data.ts gathers the data.
  */
-import Election from "./Election.astro";
-import Language from "./Language.astro";
-import Population from "./Population.astro";
-import Premiers from "./Premiers.astro";
-import Transfers from "./Transfers.astro";
-import Treaties from "./Treaties.astro";
-import { provinceProfile } from "./data";
+import Election from "./election.astro";
+import Language from "./language.astro";
+import Population from "./population.astro";
+import Premiers from "./premiers.astro";
+import Transfers from "./transfers.astro";
+import Treaties from "./treaties.astro";
 
 interface Props {
-  /** Page slug of the province or territory, e.g. "quebec". */
-  province: string;
+	/** Page slug of the province or territory, e.g. "quebec". */
+	province: string;
 }
 
 const { province } = Astro.props;
@@ -38,12 +38,12 @@ if (!province) throw new Error('province-profile: missing data-province="<slug>"
 const p = provinceProfile(province);
 
 const sections = [
-  { id: "population", label: "Population and seats" },
-  { id: "election", label: "2025 federal election" },
-  { id: "transfers", label: "Federal transfers" },
-  { id: "premiers", label: "Premiers" },
-  { id: "treaties", label: "Treaty areas" },
-  ...(p.language ? [{ id: "language", label: "Language" }] : []),
+	{ id: "population", label: "Population and seats" },
+	{ id: "election", label: "2025 federal election" },
+	{ id: "transfers", label: "Federal transfers" },
+	{ id: "premiers", label: "Premiers" },
+	{ id: "treaties", label: "Treaty areas" },
+	...(p.language ? [{ id: "language", label: "Language" }] : []),
 ].map((s) => ({ ...s, id: `in-numbers-${s.id}` }));
 const idOf = (key: string) => `in-numbers-${key}`;
 ---
@@ -139,7 +139,7 @@ const idOf = (key: string) => `in-numbers-${key}`;
   .pp section > figure:first-of-type {
     margin-top: 1rem;
   }
-  /* Population.astro */
+  /* population.astro */
   .pp-bar {
     transition: opacity 120ms ease-out;
   }
@@ -151,7 +151,7 @@ const idOf = (key: string) => `in-numbers-${key}`;
       transition: none;
     }
   }
-  /* Election.astro */
+  /* election.astro */
   .pp-seat {
     background: var(--c);
   }
@@ -171,7 +171,7 @@ const idOf = (key: string) => `in-numbers-${key}`;
       transition: none;
     }
   }
-  /* Transfers.astro */
+  /* transfers.astro */
   .pp-seg {
     transition: opacity 120ms ease-out;
   }

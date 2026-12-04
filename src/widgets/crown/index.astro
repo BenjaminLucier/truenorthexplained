@@ -12,52 +12,63 @@
  * Portraits come from public/portraits (`pnpm data:portraits`); anyone
  * without a free photo gets the empty-portrait silhouette.
  */
-import Portrait from "../../components/Portrait.astro";
-import TermTimeline, { type Segment } from "../../components/reference/TermTimeline.astro";
+import Portrait from "~/components/portrait.astro";
+import TermTimeline, { type Segment } from "~/components/reference/term-timeline.astro";
 import {
-  buildDate,
-  chiefJustices,
-  formatDate,
-  formatDuration,
-  governorsGeneral,
-  inOffice,
-  monarchs,
-  totalDays,
-  type Officeholder,
-} from "../../lib/reference";
+	buildDate,
+	chiefJustices,
+	formatDate,
+	formatDuration,
+	governorsGeneral,
+	inOffice,
+	monarchs,
+	type Officeholder,
+	totalDays,
+} from "~/lib/reference";
 
 interface Props {
-  set: "monarchs" | "governors-general" | "chief-justices";
-  part?: "timeline" | "table" | "gallery";
+	set: "monarchs" | "governors-general" | "chief-justices";
+	part?: "timeline" | "table" | "gallery";
 }
 const { set, part = "table" } = Astro.props;
 
 const config = {
-  monarchs: { list: monarchs, noun: "monarch", heading: "Monarch", labelMin: 4 },
-  "governors-general": { list: governorsGeneral, noun: "governor general", heading: "Governor general", labelMin: 3 },
-  "chief-justices": { list: chiefJustices, noun: "chief justice", heading: "Chief justice", labelMin: 3 },
+	monarchs: { list: monarchs, noun: "monarch", heading: "Monarch", labelMin: 4 },
+	"governors-general": {
+		list: governorsGeneral,
+		noun: "governor general",
+		heading: "Governor general",
+		labelMin: 3,
+	},
+	"chief-justices": {
+		list: chiefJustices,
+		noun: "chief justice",
+		heading: "Chief justice",
+		labelMin: 3,
+	},
 }[set];
 if (!config) throw new Error(`crown widget: unknown set "${set}"`);
 const list: Officeholder[] = config.list;
 const prefix = set === "monarchs" ? "monarch" : set === "governors-general" ? "gg" : "cj";
 
 const range = (t: { start: string; end: string | null }) =>
-  `${formatDate(t.start, "short")} – ${t.end ? formatDate(t.end, "short") : "present"}`;
+	`${formatDate(t.start, "short")} – ${t.end ? formatDate(t.end, "short") : "present"}`;
 
 // Neighbours alternate between two tones so each term stands apart.
 const tones = ["fill-accent", "fill-secondary"];
 const segments: Segment[] = list.flatMap((h, i) =>
-  h.terms.map((t) => ({
-    start: t.start,
-    end: t.end,
-    label: String(h.ordinal),
-    title: `${h.ordinal}. ${h.name}, ${range(t)}`,
-    href: `#${prefix}-${h.ordinal}`,
-    fill: tones[i % 2]!,
-  })),
+	h.terms.map((t) => ({
+		start: t.start,
+		end: t.end,
+		label: String(h.ordinal),
+		title: `${h.ordinal}. ${h.name}, ${range(t)}`,
+		href: `#${prefix}-${h.ordinal}`,
+		fill: tones[i % 2]!,
+	})),
 );
 const current = list.find(inOffice);
-const years = (t: { start: string; end: string | null }) => `${t.start.slice(0, 4)}–${t.end ? t.end.slice(0, 4) : "present"}`;
+const years = (t: { start: string; end: string | null }) =>
+	`${t.start.slice(0, 4)}–${t.end ? t.end.slice(0, 4) : "present"}`;
 ---
 
 {

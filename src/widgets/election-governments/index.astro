@@ -6,24 +6,24 @@
  *
  *   <tn-widget name="election-governments"></tn-widget>
  */
-import ChartCard from "../../components/charts/ChartCard.astro";
-import ChartTip from "../../components/charts/ChartTip.astro";
-import Legend from "../../components/charts/Legend.astro";
-import { uniqueId } from "../../lib/ids";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import Legend from "~/components/charts/legend.astro";
 import {
-  FEDERAL,
-  buildDate,
-  elections,
-  formatDate,
-  governmentLabel,
-  historyMeta,
-  ordinal,
-  parliamentDays,
-  wikiListUrl,
-  years,
-  when,
-  type Election,
-} from "../../lib/election-history";
+	buildDate,
+	type Election,
+	elections,
+	FEDERAL,
+	formatDate,
+	governmentLabel,
+	historyMeta,
+	ordinal,
+	parliamentDays,
+	when,
+	wikiListUrl,
+	years,
+} from "~/lib/election-history";
+import { uniqueId } from "~/lib/ids";
 
 const id = uniqueId(Astro, "govts", "history");
 /** Pixels per year: wide enough that a one-year minority Parliament is still a target. */
@@ -35,11 +35,14 @@ const width = Math.ceil((END - START) * PX) + PAD * 2;
 const x = (yf: number) => PAD + (yf - START) * PX;
 
 const pieces = elections.map((e, i) => {
-  const a = x(when(e.date));
-  const b = x(when(e.nextElection ?? buildDate));
-  return { e, i, x: a, w: b - a };
+	const a = x(when(e.date));
+	const b = x(when(e.nextElection ?? buildDate));
+	return { e, i, x: a, w: b - a };
 });
-const decades = Array.from({ length: Math.floor(END / 10) - Math.ceil(START / 10) + 1 }, (_, k) => Math.ceil(START / 10) * 10 + k * 10);
+const decades = Array.from(
+	{ length: Math.floor(END / 10) - Math.ceil(START / 10) + 1 },
+	(_, k) => Math.ceil(START / 10) * 10 + k * 10,
+);
 
 const done = elections.filter((e) => e.daysToNext !== null);
 const avg = (xs: Election[]) => xs.reduce((n, e) => n + e.daysToNext!, 0) / xs.length;
@@ -51,8 +54,8 @@ const current = elections.at(-1)!;
 const lede = `From one election to the next, majority Parliaments have lasted ${years(avg(maj))} on average and minority Parliaments ${years(avg(min))}. The shortest, elected in ${shortest.year}, lasted ${years(shortest.daysToNext!)}.`;
 
 const aria = (e: Election) =>
-  `${ordinal(e.number)} Parliament, elected ${formatDate(e.date)}: ${governmentLabel(e)}, ${e.government.primeMinister}. ` +
-  (e.daysToNext === null ? `Sitting since then.` : `Lasted ${years(e.daysToNext)}.`);
+	`${ordinal(e.number)} Parliament, elected ${formatDate(e.date)}: ${governmentLabel(e)}, ${e.government.primeMinister}. ` +
+	(e.daysToNext === null ? `Sitting since then.` : `Lasted ${years(e.daysToNext)}.`);
 ---
 
 <ChartCard title="Majority and minority Parliaments, 1867–2025" lede={lede} sources={[{ label: "Wikipedia, List of Canadian federal elections (CC BY-SA 4.0)", url: wikiListUrl }]} tableLabel="Show the data">

@@ -17,13 +17,13 @@
  * Progressive enhancement: with JavaScript, a filter box narrows the list by
  * term (and aliases). Without it (`scripting: none`) the box isn't shown.
  */
-import { definitionHtml, glossaryEntries } from "../../lib/glossary";
-import { mentions, pagesAbout } from "../../lib/semantic";
-import { allPages, href } from "../../lib/site";
+import { definitionHtml, glossaryEntries } from "~/lib/glossary";
+import { mentions, pagesAbout } from "~/lib/semantic";
+import { allPages, href } from "~/lib/site";
 
 interface Link {
-  href: string;
-  label: string;
+	href: string;
+	label: string;
 }
 
 const entries = await glossaryEntries();
@@ -32,35 +32,39 @@ const titles = new Map((await allPages()).map((p) => [href(p.id), p.data.title])
 const pathOf = (page: string) => page.replace(/[#?].*$/, "").replace(/(.)\/$/, "$1");
 
 const terms = await Promise.all(
-  entries.map(async (entry) => {
-    const id = `term:${entry.id}`;
-    const target = entry.data.alias_of ? bySlug.get(entry.data.alias_of) : undefined;
-    const explained: Link[] = [];
-    const seen = new Set<string>(["/glossary"]);
-    for (const s of entry.data.see ?? []) {
-      const link: { page: string; label?: string } = typeof s === "string" ? { page: s } : s;
-      const path = pathOf(link.page);
-      const label = link.label ?? titles.get(path);
-      if (!label) throw new Error(`content/glossary/${entry.id}.en.md: see: no page at "${link.page}"`);
-      explained.push({ href: link.page, label });
-      seen.add(path);
-    }
-    for (const page of await pagesAbout(id)) {
-      if (seen.has(href(page.id))) continue;
-      seen.add(href(page.id));
-      explained.push({ href: href(page.id), label: page.data.title });
-    }
-    const mentioned: Link[] = (await mentions(id)).pages
-      .filter((p) => !seen.has(href(p.id)))
-      .map((p) => ({ href: href(p.id), label: p.data.title }))
-      .sort((a, b) => a.label.localeCompare(b.label, "en"));
-    const keywords = [entry.data.term, ...(entry.data.aliases ?? [])].join(" | ");
-    return { entry, target, explained, mentioned, keywords, html: definitionHtml(entry) };
-  }),
+	entries.map(async (entry) => {
+		const id = `term:${entry.id}`;
+		const target = entry.data.alias_of ? bySlug.get(entry.data.alias_of) : undefined;
+		const explained: Link[] = [];
+		const seen = new Set<string>(["/glossary"]);
+		for (const s of entry.data.see ?? []) {
+			const link: { page: string; label?: string } = typeof s === "string" ? { page: s } : s;
+			const path = pathOf(link.page);
+			const label = link.label ?? titles.get(path);
+			if (!label)
+				throw new Error(`content/glossary/${entry.id}.en.md: see: no page at "${link.page}"`);
+			explained.push({ href: link.page, label });
+			seen.add(path);
+		}
+		for (const page of await pagesAbout(id)) {
+			if (seen.has(href(page.id))) continue;
+			seen.add(href(page.id));
+			explained.push({ href: href(page.id), label: page.data.title });
+		}
+		const mentioned: Link[] = (await mentions(id)).pages
+			.filter((p) => !seen.has(href(p.id)))
+			.map((p) => ({ href: href(p.id), label: p.data.title }))
+			.sort((a, b) => a.label.localeCompare(b.label, "en"));
+		const keywords = [entry.data.term, ...(entry.data.aliases ?? [])].join(" | ");
+		return { entry, target, explained, mentioned, keywords, html: definitionHtml(entry) };
+	}),
 );
 
 const letters = [...new Set(terms.map((t) => t.entry.letter))];
-const byLetter = letters.map((letter) => ({ letter, terms: terms.filter((t) => t.entry.letter === letter) }));
+const byLetter = letters.map((letter) => ({
+	letter,
+	terms: terms.filter((t) => t.entry.letter === letter),
+}));
 ---
 
 <tn-glossary class="gl block">
@@ -219,7 +223,7 @@ const byLetter = letters.map((letter) => ({ letter, terms: terms.filter((t) => t
       if (!input || !status || !none) return;
       const sections = [...this.querySelectorAll<HTMLElement>(".gl-letter")].map((section) => ({
         section,
-        entries: [...section.querySelectorAll<HTMLElement>(".gl-entry")].map((el) => ({ el, text: fold(el.dataset.keywords ?? "") })),
+        entries: [...section.querySelectorAll<HTMLElement>(".gl-entry")].map((el) => ({ el, text: fold(el.dataset["keywords"] ?? "") })),
       }));
       const letters = new Map([...this.querySelectorAll<HTMLAnchorElement>(".gl-az a")].map((a) => [a.hash.slice(1), a.parentElement!]));
       const apply = () => {

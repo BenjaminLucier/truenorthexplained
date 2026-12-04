@@ -49,6 +49,7 @@ pnpm dev                                # http://localhost:4321
 CI runs the following, and all must pass:
 
 ```sh
+pnpm lint                   # Biome: formatting and lint (`pnpm fmt` fixes)
 pnpm check                  # type-check
 pnpm validate               # links, entity ids, glossary terms, fact keys
 pnpm test                   # unit tests

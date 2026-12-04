@@ -15,46 +15,47 @@
  * Portraits come from public/portraits (`pnpm data:portraits`); anyone
  * without a free photo gets the empty-portrait silhouette.
  */
-import Portrait from "../../components/Portrait.astro";
-import TermTimeline, { type Segment } from "../../components/reference/TermTimeline.astro";
+import Portrait from "~/components/portrait.astro";
+import TermTimeline, { type Segment } from "~/components/reference/term-timeline.astro";
 import {
-  buildDate,
-  formatDate,
-  formatDuration,
-  inOffice,
-  partyFamily,
-  primeMinisters,
-  termDays,
-  totalDays,
-  type PartyFamily,
-} from "../../lib/reference";
+	buildDate,
+	formatDate,
+	formatDuration,
+	inOffice,
+	type PartyFamily,
+	partyFamily,
+	primeMinisters,
+	termDays,
+	totalDays,
+} from "~/lib/reference";
 
 interface Props {
-  part?: "timeline" | "table" | "stats" | "gallery";
+	part?: "timeline" | "table" | "stats" | "gallery";
 }
 const { part = "timeline" } = Astro.props;
 
 const fill: Record<PartyFamily, string> = { lpc: "fill-party-lpc", cpc: "fill-party-cpc" };
 const swatch: Record<PartyFamily, string> = { lpc: "bg-party-lpc", cpc: "bg-party-cpc" };
 const familyLabel: Record<PartyFamily, string> = {
-  lpc: "Liberal",
-  cpc: "Conservative and its predecessors",
+	lpc: "Liberal",
+	cpc: "Conservative and its predecessors",
 };
 
 const range = (t: { start: string; end: string | null }) =>
-  `${formatDate(t.start, "short")} – ${t.end ? formatDate(t.end, "short") : "present"}`;
+	`${formatDate(t.start, "short")} – ${t.end ? formatDate(t.end, "short") : "present"}`;
 /** "1867–1873", "2025–present". */
-const years = (t: { start: string; end: string | null }) => `${t.start.slice(0, 4)}–${t.end ? t.end.slice(0, 4) : "present"}`;
+const years = (t: { start: string; end: string | null }) =>
+	`${t.start.slice(0, 4)}–${t.end ? t.end.slice(0, 4) : "present"}`;
 
 const segments: Segment[] = primeMinisters.flatMap((pm) =>
-  pm.terms.map((t) => ({
-    start: t.start,
-    end: t.end,
-    label: String(pm.ordinal),
-    title: `${pm.ordinal}. ${pm.name}, ${t.parties.join(" / ")}, ${range(t)}`,
-    href: `#pm-${pm.ordinal}`,
-    fill: fill[partyFamily(t)],
-  })),
+	pm.terms.map((t) => ({
+		start: t.start,
+		end: t.end,
+		label: String(pm.ordinal),
+		title: `${pm.ordinal}. ${pm.name}, ${t.parties.join(" / ")}, ${range(t)}`,
+		href: `#pm-${pm.ordinal}`,
+		fill: fill[partyFamily(t)],
+	})),
 );
 
 // Key numbers
@@ -62,7 +63,10 @@ const byLength = [...primeMinisters].sort((a, b) => totalDays(b.terms) - totalDa
 const longest = byLength[0]!;
 const shortest = byLength.at(-1)!;
 const yearsBy = (fam: PartyFamily) =>
-  primeMinisters.flatMap((pm) => pm.terms).filter((t) => partyFamily(t) === fam).reduce((n, t) => n + termDays(t), 0) / 365.25;
+	primeMinisters
+		.flatMap((pm) => pm.terms)
+		.filter((t) => partyFamily(t) === fam)
+		.reduce((n, t) => n + termDays(t), 0) / 365.25;
 const totalYears = yearsBy("lpc") + yearsBy("cpc");
 const termCount = primeMinisters.reduce((n, pm) => n + pm.terms.length, 0);
 const returned = primeMinisters.filter((pm) => pm.terms.length > 1);

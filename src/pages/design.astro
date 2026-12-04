@@ -1,35 +1,51 @@
 ---
+import Icon from "../components/icon.astro";
+import MapleLeaf from "../components/maple-leaf.astro";
+import QuizSummary from "../components/quiz/quiz-summary.astro";
 /**
  * Design system reference. Not linked from the site; excluded from search engines.
  */
-import BaseLayout from "../layouts/BaseLayout.astro";
-import Icon from "../components/Icon.astro";
-import MapleLeaf from "../components/MapleLeaf.astro";
-import QuizSummary from "../components/quiz/QuizSummary.astro";
+import BaseLayout from "../layouts/base-layout.astro";
 
 const colors = [
-  { group: "Surfaces", tokens: ["bg", "surface", "surface-muted", "surface-sunken"] },
-  { group: "Text", tokens: ["primary", "secondary", "muted"] },
-  { group: "Borders", tokens: ["subtle", "strong"] },
-  { group: "Accent", tokens: ["accent", "accent-hover", "accent-soft", "accent-contrast"] },
-  { group: "Feedback", tokens: ["success", "success-soft", "danger", "danger-soft", "focus"] },
+	{ group: "Surfaces", tokens: ["bg", "surface", "surface-muted", "surface-sunken"] },
+	{ group: "Text", tokens: ["primary", "secondary", "muted"] },
+	{ group: "Borders", tokens: ["subtle", "strong"] },
+	{ group: "Accent", tokens: ["accent", "accent-hover", "accent-soft", "accent-contrast"] },
+	{ group: "Feedback", tokens: ["success", "success-soft", "danger", "danger-soft", "focus"] },
 ];
 // Static class map so Tailwind can see every class at build time.
 const swatch: Record<string, string> = {
-  bg: "bg-bg", surface: "bg-surface", "surface-muted": "bg-surface-muted", "surface-sunken": "bg-surface-sunken",
-  primary: "bg-primary", secondary: "bg-secondary", muted: "bg-muted", subtle: "bg-subtle", strong: "bg-strong",
-  accent: "bg-accent", "accent-hover": "bg-accent-hover", "accent-soft": "bg-accent-soft",
-  "accent-contrast": "bg-accent-contrast", success: "bg-success", "success-soft": "bg-success-soft",
-  danger: "bg-danger", "danger-soft": "bg-danger-soft", focus: "bg-focus",
+	bg: "bg-bg",
+	surface: "bg-surface",
+	"surface-muted": "bg-surface-muted",
+	"surface-sunken": "bg-surface-sunken",
+	primary: "bg-primary",
+	secondary: "bg-secondary",
+	muted: "bg-muted",
+	subtle: "bg-subtle",
+	strong: "bg-strong",
+	accent: "bg-accent",
+	"accent-hover": "bg-accent-hover",
+	"accent-soft": "bg-accent-soft",
+	"accent-contrast": "bg-accent-contrast",
+	success: "bg-success",
+	"success-soft": "bg-success-soft",
+	danger: "bg-danger",
+	"danger-soft": "bg-danger-soft",
+	focus: "bg-focus",
 };
 const type = [
-  { cls: "text-5xl font-bold tracking-tight", label: "Display · text-5xl bold" },
-  { cls: "text-4xl font-bold tracking-tight", label: "Page title · text-4xl bold" },
-  { cls: "text-2xl font-bold tracking-tight", label: "Section · text-2xl bold" },
-  { cls: "text-lg text-secondary", label: "Lede · text-lg secondary" },
-  { cls: "text-base text-secondary", label: "Body · text-base secondary" },
-  { cls: "text-sm text-muted", label: "Small · text-sm muted" },
-  { cls: "text-xs font-semibold tracking-wide text-muted uppercase", label: "Label · text-xs uppercase" },
+	{ cls: "text-5xl font-bold tracking-tight", label: "Display · text-5xl bold" },
+	{ cls: "text-4xl font-bold tracking-tight", label: "Page title · text-4xl bold" },
+	{ cls: "text-2xl font-bold tracking-tight", label: "Section · text-2xl bold" },
+	{ cls: "text-lg text-secondary", label: "Lede · text-lg secondary" },
+	{ cls: "text-base text-secondary", label: "Body · text-base secondary" },
+	{ cls: "text-sm text-muted", label: "Small · text-sm muted" },
+	{
+		cls: "text-xs font-semibold tracking-wide text-muted uppercase",
+		label: "Label · text-xs uppercase",
+	},
 ];
 ---
 

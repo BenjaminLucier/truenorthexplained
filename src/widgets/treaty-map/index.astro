@@ -13,10 +13,15 @@
  * slider and play button need JavaScript; without it every treaty shows.
  */
 import { geoArea } from "d3-geo";
-import ChartCard from "../../components/charts/ChartCard.astro";
-import CanadaMap from "../../components/map/CanadaMap.astro";
-import { outsideHistoricTreaties, provinceFeatures, treatyFeatures, type TreatyProps } from "../../components/map/geo";
-import meta from "../../data/geo/treaties.topo.meta.json";
+import ChartCard from "~/components/charts/chart-card.astro";
+import CanadaMap from "~/components/map/canada-map.astro";
+import {
+	outsideHistoricTreaties,
+	provinceFeatures,
+	type TreatyProps,
+	treatyFeatures,
+} from "~/components/map/geo";
+import meta from "~/data/geo/treaties.topo.meta.json";
 
 const id = "tm";
 const treaties = treatyFeatures();
@@ -25,14 +30,16 @@ const provinces = provinceFeatures();
 const props = treaties.map((f) => f.properties as TreatyProps);
 const historic = props.filter((p) => p.era === "historic");
 const modern = props.filter((p) => p.era === "modern");
-if (historic.length < 10 || modern.length < 20) throw new Error("treaty-map: the treaty data looks incomplete");
+if (historic.length < 10 || modern.length < 20)
+	throw new Error("treaty-map: the treaty data looks incomplete");
 
-// Share of Canada's land inside a historic treaty area (spherical areas, so
-// the projection doesn't distort it).
+// Share of Canada's land inside a historic treaty area (spherical areas, so the projection doesn't
+// distort it).
 const landArea = provinces.reduce((a, f) => a + geoArea(f), 0);
 const outsideArea = outside.reduce((a, f) => a + geoArea(f), 0);
 const historicShare = Math.round(100 * (1 - outsideArea / landArea));
-if (historicShare < 20 || historicShare > 80) throw new Error(`treaty-map: historic share looks wrong (${historicShare}%)`);
+if (historicShare < 20 || historicShare > 80)
+	throw new Error(`treaty-map: historic share looks wrong (${historicShare}%)`);
 
 const years = [...new Set(props.map((p) => p.year))].sort((a, b) => a - b);
 const first = years[0]!;
@@ -41,14 +48,18 @@ const histLast = Math.max(...historic.map((p) => p.year));
 const modFirst = Math.min(...modern.map((p) => p.year));
 
 const fill = (p: TreatyProps) =>
-  p.era === "modern" ? "var(--tn-data-treaty-modern)" : p.noSurrender ? "var(--tn-data-treaty-pf)" : "var(--tn-data-treaty-historic)";
+	p.era === "modern"
+		? "var(--tn-data-treaty-modern)"
+		: p.noSurrender
+			? "var(--tn-data-treaty-pf)"
+			: "var(--tn-data-treaty-historic)";
 const eraLabel = (p: TreatyProps) => (p.era === "modern" ? "Modern treaty" : "Historic treaty");
 const yearText = (p: TreatyProps) => (p.yearNote ? `${p.years} (${p.yearNote})` : p.years);
 const describe = (p: TreatyProps) =>
-  `${eraLabel(p)}, ${yearText(p)}. ${p.kind}. Parties: ${p.parties}.${p.noSurrender ? " These treaties did not surrender land." : ""}`;
+	`${eraLabel(p)}, ${yearText(p)}. ${p.kind}. Parties: ${p.parties}.${p.noSurrender ? " These treaties did not surrender land." : ""}`;
 
 const OUTSIDE_TEXT =
-  "Land not covered by any historic treaty. Some of it is now covered by modern treaties; much of it, including most of British Columbia, has no treaty at all.";
+	"Land not covered by any historic treaty. Some of it is now covered by modern treaties; much of it, including most of British Columbia, has no treaty at all.";
 const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
 ---
 
@@ -576,24 +587,24 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
           el.classList.add("is-active");
           this.#active = el;
           if (isOutside) {
-            card.dataset.kind = "outside";
+            card.dataset["kind"] = "outside";
             focus.setAttribute("d", "");
           } else {
             const d = (el as SVGAElement).dataset;
-            card.dataset.kind = d.era ?? "";
-            if (d.nosurrender) card.dataset.nosurrender = "";
-            else delete card.dataset.nosurrender;
-            set(".tm-era", d.era === "modern" ? "Modern treaty" : "Historic treaty");
-            set(".tm-name", d.name ?? "");
-            set(".tm-years", d.years ?? "");
-            set(".tm-parties", d.parties ?? "");
-            set(".tm-go-label", d.link ?? "Read more");
-            set(".tm-link-label", d.link ?? "");
+            card.dataset["kind"] = d["era"] ?? "";
+            if (d["nosurrender"]) card.dataset["nosurrender"] = "";
+            else delete card.dataset["nosurrender"];
+            set(".tm-era", d["era"] === "modern" ? "Modern treaty" : "Historic treaty");
+            set(".tm-name", d["name"] ?? "");
+            set(".tm-years", d["years"] ?? "");
+            set(".tm-parties", d["parties"] ?? "");
+            set(".tm-go-label", d["link"] ?? "Read more");
+            set(".tm-link-label", d["link"] ?? "");
             go.href = el.getAttribute("href") ?? "#";
             focus.setAttribute("d", el.querySelector("path")?.getAttribute("d") ?? "");
           }
         }
-        card.dataset.state = "shown";
+        card.dataset["state"] = "shown";
         card.setAttribute("aria-hidden", floating.matches ? "true" : "false");
         go.setAttribute("tabindex", floating.matches || isOutside ? "-1" : "0");
         if (floating.matches) place(el, point);
@@ -601,7 +612,7 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
 
       const hide = () => {
         if (!floating.matches) return; // The docked card keeps its last treaty.
-        card.dataset.state = "hidden";
+        card.dataset["state"] = "hidden";
         this.#active?.classList.remove("is-active");
         this.#active = null;
         focus.setAttribute("d", "");
@@ -612,7 +623,7 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
         el.addEventListener("pointerenter", (e) => {
           const pe = e as PointerEvent;
           if (pe.pointerType !== "mouse") return;
-          if (el === outside && (this.dataset.scrubbing !== undefined || !this.#outsideOn())) return;
+          if (el === outside && (this.dataset["scrubbing"] !== undefined || !this.#outsideOn())) return;
           show(el, { x: pe.clientX, y: pe.clientY });
         });
         el.addEventListener("pointermove", (e) => {
@@ -625,17 +636,17 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
       }
       for (const link of links) {
         link.addEventListener("focus", () => {
-          if (link.matches(":focus-visible")) this.dataset.focusVisible = "";
+          if (link.matches(":focus-visible")) this.dataset["focusVisible"] = "";
           show(link);
         });
         link.addEventListener("blur", () => {
-          delete this.dataset.focusVisible;
+          delete this.dataset["focusVisible"];
           hide();
         });
       }
       // Tapping the shaded land explains it.
       outside?.addEventListener("click", () => {
-        if (this.dataset.scrubbing === undefined && this.#outsideOn()) show(outside);
+        if (this.dataset["scrubbing"] === undefined && this.#outsideOn()) show(outside);
       });
 
       // Touch: the first tap shows the card, a second tap on the same area follows the link.
@@ -646,7 +657,7 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
         (e) => {
           touchTap = e.pointerType === "touch" || e.pointerType === "pen";
           const link = (e.target as Element).closest?.("a.map-link");
-          sameAsBefore = Boolean(link) && link === this.#active && card.dataset.state === "shown";
+          sameAsBefore = Boolean(link) && link === this.#active && card.dataset["state"] === "shown";
         },
         { capture: true },
       );
@@ -664,7 +675,7 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
       });
       floating.addEventListener("change", () => {
         card.style.transform = "";
-        card.dataset.state = this.#active ? "shown" : "idle";
+        card.dataset["state"] = this.#active ? "shown" : "idle";
       });
 
       // ---- Year slider and play button
@@ -673,7 +684,7 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
       const play = time.querySelector<HTMLButtonElement>(".tm-play")!;
       const yearOut = time.querySelector<HTMLElement>(".tm-year-n")!;
       const countOut = time.querySelector<HTMLElement>(".tm-year-count")!;
-      const years = (range.dataset.years ?? "").split(",").map(Number);
+      const years = (range.dataset["years"] ?? "").split(",").map(Number);
       const lastIndex = years.length - 1;
 
       const apply = () => {
@@ -681,7 +692,7 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
         const year = years[i]!;
         let n = 0;
         for (const link of links) {
-          const future = Number(link.dataset.year) > year;
+          const future = Number(link.dataset["year"]) > year;
           link.toggleAttribute("data-future", future);
           if (future && link === this.#active) hide();
           if (!future) n++;
@@ -694,13 +705,13 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
       const stop = () => {
         window.clearInterval(this.#timer);
         this.#timer = 0;
-        delete this.dataset.playing;
+        delete this.dataset["playing"];
         play.setAttribute("aria-label", "Play: show treaties in the order they were made");
       };
       const start = () => {
         if (Number(range.value) >= lastIndex) range.value = "0";
         apply();
-        this.dataset.playing = "";
+        this.dataset["playing"] = "";
         play.setAttribute("aria-label", "Pause");
         const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         this.#timer = window.setInterval(
@@ -721,7 +732,7 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
       time.hidden = false;
       apply();
 
-      this.dataset.ready = "";
+      this.dataset["ready"] = "";
     }
 
     disconnectedCallback() {

@@ -5,59 +5,61 @@
  * (:has), so it works without JavaScript. <tn-conventions-toggle> only announces the
  * change to screen readers.
  */
-import "../../styles/segmented.css";
+import "~/styles/segmented.css";
 
 interface Fact {
-  topic: string;
-  written: string;
-  section?: string;
-  practised: string;
+	topic: string;
+	written: string;
+	section?: string;
+	practised: string;
 }
 
 const facts: Fact[] = [
-  {
-    topic: "Who holds power",
-    written: "Executive government is vested in the King.",
-    section: "s. 9",
-    practised:
-      "The King and the Governor General act on the advice of ministers who have the confidence of the House of Commons.",
-  },
-  {
-    topic: "Choosing the Prime Minister",
-    written: "The Prime Minister isn't mentioned at all. The Governor General appoints ministers.",
-    practised:
-      "The Prime Minister is whoever can command the confidence of the House, normally the leader of the largest party. The Governor General appoints ministers the Prime Minister recommends.",
-  },
-  {
-    topic: "Advice to the Crown",
-    written: "The Governor General chooses the members of the Privy Council, and can remove them.",
-    section: "s. 11",
-    practised:
-      "Only the current cabinet, led by the Prime Minister, actually gives advice. Ministers are appointed and removed on the Prime Minister's advice, not at the Governor General's own choice.",
-  },
-  {
-    topic: "Royal assent",
-    written: "The Governor General may give assent to a bill, withhold it, or reserve the bill for the King.",
-    section: "s. 55",
-    practised: "Assent is always given to bills passed by both Houses.",
-  },
-  {
-    topic: "Calling Parliament together",
-    written: "The Governor General summons the House of Commons.",
-    section: "s. 38",
-    practised: "The Governor General summons, prorogues and dissolves Parliament on the Prime Minister's advice.",
-  },
-  {
-    topic: "Losing a vote",
-    written: "Nothing in the text says a government must keep the support of the House.",
-    practised:
-      "A government that loses the House's confidence must resign or ask for an election. This is responsible government.",
-  },
-  {
-    topic: "The Senate",
-    written: "The appointed Senate has nearly the same law-making powers as the elected House.",
-    practised: "The Senate generally doesn't block bills passed by the House of Commons.",
-  },
+	{
+		topic: "Who holds power",
+		written: "Executive government is vested in the King.",
+		section: "s. 9",
+		practised:
+			"The King and the Governor General act on the advice of ministers who have the confidence of the House of Commons.",
+	},
+	{
+		topic: "Choosing the Prime Minister",
+		written: "The Prime Minister isn't mentioned at all. The Governor General appoints ministers.",
+		practised:
+			"The Prime Minister is whoever can command the confidence of the House, normally the leader of the largest party. The Governor General appoints ministers the Prime Minister recommends.",
+	},
+	{
+		topic: "Advice to the Crown",
+		written: "The Governor General chooses the members of the Privy Council, and can remove them.",
+		section: "s. 11",
+		practised:
+			"Only the current cabinet, led by the Prime Minister, actually gives advice. Ministers are appointed and removed on the Prime Minister's advice, not at the Governor General's own choice.",
+	},
+	{
+		topic: "Royal assent",
+		written:
+			"The Governor General may give assent to a bill, withhold it, or reserve the bill for the King.",
+		section: "s. 55",
+		practised: "Assent is always given to bills passed by both Houses.",
+	},
+	{
+		topic: "Calling Parliament together",
+		written: "The Governor General summons the House of Commons.",
+		section: "s. 38",
+		practised:
+			"The Governor General summons, prorogues and dissolves Parliament on the Prime Minister's advice.",
+	},
+	{
+		topic: "Losing a vote",
+		written: "Nothing in the text says a government must keep the support of the House.",
+		practised:
+			"A government that loses the House's confidence must resign or ask for an election. This is responsible government.",
+	},
+	{
+		topic: "The Senate",
+		written: "The appointed Senate has nearly the same law-making powers as the elected House.",
+		practised: "The Senate generally doesn't block bills passed by the House of Commons.",
+	},
 ];
 
 const name = "conventions-view";

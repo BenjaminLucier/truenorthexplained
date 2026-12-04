@@ -17,17 +17,33 @@
  */
 import { geoBounds, geoPath } from "d3-geo";
 import type { Feature, FeatureCollection } from "geojson";
-import CanadaMap from "../../components/map/CanadaMap.astro";
-import { INSETS, canadaProjection, ridingFeatures, type MapFeature } from "../../components/map/geo";
-import { PARTIES, PARTY_KEYS, commons, formatDate, formatNumber, ridingsMeta, type PartyKey } from "../../lib/elections";
-import { uniqueId } from "../../lib/ids";
-import { MARGIN_BINS, TURNOUT_BINS, binFor, provinceName, provinceShort, resultByFed, results } from "./data";
-import "../../styles/segmented.css";
-import "../../styles/portrait.css";
+import CanadaMap from "~/components/map/canada-map.astro";
+import { canadaProjection, INSETS, type MapFeature, ridingFeatures } from "~/components/map/geo";
+import {
+	commons,
+	formatDate,
+	formatNumber,
+	PARTIES,
+	PARTY_KEYS,
+	type PartyKey,
+	ridingsMeta,
+} from "~/lib/elections";
+import { uniqueId } from "~/lib/ids";
+import {
+	binFor,
+	MARGIN_BINS,
+	provinceName,
+	provinceShort,
+	resultByFed,
+	results,
+	TURNOUT_BINS,
+} from "./data";
+import "~/styles/segmented.css";
+import "~/styles/portrait.css";
 
 interface Props {
-  /** Unique id prefix, if the page has more than one explorer. */
-  id?: string;
+	/** Unique id prefix, if the page has more than one explorer. */
+	id?: string;
 }
 
 const id = Astro.props.id ?? uniqueId(Astro, "re");
@@ -35,8 +51,8 @@ const ridings = ridingFeatures();
 const WIDTH = 800;
 const PAD = 6;
 
-// The national map's natural height (as CanadaMap would work it out), shared by
-// every inset so switching views doesn't change the size of the map.
+// The national map's natural height (as CanadaMap would work it out), shared by every inset so
+// switching views doesn't change the size of the map.
 const fit: FeatureCollection = { type: "FeatureCollection", features: ridings as Feature[] };
 const projection = canadaProjection().fitWidth(WIDTH - PAD * 2, fit);
 const [[, top], [, bottom]] = geoPath(projection).bounds(fit);
@@ -45,11 +61,13 @@ const HEIGHT = Math.ceil(bottom - top + PAD * 2);
 /** Which inset a riding belongs to: the one whose box holds the centre of the riding's bounding box. */
 const homeInset = new Map<number, string>();
 for (const f of ridings) {
-  const [[w, s], [e, n]] = geoBounds(f);
-  const cx = (w + e) / 2;
-  const cy = (s + n) / 2;
-  const box = INSETS.find((i) => cx >= i.bounds[0] && cx <= i.bounds[2] && cy >= i.bounds[1] && cy <= i.bounds[3]);
-  if (box) homeInset.set(f.properties.fed, box.id);
+	const [[w, s], [e, n]] = geoBounds(f);
+	const cx = (w + e) / 2;
+	const cy = (s + n) / 2;
+	const box = INSETS.find(
+		(i) => cx >= i.bounds[0] && cx <= i.bounds[2] && cy >= i.bounds[1] && cy <= i.bounds[3],
+	);
+	if (box) homeInset.set(f.properties.fed, box.id);
 }
 
 /**
@@ -58,77 +76,98 @@ for (const f of ridings) {
  * they stay visible and clickable.
  */
 const national = canadaProjection().fitExtent(
-  [
-    [PAD, PAD],
-    [WIDTH - PAD, HEIGHT - PAD],
-  ],
-  fit,
+	[
+		[PAD, PAD],
+		[WIDTH - PAD, HEIGHT - PAD],
+	],
+	fit,
 );
 const MIN = 18;
 const r1 = (n: number) => Math.round(n * 10) / 10;
 const markers = INSETS.map((i) => {
-  const [x0, y0] = national([i.bounds[0], i.bounds[3]])!;
-  const [x1, y1] = national([i.bounds[2], i.bounds[1]])!;
-  const w = Math.max(x1 - x0, MIN);
-  const h = Math.max(y1 - y0, MIN);
-  return { id: i.id, label: i.label, x: r1((x0 + x1 - w) / 2), y: r1((y0 + y1 - h) / 2), w: r1(w), h: r1(h) };
+	const [x0, y0] = national([i.bounds[0], i.bounds[3]])!;
+	const [x1, y1] = national([i.bounds[2], i.bounds[1]])!;
+	const w = Math.max(x1 - x0, MIN);
+	const h = Math.max(y1 - y0, MIN);
+	return {
+		id: i.id,
+		label: i.label,
+		x: r1((x0 + x1 - w) / 2),
+		y: r1((y0 + y1 - h) / 2),
+		w: r1(w),
+		h: r1(h),
+	};
 });
 
 const partyName = (k: PartyKey) => (k === "other" ? "Other" : PARTIES[k].en);
 
+// biome-ignore lint/suspicious/noExplicitAny: riding properties come from the TopoJSON as is
 const riding = (f: MapFeature<any>) => {
-  const fed = f.properties.fed as number;
-  const r = resultByFed.get(fed);
-  if (!r) throw new Error(`ridings-explorer: no result for district ${fed}`);
-  return {
-    href: `#r-${fed}`,
-    label: `${r.nameEn} (${provinceShort(r.province)}): ${partyName(r.party)}`,
-    class: `p-${r.party} m${binFor(MARGIN_BINS, r.margin).step} t${binFor(TURNOUT_BINS, r.turnout).step}`,
-    data: { fed, inset: homeInset.get(fed) },
-    linkAttrs: { tabindex: "-1" },
-  };
+	const fed = f.properties.fed as number;
+	const r = resultByFed.get(fed);
+	if (!r) throw new Error(`ridings-explorer: no result for district ${fed}`);
+	return {
+		href: `#r-${fed}`,
+		label: `${r.nameEn} (${provinceShort(r.province)}): ${partyName(r.party)}`,
+		class: `p-${r.party} m${binFor(MARGIN_BINS, r.margin).step} t${binFor(TURNOUT_BINS, r.turnout).step}`,
+		data: { fed, inset: homeInset.get(fed) },
+		linkAttrs: { tabindex: "-1" },
+	};
 };
 
 // Legends, with counts.
-const seats = PARTY_KEYS.map((k) => ({ key: k, n: results.filter((r) => r.party === k).length })).filter((p) => p.n > 0);
-const marginLegend = MARGIN_BINS.map((b) => ({ ...b, n: results.filter((r) => b.test(r.margin)).length }));
-const turnoutLegend = TURNOUT_BINS.map((b) => ({ ...b, n: results.filter((r) => b.test(r.turnout)).length }));
+const seats = PARTY_KEYS.map((k) => ({
+	key: k,
+	n: results.filter((r) => r.party === k).length,
+})).filter((p) => p.n > 0);
+const marginLegend = MARGIN_BINS.map((b) => ({
+	...b,
+	n: results.filter((r) => b.test(r.margin)).length,
+}));
+const turnoutLegend = TURNOUT_BINS.map((b) => ({
+	...b,
+	n: results.filter((r) => b.test(r.turnout)).length,
+}));
 const closest = [...results].sort((a, b) => a.marginVotes - b.marginVotes)[0]!;
 
-// Colours and views as CSS, generated from the same tables so they can't drift.
-// Scoped to this widget's id; the radio buttons drive everything through :has().
+// Colours and views as CSS, generated from the same tables so they can't drift. Scoped to this
+// widget's id; the radio buttons drive everything through :has().
 const root = `#${id}`;
 const mode = (m: string) => `${root}:has(input[name="${id}-mode"][value="${m}"]:checked)`;
 const css = [
-  ...PARTY_KEYS.map((k) => `${mode("party")} .p-${k}{--f:var(--tn-party-${k})}`),
-  ...[1, 2, 3, 4, 5, 6].map((s) => `${mode("margin")} .m${s}{--f:var(--tn-data-seq-${s})}`),
-  ...[1, 2, 3, 4, 5, 6].map((s) => `${mode("turnout")} .t${s}{--f:var(--tn-data-seq-${s})}`),
-  ...["party", "margin", "turnout"].map((m) => `${mode(m)} .re-legend[data-mode="${m}"]{display:block}`),
-  ...["canada", ...INSETS.map((i) => i.id)].map(
-    (v) => `${root}:has(input[name="${id}-view"][value="${v}"]:checked) .re-map[data-view="${v}"]{display:block}`,
-  ),
+	...PARTY_KEYS.map((k) => `${mode("party")} .p-${k}{--f:var(--tn-party-${k})}`),
+	...[1, 2, 3, 4, 5, 6].map((s) => `${mode("margin")} .m${s}{--f:var(--tn-data-seq-${s})}`),
+	...[1, 2, 3, 4, 5, 6].map((s) => `${mode("turnout")} .t${s}{--f:var(--tn-data-seq-${s})}`),
+	...["party", "margin", "turnout"].map(
+		(m) => `${mode(m)} .re-legend[data-mode="${m}"]{display:block}`,
+	),
+	...["canada", ...INSETS.map((i) => i.id)].map(
+		(v) =>
+			`${root}:has(input[name="${id}-view"][value="${v}"]:checked) .re-map[data-view="${v}"]{display:block}`,
+	),
 ].join("");
 
 const sorted = [...results].sort((a, b) => a.fed - b.fed);
 const membersAsOf = formatDate(commons._meta.fetched);
-const searchNames = [...new Set(results.flatMap((r) => [r.nameEn, ...(r.renamed ? [r.renamed.en] : [])]))].sort((a, b) =>
-  a.localeCompare(b, "en-CA"),
-);
+const searchNames = [
+	...new Set(results.flatMap((r) => [r.nameEn, ...(r.renamed ? [r.renamed.en] : [])])),
+].sort((a, b) => a.localeCompare(b, "en-CA"));
 
-// The table and the datalist are large and plain, so they're built as strings:
-// that keeps Astro's scoping attributes off each of their thousands of elements.
-const esc = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+// The table and the datalist are large and plain, so they're built as strings: that keeps Astro's
+// scoping attributes off each of their thousands of elements.
+const esc = (t: string) =>
+	t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const datalistHtml = searchNames.map((n) => `<option value="${esc(n)}">`).join("");
 const rowsHtml = sorted
-  .map(
-    (r) =>
-      `<tr id="r-${r.fed}" data-fed="${r.fed}"><th scope="row"><a href="#r-${r.fed}" class="re-row-link">${esc(r.nameEn)}</a></th>` +
-      `<td><abbr title="${esc(provinceName(r.province))}">${esc(provinceShort(r.province))}</abbr></td>` +
-      `<td>${esc(r.winner)}</td>` +
-      `<td><span class="re-dot" style="--swatch:var(--tn-party-${r.party})"></span>${esc(partyName(r.party))}</td>` +
-      `<td data-v="${((100 * r.marginVotes) / r.validVotes).toFixed(4)}">${r.margin.toFixed(1)}</td><td>${r.turnout.toFixed(1)}%</td></tr>`,
-  )
-  .join("");
+	.map(
+		(r) =>
+			`<tr id="r-${r.fed}" data-fed="${r.fed}"><th scope="row"><a href="#r-${r.fed}" class="re-row-link">${esc(r.nameEn)}</a></th>` +
+			`<td><abbr title="${esc(provinceName(r.province))}">${esc(provinceShort(r.province))}</abbr></td>` +
+			`<td>${esc(r.winner)}</td>` +
+			`<td><span class="re-dot" style="--swatch:var(--tn-party-${r.party})"></span>${esc(partyName(r.party))}</td>` +
+			`<td data-v="${((100 * r.marginVotes) / r.validVotes).toFixed(4)}">${r.margin.toFixed(1)}</td><td>${r.turnout.toFixed(1)}%</td></tr>`,
+	)
+	.join("");
 ---
 
 <tn-ridings-explorer id={id} class="re not-prose my-8 block" data-results="/data/riding-results.json" data-topo="/data/ridings.topo.json">
@@ -882,7 +921,7 @@ const rowsHtml = sorted
 
 <script>
   import type { Photo, RidingResult } from "./data";
-  import { SILHOUETTE_SVG } from "../../lib/portrait-fallback";
+  import { SILHOUETTE_SVG } from "~/lib/portrait-fallback";
 
   type Source = "map" | "search" | "locate" | "table" | "hash";
   interface ResultsFile {
@@ -937,7 +976,7 @@ const rowsHtml = sorted
   }
   const nameOf = (fed: number) => document.querySelector(`#r-${fed} th`)?.textContent?.trim() ?? "";
   const dot = (party: string) => h("span", { class: "re-dot", style: `--swatch:var(--tn-party-${party})`, "aria-hidden": "true" });
-  /** The same markup as components/Portrait.astro: a photo, or the empty portrait when there's none. */
+  /** The same markup as components/portrait.astro: a photo, or the empty portrait when there's none. */
   function portrait(photo: Photo | undefined, name: string, size: number) {
     const frame = h("span", { class: "tn-portrait", style: `--portrait-size:${size}px` });
     if (photo) {
@@ -955,7 +994,7 @@ const rowsHtml = sorted
   }
 
   class RidingsExplorer extends HTMLElement {
-    #results?: Promise<ResultsFile>;
+    #results?: Promise<ResultsFile> | undefined;
     #byFed = new Map<number, RidingResult>();
     #selected?: number;
     #status!: HTMLElement;
@@ -980,7 +1019,7 @@ const rowsHtml = sorted
       this.addEventListener("pointerenter", warm, { once: true });
       this.addEventListener("focusin", warm, { once: true });
 
-      this.dataset.ready = "";
+      this.dataset["ready"] = "";
       this.#fromHash();
       window.addEventListener("hashchange", () => this.#fromHash());
     }
@@ -988,7 +1027,7 @@ const rowsHtml = sorted
     // --- Data -------------------------------------------------------------
 
     #load(): Promise<ResultsFile> {
-      this.#results ??= fetch(this.dataset.results!)
+      this.#results ??= fetch(this.dataset["results"]!)
         .then((r) => {
           if (!r.ok) throw new Error(`HTTP ${r.status}`);
           return r.json() as Promise<ResultsFile>;
@@ -1040,24 +1079,24 @@ const rowsHtml = sorted
           const target = e.target as Element;
           const box = target.closest<SVGElement>(".re-box");
           if (box) {
-            this.#setView(box.dataset.inset!);
+            this.#setView(box.dataset["inset"]!);
             tip.removeAttribute("data-shown");
             return;
           }
           const link = target.closest<SVGAElement>("a.map-link");
           if (!link) return;
           e.preventDefault();
-          this.select(Number(link.dataset.fed), "map");
+          this.select(Number(link.dataset["fed"]), "map");
         });
 
         svg.addEventListener("focusin", (e) => {
           const link = (e.target as Element).closest<SVGAElement>("a.map-link");
           if (!link) return;
           for (const l of links) l.setAttribute("tabindex", l === link ? "0" : "-1");
-          if (link.matches(":focus-visible")) this.dataset.focusVisible = "";
-          if (Number(link.dataset.fed) !== this.#selected) this.select(Number(link.dataset.fed), "map");
+          if (link.matches(":focus-visible")) this.dataset["focusVisible"] = "";
+          if (Number(link.dataset["fed"]) !== this.#selected) this.select(Number(link.dataset["fed"]), "map");
         });
-        svg.addEventListener("focusout", () => delete this.dataset.focusVisible);
+        svg.addEventListener("focusout", () => delete this.dataset["focusVisible"]);
 
         svg.addEventListener("keydown", (e) => {
           const link = (e.target as Element).closest<SVGAElement>("a.map-link");
@@ -1092,7 +1131,7 @@ const rowsHtml = sorted
             }
           } else if (e.key === "Enter" || e.key === " ") {
             e.preventDefault();
-            this.select(Number(link.dataset.fed), "map");
+            this.select(Number(link.dataset["fed"]), "map");
             return;
           } else return;
           e.preventDefault();
@@ -1105,7 +1144,7 @@ const rowsHtml = sorted
           const target = e.target as Element;
           const link = target.closest<SVGAElement>("a.map-link");
           const box = target.closest<SVGElement>(".re-box");
-          const text = link?.getAttribute("aria-label") ?? box?.dataset.label;
+          const text = link?.getAttribute("aria-label") ?? box?.dataset["label"];
           if (!text) {
             tip.removeAttribute("data-shown");
             return;
@@ -1117,7 +1156,7 @@ const rowsHtml = sorted
           if (x + tip.offsetWidth > r.width) x = Math.max(0, x - tip.offsetWidth - 28);
           if (y + tip.offsetHeight > r.height) y = Math.max(0, y - tip.offsetHeight - 28);
           tip.style.transform = `translate(${Math.round(x)}px, ${Math.round(y)}px)`;
-          tip.dataset.shown = "";
+          tip.dataset["shown"] = "";
         });
         svg.addEventListener("pointerleave", () => tip.removeAttribute("data-shown"));
       }
@@ -1130,7 +1169,8 @@ const rowsHtml = sorted
         const outline = svg.querySelector<SVGPathElement>(".re-outline")!;
         const path = link?.querySelector("path");
         outline.setAttribute("d", path?.getAttribute("d") ?? "");
-        // Ring a riding that's too small to spot. Hidden maps can't be measured; they're redone when shown.
+        // Ring a riding that's too small to spot. Hidden maps can't be measured; they're redone
+        // when shown.
         const ring = svg.querySelector<SVGCircleElement>(".re-ring")!;
         const box = path && svg.getBoundingClientRect().width > 0 ? path.getBBox() : undefined;
         const size = box ? Math.max(box.width, box.height) : Infinity;
@@ -1157,7 +1197,7 @@ const rowsHtml = sorted
       if (source !== "map") {
         // Show the riding where it can be seen: its city inset, or the whole country.
         const link = this.querySelector<SVGAElement>(`.re-map[data-view="canada"] a.map-link[data-fed="${fed}"]`);
-        const inset = link?.dataset.inset;
+        const inset = link?.dataset["inset"];
         const view = this.#view();
         if (inset) this.#setView(inset);
         else if (view !== "canada" && !this.querySelector(`.re-map[data-view="${view}"] a.map-link[data-fed="${fed}"]`)) this.#setView("canada");
@@ -1263,7 +1303,7 @@ const rowsHtml = sorted
       this.querySelector(".re-idle h3")?.removeAttribute("id");
       this.#details.replaceChildren(details);
       this.#details.hidden = false;
-      this.#panel.dataset.state = "shown";
+      this.#panel.dataset["state"] = "shown";
     }
 
     #fromHash() {
@@ -1287,7 +1327,7 @@ const rowsHtml = sorted
       const rows = [...this.querySelectorAll<HTMLTableRowElement>("tbody tr")];
       // Names from the table, plus French and new names once the results load.
       const names = () => {
-        const list: { fed: number; key: string }[] = rows.map((tr) => ({ fed: Number(tr.dataset.fed), key: fold(tr.cells[0]!.textContent!) }));
+        const list: { fed: number; key: string }[] = rows.map((tr) => ({ fed: Number(tr.dataset["fed"]), key: fold(tr.cells[0]!.textContent!) }));
         for (const r of this.#byFed.values()) {
           list.push({ fed: r.fed, key: fold(r.nameFr) });
           if (r.renamed) list.push({ fed: r.fed, key: fold(r.renamed.en) }, { fed: r.fed, key: fold(r.renamed.fr) });
@@ -1345,7 +1385,7 @@ const rowsHtml = sorted
         try {
           // Ask for the position and load the boundaries at the same time.
           const shapes = import("./locate").then(async (m) => {
-            await m.loadShapes(this.dataset.topo!);
+            await m.loadShapes(this.dataset["topo"]!);
             return m;
           });
           const position = new Promise<GeolocationPosition>((resolve, reject) =>
@@ -1402,7 +1442,7 @@ const rowsHtml = sorted
         }"/></svg>`;
 
       for (const th of headers) {
-        const key = th.dataset.sort!;
+        const key = th.dataset["sort"]!;
         const label = th.textContent!.trim();
         const button = document.createElement("button");
         button.type = "button";
@@ -1422,16 +1462,16 @@ const rowsHtml = sorted
           button.querySelector(".re-sort-icon")!.outerHTML = icon(dir);
           const sign = dir === "ascending" ? 1 : -1;
           const col = headers.indexOf(th);
-          const value = (tr: HTMLTableRowElement) => tr.cells[col]!.dataset.v ?? tr.cells[col]!.textContent!.trim();
+          const value = (tr: HTMLTableRowElement) => tr.cells[col]!.dataset["v"] ?? tr.cells[col]!.textContent!.trim();
           const rows = [...tbody.rows];
           rows.sort((a, b) => {
             const c =
               key === "prov"
-                ? Number(a.dataset.fed) - Number(b.dataset.fed)
+                ? Number(a.dataset["fed"]) - Number(b.dataset["fed"])
                 : numeric
                   ? parseFloat(value(a)) - parseFloat(value(b))
                   : collator.compare(value(a), value(b));
-            return c * sign || Number(a.dataset.fed) - Number(b.dataset.fed);
+            return c * sign || Number(a.dataset["fed"]) - Number(b.dataset["fed"]);
           });
           tbody.append(...rows);
         });
@@ -1442,7 +1482,7 @@ const rowsHtml = sorted
         const link = (e.target as Element).closest<HTMLAnchorElement>("a.re-row-link");
         if (!link) return;
         e.preventDefault();
-        void this.select(Number(link.closest("tr")!.dataset.fed), "table");
+        void this.select(Number(link.closest("tr")!.dataset["fed"]), "table");
       });
       // And "Show in the table" opens the table at that row.
       this.#details.addEventListener("click", (e) => {

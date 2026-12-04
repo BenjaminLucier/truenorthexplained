@@ -1,54 +1,99 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import Icon from "../components/Icon.astro";
-import MapleLeaf from "../components/MapleLeaf.astro";
-import ModuleIcon from "../components/ModuleIcon.astro";
-import ProgressRing from "../components/quiz/ProgressRing.astro";
-import ProvinceMap from "../widgets/province-map/index.astro";
-import { getPage, href, moduleKey, moduleQuestionIds, modules, provinces } from "../lib/site";
-import { t } from "../i18n/en";
+import Icon from "../components/icon.astro";
+import MapleLeaf from "../components/maple-leaf.astro";
+import ModuleIcon from "../components/module-icon.astro";
+import ProgressRing from "../components/quiz/progress-ring.astro";
 import { VISUALS } from "../data/visuals";
+import { t } from "../i18n/en";
+import BaseLayout from "../layouts/base-layout.astro";
+import { getPage, href, moduleKey, moduleQuestionIds, modules, provinces } from "../lib/site";
+import ProvinceMap from "../widgets/province-map/index.astro";
 
 const home = await getPage("home");
 const hero = home.data.hero!;
 const ideas = home.data.ideas ?? [];
 const mods = await modules();
 const featured = VISUALS.filter((v) => v.featured).slice(0, 9); // a 3 × 3 grid
-const quizIds = new Map(await Promise.all(mods.map(async (m) => [m.page.id, await moduleQuestionIds(m.page.id)] as const)));
+const quizIds = new Map(
+	await Promise.all(
+		mods.map(async (m) => [m.page.id, await moduleQuestionIds(m.page.id)] as const),
+	),
+);
 const modById = new Map(mods.map((m) => [m.page.id, m.page]));
 
 // Hero: a few of the things the site covers, each linking to its module.
 const learnChips = [
-  { id: "learn/crown", label: "What the King actually does" },
-  { id: "learn/parliament", label: "How Parliament works" },
-  { id: "learn/elections", label: "How your vote counts" },
-  { id: "learn/federalism", label: "Who does what" },
-  { id: "learn/charter", label: "Your Charter rights" },
-  { id: "learn/indigenous", label: "Treaties and rights" },
+	{ id: "learn/crown", label: "What the King actually does" },
+	{ id: "learn/parliament", label: "How Parliament works" },
+	{ id: "learn/elections", label: "How your vote counts" },
+	{ id: "learn/federalism", label: "Who does what" },
+	{ id: "learn/charter", label: "Your Charter rights" },
+	{ id: "learn/indigenous", label: "Treaties and rights" },
 ].map((c) => ({ ...c, page: modById.get(c.id)! }));
 
 // "Canada by the numbers". Seat counts can change: see the "as of" note below the strip.
 const numbers = [
-  { value: "343", label: "MPs in the House of Commons", href: "/learn/parliament" },
-  { value: "105", label: "senators", href: "/learn/parliament/senate" },
-  { value: "10 + 3", label: "provinces and territories", href: "/provinces" },
-  { value: "1867", label: "Confederation", href: "/learn/constitution/constitution-act-1867" },
-  { value: "1982", label: "The Constitution comes home, with the Charter", href: "/learn/constitution/patriation-1982" },
-  { value: "2", label: "official languages", href: "/glossary#official-languages" },
-  { value: "9", label: "Supreme Court judges", href: "/learn/law/supreme-court" },
+	{ value: "343", label: "MPs in the House of Commons", href: "/learn/parliament" },
+	{ value: "105", label: "senators", href: "/learn/parliament/senate" },
+	{ value: "10 + 3", label: "provinces and territories", href: "/provinces" },
+	{ value: "1867", label: "Confederation", href: "/learn/constitution/constitution-act-1867" },
+	{
+		value: "1982",
+		label: "The Constitution comes home, with the Charter",
+		href: "/learn/constitution/patriation-1982",
+	},
+	{ value: "2", label: "official languages", href: "/glossary#official-languages" },
+	{ value: "9", label: "Supreme Court judges", href: "/learn/law/supreme-court" },
 ];
 
 // "Start here": a short reading path through the core modules.
-const path = ["learn/big-picture", "learn/parliament", "learn/elections", "learn/charter"].map((id) => modById.get(id)!);
+const path = ["learn/big-picture", "learn/parliament", "learn/elections", "learn/charter"].map(
+	(id) => modById.get(id)!,
+);
 const provs = await provinces();
 const reference = [
-  { href: "/glossary", label: t.nav.glossary, icon: "BookA" as const, text: "Every term, in plain words" },
-  { href: "/timeline", label: t.footer.timeline, icon: "History" as const, text: "Key moments, from 1763 to today" },
-  { href: "/myths", label: t.footer.myths, icon: "Lightbulb" as const, text: "Common misunderstandings, corrected" },
-  { href: "/sources", label: t.footer.sources, icon: "Library" as const, text: "The official documents behind it all" },
-  { href: "/prime-ministers", label: t.footer.primeMinisters, icon: "Users" as const, text: "Every one since 1867, on one timeline" },
-  { href: "/governors-general", label: t.footer.governorsGeneral, icon: "Crown" as const, text: "The Crown's people since Confederation" },
-  { href: "/demographics", label: t.footer.demographics, icon: "ChartLine" as const, text: "How the population has grown and changed" },
+	{
+		href: "/glossary",
+		label: t.nav.glossary,
+		icon: "BookA" as const,
+		text: "Every term, in plain words",
+	},
+	{
+		href: "/timeline",
+		label: t.footer.timeline,
+		icon: "History" as const,
+		text: "Key moments, from 1763 to today",
+	},
+	{
+		href: "/myths",
+		label: t.footer.myths,
+		icon: "Lightbulb" as const,
+		text: "Common misunderstandings, corrected",
+	},
+	{
+		href: "/sources",
+		label: t.footer.sources,
+		icon: "Library" as const,
+		text: "The official documents behind it all",
+	},
+	{
+		href: "/prime-ministers",
+		label: t.footer.primeMinisters,
+		icon: "Users" as const,
+		text: "Every one since 1867, on one timeline",
+	},
+	{
+		href: "/governors-general",
+		label: t.footer.governorsGeneral,
+		icon: "Crown" as const,
+		text: "The Crown's people since Confederation",
+	},
+	{
+		href: "/demographics",
+		label: t.footer.demographics,
+		icon: "ChartLine" as const,
+		text: "How the population has grown and changed",
+	},
 ];
 ---
 

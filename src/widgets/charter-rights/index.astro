@@ -5,231 +5,248 @@
  * <tn-charter-rights> adds a filter by right-holder and expand/collapse all.
  * Every Charterpedia URL below was checked to load (November 2026).
  */
-import Icon from "../../components/Icon.astro";
+import Icon from "~/components/icon.astro";
 
-type Holder = "everyone" | "individual" | "citizens" | "pr" | "detained" | "charged" | "witness" | "parties" | "public" | "legislatures";
+type Holder =
+	| "everyone"
+	| "individual"
+	| "citizens"
+	| "pr"
+	| "detained"
+	| "charged"
+	| "witness"
+	| "parties"
+	| "public"
+	| "legislatures";
 type Filter = "all" | "everyone" | "citizens" | "pr" | "justice";
 
-const holders: Record<Holder, { label: string; filter: Filter[]; tone: "everyone" | "citizens" | "pr" | "justice" | "rule" }> = {
-  everyone: { label: "Everyone", filter: ["everyone"], tone: "everyone" },
-  individual: { label: "Every individual", filter: ["everyone"], tone: "everyone" },
-  public: { label: "Anyone dealing with federal institutions", filter: ["everyone"], tone: "everyone" },
-  citizens: { label: "Citizens", filter: ["citizens"], tone: "citizens" },
-  pr: { label: "Permanent residents", filter: ["pr"], tone: "pr" },
-  detained: { label: "Anyone arrested or detained", filter: ["justice"], tone: "justice" },
-  charged: { label: "Anyone charged with an offence", filter: ["justice"], tone: "justice" },
-  witness: { label: "Witnesses", filter: ["justice"], tone: "justice" },
-  parties: { label: "Parties and witnesses", filter: ["justice"], tone: "justice" },
-  legislatures: { label: "A rule for Parliament and legislatures", filter: [], tone: "rule" },
+const holders: Record<
+	Holder,
+	{ label: string; filter: Filter[]; tone: "everyone" | "citizens" | "pr" | "justice" | "rule" }
+> = {
+	everyone: { label: "Everyone", filter: ["everyone"], tone: "everyone" },
+	individual: { label: "Every individual", filter: ["everyone"], tone: "everyone" },
+	public: {
+		label: "Anyone dealing with federal institutions",
+		filter: ["everyone"],
+		tone: "everyone",
+	},
+	citizens: { label: "Citizens", filter: ["citizens"], tone: "citizens" },
+	pr: { label: "Permanent residents", filter: ["pr"], tone: "pr" },
+	detained: { label: "Anyone arrested or detained", filter: ["justice"], tone: "justice" },
+	charged: { label: "Anyone charged with an offence", filter: ["justice"], tone: "justice" },
+	witness: { label: "Witnesses", filter: ["justice"], tone: "justice" },
+	parties: { label: "Parties and witnesses", filter: ["justice"], tone: "justice" },
+	legislatures: { label: "A rule for Parliament and legislatures", filter: [], tone: "rule" },
 };
 
 const CP = "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/";
 interface Right {
-  section: string;
-  title: string;
-  who: Holder[];
-  text: string;
-  links: { label: string; slug: string }[];
+	section: string;
+	title: string;
+	who: Holder[];
+	text: string;
+	links: { label: string; slug: string }[];
 }
 interface Group {
-  title: string;
-  sections: string;
-  rights: Right[];
+	title: string;
+	sections: string;
+	rights: Right[];
 }
 
 const groups: Group[] = [
-  {
-    title: "Fundamental freedoms",
-    sections: "s. 2",
-    rights: [
-      {
-        section: "2(a)",
-        title: "Freedom of conscience and religion",
-        who: ["everyone"],
-        text: "To hold beliefs, or none, and to practise them.",
-        links: [{ label: "s. 2(a)", slug: "art2a" }],
-      },
-      {
-        section: "2(b)",
-        title: "Freedom of thought, belief, opinion and expression",
-        who: ["everyone"],
-        text: "Including freedom of the press and other media.",
-        links: [{ label: "s. 2(b)", slug: "art2b" }],
-      },
-      {
-        section: "2(c)",
-        title: "Freedom of peaceful assembly",
-        who: ["everyone"],
-        text: "To gather with others, for example at a protest.",
-        links: [{ label: "s. 2(c)", slug: "art2c" }],
-      },
-      {
-        section: "2(d)",
-        title: "Freedom of association",
-        who: ["everyone"],
-        text: "To form and join groups, such as unions.",
-        links: [{ label: "s. 2(d)", slug: "art2d" }],
-      },
-    ],
-  },
-  {
-    title: "Democratic rights",
-    sections: "ss. 3–5",
-    rights: [
-      {
-        section: "3",
-        title: "Voting and running for office",
-        who: ["citizens"],
-        text: "Every citizen can vote in federal and provincial elections, and can run for a seat in the House of Commons or a provincial legislature.",
-        links: [{ label: "s. 3", slug: "art3" }],
-      },
-      {
-        section: "4",
-        title: "An election at least every five years",
-        who: ["legislatures"],
-        text: "The House of Commons and each provincial legislature can't go more than five years without an election. The only exception is real or feared war, invasion or insurrection, and then only if no more than one third of the members oppose the extension.",
-        links: [{ label: "s. 4", slug: "art4" }],
-      },
-      {
-        section: "5",
-        title: "A sitting at least every 12 months",
-        who: ["legislatures"],
-        text: "Parliament and each legislature must sit at least once every 12 months.",
-        links: [{ label: "s. 5", slug: "art5" }],
-      },
-    ],
-  },
-  {
-    title: "Mobility rights",
-    sections: "s. 6",
-    rights: [
-      {
-        section: "6",
-        title: "Entering, leaving and moving around Canada",
-        who: ["citizens", "pr"],
-        text: "Every citizen can enter, stay in and leave Canada (s. 6(1)). Citizens and permanent residents can move to and live in any province, and earn a living there (s. 6(2)). Provinces can still set reasonable residency periods for some social services.",
-        links: [{ label: "s. 6", slug: "art6" }],
-      },
-    ],
-  },
-  {
-    title: "Legal rights",
-    sections: "ss. 7–14",
-    rights: [
-      {
-        section: "7",
-        title: "Life, liberty and security of the person",
-        who: ["everyone"],
-        text: "Not to lose these except in line with the principles of fundamental justice (basic fairness).",
-        links: [{ label: "s. 7", slug: "art7" }],
-      },
-      {
-        section: "8",
-        title: "Search and seizure",
-        who: ["everyone"],
-        text: "Protection against unreasonable search or seizure.",
-        links: [{ label: "s. 8", slug: "art8" }],
-      },
-      {
-        section: "9",
-        title: "Detention",
-        who: ["everyone"],
-        text: "The right not to be arbitrarily detained or imprisoned.",
-        links: [{ label: "s. 9", slug: "art9" }],
-      },
-      {
-        section: "10",
-        title: "Rights on arrest or detention",
-        who: ["detained"],
-        text: "To be told promptly why, to get a lawyer without delay and be told you have that right, and to have a court check whether the detention is lawful (habeas corpus).",
-        links: [{ label: "s. 10", slug: "art10" }],
-      },
-      {
-        section: "11",
-        title: "Rights when charged with an offence",
-        who: ["charged"],
-        text: "Among others: to be told the charge without unreasonable delay, to be tried within a reasonable time, to be presumed innocent until proven guilty, not to be denied reasonable bail without just cause, and to a jury trial if the maximum penalty is five years or more (except under military law).",
-        links: [
-          { label: "s. 11", slug: "art11" },
-          { label: "s. 11(b), trial within a reasonable time", slug: "art11b" },
-        ],
-      },
-      {
-        section: "12",
-        title: "Cruel and unusual punishment",
-        who: ["everyone"],
-        text: "Protection against cruel and unusual treatment or punishment.",
-        links: [{ label: "s. 12", slug: "art12" }],
-      },
-      {
-        section: "13",
-        title: "Self-incrimination",
-        who: ["witness"],
-        text: "If you testify, what you say can't be used to incriminate you in other proceedings, except in a prosecution for perjury or for giving contradictory evidence.",
-        links: [{ label: "s. 13", slug: "art13" }],
-      },
-      {
-        section: "14",
-        title: "Interpreter",
-        who: ["parties"],
-        text: "The right to an interpreter in legal proceedings if you don't understand or speak the language being used, or are deaf.",
-        links: [{ label: "s. 14", slug: "art14" }],
-      },
-    ],
-  },
-  {
-    title: "Equality rights",
-    sections: "s. 15",
-    rights: [
-      {
-        section: "15",
-        title: "Equality before and under the law",
-        who: ["individual"],
-        text: "Equal protection and benefit of the law without discrimination, including on the grounds of race, national or ethnic origin, colour, religion, sex, age, or mental or physical disability, and similar grounds the courts have added, such as sexual orientation. Programs to improve the situation of disadvantaged groups are allowed (s. 15(2)).",
-        links: [{ label: "s. 15", slug: "art15" }],
-      },
-    ],
-  },
-  {
-    title: "Official languages",
-    sections: "ss. 16–22",
-    rights: [
-      {
-        section: "16–22",
-        title: "English and French",
-        who: ["public"],
-        text: "English and French are the official languages of Canada and New Brunswick. Anyone may use either in Parliament and federal courts, and in New Brunswick's legislature and courts. Federal laws are published in both languages, and the public can get federal services in either language at head offices and wherever there is significant demand.",
-        links: [
-          { label: "ss. 16 and 16.1", slug: "art16" },
-          { label: "s. 17", slug: "art17" },
-          { label: "s. 18", slug: "art18" },
-          { label: "s. 19", slug: "art19" },
-          { label: "s. 20", slug: "art20" },
-        ],
-      },
-    ],
-  },
-  {
-    title: "Minority language education rights",
-    sections: "s. 23",
-    rights: [
-      {
-        section: "23",
-        title: "Schooling in the minority language",
-        who: ["citizens"],
-        text: "Citizens in the English-speaking minority in Quebec, or the French-speaking minority elsewhere, can have their children educated in that language with public funds, where numbers warrant.",
-        links: [{ label: "s. 23", slug: "art23" }],
-      },
-    ],
-  },
+	{
+		title: "Fundamental freedoms",
+		sections: "s. 2",
+		rights: [
+			{
+				section: "2(a)",
+				title: "Freedom of conscience and religion",
+				who: ["everyone"],
+				text: "To hold beliefs, or none, and to practise them.",
+				links: [{ label: "s. 2(a)", slug: "art2a" }],
+			},
+			{
+				section: "2(b)",
+				title: "Freedom of thought, belief, opinion and expression",
+				who: ["everyone"],
+				text: "Including freedom of the press and other media.",
+				links: [{ label: "s. 2(b)", slug: "art2b" }],
+			},
+			{
+				section: "2(c)",
+				title: "Freedom of peaceful assembly",
+				who: ["everyone"],
+				text: "To gather with others, for example at a protest.",
+				links: [{ label: "s. 2(c)", slug: "art2c" }],
+			},
+			{
+				section: "2(d)",
+				title: "Freedom of association",
+				who: ["everyone"],
+				text: "To form and join groups, such as unions.",
+				links: [{ label: "s. 2(d)", slug: "art2d" }],
+			},
+		],
+	},
+	{
+		title: "Democratic rights",
+		sections: "ss. 3–5",
+		rights: [
+			{
+				section: "3",
+				title: "Voting and running for office",
+				who: ["citizens"],
+				text: "Every citizen can vote in federal and provincial elections, and can run for a seat in the House of Commons or a provincial legislature.",
+				links: [{ label: "s. 3", slug: "art3" }],
+			},
+			{
+				section: "4",
+				title: "An election at least every five years",
+				who: ["legislatures"],
+				text: "The House of Commons and each provincial legislature can't go more than five years without an election. The only exception is real or feared war, invasion or insurrection, and then only if no more than one third of the members oppose the extension.",
+				links: [{ label: "s. 4", slug: "art4" }],
+			},
+			{
+				section: "5",
+				title: "A sitting at least every 12 months",
+				who: ["legislatures"],
+				text: "Parliament and each legislature must sit at least once every 12 months.",
+				links: [{ label: "s. 5", slug: "art5" }],
+			},
+		],
+	},
+	{
+		title: "Mobility rights",
+		sections: "s. 6",
+		rights: [
+			{
+				section: "6",
+				title: "Entering, leaving and moving around Canada",
+				who: ["citizens", "pr"],
+				text: "Every citizen can enter, stay in and leave Canada (s. 6(1)). Citizens and permanent residents can move to and live in any province, and earn a living there (s. 6(2)). Provinces can still set reasonable residency periods for some social services.",
+				links: [{ label: "s. 6", slug: "art6" }],
+			},
+		],
+	},
+	{
+		title: "Legal rights",
+		sections: "ss. 7–14",
+		rights: [
+			{
+				section: "7",
+				title: "Life, liberty and security of the person",
+				who: ["everyone"],
+				text: "Not to lose these except in line with the principles of fundamental justice (basic fairness).",
+				links: [{ label: "s. 7", slug: "art7" }],
+			},
+			{
+				section: "8",
+				title: "Search and seizure",
+				who: ["everyone"],
+				text: "Protection against unreasonable search or seizure.",
+				links: [{ label: "s. 8", slug: "art8" }],
+			},
+			{
+				section: "9",
+				title: "Detention",
+				who: ["everyone"],
+				text: "The right not to be arbitrarily detained or imprisoned.",
+				links: [{ label: "s. 9", slug: "art9" }],
+			},
+			{
+				section: "10",
+				title: "Rights on arrest or detention",
+				who: ["detained"],
+				text: "To be told promptly why, to get a lawyer without delay and be told you have that right, and to have a court check whether the detention is lawful (habeas corpus).",
+				links: [{ label: "s. 10", slug: "art10" }],
+			},
+			{
+				section: "11",
+				title: "Rights when charged with an offence",
+				who: ["charged"],
+				text: "Among others: to be told the charge without unreasonable delay, to be tried within a reasonable time, to be presumed innocent until proven guilty, not to be denied reasonable bail without just cause, and to a jury trial if the maximum penalty is five years or more (except under military law).",
+				links: [
+					{ label: "s. 11", slug: "art11" },
+					{ label: "s. 11(b), trial within a reasonable time", slug: "art11b" },
+				],
+			},
+			{
+				section: "12",
+				title: "Cruel and unusual punishment",
+				who: ["everyone"],
+				text: "Protection against cruel and unusual treatment or punishment.",
+				links: [{ label: "s. 12", slug: "art12" }],
+			},
+			{
+				section: "13",
+				title: "Self-incrimination",
+				who: ["witness"],
+				text: "If you testify, what you say can't be used to incriminate you in other proceedings, except in a prosecution for perjury or for giving contradictory evidence.",
+				links: [{ label: "s. 13", slug: "art13" }],
+			},
+			{
+				section: "14",
+				title: "Interpreter",
+				who: ["parties"],
+				text: "The right to an interpreter in legal proceedings if you don't understand or speak the language being used, or are deaf.",
+				links: [{ label: "s. 14", slug: "art14" }],
+			},
+		],
+	},
+	{
+		title: "Equality rights",
+		sections: "s. 15",
+		rights: [
+			{
+				section: "15",
+				title: "Equality before and under the law",
+				who: ["individual"],
+				text: "Equal protection and benefit of the law without discrimination, including on the grounds of race, national or ethnic origin, colour, religion, sex, age, or mental or physical disability, and similar grounds the courts have added, such as sexual orientation. Programs to improve the situation of disadvantaged groups are allowed (s. 15(2)).",
+				links: [{ label: "s. 15", slug: "art15" }],
+			},
+		],
+	},
+	{
+		title: "Official languages",
+		sections: "ss. 16–22",
+		rights: [
+			{
+				section: "16–22",
+				title: "English and French",
+				who: ["public"],
+				text: "English and French are the official languages of Canada and New Brunswick. Anyone may use either in Parliament and federal courts, and in New Brunswick's legislature and courts. Federal laws are published in both languages, and the public can get federal services in either language at head offices and wherever there is significant demand.",
+				links: [
+					{ label: "ss. 16 and 16.1", slug: "art16" },
+					{ label: "s. 17", slug: "art17" },
+					{ label: "s. 18", slug: "art18" },
+					{ label: "s. 19", slug: "art19" },
+					{ label: "s. 20", slug: "art20" },
+				],
+			},
+		],
+	},
+	{
+		title: "Minority language education rights",
+		sections: "s. 23",
+		rights: [
+			{
+				section: "23",
+				title: "Schooling in the minority language",
+				who: ["citizens"],
+				text: "Citizens in the English-speaking minority in Quebec, or the French-speaking minority elsewhere, can have their children educated in that language with public funds, where numbers warrant.",
+				links: [{ label: "s. 23", slug: "art23" }],
+			},
+		],
+	},
 ];
 
 const filters: { value: Filter; label: string }[] = [
-  { value: "all", label: "All" },
-  { value: "everyone", label: "Everyone" },
-  { value: "citizens", label: "Citizens" },
-  { value: "pr", label: "Permanent residents" },
-  { value: "justice", label: "In custody or in court" },
+	{ value: "all", label: "All" },
+	{ value: "everyone", label: "Everyone" },
+	{ value: "citizens", label: "Citizens" },
+	{ value: "pr", label: "Permanent residents" },
+	{ value: "justice", label: "In custody or in court" },
 ];
 const filterKeys = (who: Holder[]) => [...new Set(who.flatMap((h) => holders[h].filter))].join(" ");
 const total = groups.reduce((n, g) => n + g.rights.length, 0);
@@ -385,7 +402,7 @@ const titleId = "charter-rights-title";
 
       for (const btn of this.querySelectorAll<HTMLButtonElement>("[data-expand]")) {
         btn.addEventListener("click", () => {
-          const open = btn.dataset.expand === "open";
+          const open = btn.dataset["expand"] === "open";
           for (const d of this.querySelectorAll<HTMLDetailsElement>("[data-right]:not([hidden]) details")) d.open = open;
           live.textContent = open ? "All cards expanded." : "All cards collapsed.";
         });
@@ -404,7 +421,7 @@ const titleId = "charter-rights-title";
     private filter(value: string): number {
       let shown = 0;
       for (const item of this.querySelectorAll<HTMLElement>("[data-right]")) {
-        const keys = (item.dataset.filter ?? "").split(" ");
+        const keys = (item.dataset["filter"] ?? "").split(" ");
         item.hidden = value !== "all" && !keys.includes(value);
         if (!item.hidden) shown++;
       }

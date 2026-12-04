@@ -5,11 +5,18 @@
  *
  *   <tn-widget name="election-house-size"></tn-widget>
  */
-import ChartCard from "../../components/charts/ChartCard.astro";
-import ChartTip from "../../components/charts/ChartTip.astro";
-import TimePlot from "../../components/charts/TimePlot.astro";
-import { uniqueId } from "../../lib/ids";
-import { electionBands, elections, formatDate, historyMeta, wikiListUrl, xPct } from "../../lib/election-history";
+import ChartCard from "~/components/charts/chart-card.astro";
+import ChartTip from "~/components/charts/chart-tip.astro";
+import TimePlot from "~/components/charts/time-plot.astro";
+import {
+	electionBands,
+	elections,
+	formatDate,
+	historyMeta,
+	wikiListUrl,
+	xPct,
+} from "~/lib/election-history";
+import { uniqueId } from "~/lib/ids";
 
 const id = uniqueId(Astro, "house", "history");
 const H = 180;
@@ -17,11 +24,23 @@ const Y_MAX = 400;
 const y = (v: number) => H - (v / Y_MAX) * H;
 
 const pts = elections.map((e, i) => {
-  const prev = elections[i - 1];
-  return { e, i, x: electionBands[i]!.xc, seats: e.seatsInHouse, change: prev ? e.seatsInHouse - prev.seatsInHouse : null };
+	const prev = elections[i - 1];
+	return {
+		e,
+		i,
+		x: electionBands[i]!.xc,
+		seats: e.seatsInHouse,
+		change: prev ? e.seatsInHouse - prev.seatsInHouse : null,
+	};
 });
 // A step: flat from one election to the next, rising at the election that changed it.
-const step = pts.map((p, k) => `${k ? "H" : "M"}${p.x.toFixed(1)}${k ? "" : ` ${y(p.seats).toFixed(1)}`}V${y(p.seats).toFixed(1)}`).join("") + "H1000";
+const step =
+	pts
+		.map(
+			(p, k) =>
+				`${k ? "H" : "M"}${p.x.toFixed(1)}${k ? "" : ` ${y(p.seats).toFixed(1)}`}V${y(p.seats).toFixed(1)}`,
+		)
+		.join("") + "H1000";
 const area = `${step}V${H}H${pts[0]!.x.toFixed(1)}Z`;
 
 const first = pts[0]!;
