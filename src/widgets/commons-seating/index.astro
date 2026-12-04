@@ -213,11 +213,6 @@ const lineBottom = r2(layout.cy - layout.inner + layout.r + 4);
   .view:has(.legend [data-party="vacant"]:is(:hover, :focus-visible, [aria-pressed="true"])) .seat[data-party="vacant"] {
     opacity: 1;
   }
-  @media (prefers-reduced-motion: reduce) {
-    .seat {
-      transition: none;
-    }
-  }
 </style>
 
 <script>

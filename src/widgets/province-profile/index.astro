@@ -146,11 +146,6 @@ const idOf = (key: string) => `in-numbers-${key}`;
   .pp-bars[data-active] .pp-bar:not(.is-active) {
     opacity: 0.5;
   }
-  @media (prefers-reduced-motion: reduce) {
-    .pp-bar {
-      transition: none;
-    }
-  }
   /* election.astro */
   .pp-seat {
     background: var(--c);
@@ -166,11 +161,6 @@ const idOf = (key: string) => `in-numbers-${key}`;
   .pp-parties[data-active] li:not(.is-active) {
     opacity: 0.5;
   }
-  @media (prefers-reduced-motion: reduce) {
-    .pp-parties [data-tip] {
-      transition: none;
-    }
-  }
   /* transfers.astro */
   .pp-seg {
     transition: opacity 120ms ease-out;
@@ -183,10 +173,5 @@ const idOf = (key: string) => `in-numbers-${key}`;
   }
   .pp-tr .pp-seg.is-active {
     opacity: 1;
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .pp-seg {
-      transition: none;
-    }
   }
 </style>

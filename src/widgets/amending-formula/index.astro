@@ -358,12 +358,12 @@ const titleId = "amending-formula-title";
   .pop-fill {
     @apply h-full w-0 rounded-e-full bg-accent;
   }
+  .chip {
+    @apply transition-[background-color,border-color,color,opacity];
+  }
   @media (prefers-reduced-motion: no-preference) {
     .pop-fill {
       @apply transition-[width] duration-300;
-    }
-    .chip {
-      @apply transition-[background-color,border-color,color,opacity];
     }
   }
   .pop-line {

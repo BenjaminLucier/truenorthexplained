@@ -526,18 +526,10 @@ const sorted = props.toSorted((a, b) => a.year - b.year || a.name.localeCompare(
       display: block;
     }
   }
-  @media (prefers-reduced-motion: no-preference) {
-    .tm-card {
-      transition:
-        opacity 120ms ease-out,
-        visibility 120ms;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .tm :global(.map-feature),
-    .tm-seg span {
-      transition: none;
-    }
+  .tm-card {
+    transition:
+      opacity 120ms ease-out,
+      visibility 120ms;
   }
 </style>
 
