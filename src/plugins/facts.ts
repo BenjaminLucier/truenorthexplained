@@ -38,7 +38,7 @@ export const facts = defineHastPlugin({
 		} catch (e) {
 			const message = `${fileLabel(ctx.fileURL)}: ${(e as Error).message}`;
 			ctx.report({ message, node, severity: "error" });
-			throw new Error(message);
+			throw new Error(message, { cause: e });
 		}
 		const leftover = mermaid ? null : value.match(FACT_LIKE_RE);
 		if (leftover) {

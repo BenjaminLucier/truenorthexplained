@@ -46,7 +46,7 @@ function withFacts(page: Page): Page {
 			},
 		};
 	} catch (e) {
-		throw new Error(`${page.filePath ?? page.id}: ${(e as Error).message}`);
+		throw new Error(`${page.filePath ?? page.id}: ${(e as Error).message}`, { cause: e });
 	}
 }
 

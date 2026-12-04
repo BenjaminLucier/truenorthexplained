@@ -37,7 +37,7 @@ export const entityLinks = defineHastPlugin({
 				const message = `${fileLabel(ctx.fileURL)}: entity link [${ctx.textContent(node)}](${href}): ${(e as Error).message}`;
 				ctx.report({ message, node, severity: "error" });
 				// Sätteri collects reports without failing the compile, so throw as well.
-				throw new Error(message);
+				throw new Error(message, { cause: e });
 			}
 			ctx.setProperty(node, "href", entity.href);
 			ctx.setProperty(node, "dataEntity", entity.id);
