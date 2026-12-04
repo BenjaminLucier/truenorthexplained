@@ -128,7 +128,7 @@ const turnoutLegend = TURNOUT_BINS.map((b) => ({
 	...b,
 	n: results.filter((r) => b.test(r.turnout)).length,
 }));
-const closest = [...results].sort((a, b) => a.marginVotes - b.marginVotes)[0]!;
+const closest = results.toSorted((a, b) => a.marginVotes - b.marginVotes)[0]!;
 
 // Colours and views as CSS, generated from the same tables so they can't drift. Scoped to this
 // widget's id; the radio buttons drive everything through :has().
@@ -147,7 +147,7 @@ const css = [
 	),
 ].join("");
 
-const sorted = [...results].sort((a, b) => a.fed - b.fed);
+const sorted = results.toSorted((a, b) => a.fed - b.fed);
 const membersAsOf = formatDate(commons._meta.fetched);
 const searchNames = [
 	...new Set(results.flatMap((r) => [r.nameEn, ...(r.renamed ? [r.renamed.en] : [])])),

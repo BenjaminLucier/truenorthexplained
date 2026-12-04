@@ -183,7 +183,7 @@ export interface PopulationTrend {
 
 /** First, last and peak of a population series, with its share of Canada's at both ends. Null for an empty series. */
 export function populationTrend(series: YearValue[], canada: YearValue[]): PopulationTrend | null {
-	const pts = [...series].sort((a, b) => a.year - b.year);
+	const pts = series.toSorted((a, b) => a.year - b.year);
 	const first = pts[0];
 	const last = pts.at(-1);
 	if (!first || !last) return null;
@@ -271,7 +271,7 @@ export function electionTakeaway(name: string, parties: PartyResult[], totalSeat
 	const winners = ranked
 		.filter((p) => p.seats > 0)
 		.sort((a, b) => b.seats - a.seats || b.votes - a.votes);
-	const byVotes = [...ranked].sort((a, b) => b.votes - a.votes);
+	const byVotes = ranked.toSorted((a, b) => b.votes - a.votes);
 	const top = winners[0];
 	if (!top || totalSeats <= 0)
 		return `There are no 2025 results for ${withArticle(name)} in the data.`;
@@ -884,7 +884,7 @@ export const LANGUAGES = [
  * other languages rose from 3.7% to 15.0%." Null when there is no series.
  */
 export function languageTakeaway(name: string, points: LanguagePoint[]): string | null {
-	const pts = [...points].sort((a, b) => a.year - b.year);
+	const pts = points.toSorted((a, b) => a.year - b.year);
 	const a = pts[0];
 	const b = pts.at(-1);
 	if (!a || !b || a === b) return null;

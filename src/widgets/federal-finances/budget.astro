@@ -44,8 +44,8 @@ const groups = GROUPS.map((g) => {
 	return { ...g, items, value: items.reduce((n, i) => n + i.value, 0) };
 }).filter((g) => g.value > 0);
 
-const biggestRevenue = [...revenue].sort((a, b) => b.value - a.value)[0]!;
-const biggestGroup = [...groups].sort((a, b) => b.value - a.value)[0]!;
+const biggestRevenue = revenue.toSorted((a, b) => b.value - a.value)[0]!;
+const biggestGroup = groups.toSorted((a, b) => b.value - a.value)[0]!;
 const debt = groups.find((g) => g.key === "debt");
 
 const rowsFor = (label: string, v: number, total: number, color: string) =>

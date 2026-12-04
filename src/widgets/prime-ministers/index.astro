@@ -59,7 +59,7 @@ const segments: Segment[] = primeMinisters.flatMap((pm) =>
 );
 
 // Key numbers
-const byLength = [...primeMinisters].sort((a, b) => totalDays(b.terms) - totalDays(a.terms));
+const byLength = primeMinisters.toSorted((a, b) => totalDays(b.terms) - totalDays(a.terms));
 const longest = byLength[0]!;
 const shortest = byLength.at(-1)!;
 const yearsBy = (fam: PartyFamily) =>

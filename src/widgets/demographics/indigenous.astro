@@ -23,7 +23,7 @@ const part = (c: Census, key: (typeof GROUPS)[number]["key"]) =>
 const num = new Intl.NumberFormat("en-CA");
 const millions = (n: number) => `${(n / 1e6).toFixed(2).replace(/0$/, "")} million`;
 const canada = data.places.find((p) => p.slug === "canada")!;
-const byYear = [...canada.censuses].sort((a, b) => a.year - b.year);
+const byYear = canada.censuses.toSorted((a, b) => a.year - b.year);
 const c0 = byYear[0]!;
 const cN = byYear.at(-1)!;
 const growth = Math.round((100 * (cN.indigenous - c0.indigenous)) / c0.indigenous);
@@ -155,8 +155,8 @@ const tip = (c: Census, g: (typeof GROUPS)[number], denom: number, of: string) =
       <tbody>
         {
           [canada, ...places].flatMap((p) =>
-            [...p.censuses]
-              .sort((a, b) => b.year - a.year)
+            p.censuses
+              .toSorted((a, b) => b.year - a.year)
               .map((c, i) => (
                 <tr>
                   <th scope="row" class="font-normal">{i === 0 ? p.name : <span class="sr-only">{p.name}</span>}</th>
