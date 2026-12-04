@@ -346,10 +346,9 @@ const provinceData = JSON.parse(
 		premier: { name: string; qid: string; party: string | null; since: string | null } | null;
 	}[];
 };
-const today = new Date().toISOString().slice(0, 10);
+const today = Temporal.Now.plainDateISO("UTC").toString();
 const notes: string[] = [];
-const daysBetween = (a: string, b: string) =>
-	Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86_400_000);
+const daysBetween = (a: string, b: string) => Temporal.PlainDate.from(a).until(b).days;
 
 /**
  * The party of each premier's government as Wikipedia's "List of premiers of …" pages give it

@@ -32,7 +32,8 @@
 		"sources": "tsx scripts/sources.ts"
 	},
 	"dependencies": {
-		"astro": "7.4.13"
+		"astro": "7.4.13",
+		"temporal-polyfill": "^1.0.9"
 	},
 	"devDependencies": {
 		"@astrojs/markdown-satteri": "0.4.10",

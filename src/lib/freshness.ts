@@ -108,33 +108,39 @@ export const TIMELINE_MAX_DAYS = 180;
 /** Watchlist items show as "coming up" this many days before their date. */
 export const WATCH_LEAD_DAYS = 14;
 
-const DAY = 24 * 60 * 60 * 1000;
-
 /** Today, or TNE_TODAY (YYYY-MM-DD) when set, for tests and reproducible reports. */
-export function today(): Date {
+export function today(): Temporal.PlainDate {
 	const forced = process.env["TNE_TODAY"];
 	if (forced) return parseDate(forced);
-	const now = new Date(); // the local calendar date, not UTC's
-	return new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+	return Temporal.Now.plainDateISO(); // the local calendar date, not UTC's
 }
 
 /**
- * "2026", "2026-06" or "2026-06-08" to a UTC date. A bare year or month is read as its last day, so
- * "2025" isn't flagged as stale in early 2025.
+ * "2026", "2026-06" or "2026-06-08" to a calendar date. A bare year or month is read as its last
+ * day, so "2025" isn't flagged as stale in early 2025. A `Date` (YAML reads unquoted timestamps as
+ * one) is taken as its UTC day.
  */
-export function parseDate(value: string | number | Date): Date {
-	if (value instanceof Date) return value;
+export function parseDate(value: string | number | Date): Temporal.PlainDate {
+	if (value instanceof Date)
+		return Temporal.Instant.fromEpochMilliseconds(value.getTime())
+			.toZonedDateTimeISO("UTC")
+			.toPlainDate();
 	const s = String(value).trim();
 	const m = /^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?/.exec(s);
 	if (!m) throw new Error(`Not a date: "${s}"`);
 	const year = Number(m[1]);
-	if (m[3]) return new Date(Date.UTC(year, Number(m[2]) - 1, Number(m[3])));
-	if (m[2]) return new Date(Date.UTC(year, Number(m[2]), 0));
-	return new Date(Date.UTC(year, 11, 31));
+	const overflow = "reject";
+	if (m[3])
+		return Temporal.PlainDate.from({ year, month: Number(m[2]), day: Number(m[3]) }, { overflow });
+	if (m[2]) {
+		const month = Temporal.PlainYearMonth.from({ year, month: Number(m[2]) }, { overflow });
+		return month.toPlainDate({ day: month.daysInMonth });
+	}
+	return Temporal.PlainDate.from({ year, month: 12, day: 31 });
 }
 
-export const daysBetween = (from: Date, to: Date) =>
-	Math.floor((to.getTime() - from.getTime()) / DAY);
+export const daysBetween = (from: Temporal.PlainDate, to: Temporal.PlainDate) =>
+	from.until(to).days;
 
 export const ruleFor = (path: string, rules = DATASET_RULES) =>
 	rules.find((r) => r.paths.some((p) => path.startsWith(p)));
@@ -150,7 +156,7 @@ export interface DatasetAge {
 export function datasetAge(
 	path: string,
 	fetched: string,
-	now: Date,
+	now: Temporal.PlainDate,
 	rules = DATASET_RULES,
 ): DatasetAge {
 	const rule = ruleFor(path, rules);
@@ -172,7 +178,7 @@ export type WatchStatus = "overdue" | "due" | "upcoming" | "later";
 
 export function watchStatus(
 	item: Pick<WatchItem, "checkBy">,
-	now: Date,
+	now: Temporal.PlainDate,
 	lead = WATCH_LEAD_DAYS,
 ): WatchStatus {
 	const days = daysBetween(now, parseDate(item.checkBy));
@@ -310,7 +316,7 @@ export function freshnessReport(now = today()): FreshnessReport {
 		: [];
 	const newest = events
 		.map((e) => ({ e, d: parseDate(String(e.date)) }))
-		.sort((a, b) => b.d.getTime() - a.d.getTime())[0];
+		.sort((a, b) => Temporal.PlainDate.compare(b.d, a.d))[0];
 	const timelineDays = newest ? daysBetween(newest.d, now) : undefined;
 	const timeline = {
 		newest: newest ? String(newest.e.date) : undefined,
@@ -326,16 +332,18 @@ export function freshnessReport(now = today()): FreshnessReport {
 	errors.push(...checked.errors);
 	const watch = checked.items
 		.map((item) => ({ item, status: watchStatus(item, now) }))
-		.sort((a, b) => parseDate(a.item.checkBy).getTime() - parseDate(b.item.checkBy).getTime());
+		.sort((a, b) =>
+			Temporal.PlainDate.compare(parseDate(a.item.checkBy), parseDate(b.item.checkBy)),
+		);
 
-	const thisYear = now.getUTCFullYear();
+	const thisYear = now.year;
 	const phrases = walk(fromRoot("content"))
 		.filter((f) => f.endsWith(".md"))
 		.flatMap((f) => findDatedPhrases(rel(f), readFileSync(f, "utf8")))
 		.filter((p) => p.year < thisYear);
 
 	return {
-		today: now.toISOString().slice(0, 10),
+		today: now.toString(),
 		datasets,
 		facts,
 		timeline,

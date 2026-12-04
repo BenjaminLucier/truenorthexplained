@@ -21,12 +21,12 @@ const d = (s: string) => parseDate(s);
 
 describe("parseDate", () => {
 	it("reads full dates as that day", () => {
-		expect(d("2026-06-08").toISOString().slice(0, 10)).toBe("2026-06-08");
+		expect(d("2026-06-08").toString()).toBe("2026-06-08");
 	});
 	it("reads a bare year or month as its last day", () => {
-		expect(d("2025").toISOString().slice(0, 10)).toBe("2025-12-31");
-		expect(d("2024-02").toISOString().slice(0, 10)).toBe("2024-02-29");
-		expect(parseDate(1926).toISOString().slice(0, 10)).toBe("1926-12-31");
+		expect(d("2025").toString()).toBe("2025-12-31");
+		expect(d("2024-02").toString()).toBe("2024-02-29");
+		expect(parseDate(1926).toString()).toBe("1926-12-31");
 	});
 	it("rejects non-dates", () => {
 		expect(() => d("soon")).toThrow();
@@ -45,8 +45,8 @@ describe("datasets", () => {
 	it("flags a dataset only past its rule's age", () => {
 		const now = d("2026-11-13");
 		const max = ruleFor("src/data/wikidata/premiers.json")!.maxDays;
-		const fetchedOk = new Date(now.getTime() - max * 86_400_000).toISOString().slice(0, 10);
-		const fetchedOld = new Date(now.getTime() - (max + 1) * 86_400_000).toISOString().slice(0, 10);
+		const fetchedOk = now.subtract({ days: max }).toString();
+		const fetchedOld = now.subtract({ days: max + 1 }).toString();
 		expect(datasetAge("src/data/wikidata/premiers.json", fetchedOk, now).stale).toBe(false);
 		expect(datasetAge("src/data/wikidata/premiers.json", fetchedOld, now).stale).toBe(true);
 	});

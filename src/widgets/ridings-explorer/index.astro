@@ -920,6 +920,7 @@ const rowsHtml = sorted
 </style>
 
 <script>
+  import "~/scripts/temporal";
   import type { Photo, RidingResult } from "./data";
   import { SILHOUETTE_SVG } from "~/lib/portrait-fallback";
 
@@ -962,10 +963,8 @@ const rowsHtml = sorted
       .replace(/[^a-z0-9 ]/g, "")
       .replace(/\s+/g, " ")
       .trim();
-  const date = (iso: string) => {
-    const [y, m, d] = iso.split("-").map(Number) as [number, number, number];
-    return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
-  };
+  const date = (iso: string) =>
+    Temporal.PlainDate.from(iso).toLocaleString("en-CA", { year: "numeric", month: "long", day: "numeric" });
 
   /** Tiny element builder: h("p", { class: "x" }, "text", child). */
   function h(tag: string, attrs: Record<string, string | undefined> = {}, ...children: (Node | string | null | false | undefined)[]) {

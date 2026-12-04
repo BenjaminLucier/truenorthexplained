@@ -26,6 +26,7 @@ import {
 	PROVINCES,
 	type ProvinceCode,
 } from "./elections-constants";
+import { daysFromTo } from "./reference";
 
 // ---------------------------------------------------------------------------
 // Wording helpers
@@ -521,8 +522,7 @@ export interface GovernmentRun {
 	n: number;
 }
 
-const dayDiff = (a: string, b: string) =>
-	Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86_400_000);
+const dayDiff = daysFromTo;
 
 /**
  * Consecutive terms of the same party merged into runs. A gap of under 400 days between terms (a

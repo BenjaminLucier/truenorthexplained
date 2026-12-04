@@ -33,7 +33,7 @@ import {
 
 const ROOT = resolve(import.meta.dirname, "../..");
 const UA = "tne-data-scripts/1.0 (educational static site build script)";
-const FETCHED = new Date().toISOString().slice(0, 10);
+const FETCHED = Temporal.Now.plainDateISO("UTC").toString();
 const OGL =
 	"Open Government Licence – Canada (https://open.canada.ca/en/open-government-licence-canada)";
 

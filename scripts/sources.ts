@@ -145,7 +145,13 @@ const results = await checkAll(links, (n) => {
 if (!json && process.stderr.isTTY) process.stderr.write("\n");
 
 if (json) {
-	console.log(JSON.stringify({ checked: new Date().toISOString(), results }, null, 2));
+	console.log(
+		JSON.stringify(
+			{ checked: Temporal.Now.instant().toString({ smallestUnit: "millisecond" }), results },
+			null,
+			2,
+		),
+	);
 } else {
 	const order: CheckStatus[] = ["broken", "error", "moved", "blocked"];
 	const label: Record<CheckStatus, string> = {

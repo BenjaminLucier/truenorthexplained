@@ -94,7 +94,7 @@ interface Dataset {
 	skipped: { qid: string; name: string; file: string; reason: string }[];
 }
 
-const today = () => new Date().toISOString().slice(0, 10);
+const today = () => Temporal.Now.plainDateISO("UTC").toString();
 const day = (iso?: string) => (iso ? iso.slice(0, 10) : null);
 const qidNum = (q: string) => Number(q.slice(1));
 const fileFromUrl = (u: string) => decodeURIComponent(u.replace(/^.*Special:FilePath\//, ""));

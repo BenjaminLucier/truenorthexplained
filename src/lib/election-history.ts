@@ -14,7 +14,7 @@ import {
 	type ProvincialFamily,
 } from "./party-families";
 import type { DatasetMeta } from "./reference";
-import { buildDate, formatDate, yearFraction } from "./reference";
+import { buildDate, daysFromTo, formatDate, yearFraction } from "./reference";
 
 export { FEDERAL, FEDERAL_FAMILIES, type FederalFamily, PROVINCIAL, type ProvincialFamily };
 
@@ -95,11 +95,7 @@ export function ordinal(n: number): string {
 }
 
 /** Days from an election to the next one, or to today for the latest. */
-export const parliamentDays = (e: Election) =>
-	e.daysToNext ??
-	Math.round(
-		(Date.parse(`${buildDate}T00:00:00Z`) - Date.parse(`${e.date}T00:00:00Z`)) / 86_400_000,
-	);
+export const parliamentDays = (e: Election) => e.daysToNext ?? daysFromTo(e.date, buildDate);
 
 /** Where an election (or anything dated) sits on a fractional-year axis. */
 export const when = (iso: string) => yearFraction(iso);

@@ -30,7 +30,7 @@ const OUT = resolve(ROOT, "src/data/geo");
 const UA = "tne-data-scripts/1.0 (educational static site build script)";
 const LICENCE = "Open Government Licence – Canada";
 const LICENCE_URL = "https://open.canada.ca/en/open-government-licence-canada";
-const today = new Date().toISOString().slice(0, 10);
+const today = Temporal.Now.plainDateISO("UTC").toString();
 
 const SERVICE = "https://geo.sac-isc.gc.ca/geomatics/rest/services/Donnees_Ouvertes-Open_Data";
 const LAYERS = {

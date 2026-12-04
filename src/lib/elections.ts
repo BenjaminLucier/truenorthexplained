@@ -227,12 +227,10 @@ export const population = populationJson as unknown as {
 
 /** "2026-07-01" → "July 1, 2026". */
 export function formatDate(iso: string): string {
-	const [y, m, d] = iso.split("-").map(Number) as [number, number, number];
-	return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-CA", {
+	return Temporal.PlainDate.from(iso).toLocaleString("en-CA", {
 		year: "numeric",
 		month: "long",
 		day: "numeric",
-		timeZone: "UTC",
 	});
 }
 

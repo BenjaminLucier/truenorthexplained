@@ -32,7 +32,7 @@ import { type Cell, readXlsx } from "./xlsx.ts";
 const OUT = new URL("../../src/data/money/", import.meta.url);
 const LICENCE = "Open Government Licence – Canada";
 const LICENCE_URL = "https://open.canada.ca/en/open-government-licence-canada";
-const fetched = new Date().toISOString().slice(0, 10);
+const fetched = Temporal.Now.plainDateISO("UTC").toString();
 
 const problems: string[] = [];
 /** Records a failed cross-check; the script throws at the end if any failed. */
@@ -61,7 +61,7 @@ const fyLabel = (y: number) => `${y}-${String((y + 1) % 100).padStart(2, "0")}`;
 
 const FRT_INDEX =
 	"https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables";
-let frtYear = new Date().getFullYear();
+let frtYear = Temporal.Now.plainDateISO().year;
 let frtPage = "";
 for (; frtYear >= 2023; frtYear--) {
 	try {

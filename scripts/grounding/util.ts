@@ -7,7 +7,7 @@ export const GROUNDING = resolve(ROOT, "grounding");
 export const DATA = resolve(ROOT, "src/data");
 
 /** Today's date as YYYY-MM-DD (UTC). */
-export const today = () => new Date().toISOString().slice(0, 10);
+export const today = () => Temporal.Now.plainDateISO("UTC").toString();
 
 /** Turns a page title into a file-safe slug: "Constitution Act, 1867" → "constitution-act-1867". */
 export function slugify(title: string): string {
@@ -174,6 +174,6 @@ export function stamp<T extends { fetched: string }>(
 	next: Omit<T, "fetched">,
 	same: (o: T) => boolean,
 ): T {
-	const now = new Date().toISOString().replace(/\.\d+Z$/, "Z");
+	const now = Temporal.Now.instant().toString({ smallestUnit: "second" });
 	return { ...next, fetched: old && same(old) ? old.fetched : now } as T;
 }

@@ -10,6 +10,7 @@ import {
 	when,
 } from "~/lib/election-history";
 import { PROVINCE_CODES, PROVINCES, type ProvinceCode } from "~/lib/elections-constants";
+import { daysFromTo } from "~/lib/reference";
 
 /** East to west, then the territories: Statistics Canada's order. */
 export const RIBBON_ORDER: { slug: string; code: ProvinceCode }[] = PROVINCE_CODES.map((code) => ({
@@ -30,8 +31,7 @@ export const governmentsFor = (slug: string): ProvinceGovernments => {
 };
 
 export const termEnd = (t: { end: string | null }) => t.end ?? buildDate;
-export const daysBetween = (a: string, b: string) =>
-	Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86_400_000);
+export const daysBetween = daysFromTo;
 /** Caretaker days between premiers are too short to draw. */
 export const MIN_GAP_DAYS = 60;
 
