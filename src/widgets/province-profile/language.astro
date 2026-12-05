@@ -21,7 +21,7 @@ const COLORS = {
 	frenchPct: "var(--tn-data-cat-2)",
 	otherPct: "var(--tn-data-cat-3)",
 } as const;
-const pts = lang ? [...lang.series.points].sort((a, b) => a.year - b.year) : [];
+const pts = lang ? lang.series.points.toSorted((a, b) => a.year - b.year) : [];
 const first = pts[0];
 const last = pts.at(-1);
 ---
@@ -74,7 +74,7 @@ const last = pts.at(-1);
             </tr>
           </thead>
           <tbody>
-            {[...pts].reverse().map((d) => (
+            {pts.toReversed().map((d) => (
               <tr>
                 <th scope="row" class="font-normal">
                   {d.year}

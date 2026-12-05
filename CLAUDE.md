@@ -13,6 +13,9 @@ STYLE.md (voice and sourcing) before changing content.
   the text, attributed.
 - Never change a page's `status:` front matter: that's the maintainer's sign-off.
 - Never work around a bot check, CAPTCHA or 403 when fetching sources.
+- Browser support: Baseline 2025 (tsconfig `target`/`lib` ES2024). Newer or Limited availability
+  features (Temporal, `field-sizing`, `scheduler.yield`, anchor positioning, ...) only as progressive
+  enhancement behind `@supports` or feature detection, with conditionally loaded polyfills.
 
 Skills in `.claude/skills/`: `/current-events` (catch up with recent events),
 `/check-sources` (find and fix broken citations), `/fact-check` (verify pages

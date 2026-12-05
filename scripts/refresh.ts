@@ -49,7 +49,7 @@ const arg = (name: string) => {
 function run(step: Step, logDir: string): Promise<{ ok: boolean; ms: number; log: string }> {
 	const log = `${logDir}/${step.id}.log`;
 	const out = createWriteStream(log);
-	const started = Date.now();
+	const started = performance.now();
 	// Inside `pnpm run`, npm_execpath points at pnpm itself: a JS file for older pnpm (run it with
 	// this Node), a native binary for pnpm 12+ (run it as is).
 	const pnpm = process.env["npm_execpath"];
@@ -64,7 +64,7 @@ function run(step: Step, logDir: string): Promise<{ ok: boolean; ms: number; log
 		child.stderr.pipe(out, { end: false });
 		child.on("close", (code) => {
 			out.end();
-			done({ ok: code === 0, ms: Date.now() - started, log });
+			done({ ok: code === 0, ms: performance.now() - started, log });
 		});
 	});
 }

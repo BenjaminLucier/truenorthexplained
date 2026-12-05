@@ -53,7 +53,7 @@ const data = {
 		source: `Statistics Canada, Table 98-10-0001-01 Population and dwelling counts (${census} Census)`,
 		url: "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101",
 		licence: "Statistics Canada Open Licence",
-		fetched: new Date().toISOString().slice(0, 10),
+		fetched: Temporal.Now.plainDateISO("UTC").toString(),
 		census: Number(census),
 	},
 	provinces,

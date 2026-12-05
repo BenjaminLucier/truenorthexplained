@@ -60,7 +60,7 @@ const describe = (p: TreatyProps) =>
 
 const OUTSIDE_TEXT =
 	"Land not covered by any historic treaty. Some of it is now covered by modern treaties; much of it, including most of British Columbia, has no treaty at all.";
-const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare(b.name));
+const sorted = props.toSorted((a, b) => a.year - b.year || a.name.localeCompare(b.name));
 ---
 
 <tn-treaty-map class="tm not-prose block" data-first={first} data-last={last}>
@@ -526,18 +526,10 @@ const sorted = [...props].sort((a, b) => a.year - b.year || a.name.localeCompare
       display: block;
     }
   }
-  @media (prefers-reduced-motion: no-preference) {
-    .tm-card {
-      transition:
-        opacity 120ms ease-out,
-        visibility 120ms;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .tm :global(.map-feature),
-    .tm-seg span {
-      transition: none;
-    }
+  .tm-card {
+    transition:
+      opacity 120ms ease-out,
+      visibility 120ms;
   }
 </style>
 

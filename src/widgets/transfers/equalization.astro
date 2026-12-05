@@ -63,7 +63,7 @@ const i0 = 0;
 const iN = n - 1;
 const lastLabel = E.years[iN]!;
 const receivers = rows.filter((r) => r.m[iN]! > 0);
-const topNow = [...receivers].sort((a, b) => b.pp[iN]! - a.pp[iN]!)[0]!;
+const topNow = receivers.toSorted((a, b) => b.pp[iN]! - a.pp[iN]!)[0]!;
 const never = rows.filter((r) => r.count === 0);
 const notSince = rows
 	.filter((r) => r.last !== undefined && r.last < years[iN]!)

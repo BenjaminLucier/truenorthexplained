@@ -245,9 +245,12 @@ const example: Record<Path, number> = { majority: 184, minority: 158 };
     width: var(--minority-pct);
     @apply bg-muted;
   }
+  .seat-fill {
+    @apply transition-[background-color] duration-500;
+  }
   @media (prefers-reduced-motion: no-preference) {
     .seat-fill {
-      @apply transition-[width,background-color] duration-500;
+      @apply transition-[width,background-color];
     }
   }
   .seat-line {

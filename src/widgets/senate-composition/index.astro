@@ -26,7 +26,7 @@ const divisions = DIVISIONS.map((name) => {
 	};
 });
 const showProvinces = (d: (typeof divisions)[number]) => d.provinces.length > 1;
-const affiliations = [...senate.affiliations].sort((a, b) => b.senators - a.senators);
+const affiliations = senate.affiliations.toSorted((a, b) => b.senators - a.senators);
 const maxGroup = Math.max(...affiliations.map((a) => a.senators), senate.vacant);
 const fetched = formatDate(senate._meta.fetched);
 

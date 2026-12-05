@@ -219,7 +219,7 @@ const north = p.slug === "northwest-territories" || p.slug === "nunavut";
               </tr>
             </thead>
             <tbody>
-              {[...series].reverse().map((d) => {
+              {series.toReversed().map((d) => {
                 const sh = s.shareOf(d.year, d.value);
                 return (
                   <tr>

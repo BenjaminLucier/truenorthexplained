@@ -31,7 +31,7 @@ const OUT = resolve(import.meta.dirname, "../../src/data/demographics");
 const LICENCE = "Open Government Licence – Canada";
 const LICENCE_URL = "https://www.statcan.gc.ca/en/reference/licence";
 const WDS = "https://www150.statcan.gc.ca/t1/wds/rest";
-const today = new Date().toISOString().slice(0, 10);
+const today = Temporal.Now.plainDateISO("UTC").toString();
 
 const tableId = (pid: string) => `${pid.slice(0, 2)}-${pid.slice(2, 4)}-${pid.slice(4, 8)}-01`;
 const tablePage = (pid: string) => `https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=${pid}01`;

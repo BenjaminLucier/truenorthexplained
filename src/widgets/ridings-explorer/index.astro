@@ -128,7 +128,7 @@ const turnoutLegend = TURNOUT_BINS.map((b) => ({
 	...b,
 	n: results.filter((r) => b.test(r.turnout)).length,
 }));
-const closest = [...results].sort((a, b) => a.marginVotes - b.marginVotes)[0]!;
+const closest = results.toSorted((a, b) => a.marginVotes - b.marginVotes)[0]!;
 
 // Colours and views as CSS, generated from the same tables so they can't drift. Scoped to this
 // widget's id; the radio buttons drive everything through :has().
@@ -147,7 +147,7 @@ const css = [
 	),
 ].join("");
 
-const sorted = [...results].sort((a, b) => a.fed - b.fed);
+const sorted = results.toSorted((a, b) => a.fed - b.fed);
 const membersAsOf = formatDate(commons._meta.fetched);
 const searchNames = [
 	...new Set(results.flatMap((r) => [r.nameEn, ...(r.renamed ? [r.renamed.en] : [])])),
@@ -358,7 +358,7 @@ const rowsHtml = sorted
   <details class="re-table-wrap group mt-4 rounded-card border border-subtle bg-surface">
     <summary class="flex cursor-pointer list-none items-center justify-between gap-3 rounded-card px-4 py-3 text-sm font-medium text-primary hover:bg-surface-muted [&::-webkit-details-marker]:hidden">
       All 343 ridings as a table
-      <svg viewBox="0 0 24 24" class="size-4 shrink-0 text-muted transition-transform group-open:rotate-180" aria-hidden="true">
+      <svg viewBox="0 0 24 24" class="size-4 shrink-0 text-muted motion-safe:transition-transform group-open:rotate-180" aria-hidden="true">
         <path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
       </svg>
     </summary>
@@ -920,6 +920,7 @@ const rowsHtml = sorted
 </style>
 
 <script>
+  import "~/scripts/temporal";
   import type { Photo, RidingResult } from "./data";
   import { SILHOUETTE_SVG } from "~/lib/portrait-fallback";
 
@@ -962,10 +963,8 @@ const rowsHtml = sorted
       .replace(/[^a-z0-9 ]/g, "")
       .replace(/\s+/g, " ")
       .trim();
-  const date = (iso: string) => {
-    const [y, m, d] = iso.split("-").map(Number) as [number, number, number];
-    return new Date(Date.UTC(y, m - 1, d)).toLocaleDateString("en-CA", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
-  };
+  const date = (iso: string) =>
+    Temporal.PlainDate.from(iso).toLocaleString("en-CA", { year: "numeric", month: "long", day: "numeric" });
 
   /** Tiny element builder: h("p", { class: "x" }, "text", child). */
   function h(tag: string, attrs: Record<string, string | undefined> = {}, ...children: (Node | string | null | false | undefined)[]) {

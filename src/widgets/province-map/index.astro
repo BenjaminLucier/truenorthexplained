@@ -59,11 +59,10 @@ const legend = bins.map((b) => ({
 }));
 
 const fmt = new Intl.NumberFormat("en-CA");
-const period = new Date(`${populationPeriod}T12:00:00Z`).toLocaleDateString("en-CA", {
+const period = Temporal.PlainDate.from(populationPeriod).toLocaleString("en-CA", {
 	month: "long",
 	day: "numeric",
 	year: "numeric",
-	timeZone: "UTC",
 });
 
 const info = (slug: string) => {

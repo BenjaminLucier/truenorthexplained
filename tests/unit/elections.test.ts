@@ -175,9 +175,7 @@ describe("election history data", () => {
 			const next = elections[i + 1];
 			if (next) {
 				expect(e.nextElection).toBe(next.date);
-				expect(parliamentDays(e)).toBe(
-					Math.round((Date.parse(next.date) - Date.parse(e.date)) / 86_400_000),
-				);
+				expect(parliamentDays(e)).toBe(Temporal.PlainDate.from(e.date).until(next.date).days);
 			} else {
 				expect(e.daysToNext).toBeNull();
 				expect(parliamentDays(e)).toBeGreaterThan(0);

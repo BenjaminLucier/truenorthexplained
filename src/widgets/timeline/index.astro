@@ -1051,12 +1051,12 @@ const noun = isTable && mode === "charter" ? "cases" : "events";
   .tl-event[data-target]:focus-visible .tl-card {
     outline-color: var(--tn-focus);
   }
+  .tl-card {
+    transition:
+      box-shadow 180ms ease,
+      border-color 180ms ease;
+  }
   @media (prefers-reduced-motion: no-preference) {
-    .tl-card {
-      transition:
-        box-shadow 180ms ease,
-        border-color 180ms ease;
-    }
     .tl-marker {
       transition: scale 180ms ease;
     }

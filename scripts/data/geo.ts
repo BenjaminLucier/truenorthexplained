@@ -33,7 +33,7 @@ const OUT = resolve(ROOT, "src/data/geo");
 const UA = "tne-data-scripts/1.0 (educational static site build script)";
 const LICENCE = "Open Government Licence – Canada";
 const LICENCE_URL = "https://open.canada.ca/en/open-government-licence-canada";
-const today = new Date().toISOString().slice(0, 10);
+const today = Temporal.Now.plainDateISO("UTC").toString();
 
 /** Province and territory codes (PRUID), in Statistics Canada's order, with our page slugs. */
 const PROVINCES: Record<string, string> = {

@@ -150,10 +150,10 @@ const shareMax = niceMax(
 );
 const sx = scale(0, shareMax, 0, PLOT_W);
 const shareTicks = [0, shareMax / 4, shareMax / 2, (3 * shareMax) / 4, shareMax];
-const biggestGain = [...shareRows]
+const biggestGain = shareRows
 	.filter((r) => r.shares[1] !== null)
 	.sort((a, b) => b.shares[2]! - b.shares[1]! - (a.shares[2]! - a.shares[1]!))[0]!;
-const biggestLoss = [...shareRows]
+const biggestLoss = shareRows
 	.filter((r) => r.shares[1] !== null)
 	.sort((a, b) => a.shares[2]! - a.shares[1]! - (b.shares[2]! - b.shares[1]!))[0]!;
 
@@ -483,7 +483,7 @@ const ax = scale(0, ageMax, 0, PLOT_W);
                 </tr>
               </thead>
               <tbody class="divide-y divide-subtle text-secondary">
-                {[...imm].reverse().map((p) => (
+                {imm.toReversed().map((p) => (
                   <tr>
                     <th scope="row" class="px-3 py-1.5 ps-4 text-start font-normal tabular-nums">{p.period}</th>
                     <td class="px-3 py-1.5 text-end tabular-nums">{formatNumber(p.immigrants)}</td>
@@ -552,7 +552,7 @@ const ax = scale(0, ageMax, 0, PLOT_W);
                 </tr>
               </thead>
               <tbody class="divide-y divide-subtle text-secondary">
-                {[...old].reverse().map((p) => (
+                {old.toReversed().map((p) => (
                   <tr>
                     <th scope="row" class="px-3 py-1.5 ps-4 text-start font-normal tabular-nums">{p.year}</th>
                     <td class="px-3 py-1.5 text-end tabular-nums">{pctFmt(value(young, p.year) ?? 0)}</td>

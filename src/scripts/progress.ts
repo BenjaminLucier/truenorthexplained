@@ -2,6 +2,8 @@
  * Quiz progress, stored only in this browser. Every access is guarded: private windows or blocked
  * storage just mean progress isn't remembered.
  */
+import "./temporal";
+
 export interface Attempt {
 	correct: boolean;
 	at: string;
@@ -31,7 +33,7 @@ export function scoreFor(
 
 export function recordAttempt(id: string, correct: boolean): void {
 	const progress = readProgress();
-	progress[id] = { correct, at: new Date().toISOString() };
+	progress[id] = { correct, at: Temporal.Now.instant().toString({ smallestUnit: "millisecond" }) };
 	try {
 		localStorage.setItem(KEY, JSON.stringify(progress));
 	} catch {

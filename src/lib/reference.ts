@@ -303,14 +303,14 @@ export function partyFamily(term: PrimeMinisterTerm): PartyFamily {
 }
 
 /** Today in YYYY-MM-DD, used as the end of terms still running. Fixed per build. */
-export const buildDate = new Date().toLocaleDateString("en-CA", { timeZone: "America/Toronto" });
+export const buildDate = Temporal.Now.plainDateISO("America/Toronto").toString();
 
-const DAY = 86_400_000;
-const toTime = (iso: string) => Date.parse(`${iso}T00:00:00Z`);
+/** Whole days from one YYYY-MM-DD date to another. */
+export const daysFromTo = (from: string, to: string) =>
+	Temporal.PlainDate.from(from).until(to).days;
 
 /** Days in office for one term (an open term runs to the build date). */
-export const termDays = (t: Term) =>
-	Math.round((toTime(t.end ?? buildDate) - toTime(t.start)) / DAY);
+export const termDays = (t: Term) => daysFromTo(t.start, t.end ?? buildDate);
 export const totalDays = (terms: Term[]) => terms.reduce((n, t) => n + termDays(t), 0);
 export const inOffice = (h: { terms: Term[] }) => h.terms.some((t) => t.end === null);
 
@@ -365,10 +365,8 @@ export function formatDate(iso: string, style: "long" | "short" = "long"): strin
 
 /** Fractional year for placing a date on a time axis. */
 export function yearFraction(iso: string): number {
-	const [y] = iso.split("-").map(Number) as [number];
-	const start = Date.UTC(y, 0, 1);
-	const end = Date.UTC(y + 1, 0, 1);
-	return y + (toTime(iso) - start) / (end - start);
+	const d = Temporal.PlainDate.from(iso);
+	return d.year + (d.dayOfYear - 1) / d.daysInYear;
 }
 
 /** 41798407 → "41,798,407". */

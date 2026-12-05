@@ -4,6 +4,7 @@
 	"exclude": ["dist", "node_modules"],
 	"compilerOptions": {
 		// What Astro's own tsconfig presets add for .astro files and their imports.
+		"lib": ["ES2024", "DOM", "DOM.Iterable", "ESNext.Temporal", "ESNext.Intl"],
 		"jsx": "preserve",
 		"allowJs": true,
 		"esModuleInterop": true,

@@ -222,7 +222,7 @@ function deriveFacts(): Map<string, Fact> {
 			(p) => p.slug === "canada",
 		);
 		if (!canada) throw new Error(`Facts: ${file} has no "canada" place`);
-		const c = [...canada.censuses].sort((a, b) => b["year"] - a["year"])[0]!;
+		const c = canada.censuses.toSorted((a, b) => b["year"] - a["year"])[0]!;
 		set("indigenous.census-year", String(c["year"]), file, d["_meta"].fetched);
 		set(
 			"indigenous.share",

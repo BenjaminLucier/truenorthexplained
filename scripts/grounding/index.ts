@@ -46,7 +46,7 @@ let failed = false;
 for (const step of steps) {
 	try {
 		await STEPS[step]!(manifest);
-		manifest.runs[step] = new Date().toISOString().replace(/\.\d+Z$/, "Z");
+		manifest.runs[step] = Temporal.Now.instant().toString({ smallestUnit: "second" });
 	} catch (e) {
 		failed = true;
 		console.error(`✗ ${step} failed: ${(e as Error).stack ?? e}`);
