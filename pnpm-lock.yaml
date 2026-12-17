@@ -190,8 +190,8 @@ importers:
         specifier: ^2.6.10
         version: 2.6.10
       '@fontsource-variable/inter':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^5.3.1
+        version: 5.3.1
       '@playwright/test':
         specifier: ^1.65.2
         version: 1.65.2
@@ -220,14 +220,14 @@ importers:
         specifier: ^3.1.2
         version: 3.1.2
       fflate:
-        specifier: ^0.8.3
-        version: 0.8.3
+        specifier: ^0.8.4
+        version: 0.8.4
       lucide-static:
-        specifier: ^1.86.0
-        version: 1.86.0
+        specifier: ^1.89.0
+        version: 1.89.0
       mapshaper:
-        specifier: ^0.8.17
-        version: 0.8.17(@types/geojson@7946.0.16)(@types/node@26.6.11)
+        specifier: ^0.8.21
+        version: 0.8.21(@types/geojson@7946.0.16)(@types/node@26.6.11)
       mermaid-isomorphic:
         specifier: ^3.1.0
         version: 3.1.0(playwright@1.65.2)
@@ -719,8 +719,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/inter@5.3.0':
-    resolution: {integrity: sha512-OupL48va4JNofb97w6NYeF9S7W/kHNKM0Er8Dem5nqi4jeOLrVJDoE8tZEpnMJmtkvNbB1EIPPwHcdkF6b1oUA==}
+  '@fontsource-variable/inter@5.3.1':
+    resolution: {integrity: sha512-McJ04rv2/XRd98ijTMKdCTKTDn3DLEiKQ3ZwZ2/DZ+SZPLDVyBkmECYEOV322SwIljiiUzis+IZ6NxZ7+bUPQQ==}
 
   '@fortawesome/fontawesome-free@6.7.2':
     resolution: {integrity: sha512-JUOtgFW6k9u4Y+xeIaEiLr3+cjoUPiAuLXoyKOJSia6Duzb7pq+A76P9ZdPDoAoxHdHzq6gE9/jKBGXlZT8FbA==}
@@ -2279,6 +2279,9 @@ packages:
   fflate@0.8.3:
     resolution: {integrity: sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA==}
 
+  fflate@0.8.4:
+    resolution: {integrity: sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==}
+
   file-uri-to-path@1.0.0:
     resolution: {integrity: sha512-0Zt+s3L7Vf1biwWZ29aARiVYLx7iMGnEUl9x33fbB/j3jR81u/O2LbqK+Bm1CDSNDKVtJ/YjwY7TUd5SkeLQLw==}
 
@@ -2644,8 +2647,8 @@ packages:
     resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
     engines: {node: 20 || >=22}
 
-  lucide-static@1.86.0:
-    resolution: {integrity: sha512-JYsgWSH7cMVc55/EsKp3RmWBU1zPjnAqWDGnBsNbxD2KlZYb1AwbIuYQSxe3Aqy0R8bYSJlZSXkezKWySE6nVQ==}
+  lucide-static@1.89.0:
+    resolution: {integrity: sha512-bYYyGCTr49WMpv920sv8hs1YyQquQBi5gnNMfozJXJaSl4N2K7Qa0VYgOYXgar2rqZuIVy3vwB+JY7hXSOXmqw==}
 
   magic-bytes.js@1.13.1:
     resolution: {integrity: sha512-x5sn4UX2k5gCWlcfmoFwG4TPie8+dctESyqOBdhB5p6MsgWXdBKGmt9nXPObj/JI50TTL928lc5Yt1WntMn1bw==}
@@ -2659,8 +2662,8 @@ packages:
   map-stream@0.0.7:
     resolution: {integrity: sha512-C0X0KQmGm3N2ftbTGBhSyuydQ+vV1LC3f3zPvT3RXHXNZrvfPZcoXp/N5DOa8vedX/rTMm2CjTtivFg2STJMRQ==}
 
-  mapshaper@0.8.17:
-    resolution: {integrity: sha512-zME718tRe1uCjnItmZC78UtMjeI93YK09O3edNtDDb95c4SLKhOBUs8jwPn0wKL2K1LjgSAa7nokemW5leC3VA==}
+  mapshaper@0.8.21:
+    resolution: {integrity: sha512-aZCjshXXkuN3Ev4UUU/hsb/ae9VYV1nDiKtYOaRJ4eTWBnllkJ8Jf6/1oPVF1px0eHNzMW9ic5XGvkaAynmN5Q==}
     engines: {node: '>=20.11.0'}
     hasBin: true
 
@@ -4104,7 +4107,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/inter@5.3.0': {}
+  '@fontsource-variable/inter@5.3.1': {}
 
   '@fortawesome/fontawesome-free@6.7.2': {}
 
@@ -5752,6 +5755,8 @@ snapshots:
 
   fflate@0.8.3: {}
 
+  fflate@0.8.4: {}
+
   file-uri-to-path@1.0.0:
     optional: true
 
@@ -6189,7 +6194,7 @@ snapshots:
 
   lru-cache@11.5.3: {}
 
-  lucide-static@1.86.0: {}
+  lucide-static@1.89.0: {}
 
   magic-bytes.js@1.13.1: {}
 
@@ -6205,7 +6210,7 @@ snapshots:
 
   map-stream@0.0.7: {}
 
-  mapshaper@0.8.17(@types/geojson@7946.0.16)(@types/node@26.6.11):
+  mapshaper@0.8.21(@types/geojson@7946.0.16)(@types/node@26.6.11):
     dependencies:
       '@bokuweb/zstd-wasm': 0.0.27
       '@ngageoint/geopackage': 4.2.10(@types/node@26.6.11)
@@ -6862,7 +6867,7 @@ snapshots:
 
   numcodecs@0.3.2:
     dependencies:
-      fflate: 0.8.3
+      fflate: 0.8.4
     optional: true
 
   obug@3.0.0: {}
