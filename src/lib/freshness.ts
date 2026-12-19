@@ -264,6 +264,33 @@ function readFetched(file: string): string | undefined {
 	}
 }
 
+/**
+ * `pnpm grounding` keeps a file's `fetched` when its content didn't change, and logs each step's
+ * last run in grounding/manifest.json. A file is as fresh as the later of the two.
+ */
+export function groundingStep(path: string): string | undefined {
+	if (path.startsWith("src/data/wikidata/")) return "wikidata";
+	if (path.startsWith("src/data/statcan/")) return "statcan";
+	if (path === "src/data/flags.json") return "flags";
+	return undefined;
+}
+
+function groundingRuns(): Record<string, string> {
+	try {
+		const json = JSON.parse(readFileSync(fromRoot("grounding/manifest.json"), "utf8")) as {
+			runs?: Record<string, string>;
+		};
+		return json.runs ?? {};
+	} catch {
+		return {};
+	}
+}
+
+function latest(a: string | undefined, b: string | undefined): string | undefined {
+	if (!a || !b) return a ?? b;
+	return Temporal.PlainDate.compare(parseDate(a), parseDate(b)) >= 0 ? a : b;
+}
+
 export interface FreshnessReport {
 	today: string;
 	datasets: DatasetAge[];
@@ -284,11 +311,13 @@ export function freshnessReport(now = today()): FreshnessReport {
 	const rel = (p: string) => relative(root, p);
 	const errors: string[] = [];
 
+	const runs = groundingRuns();
 	const datasets = walk(fromRoot("src/data"))
 		.filter((f) => f.endsWith(".json"))
 		.flatMap((f) => {
-			const fetched = readFetched(f);
-			return fetched ? [datasetAge(rel(f), fetched, now)] : [];
+			const path = rel(f);
+			const fetched = latest(readFetched(f), runs[groundingStep(path) ?? ""]);
+			return fetched ? [datasetAge(path, fetched, now)] : [];
 		})
 		.sort((a, b) => b.days - a.days || a.path.localeCompare(b.path));
 

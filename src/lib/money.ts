@@ -98,8 +98,15 @@ export function toReal(amount: number, year: number): number {
 // Population (July 1 estimates), for per-person figures
 // ---------------------------------------------------------------------------
 
+/**
+ * A year after the latest estimate (Finance publishes equalization a year ahead) takes the latest
+ * estimate, as cpiFor does with prices.
+ */
 export function provincePopulation(code: ProvinceCode, year: number): number | undefined {
-	return statcanPopulation.estimates[PROVINCES[code].slug]?.find((p) => p.year === year)?.value;
+	const series = statcanPopulation.estimates[PROVINCES[code].slug];
+	const last = series?.at(-1);
+	if (last && year > last.year) return last.value;
+	return series?.find((p) => p.year === year)?.value;
 }
 
 // ---------------------------------------------------------------------------
