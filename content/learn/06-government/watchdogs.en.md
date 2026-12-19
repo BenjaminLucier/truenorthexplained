@@ -121,5 +121,6 @@ Officer's organization) can enforce election law.
 - [Canada Elections Act, s. 509.1](https://laws-lois.justice.gc.ca/eng/acts/E-2.01/section-509.1.html): Commissioner of Canada Elections within the Office of the Chief Electoral Officer
 - [Taxpayers' Ombudsperson: mandate](https://www.canada.ca/en/taxpayers-ombudsperson/corporate/about-us/mandate.html) and [Veterans Ombud annual report 2025–2026](https://www.ombudsman-veterans.gc.ca/en/publications/annual-reports/2025-2026): recommendations go to the minister
 - [Office of the Conflict of Interest and Ethics Commissioner](https://www.ethicscanada.ca/en/home)
+- [Appointment of Officers of Parliament](https://lop.parl.ca/en/researchpublications/202512e) (Library of Parliament, HillStudy 2025-12-E, revised May 2025): the six criteria and the nine officers
 - [Executive Summary: Appointment of Officers of Parliament](https://hillnotes.ca/2021/11/02/executive-summary-appointment-of-officers-of-parliament/) (HillNotes, Library of Parliament): criteria and list of nine officers
 - [Overview of federal organizations and interests](https://www.canada.ca/en/treasury-board-secretariat/services/reporting-government-spending/inventory-government-organizations/overview-institutional-forms-definitions.html) (Treasury Board Secretariat): agents of Parliament

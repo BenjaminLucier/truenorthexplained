@@ -104,4 +104,4 @@ investors. Federal examples include Air Canada (late 1980s), Petro-Canada (start
 - [Petro-Canada](https://www.thecanadianencyclopedia.ca/en/article/petro-canada) (The Canadian Encyclopedia): privatization began in 1991
 - [About the Bank of Canada](https://www.bankofcanada.ca/about/)
 - [Crown corporations](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/crown-corporations) (Government of British Columbia): ICBC; [Who we are](https://www.mpi.mb.ca/who-we-are/) (Manitoba Public Insurance)
-- [CN Proudly Celebrates the 30th Anniversary of its Privatization](https://www.cn.ca/en/newsroom/news/2025/11/cn-proudly-celebrates-the-30th-anniversary-of-its-privatization) (CN, 2025): initial public offering November 17, 1995 (from a search summary; page not opened directly)
+- [CN Proudly Celebrates the 30th Anniversary of its Privatization](https://www.cn.ca/en/newsroom/news/2025/11/cn-proudly-celebrates-the-30th-anniversary-of-its-privatization) (CN, 2025): initial public offering November 17, 1995

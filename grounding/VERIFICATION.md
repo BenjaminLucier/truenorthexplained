@@ -1656,3 +1656,35 @@ statement. 7 canada.ca "moved" links load normally (checker false positive), unc
 Blocked, for a person: 126 links on hosts that refuse automated checks (`pnpm sources --check`),
 plus electionspei.ca (two links, Radware bot check), publications.saskatchewan.ca (incomplete
 certificate chain) and revparl.ca (certificate name mismatch).
+
+### Browser check of blocked links (2026-12-19)
+
+The maintainer made a one-time exception to the bot-check rule: the 126 blocked links, the two
+certificate-error links and the two Elections PEI links were opened in the maintainer's own
+Chrome, and the maintainer personally passed the bot checks that appeared. No check was solved
+or bypassed by an agent.
+
+- Justice Laws (54): all load and are the right act or page. Wording read for the caucus rules
+  (Parliament of Canada Act ss. 49.1 to 49.8: `check` marker removed; readmission rule added to
+  learn/04-elections/party-leaders), s. 51(1) rule 2 (grandfather clause, S.C. 2022, c. 6) and
+  the Constitution Acts endnotes. Endnote 115 shows a third provincial addition to the 1867 Act,
+  Quebec's oath law (S.Q. 2022, c. 30); added to learn/01-constitution/constitution-act-1867 and
+  amending-formula. Section-level wording on about a dozen statute pages was not re-read.
+- The Canadian Encyclopedia and LégisQuébec (24): all ok. Quebec's Bill 9 (S.Q. 2026, c. 6,
+  s. 28 enacting an Act whose s. 14 overrides Charter ss. 2 and 7 to 15) added to the
+  notwithstanding-clause table of uses, citing the statute.
+- Statistics Canada, territories, PEI, Elections PEI (24): 21 ok. Census boundary files moved
+  (`?year=21`), re-cited, unverified marker removed. Saskatchewan Human Rights Code: the Bill of
+  Rights is Part 2 (ss. 4 to 8), not Part 1; citation corrected on provinces/saskatchewan and
+  sources. revparl.ca: Chrome certificate warning, not clicked through (events.yaml, unverified).
+  Yukon 21 seats confirmed on yukonassembly.ca/mlas (now the facts.yaml source). "Four-fifths of
+  growth" confirmed: 80.1% in 2025/26 (table 17-10-0008-01). Lantz sworn in 2026-02-09,
+  confirmed by the PEI government release (added to the event's sources).
+- Courts and Library of Parliament (5 of 30 done): Quebec and PEI court sites ok; LoP 202509E
+  moved, re-cited. Officers of Parliament confirmed by LoP HillStudy 2025-12-E (added to
+  learn/06-government/watchdogs). Prorogation appeal: FCA court file database, A-131-25: allowed
+  to proceed 2026-04-22; the 2026-12-15 hearing adjourned on 2026-11-05; no ruling (page and
+  watchlist now cite the court). CN privatization release confirmed (November 17, 1995).
+- decisions.scc-csc.ca (25 links and the Bill 21 judgment): not checked. After one CAPTCHA the
+  site restricted access from the maintainer's network for unusual activity, so the agent stopped.
+  The Bill 21 citation (reported as 2026 SCC 41) and vote split remain unconfirmed.

@@ -104,6 +104,7 @@ have used it in recent years. Some examples, oldest first:
 | 2023 | Saskatchewan | In a law requiring parental consent before schools use a new gender-related name or pronoun for students under 16 |
 | 2024 | Quebec | It renewed the Bill 21 override after five years |
 | 2025 | Alberta | In a law ending a teachers' strike, and later for laws on gender identity |
+| 2026 | Quebec | In its law reinforcing state secularism (Bill 9), which applies notwithstanding sections 2 and 7 to 15 of the Charter |
 
 </tn-widget>
 
@@ -134,5 +135,6 @@ Changing or removing section 33 itself would require a constitutional amendment.
 - [Supreme Court of Canada, case 41231](https://www.scc-csc.ca/cases-dossiers/search-recherche/41231/): *English Montreal School Board v. Quebec (Attorney General)*, the Bill 21 appeal; heard March 23 to 26, 2026, decided November 27, 2026 (appeals dismissed)
 - [Canadian Lawyer: SCC rules Quebec's Bill 21 is valid](https://canadianlawyermag.com/news/general/scc-rules-quebecs-bill-21-is-valid-legislatures-face-few-limits-in-use-of-notwithstanding-clause/394979) and [HR Reporter](https://www.hrreporter.com/focus-areas/diversity/supreme-court-of-canada-upholds-quebecs-secularism-law-in-divided-ruling/395217) (November 27, 2026): reports of the judgment (reported as 2026 SCC 41), used for the holdings summarized above
 - [Quebec Bill 52 (2024, c. 12)](https://www.assnat.qc.ca/en/travaux-parlementaires/projets-loi/projet-loi-52-43-1.html) (National Assembly): renewed the Bill 21 override; assented to May 7, 2024
+- [An Act respecting the reinforcement of laicity in Québec (S.Q. 2026, c. 6)](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2026/2026C6A.PDF) (Publications du Québec): Bill 9, assented to April 2, 2026; s. 28 enacts an Act whose s. 14 overrides Charter ss. 2 and 7 to 15
 - [Saskatchewan Bill 137 (2023)](https://docs.legassembly.sk.ca/legdocs/Bills/29L3S/Bill29-137.pdf): parental consent for pupils under 16, with a section 33 declaration
 - Alberta [Bill 2, Back to School Act](https://www.assembly.ab.ca/assembly-business/bills/bill?billinfoid=12087&from=bills) (royal assent October 28, 2025) and [Bill 9, Protecting Alberta's Children Statutes Amendment Act, 2025](https://www.assembly.ab.ca/assembly-business/bills/bill?billinfoid=12098&from=bills) (royal assent December 11, 2025) (Legislative Assembly of Alberta)

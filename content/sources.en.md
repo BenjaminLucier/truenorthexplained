@@ -99,7 +99,7 @@ Indigenous-specific statutes are listed under [Indigenous relations](#indigenous
 - [Special Committee on Electoral Reform (ERRE)](https://www.ourcommons.ca/Committees/en/ERRE): the committee's page
 - [LEGISinfo](https://www.parl.ca/legisinfo/en/overview): Parliament's tracker for every bill
 - [Executive Summary: Appointment of Officers of Parliament](https://hillnotes.ca/2021/11/02/executive-summary-appointment-of-officers-of-parliament/): Library of Parliament explainer on officers of Parliament (HillNotes)
-- [Transition to the 45th Parliament: Key Roles, Government Formation and Other Issues](https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/202509E): the 1917 Union Government as the only federal coalition; the 2022–2024 Liberal–NDP agreement (Library of Parliament, 2025)
+- [Transition to the 45th Parliament: Key Roles, Government Formation and Other Issues](https://lop.parl.ca/en/researchpublications/202509e): the 1917 Union Government as the only federal coalition; the 2022–2024 Liberal–NDP agreement (Library of Parliament, 2025)
 - [Standing Orders of the House of Commons, ch. XIII: Committees](https://www.ourcommons.ca/procedure/standing-orders/chap13-e.html): SO 106(2) (opposition chairs), SO 108(1) (power to "send for persons, papers and records")
 - [Prime Minister Mark Carney](https://www.pm.gc.ca/en/about): Canada's 24th Prime Minister (Office of the Prime Minister)
 
@@ -439,7 +439,7 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 - [Municipal administration](https://www.saskatchewan.ca/government/municipal-administration): how local government works in Saskatchewan (Government of Saskatchewan)
 - [The Saskatchewan Doctors' Strike of 1962 National Historic Event](https://www.parks.canada.ca/culture/designation/evenement-event/greve-medecins-doctors-strike): the 1962 doctors' strike against Saskatchewan's medicare plan (Parks Canada)
 - [Canada Health Act Annual Report 2022–2023](https://www.canada.ca/en/health-canada/services/publications/health-system-services/canada-health-act-annual-report-2022-2023.html): Saskatchewan hospital insurance (1947) and physician insurance (1962); Medical Care Act (1966); all plans covered physician services by 1972 (Health Canada)
-- [The Saskatchewan Human Rights Code, 2018](https://publications.saskatchewan.ca/api/v1/products/91969/formats/108911/download): Part 1, Bill of Rights; s. 59 repeals the 1979 Code (Publications Saskatchewan)
+- [The Saskatchewan Human Rights Code, 2018](https://publications.saskatchewan.ca/api/v1/products/91969/formats/108911/download): Part 2, Bill of Rights (ss. 4 to 8); s. 59 repeals the 1979 Code (Publications Saskatchewan)
 - [The Treaties in Saskatchewan](https://otc.ca/treaties/): Treaties 2, 4, 5, 6, 8 and 10 (Office of the Treaty Commissioner)
 - [New constituency maps for 2024 general election](https://elections.sk.ca/media/news-releases/new-constituency-maps-for-2024-general-election-now-online): 59 southern constituencies plus Athabasca and Cumberland (Elections Saskatchewan)
 

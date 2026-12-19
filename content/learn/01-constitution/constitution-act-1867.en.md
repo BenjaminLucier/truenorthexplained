@@ -101,7 +101,8 @@ The 1867 Act has been amended many times. A few examples:
 - **2022 and 2023:** Quebec and Saskatchewan each added sections about themselves
   (ss. 90Q.1–90Q.2 and s. 90S.1) by passing provincial laws, relying on the power of a
   province to amend its own constitution. Quebec's text says "Quebecers form a nation"
-  and that French is Quebec's only official language. How much legal effect these
+  and that French is Quebec's only official language. A second Quebec law in 2022 added a
+  provision on the oath its members swear (S.Q. 2022, c. 30). How much legal effect these
   additions have is debated.
 
 ### "A living tree"
@@ -118,7 +119,7 @@ standard approach to the Constitution in Canada.
 - [Constitution Act, 1867](https://laws-lois.justice.gc.ca/eng/const/page-1.html): preamble, Parts I–IV (ss. 1–52)
 - [Constitution Act, 1867, ss. 53–90Q](https://laws-lois.justice.gc.ca/eng/const/page-2.html): s. 55 (royal assent), ss. 56–57 (disallowance, reservation), s. 58 (Lieutenant Governors), s. 90 (applies these to provinces), ss. 90Q.1–90Q.2 and 90S.1
 - [Constitution Act, 1867, Parts VI–VIII](https://laws-lois.justice.gc.ca/eng/const/page-3.html): ss. 91–95 (division of powers), ss. 96–101 (judicature)
-- [Endnotes to the Constitution Acts](https://laws-lois.justice.gc.ca/eng/const/endNotes.html): the 1965 amendment to s. 29; the Quebec (S.Q. 2022, c. 14) and Saskatchewan (S.S. 2023, c. 9) amendments
+- [Endnotes to the Constitution Acts](https://laws-lois.justice.gc.ca/eng/const/endNotes.html): the 1965 amendment to s. 29; the Quebec (S.Q. 2022, c. 14 and c. 30) and Saskatchewan (S.S. 2023, c. 9) amendments
 - *Edwards v. Canada (Attorney General)*, [1930] A.C. 124 (P.C.), the Persons Case; citation and "living tree" passage as given in [Living Tree Doctrine](https://www.constitutionalstudies.ca/2019/07/living-tree-doctrine/) (Centre for Constitutional Studies)
 - [Reservation and Disallowance](https://www.constitutionalstudies.ca/2019/07/reservation-and-disallowance/) (Centre for Constitutional Studies): last disallowance 1943 (Alberta), reservation in Saskatchewan in 1961
 - [Disallowance](https://www.thecanadianencyclopedia.ca/en/article/disallowance) (The Canadian Encyclopedia): 112 provincial Acts disallowed, the last in 1943

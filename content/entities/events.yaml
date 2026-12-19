@@ -1803,6 +1803,8 @@ events:
     era: recent
     pages: [/provinces/prince-edward-island]
     sources:
+      - label: "Government of Prince Edward Island: Rob Lantz sworn in as Premier of Prince Edward Island (February 9, 2026)"
+        url: https://www.princeedwardisland.ca/en/news/rob-lantz-sworn-in-as-premier-of-prince-edward-island
       - label: "CTV News: Rob Lantz sworn in again as P.E.I. premier (February 9, 2026)"
         url: https://www.ctvnews.ca/atlantic/prince-edward-island/article/rob-lantz-to-be-sworn-in-as-pei-premier-monday/
     people: [person:rob-lantz]

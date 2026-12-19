@@ -24,7 +24,7 @@ items:
     source: https://www.parl.ca/legisinfo/en/bill/45-1/s-2
 
   - id: prorogation-appeal-2025
-    what: Federal Court of Appeal ruling on the 2025 prorogation challenge (MacKinnon v. Canada, A-131-25), allowed to proceed in April 2026
+    what: Federal Court of Appeal ruling on the 2025 prorogation challenge (MacKinnon v. Canada, A-131-25), allowed to proceed in April 2026; hearing adjourned to a date to be fixed
     checkBy: 2027-06-30
     then: Update the prorogation paragraph on learn/crown/reserve-powers and its source; prefer the court's own decision over the appellants' website. If still pending, move checkBy.
-    source: https://www.jccf.ca/court_cases/canadians-challenge-prime-ministers-decision-to-prorogue-parliament/
+    source: https://www.fca-caf.ca/en/pages/hearings/court-file-database (file A-131-25; hearing set for 2026-12-15 adjourned 2026-11-05)

@@ -99,8 +99,10 @@ Pacific Scandal. People still disagree about whether the Governor General was ri
 Later prorogations have also drawn criticism. A court challenge to a federal
 prorogation in early 2025 was dismissed by the [Federal Court](org:federal-court) in March 2025
 (*MacKinnon v. Canada*, 2025 FC 422). The challengers appealed. As of December 2026, the
-Federal Court of Appeal (file A-131-25) has agreed to hear the appeal even though that
-prorogation has ended, and has not yet ruled, according to the appellants' website.
+Federal Court of Appeal (file A-131-25) decided on April 22, 2026 that the appeal
+will be heard on its merits even though that prorogation has ended. A hearing set for
+December 15, 2026 was adjourned on November 5 to a date to be fixed, and the Court has not
+yet ruled on the merits, according to the Court's recorded entries.
 
 ### Provincial cases
 
@@ -140,5 +142,6 @@ and [Majority, minority, confidence votes](/learn/parliament/confidence).
 - [House of Commons: "Our Procedure"](https://www.ourcommons.ca/procedure/our-procedure/): prorogation and dissolution
 - [House of Commons Procedure and Practice, 4th ed., ch. 1](https://www.ourcommons.ca/procedure-and-practice-4/ch01-3-e.html): 1926 as its example of a refused dissolution
 - [Prorogation in Canada](https://en.wikipedia.org/wiki/Prorogation_in_Canada) (Wikipedia, as of November 2026): *MacKinnon v. Canada*, 2025 FC 422, decided by Chief Justice Crampton in March 2025
+- [Federal Court of Appeal, court file database, file A-131-25 (recorded entries)](https://www.fca-caf.ca/en/pages/hearings/court-file-database) (Federal Court of Appeal; search by court file number; entries to November 5, 2026): April 22, 2026 judgment that the appeal proceeds to a hearing on the merits; December 15, 2026 hearing adjourned to a date to be fixed
 - [Canadians challenge Prime Minister's decision to prorogue Parliament](https://www.jccf.ca/court_cases/canadians-challenge-prime-ministers-decision-to-prorogue-parliament/) (Justice Centre for Constitutional Freedoms, the appellants' counsel; as of December 2026): appeal A-131-25 to proceed despite mootness (April 2026), awaiting a hearing
 - [PM gave Jean pledges in prorogation crisis](https://www.cbc.ca/news/politics/pm-gave-jean-pledges-in-prorogation-crisis-1.969491) (CBC News): the two-hour meeting at Rideau Hall on December 4, 2008

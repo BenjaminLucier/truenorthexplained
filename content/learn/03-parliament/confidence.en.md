@@ -104,6 +104,6 @@ won more seats, the outgoing Prime Minister usually resigns rather than wait. Se
 
 - [Our Procedure: The Canadian Parliamentary System](https://www.ourcommons.ca/procedure/our-procedure/ParliamentaryFramework/c_g_parliamentaryframework-e.html) (the confidence convention and what counts as a confidence vote)
 - [Our Procedure: Parliamentary Cycle](https://www.ourcommons.ca/procedure/our-procedure/ParliamentaryCycle/c_g_parliamentarycycle-e.html)
-- [Transition to the 45th Parliament: Key Roles, Government Formation and Other Issues](https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/202509E) (Library of Parliament, 2025): the 1917 Union Government as the only federal coalition; the 2022–2024 Liberal–NDP agreement
+- [Transition to the 45th Parliament: Key Roles, Government Formation and Other Issues](https://lop.parl.ca/en/researchpublications/202509e) (Library of Parliament, 2025): the 1917 Union Government as the only federal coalition; the 2022–2024 Liberal–NDP agreement
 - [Role and responsibilities of the Governor General](https://www.gg.ca/en/governor-general/role-and-responsibilities)
 - [The Crown in Canada](https://www.canada.ca/en/canadian-heritage/services/crown-canada.html) (Canadian Heritage)

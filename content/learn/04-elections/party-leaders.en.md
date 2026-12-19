@@ -70,13 +70,13 @@ four separate recorded votes on whether to adopt these rules:
 
 | Rule | What it allows |
 |---|---|
-| Expulsion and readmission | Removing an MP from caucus needs a written request from 20% of caucus and a secret-ballot majority of all caucus members. |
+| Expulsion and readmission | Removing an MP from caucus needs a written request from 20% of caucus and a secret-ballot majority of all caucus members. Readmission (unless the MP is re-elected for the party) needs a similar written request and a secret-ballot majority of the members present. |
 | Caucus chair | The caucus elects its own chair, and can remove the chair. |
 | Leadership review | A written request signed by 20% of caucus triggers a secret-ballot vote on whether to keep the leader. A majority vote can remove the leader. |
 | Interim leader | If the leader is removed or leaves, the caucus elects an interim leader until the party picks a permanent one. |
 
 Each rule applies only if a majority of the caucus votes for it, and the result lasts until
-the next dissolution of Parliament. Caucuses have voted different ways on these questions. <!-- check: confirm 12-member threshold, 20% requests and rule details against Parliament of Canada Act ss. 49.1-49.8; unresolved 2026-12-19: laws-lois.justice.gc.ca returned 403 to automated fetch -->
+the next dissolution of Parliament. Caucuses have voted different ways on these questions.
 
 ### Changing the Prime Minister between elections
 

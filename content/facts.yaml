@@ -89,7 +89,7 @@ legislature.seats.saskatchewan:
 legislature.seats.yukon:
   value: 21
   asOf: 2026-12-19
-  source: "Yukon Party won 14 of 21 seats in the November 3, 2025 general election (The Canadian Press, November 22, 2025): https://nationalnewswatch.com/2025/11/22/currie-dixon-sworn-in-as-yukons-12th-premier-appoints-eight-to-cabinet"
+  source: "Yukon Legislative Assembly, MLAs (party standings 14 + 6 + 1 = 21 seats): https://yukonassembly.ca/mlas"
 
 modern-treaties.count:
   value: 27
