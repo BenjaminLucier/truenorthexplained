@@ -20,7 +20,7 @@ These parties have seats in the [[House of Commons of Canada|House of Commons]],
 ! class="unsortable"| Ideology
 ! Political<br/>position
 ! Membership
-! [[House of Commons of Canada|MPs]] {{as of|2026|09|21|alt=in<br/>Sept. 2026}}
+! [[House of Commons of Canada|MPs]] {{as of|2026|09|21|alt=in<br/>Dec. 2026}}
 ! Largest<br/>MP caucus
 ! Most ridings<br/>contested
 |-
@@ -32,7 +32,7 @@ These parties have seats in the [[House of Commons of Canada|House of Commons]],
 | {{csv|[[Liberalism in Canada|Liberalism]]|[[social liberalism]]}}
 | [[Centrism|Centre]] to<br/>[[Centre-left politics|centre-left]]
 | ~400,000 (2025)<ref>{{Cite web |title=Liberal Party of Canada announces nearly 400,000 Registered Liberals ahead of leadership vote {{!}} Liberal Party of Canada |url=https://liberal.ca/liberal-party-of-canada-announces-nearly-400000-registered-liberals-ahead-of-leadership-vote/ |access-date=January 31, 2025 |website=liberal.ca |language=en-CA |archive-date=March 10, 2025 |archive-url=https://web.archive.org/web/20250310011251/https://liberal.ca/liberal-party-of-canada-announces-nearly-400000-registered-liberals-ahead-of-leadership-vote/ |url-status=live }}</ref>{{efn|The Liberal Party of Canada does not have a paid membership, but instead offers the ability to "register" as a Liberal for free of cost.}}
-| {{Composition bar|173|343|{{Canadian party colour|CA|Liberal}}}} &nbsp;
+| {{Composition bar|176|343|{{Canadian party colour|CA|Liberal}}}} &nbsp;
 | {{Composition bar|179|245|{{Canadian party colour|CA|Liberal}}}} ([[1940 Canadian federal election|1940]]){{efn|In 2015, the Liberal Party held 184 seats; the most in its history. However, at that time there were 338 seats total, so the proportion of seats held by the party was smaller than it was in 1940.}}
 | {{Composition bar|338|338|{{Canadian party colour|CA|Liberal}}}} ([[2015 Canadian federal election|2015]]–[[2021 Canadian federal election|2021]]){{efn|name=election45|In 2025, the Liberals, Conservatives, and NDP each ran 342 candidates; the most in their histories. However, there were 343 seats at that time, so none were a full slate.}}
 |-
@@ -68,7 +68,7 @@ These parties have seats in the [[House of Commons of Canada|House of Commons]],
 | {{csv|[[Socialism in Canada#Democratic socialism|Democratic socialism]]|[[social democracy]]}}
 | [[Centre-left politics|Centre-left]]<br/>to {{nowrap|[[Left-wing politics|left-wing]]}}
 | 100,542 (2026)<ref>{{Cite web |title=Avi Lewis elected Leader of NDP |url=https://www.ndp.ca/news/avi-lewis-elected-leader-ndp |access-date=March 29, 2026 |website=ndp.ca |language=en-CA }}</ref>
-| {{Composition bar|5|343|{{Canadian party colour|CA|NDP}}}} &nbsp;
+| {{Composition bar|7|343|{{Canadian party colour|CA|NDP}}}} &nbsp;
 | {{Composition bar|103|308|{{Canadian party colour|CA|NDP}}}} (2011)
 | {{Composition bar|338|338|{{Canadian party colour|CA|NDP}}}} (2015–2021){{efn|name=election45}}
 |-
@@ -76,7 +76,7 @@ These parties have seats in the [[House of Commons of Canada|House of Commons]],
 | [[File:Logo 2025 Green Party of Canada (cropped).svg|50px]]
 | [[Green Party of Canada]]<br />{{lang|fr|size=85%|Le Parti Vert du Canada}}
 | style="text-align:center;"| 1983
-| [[Elizabeth May]]
+| [[Mike Morrice]]
 | [[Green politics]]
 | 
 | 9,877 (2025)<ref>{{cite web |title=Leadership Review: Elizabeth May Wins Mandate To Resign |url=https://globalgreen.news/en/leadership-review-elizabeth-mays-wins-mandate-to-resign/ |website=Global Green News |access-date=17 May 2026 |date=1 October 2025}}</ref>
@@ -108,16 +108,6 @@ The following political parties are registered with [[Elections Canada]] and eli
 |
 |&mdash;
 | {{Composition bar|17|338|{{Canadian party colour|CA|AAEVPC}}}} (2019)
-|-
-{{Canadian party colour|CA|Future|row}}
-| [[Canadian Future Party]]<br /><small>{{lang|fr|Parti avenir canadien}}</small>
-| style="text-align:center;"| 2024
-| [[Dominic Cardy]]
-| [[Centrism]]
-|[[Centrism|Centre]]
-|1,401 (2024)<ref>{{cite web | last=Huras | first=Adam | title=Dominic Cardy now permanent leader of own upstart federal party | website=Telegraph-Journal | date=November 9, 2024 | url=https://tj.news/new-brunswick/dominic-cardy-now-permanent-leader-of-his-upstart-federal-party | access-date=November 10, 2024}}</ref>
-|&mdash;
-| {{Composition bar|19|343|{{Canadian party colour|CA|Future}}}} (2025)
 |-
 {{Canadian party colour|CA|Centrist|row}}
 |Centrist Party of Canada<br /><small>{{lang|fr|Parti centriste du Canada}}</small>
@@ -199,7 +189,7 @@ At various points both the House of Commons and Senate have included non-party [
 Parliamentary groups in the [[House of Commons of Canada]] are typically made up of MPs that separate from a party over leadership conflicts. Notable past parliamentary groups in the House of Commons include the [[Ginger Group]] (1924–1932; split from [[Progressive Party of Canada|Progressive Party]]), [[Democratic Representative Caucus]] (2001–2002; split from [[Canadian Alliance]]), and [[Québec debout]] (2018; split from [[Bloc Québécois]]).
 
 ===Senate caucuses===
-The [[Senate of Canada]] is Canada's unelected upper chamber. It currently has three non-party [[parliamentary group]]s: the [[Independent Senators Group]] (ISG), the [[Canadian Senators Group]] (CSG), and the [[Progressive Senate Group]] (PSG). These three groups do not share a formal ideology, platform, or membership in any one political party; the caucuses primarily serve to provide organizational support and better leverage parliamentary resources. Conservative senators remain formally affiliated with the [[Conservative Party of Canada]].<ref name="nat-post-new-senate-bloc">{{cite news |author1=Jesse Snyder |author2=Brian Platt |title=New Senate bloc looking to protect 'regional interests' could hamper Trudeau's efforts to pass legislation |url=https://nationalpost.com/news/canada/new-senators-group-of-11-could-complicate-liberal-efforts-to-get-legislation-passed |access-date=November 5, 2019 |work=National Post |date=November 4, 2019}}</ref><ref name="new-senate-can-faction-14nov2019">{{cite news |last1=Tasker |first1=John Paul |title=There's another new faction in the Senate: the Progressive Senate Group |url=https://www.cbc.ca/news/politics/new-faction-progressive-senate-group-1.5358269 |access-date=November 14, 2019 |work=CBC News |date=November 14, 2019}}</ref>
+The [[Senate of Canada]] is Canada's unelected upper chamber. It currently has four non-party [[parliamentary group]]s: the [[Independent Senators Group]] (ISG), the [[Canadian Senators Group]] (CSG), the [[Progressive Senate Group]] (PSG), and the Senate Centrist Coalition. These groups do not share a formal ideology, platform, or membership in any one political party; the caucuses primarily serve to provide organizational support and better leverage parliamentary resources. Conservative senators remain formally affiliated with the [[Conservative Party of Canada]].<ref name="nat-post-new-senate-bloc">{{cite news |author1=Jesse Snyder |author2=Brian Platt |title=New Senate bloc looking to protect 'regional interests' could hamper Trudeau's efforts to pass legislation |url=https://nationalpost.com/news/canada/new-senators-group-of-11-could-complicate-liberal-efforts-to-get-legislation-passed |access-date=November 5, 2019 |work=National Post |date=November 4, 2019}}</ref><ref name="new-senate-can-faction-14nov2019">{{cite news |last1=Tasker |first1=John Paul |title=There's another new faction in the Senate: the Progressive Senate Group |url=https://www.cbc.ca/news/politics/new-faction-progressive-senate-group-1.5358269 |access-date=November 14, 2019 |work=CBC News |date=November 14, 2019}}</ref>
 
 {| class="wikitable sortable"
 |-
@@ -207,32 +197,32 @@ The [[Senate of Canada]] is Canada's unelected upper chamber. It currently has t
 ! Founded
 ! class="unsortable"| Facilitator / Leader
 ! class="unsortable"| Ideology
-! [[Senate of Canada|Senators]] {{as of|2026|10|23|alt=in<br/>Oct. 2026}}
+! [[Senate of Canada|Senators]] {{as of|2026|12|17|alt=in<br/>Dec. 2026}}
 ! Most senators
 |-
-{{Canadian party colour|CA|Independent Senators Group|row}}
-| [[Independent Senators Group]]<br /><small>{{lang|fr|Groupe des sénateurs indépendants}}</small>
-| 2016
-| [[Raymonde Saint-Germain]]
-| [[Independent politician|Non-partisan]] [[technical group]]
-| {{Composition bar|37|105|{{Canadian party colour|CA|Independent Senators Group}}}} &nbsp;
-| {{Composition bar|59|105|{{Canadian party colour|CA|Independent Senators Group}}}} (2019)
-|-
-{{Canadian party colour|CA|Progressive Senate Group|row}}
-| [[Progressive Senate Group]]<br /><small>{{lang|fr|Groupe progressiste du sénat}}</small>
-| 2019
-| [[Pierre Dalphond]]
-| [[Progressivism]], [[Independent politician|Non-partisan]] [[technical group]] 
-| {{Composition bar|17|105|{{Canadian party colour|CA|Progressive Senate Group}}}} &nbsp;
-| {{Composition bar|18|105|{{Canadian party colour|CA|Progressive Senate Group}}}} (2025)
+{{Canadian party colour|CA|Senate Centrist Coalition|row}}
+| Senate Centrist Coalition<br /><small>{{lang|fr|Coalition Centriste au Sénat}}</small>
+| 2026 <ref name="CBC-new-senate-bloc">{{cite news |author1=John Paul Tasker |title=Senate undergoes major shakeup with new centrist coalition friendly to Carney government |url=https://www.cbc.ca/news/politics/senate-centrist-coalition-9.7464312 |access-date=December 17, 2026 |work=CBC |date=December 16, 2026}}</ref>
+| [[Peter Harder (politician)|Peter Harder]]
+| [[Centrism|Centrism,]] [[technical group]]
+| {{Composition bar|31|105|{{Canadian party colour|CA|Independent}}}} &nbsp;
+| {{Composition bar|31|105|{{Canadian party colour|CA|Independent}}}} (2026)
 |-
 {{Canadian party colour|CA|Canadian Senators Group|row}}
 | [[Canadian Senators Group]]<br /><small>{{lang|fr|Groupe des sénateurs Canadiens}}</small>
 | 2019
 | [[Scott Tannas]]
 | [[Independent politician|Non-partisan]] [[technical group]]
-| {{Composition bar|15|105|{{Canadian party colour|CA|Canadian Senators Group}}}} &nbsp;
-| {{Composition bar|21|105|{{Canadian party colour|CA|Canadian Senators Group}}}} (2025)
+| {{Composition bar|22|105|{{Canadian party colour|CA|Canadian Senators Group}}}} &nbsp;
+| {{Composition bar|22|105|{{Canadian party colour|CA|Canadian Senators Group}}}} (2026)
+|-
+{{Canadian party colour|CA|Independent Senators Group|row}}
+| [[Independent Senators Group]]<br /><small>{{lang|fr|Groupe des sénateurs indépendants}}</small>
+| 2016
+| [[Raymonde Saint-Germain]]
+| [[Independent politician|Non-partisan]] [[technical group]]
+| {{Composition bar|18|105|{{Canadian party colour|CA|Independent Senators Group}}}} &nbsp;
+| {{Composition bar|59|105|{{Canadian party colour|CA|Independent Senators Group}}}} (2019)
 |-
 {{Canadian party colour|CA|Conservative|row}}
 | [[Conservative Party of Canada]]&nbsp;<br /><small>{{lang|fr|Parti conservateur du Canada}}</small>
@@ -295,6 +285,13 @@ These are political parties which held seats in the House of Commons and either 
 | [[Canadian nationalism]], [[Anti-globalization movement|anti-globalization]]
 |&mdash;
 |{{Composition bar|70|301|{{Canadian party colour|CA|Canadian Action}}}} ([[2000 Canadian federal election|2000]])
+|-
+{{Canadian party colour|CA|Future|row}}
+| [[Canadian Future Party]]<br /><small>{{lang|fr|Parti avenir canadien}}</small>
+| | 2024||{{dts|2026}}
+| [[Centrism]]
+|&mdash;
+| {{Composition bar|19|343|{{Canadian party colour|CA|Future}}}} ([[2025 Canadian federal election|2025]])
 |-
 {{Canadian party colour|CA|Nationalist|row}}
 | [[Canadian Nationalist Party (2017)|Canadian Nationalist Party]]<br /><small>{{lang|fr|Parti nationaliste canadien}}</small>
@@ -768,6 +765,11 @@ These groups of Senators each sat together as a caucus, but were not affiliated 
 |1867||{{dts|1921}}
 |
 |{{Composition bar|2|72|{{Canadian party colour|CA|Liberal}}}} (1867)
+{{Canadian party colour|CA|Progressive Senate Group|row}}
+| [[Progressive Senate Group]]<br /><small>{{lang|fr|Groupe progressiste du sénat}}</small>
+| 2019||2026
+| [[Progressivism]], [[Independent politician|Non-partisan]] [[technical group]] 
+| {{Composition bar|18|105|{{Canadian party colour|CA|Progressive Senate Group}}}} (2025)
 {{Canadian party colour|CA|Liberal|row}}
 | [[Senate Liberal Caucus]] <br /><small>{{lang|fr|Caucus libéral du Sénat}}</small>
 | 2014

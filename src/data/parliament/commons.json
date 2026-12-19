@@ -3,20 +3,20 @@
   "source": "House of Commons of Canada, Members of Parliament (open data export)",
   "url": "https://www.ourcommons.ca/Members/en/search/csv",
   "licence": "House of Commons: reproduction permitted provided it is accurate and not presented as official; not for commercial gain (https://www.ourcommons.ca/en/important-notices)",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "notes": "The current standing, which changes with by-elections, resignations and floor-crossings. Kept separate from the 2025 election results. Constituencies are matched to 2023 Representation Order district numbers by name. The Speaker is counted with their caucus."
  },
  "seats": 343,
  "majority": 172,
  "standing": {
-  "lpc": 173,
+  "lpc": 176,
   "cpc": 137,
   "bq": 21,
-  "ndp": 5,
+  "ndp": 7,
   "gpc": 1,
   "other": 0
  },
- "vacant": 6,
+ "vacant": 1,
  "members": [
   {
    "personId": 122369,
@@ -767,6 +767,17 @@
    "since": "2025-04-28"
   },
   {
+   "personId": 104813,
+   "name": "Nimâ Machouf",
+   "party": "ndp",
+   "caucus": "NDP",
+   "fed": 24037,
+   "constituency": "Laurier—Sainte-Marie",
+   "constituencyFr": "Laurier—Sainte-Marie",
+   "province": "QC",
+   "since": "2026-12-07"
+  },
+  {
    "personId": 88515,
    "name": "Fayçal El-Khoury",
    "party": "lpc",
@@ -1064,6 +1075,28 @@
    "since": "2025-04-28"
   },
   {
+   "personId": 7904,
+   "name": "Pierre Céré",
+   "party": "ndp",
+   "caucus": "NDP",
+   "fed": 24065,
+   "constituency": "Rosemont—La Petite-Patrie",
+   "constituencyFr": "Rosemont—La Petite-Patrie",
+   "province": "QC",
+   "since": "2026-12-07"
+  },
+  {
+   "personId": 143827,
+   "name": "Chantal Soucy",
+   "party": "lpc",
+   "caucus": "Liberal",
+   "fed": 24066,
+   "constituency": "Saint-Hyacinthe—Bagot—Acton",
+   "constituencyFr": "Saint-Hyacinthe—Bagot—Acton",
+   "province": "QC",
+   "since": "2026-12-07"
+  },
+  {
    "personId": 104947,
    "name": "Christine Normandin",
    "party": "bq",
@@ -1348,6 +1381,17 @@
    "constituencyFr": "Brampton-Ouest",
    "province": "ON",
    "since": "2025-04-28"
+  },
+  {
+   "personId": 122831,
+   "name": "Joy O'Donnell",
+   "party": "lpc",
+   "caucus": "Liberal",
+   "fed": 35015,
+   "constituency": "Brantford—Brant South",
+   "constituencyFr": "Brantford—Brant-Sud",
+   "province": "ON",
+   "since": "2026-12-07"
   },
   {
    "personId": 105070,
@@ -2098,17 +2142,6 @@
    "since": "2025-04-28"
   },
   {
-   "personId": 105340,
-   "name": "Scott Aitchison",
-   "party": "cpc",
-   "caucus": "Conservative",
-   "fed": 35084,
-   "constituency": "Parry Sound—Muskoka",
-   "constituencyFr": "Parry Sound—Muskoka",
-   "province": "ON",
-   "since": "2025-04-28"
-  },
-  {
    "personId": 88917,
    "name": "John Nater",
    "party": "cpc",
@@ -2217,6 +2250,17 @@
    "constituencyFr": "Scarborough—Guildwood—Rouge Park",
    "province": "ON",
    "since": "2025-04-28"
+  },
+  {
+   "personId": 143838,
+   "name": "James Li",
+   "party": "lpc",
+   "caucus": "Liberal",
+   "fed": 35095,
+   "constituency": "Scarborough North",
+   "constituencyFr": "Scarborough-Nord",
+   "province": "ON",
+   "since": "2026-12-07"
   },
   {
    "personId": 141713,
@@ -2811,6 +2855,17 @@
    "constituencyFr": "Swift Current—Grasslands—Kindersley",
    "province": "SK",
    "since": "2025-04-28"
+  },
+  {
+   "personId": 143841,
+   "name": "Nelson Pohl",
+   "party": "cpc",
+   "caucus": "Conservative",
+   "fed": 47014,
+   "constituency": "Yorkton—Melville",
+   "constituencyFr": "Yorkton—Melville",
+   "province": "SK",
+   "since": "2026-12-07"
   },
   {
    "personId": 59235,
@@ -3728,40 +3783,10 @@
  ],
  "vacancies": [
   {
-   "fed": 24037,
-   "constituency": "Laurier—Sainte-Marie",
-   "constituencyFr": "Laurier—Sainte-Marie",
-   "province": "QC"
-  },
-  {
-   "fed": 24065,
-   "constituency": "Rosemont—La Petite-Patrie",
-   "constituencyFr": "Rosemont—La Petite-Patrie",
-   "province": "QC"
-  },
-  {
-   "fed": 24066,
-   "constituency": "Saint-Hyacinthe—Bagot—Acton",
-   "constituencyFr": "Saint-Hyacinthe—Bagot—Acton",
-   "province": "QC"
-  },
-  {
-   "fed": 35015,
-   "constituency": "Brantford—Brant South",
-   "constituencyFr": "Brantford—Brant-Sud",
+   "fed": 35084,
+   "constituency": "Parry Sound—Muskoka",
+   "constituencyFr": "Parry Sound—Muskoka",
    "province": "ON"
-  },
-  {
-   "fed": 35095,
-   "constituency": "Scarborough North",
-   "constituencyFr": "Scarborough-Nord",
-   "province": "ON"
-  },
-  {
-   "fed": 47014,
-   "constituency": "Yorkton—Melville",
-   "constituencyFr": "Yorkton—Melville",
-   "province": "SK"
   }
  ]
 }

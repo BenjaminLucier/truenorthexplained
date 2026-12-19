@@ -1576,7 +1576,7 @@ The parties' [[political slogan|campaign slogans]] for the 2006 election:
 *[[Don Boudria]], [[Glengarry—Prescott—Russell (federal electoral district)|Glengarry—Prescott—Russell]]
 *[[Claudette Bradshaw]], [[Moncton—Riverview—Dieppe]]
 *[[Marlene Catterall]], [[Ottawa West—Nepean]]
-*[[Claude Drouin]], [[Beauce (electoral district)|Beauce]]
+*[[Claude Drouin]], [[Beauce (federal electoral district)|Beauce]]
 *[[Paul DeVillers]], [[Simcoe North (federal electoral district)|Simcoe North]]
 *[[John Efford]], [[Avalon (electoral district)|Avalon]]
 *[[Beth Phinney]], [[Hamilton Mountain (federal electoral district)|Hamilton Mountain]]
@@ -1702,7 +1702,7 @@ In 2005, further changes were made:
 
 == Results ==
 {{Main|Results of the 2006 Canadian federal election|Results of the 2006 Canadian federal election by riding}}
-The election was held on January 23, 2006. The first polls closed at 7:00&nbsp;p.m. [[Eastern Standard Time Zone|ET]] (0000 [[Coordinated Universal Time|UTC]]); [[Elections Canada]] started to publish preliminary results on its website at 10:00&nbsp;p.m. [[Eastern Standard Time Zone|ET]] as the last polls closed. Harper was reelected in [[Calgary Southwest]], which he has held since 2002, ensuring that he had a seat in the new parliament. Shortly after midnight (ET) that night, incumbent Prime Minister [[Paul Martin]] conceded defeat, and announced that he would resign as leader of the [[Liberal Party of Canada|Liberal Party]]. At 9:30&nbsp;a.m. on January 24, Martin informed [[Governor General of Canada|Governor General]] [[Michaëlle Jean]] that he would not form a government and intended to resign as Prime Minister. Later that day, at 6:45&nbsp;p.m., Jean invited Harper to form a government. Martin formally resigned and Harper was formally appointed and sworn in as Prime Minister on February 6.<ref>{{Cite web|title=Date for the Swearing-in of the Honourable Stephen Harper as the 22nd Prime Minister and of his Cabinet|url=http://www.gg.ca/media/doc.asp?lang=e&DocID=4657|access-date=2022-12-21|website=wayback.archive-it.org|archive-date=December 3, 2007|archive-url=https://wayback.archive-it.org/all/20071203142801/http://www.gg.ca/media/doc.asp?lang=e&DocID=4657|url-status=dead}}</ref> Harper became the first leader of a political party to lead it to victory following a loss in the previous election since [[Wilfrid Laurier]] in [[1896 Canadian federal election|1896]].<ref>{{cite news |last=Grenier |first=Éric |date=30 October 2019 |title=Few losing opposition leaders get a second chance — and fewer still succeed if they get it |url=https://www.cbc.ca/news/politics/grenier-defeated-opposition-1.5339717 |work=[[CBC News]] |access-date=4 April 2026}}</ref>
+The election was held on January 23, 2006. The first polls closed at 7:00&nbsp;p.m. [[Eastern Standard Time Zone|ET]] (0000 [[Coordinated Universal Time|UTC]]); [[Elections Canada]] started to publish preliminary results on its website at 10:00&nbsp;p.m. [[Eastern Standard Time Zone|ET]] as the last polls closed. Harper was reelected in [[Calgary Southwest]], which he has held since 2002, ensuring that he had a seat in the new parliament. Shortly after midnight (ET) that night, incumbent Prime Minister [[Paul Martin]] conceded defeat, and announced that he would resign as leader of the [[Liberal Party of Canada|Liberal Party]]. At 9:30&nbsp;a.m. on January 24, Martin informed [[Governor General of Canada|Governor General]] [[Michaëlle Jean]] that he would not form a government and intended to resign as Prime Minister. Later that day, at 6:45&nbsp;p.m., Jean invited Harper to form a government. Martin formally resigned and Harper was formally appointed and sworn in as Prime Minister on February 6.<ref>{{Cite web|title=Date for the Swearing-in of the Honourable Stephen Harper as the 22nd Prime Minister and of his Cabinet|url=http://www.gg.ca/media/doc.asp?lang=e&DocID=4657|access-date=2022-12-21|website=wayback.archive-it.org|archive-date=December 3, 2007|archive-url=https://wayback.archive-it.org/all/20071203142801/http://www.gg.ca/media/doc.asp?lang=e&DocID=4657|url-status=dead}}</ref> Harper became the first opposition leader to lead his party to victory following an initial loss in the previous election in a single electoral cycle since [[Wilfrid Laurier]] in [[1896 Canadian federal election|1896]].<ref>{{cite news |last=Grenier |first=Éric |date=30 October 2019 |title=Few losing opposition leaders get a second chance — and fewer still succeed if they get it |url=https://www.cbc.ca/news/politics/grenier-defeated-opposition-1.5339717 |work=[[CBC News]] |access-date=4 April 2026}}</ref>
 
 Choosing not to take on the office of [[Leader of the Opposition (Canada)|Leader of the Opposition]], the first defeated Prime Minister who had retained his seat not to do so, Martin stepped down as [[parliamentary leader]] of his party on February 1, and the Liberal caucus appointed [[Bill Graham (Canadian politician)|Bill Graham]], MP for [[Toronto Centre (federal electoral district)|Toronto Centre]] and outgoing [[Minister of National Defence (Canada)|Defence Minister]], as his interim successor. It was announced a month later that there would be a [[2006 Liberal Party of Canada leadership election|Liberal leadership convention]] later in the year, during which [[Stéphane Dion]] won the leadership of the Liberal Party. Martin continued to sit as a [[39th Canadian parliament|Member of Parliament]] representing [[LaSalle—Émard]], the [[Montreal]]-area riding he had held since [[1988 Canadian federal election|1988]], until his retirement in 2008.
 
@@ -2973,7 +2973,7 @@ Conservative candidate [[Jeremy Harrison]], narrowly defeated by Liberal [[Gary 
 |style="color:inherit;background-color:#87CEFA;" | || style="text-align:left;" | BQ
 | 27,742  || 55.92% || 16,154  || 32.56% || style="background-color:#D8BFD8;"|66.86% || 11,588  || 6,438  || 2,248  || 27,742  || 1,595  || – || – || 49,611 
 |- style="background-color:#B9E5B9;"
-| style="text-align:left;" | QC || style="text-align:left;" | [[Beauce (electoral district)|Beauce]]
+| style="text-align:left;" | QC || style="text-align:left;" | [[Beauce (federal electoral district)|Beauce]]
 |style="color:inherit;background-color:#EA6D6A;" | || style="text-align:left;" |Lib
 |style="color:inherit;background-color:#6495ED;" | || style="text-align:left;" |Con
 | 36,915  || 67.02% || 25,918  || 47.06% || style="background-color:#D8BFD8;"|67.62% || 36,915  || 4,364  || 1,405  || 10,997  || 1,397  || – || – || 55,078 
@@ -3540,8 +3540,20 @@ Conservative candidate [[Jeremy Harrison]], narrowly defeated by Liberal [[Gary 
 === Results by province ===
 [[File:Canadian-Federal-2006.png|300px|center]]
 {| class="wikitable"
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 2004 & 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 1988 & 1993 & 1997 & 2000 & 2004 & 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland and Labrador Parliament 2006.svg|frameless|upright=0.2]]
+! colspan="3"| [[File:Canada the territories Parliament 2006.svg|frameless|upright=0.2]]
+! [[File:2006 Canadian parliament.svg|frameless|upright=0.2]]
 |-
-! style="text-align:center;" colspan=3|Party name
 ! style="text-align:center;"|[[British Columbia|BC]]
 ! style="text-align:center;"|[[Alberta|AB]]
 ! style="text-align:center;"|[[Saskatchewan|SK]]

@@ -3,75 +3,75 @@
   "source": "Statistics Canada, Table 17-10-0009-01, Population estimates, quarterly",
   "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901",
   "licence": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/terms-conditions/open-licence), which follows the Open Government Licence – Canada",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "doi": "https://doi.org/10.25318/1710000901-eng"
  },
- "refDate": "2026-07-01",
- "canada": 41798407,
+ "refDate": "2026-10-01",
+ "canada": 41859936,
  "provinces": [
   {
    "province": "NL",
-   "population": 552462,
-   "share": 1.322
+   "population": 553156,
+   "share": 1.321
   },
   {
    "province": "PE",
-   "population": 182989,
-   "share": 0.438
+   "population": 183586,
+   "share": 0.439
   },
   {
    "province": "NS",
-   "population": 1103419,
-   "share": 2.64
+   "population": 1105798,
+   "share": 2.642
   },
   {
    "province": "NB",
-   "population": 883522,
-   "share": 2.114
+   "population": 886694,
+   "share": 2.118
   },
   {
    "province": "QC",
-   "population": 9067114,
-   "share": 21.692
+   "population": 9071046,
+   "share": 21.67
   },
   {
    "province": "ON",
-   "population": 16262121,
-   "share": 38.906
+   "population": 16283081,
+   "share": 38.899
   },
   {
    "province": "MB",
-   "population": 1517379,
-   "share": 3.63
+   "population": 1519968,
+   "share": 3.631
   },
   {
    "province": "SK",
-   "population": 1278402,
-   "share": 3.058
+   "population": 1281014,
+   "share": 3.06
   },
   {
    "province": "AB",
-   "population": 5101050,
-   "share": 12.204
+   "population": 5117816,
+   "share": 12.226
   },
   {
    "province": "BC",
-   "population": 5710598,
-   "share": 13.662
+   "population": 5717969,
+   "share": 13.66
   },
   {
    "province": "YT",
-   "population": 50356,
-   "share": 0.12
+   "population": 50602,
+   "share": 0.121
   },
   {
    "province": "NT",
-   "population": 45904,
+   "population": 45973,
    "share": 0.11
   },
   {
    "province": "NU",
-   "population": 43091,
+   "population": 43233,
    "share": 0.103
   }
  ]

@@ -950,7 +950,7 @@ The current premier is [[Rob Lantz]], since February 9, 2026.
 |event1 = appointment
 |event1_year = 2025
 |event1_assembly = 67th
-|references = <ref>{{cite web |date=21 February 2025 |title=Rob Lantz sworn in as Prince Edward Island's next premier, replacing Dennis King |url=https://www.thestar.com/politics/rob-lantz-sworn-in-as-prince-edward-islands-next-premier-replacing-dennis-king/article_58a75063-3c1f-588c-bac6-35702bd47ee9.html |website=Toronto Star |location=Charlottetown |publisher=The Canadian Press |access-date=21 February 2025}}</ref>
+|references = <ref>{{cite web |date=21 February 2025 |title=Rob Lantz sworn in as Prince Edward Island's next premier, replacing Dennis King |url=https://www.thestar.com/politics/rob-lantz-sworn-in-as-prince-edward-islands-next-premier-after-dennis-king-resigns/article_58a75063-3c1f-588c-bac6-35702bd47ee9.html |website=Toronto Star |location=Charlottetown |publisher=The Canadian Press |archive-date=2025-02-21 |archive-url=https://web.archive.org/web/20250221174750/https://www.thestar.com/politics/rob-lantz-sworn-in-as-prince-edward-islands-next-premier-replacing-dennis-king/article_58a75063-3c1f-588c-bac6-35702bd47ee9.html |url-access=subscription |url-status=live |access-date=21 February 2025}}</ref>
 }}
 {{Canadian first minister list
 |name = [[Bloyce Thompson]]

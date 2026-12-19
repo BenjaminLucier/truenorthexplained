@@ -3,7 +3,7 @@
   "source": "Senate of Canada, Senators (list and standings)",
   "url": "https://sencanada.ca/en/senators/",
   "licence": "Senate of Canada; see https://sencanada.ca/en/important-notices/",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "notes": "Seats per province are fixed by the Constitution Act, 1867, ss. 21–22 (105 in all). The script checks that sitting senators plus vacancies equal those numbers. Affiliation codes are the Senate's own."
  },
  "seats": 105,
@@ -105,7 +105,7 @@
    "code": "CSG",
    "en": "Canadian Senators Group",
    "fr": "Groupe des sénateurs canadiens",
-   "senators": 15
+   "senators": 22
   },
   {
    "code": "C",
@@ -114,22 +114,22 @@
    "senators": 13
   },
   {
+   "code": "Senate Centrist Coalition",
+   "en": "Senate Centrist Coalition",
+   "fr": "Coalition centriste du Sénat",
+   "senators": 31
+  },
+  {
    "code": "ISG",
    "en": "Independent Senators Group",
    "fr": "Groupe des sénateurs indépendants",
-   "senators": 37
-  },
-  {
-   "code": "PSG",
-   "en": "Progressive Senate Group",
-   "fr": "Groupe progressiste du Sénat",
-   "senators": 17
+   "senators": 18
   },
   {
    "code": "Non-affiliated",
    "en": "Non-affiliated",
    "fr": "Non affilié(e)",
-   "senators": 5
+   "senators": 3
   },
   {
    "code": "GRO",
@@ -152,7 +152,7 @@
   },
   {
    "name": "Arnold, Dawn",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NB"
   },
   {
@@ -172,7 +172,7 @@
   },
   {
    "name": "Audette, Michele",
-   "affiliation": "PSG",
+   "affiliation": "CSG",
    "province": "QC"
   },
   {
@@ -182,7 +182,7 @@
   },
   {
    "name": "Bernard, Wanda Thomas",
-   "affiliation": "PSG",
+   "affiliation": "ISG",
    "province": "NS"
   },
   {
@@ -192,17 +192,17 @@
   },
   {
    "name": "Boehm, Peter M.",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
    "name": "Boudreau, Victor",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NB"
   },
   {
    "name": "Boyer, Yvonne",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
@@ -217,7 +217,7 @@
   },
   {
    "name": "Cardozo, Andrew",
-   "affiliation": "PSG",
+   "affiliation": "ISG",
    "province": "ON"
   },
   {
@@ -242,12 +242,12 @@
   },
   {
    "name": "Cuzner, Rodger",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NS"
   },
   {
    "name": "Dalphond, Pierre J.",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "QC"
   },
   {
@@ -257,17 +257,17 @@
   },
   {
    "name": "Deacon, Marty",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
    "name": "Dean, Tony",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
    "name": "Dhillon, Baltej S.",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "BC"
   },
   {
@@ -282,17 +282,17 @@
   },
   {
    "name": "Forest, Eric",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "QC"
   },
   {
    "name": "Francis, Brian",
-   "affiliation": "PSG",
+   "affiliation": "Non-affiliated",
    "province": "PE"
   },
   {
    "name": "Fridhandler, Daryl S.",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "AB"
   },
   {
@@ -307,7 +307,7 @@
   },
   {
    "name": "Gerba, Amina",
-   "affiliation": "PSG",
+   "affiliation": "CSG",
    "province": "QC"
   },
   {
@@ -322,22 +322,22 @@
   },
   {
    "name": "Harder, Peter, P.C.",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
    "name": "Hay, Katherine",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
    "name": "Hebert, Martine",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "province": "QC"
   },
   {
    "name": "Henkel, Daniele",
-   "affiliation": "PSG",
+   "affiliation": "ISG",
    "province": "QC"
   },
   {
@@ -357,12 +357,12 @@
   },
   {
    "name": "Kingston, Joan",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NB"
   },
   {
    "name": "Klyne, Marty",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "SK"
   },
   {
@@ -377,7 +377,7 @@
   },
   {
    "name": "MacAdam, Jane",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "PE"
   },
   {
@@ -402,7 +402,7 @@
   },
   {
    "name": "McBean, Marnie",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "province": "ON"
   },
   {
@@ -412,17 +412,17 @@
   },
   {
    "name": "McNair, John M.",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NB"
   },
   {
    "name": "Miville-Dechene, Julie",
-   "affiliation": "PSG",
+   "affiliation": "CSG",
    "province": "QC"
   },
   {
    "name": "Mohamed, Farah",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
@@ -442,7 +442,7 @@
   },
   {
    "name": "Muggli, Tracy",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "SK"
   },
   {
@@ -452,12 +452,12 @@
   },
   {
    "name": "Oudar, Manuelle",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "province": "QC"
   },
   {
    "name": "Ouellette, Rodney",
-   "affiliation": "Non-affiliated",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NB"
   },
   {
@@ -482,7 +482,7 @@
   },
   {
    "name": "Pitfield, Thomas",
-   "affiliation": "Non-affiliated",
+   "affiliation": "Senate Centrist Coalition",
    "province": "QC"
   },
   {
@@ -507,12 +507,12 @@
   },
   {
    "name": "Ravalia, Mohamed-Iqbal",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NL"
   },
   {
    "name": "Ringuette, Pierrette",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NB"
   },
   {
@@ -537,12 +537,12 @@
   },
   {
    "name": "Sorensen, Karen",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "AB"
   },
   {
    "name": "Surette, Allister",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NS"
   },
   {
@@ -552,12 +552,12 @@
   },
   {
    "name": "Tucker, Geeta",
-   "affiliation": "Non-affiliated",
+   "affiliation": "Senate Centrist Coalition",
    "province": "MB"
   },
   {
    "name": "Varone, Toni",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   },
   {
@@ -572,17 +572,17 @@
   },
   {
    "name": "Wells, Kristopher",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "AB"
   },
   {
    "name": "White, Judy A.",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "NL"
   },
   {
    "name": "Wilson, Duncan",
-   "affiliation": "PSG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "BC"
   },
   {
@@ -592,12 +592,12 @@
   },
   {
    "name": "Youance, Suze",
-   "affiliation": "ISG",
+   "affiliation": "CSG",
    "province": "QC"
   },
   {
    "name": "Yussuff, Hassan",
-   "affiliation": "ISG",
+   "affiliation": "Senate Centrist Coalition",
    "province": "ON"
   }
  ]

@@ -62,7 +62,7 @@
 | leader5 = [[Fabien Roy]]
 | leader_since5 = [[Social Credit Party of Canada|March 30, 1979]]
 | party5 = {{Canadian party colour|CA|Social Credit|name}}
-| leaders_seat5 = [[Beauce (electoral district)|Beauce]]{{efn|After being defeated in Beauce, Roy was a candidate in the delayed election in [[Frontenac (Quebec federal electoral district)|Frontenac]], which was postponed to March 24 following the death of Social Credit candidate Nelson Lassard. Roy was also defeated in this riding.}}<br />''(lost re-election)''
+| leaders_seat5 = [[Beauce (federal electoral district)|Beauce]]{{efn|After being defeated in Beauce, Roy was a candidate in the delayed election in [[Frontenac (Quebec federal electoral district)|Frontenac]], which was postponed to March 24 following the death of Social Credit candidate Nelson Lassard. Roy was also defeated in this riding.}}<br />''(lost re-election)''
 | last_election5 = 6 seats, 4.61%
 | seats_before5 = 5
 | seats5 = 0
@@ -492,7 +492,20 @@ Changes to party standings from previous election: Social Credit MP Richard Jane
 ==Results by province and territory==
 
 {| class="wikitable"
-! align="center" colspan=3|Party name
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 1979 & 1980 & 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 1980.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland Parliament 1980.svg|frameless|upright=0.2]]
+! colspan="2"| [[File:Canada the territories Parliament 1979 & 1980.svg|frameless|upright=0.2]]
+! [[File:1980 Canadian parliament.svg|frameless|upright=0.2]]
+|-
 ! align="center"|[[British Columbia|BC]]
 ! align="center"|[[Alberta|AB]]
 ! align="center"|[[Saskatchewan|SK]]

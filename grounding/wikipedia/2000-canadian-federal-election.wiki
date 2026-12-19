@@ -16,7 +16,7 @@
 | majority_seats = 151
 | turnout = 64.1%<ref>{{Cite web|last=Pomfret|first=R.|title=Voter Turnout at Federal Elections and Referendums|url=http://www.elections.ca/content.aspx?section=ele&dir=turn&document=index&lang=e|work=Elections Canada|publisher=Elections Canada|access-date=February 10, 2012}}</ref> ({{decrease}} 2.9 [[Percentage Point|pp]])
 | opinion_polls = Opinion polling for the 2000 Canadian federal election
-<!-- Liberal -->| image1 = {{CSS image crop|Image =Jean_Chrétien_(cropped).jpg|bSize = 120|cWidth = 120|cHeight = 160|oTop = 0|oLeft = 0}}
+<!-- Liberal -->| image1 = {{CSS image crop|Image =Jean Chrétien in 1996.jpg|bSize = 120|cWidth = 120|cHeight = 160|oTop = 0|oLeft = 0}}
 | colour1 = {{Canadian party colour|CA|Liberal|nohash}}
 | leader1 = [[Jean Chrétien]]
 | party1 = {{Canadian party colour|CA|Liberal|name}}
@@ -1996,7 +1996,7 @@ The Progressive Conservative Party aimed to regain its former place in Canadian 
 |{{Canadian party colour|CA|Liberal|background}}|&nbsp; ||style="text-align:left;"|Lib
 | style="background-color:#F5F5DC;"|67.3% || 13,781  || 2,078  || style="background-color:#DCDCDC;"|25,266  || 421  || 1,944  || – || 901  || – || – || 44,391 
 |-
-|style="text-align:left;"| [[Beauce (electoral district)|Beauce]] || QC
+|style="text-align:left;"| [[Beauce (federal electoral district)|Beauce]] || QC
 |{{Canadian party colour|CA|Liberal|background}}|&nbsp; ||style="text-align:left;"|Lib
 |{{Canadian party colour|CA|Liberal|background}}|&nbsp; ||style="text-align:left;"|Lib
 | 26,033  || 56.01% || 13,710  || 29.49%
@@ -2782,8 +2782,20 @@ The Progressive Conservative Party aimed to regain its former place in Canadian 
 
 ===Results by province===
 {| class="wikitable"
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 1988 & 1993 & 1997 & 2000 & 2004 & 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland Parliament 2000.svg|frameless|upright=0.2]]
+! colspan="3"| [[File:Canada the territories Parliament 2000.svg|frameless|upright=0.2]]
+! [[File:2000 Canadian parliament.svg|frameless|upright=0.2]]
 |-
-! colspan=3|Party name
 ! [[British Columbia|BC]]
 ! [[Alberta|AB]]
 ! [[Saskatchewan|SK]]

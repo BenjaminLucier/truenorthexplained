@@ -103,9 +103,9 @@ In April 1968, [[Prime Minister of Canada|Prime Minister]] [[Lester Pearson]] of
 
 ==Background==
 
-[[Prime Minister of Canada|Prime Minister]] [[Lester B. Pearson]] had announced in December 1967 that he would retire early in the following year, calling a new [[1968 Liberal Party of Canada leadership election|leadership election]] for the following April to decide on a successor. In February 1968, however, Pearson's government nearly fell before the leadership election could even take place, when it was unexpectedly defeated on a tax bill. Convention dictated that Pearson would have been forced to resign and call an election had the government been defeated on a full budget bill, but after taking legal advice, [[Governor General of Canada|Governor General]] [[Roland Michener]] decreed that he would only ask for Pearson's resignation if an explicit motion of no confidence were called in his government. Ultimately, the [[New Democratic Party]] and ''[[Ralliement créditiste]]'' were not willing to topple the government over the issue, and even had they done so, Pearson would have been entitled to advise Michener not to hold an election until after the new Liberal leader had been chosen, but the incident made it clear that Pearson's successor could not feasibly hope to hold out until the next statutory general election date of November 1970, and would in all likelihood be forced to call an election much sooner.<ref>Robertson, Gordon; ''Memoirs of a Very Civil Servant''; pp299-301</ref>
+[[Prime Minister of Canada|Prime Minister]] [[Lester B. Pearson]] had announced in December 1967 that he would retire in early 1968, calling a new [[1968 Liberal Party of Canada leadership election|leadership election]] for April 1968 to decide on a successor. In February 1968, however, Pearson's government nearly fell before the leadership election could even take place, when it was unexpectedly defeated on a tax bill. Convention dictated that Pearson would have been forced to resign and call an election had the government been defeated on a full budget bill, but after taking legal advice, [[Governor General of Canada|Governor General]] [[Roland Michener]] decreed that he would only ask for Pearson's resignation if an explicit [[motion of no confidence]] were called in his government. Ultimately, the [[New Democratic Party]] and ''[[Ralliement créditiste]]'' were not willing to topple the government over the issue, and even had they done so, Pearson would have been entitled to advise Michener not to hold an election until after the new Liberal leader had been chosen, but the incident made it clear that Pearson's successor could not feasibly hope to hold out until the next statutory general election date of November 1970, and would in all likelihood be forced to call an election much sooner.<ref>Robertson, Gordon; ''Memoirs of a Very Civil Servant''; pp299-301</ref>
 
-[[Pierre Trudeau]], who was a relative unknown until he was appointed to the cabinet by Pearson, won a surprise victory over [[Paul Martin Sr.]], [[Paul Hellyer]] and [[Robert Winters]] in the party's leadership election on April 6. He was sworn in as prime minister on April 20.
+[[Pierre Trudeau]], a relatively unknown figure until he was appointed to Pearson's cabinet, won a surprise victory over [[Paul Martin Sr.]], [[Paul Hellyer]] and [[Robert Winters]] in the party's leadership election on April 6, 1968. He was sworn in as prime minister on April 20.
 
 ==Parties and campaigns==
 
@@ -679,7 +679,7 @@ x - less than 0.005% of the popular vote
 | style="text-align:left;"|NB || style="text-align:left;"|[[Northumberland—Miramichi]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 10,292 || 52.96% || 2,439 || 12.55% || {{Canadian party colour|CA|PC|background}}|  || style="text-align:left;"|PC || {{Canadian party colour|CA|NDP|background}}|  || style="text-align:left;"|NDP || 10,292 || 7,853 || 1,290 || – || – || – || – || – || – || 19,435
 |- style="background-color:#FFFACD;"
-| style="text-align:left;"|NB || style="text-align:left;"|[[Restigouche (electoral district)|Restigouche]]
+| style="text-align:left;"|NB || style="text-align:left;"|[[Restigouche (federal electoral district)|Restigouche]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 9,991 || 51.09% || 2,942 || 15.04% || {{Canadian party colour|CA|PC|background}}|  || style="text-align:left;"|PC || {{Canadian party colour|CA|Ralliement créditiste|background}}|  || style="text-align:left;"|RC || style="background-color:#FFFF00;"|9,991 || 7,049 || 748 || 1,769 || – || – || – || – || – || 19,557
 |-
 | style="text-align:left;"|NB || style="text-align:left;"|[[Saint John—Rothesay|Saint John—Lancaster]]
@@ -991,7 +991,7 @@ x - less than 0.005% of the popular vote
 | style="text-align:left;"|ON || style="text-align:left;"|[[York Centre (federal electoral district)|York Centre]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 26,758 || 56.60% || 12,044 || 25.48% || {{Canadian party colour|CA|NDP|background}}|  || style="text-align:left;"|NDP || {{Canadian party colour|CA|PC|background}}|  || style="text-align:left;"|PC || style="background-color:#DCDCDC;"|26,758 || 5,804 || style="background-color:#EEBBBB;"|14,714 || – || – || – || – || – || – || 47,276
 |-
-| style="text-align:left;"|ON || style="text-align:left;"|[[York East]]
+| style="text-align:left;"|ON || style="text-align:left;"|[[York East (federal electoral district)]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 19,320 || 44.52% || 7,165 || 16.51% || {{Canadian party colour|CA|PC|background}}|  || style="text-align:left;"|PC || {{Canadian party colour|CA|NDP|background}}|  || style="text-align:left;"|NDP || style="background-color:#DCDCDC;"|19,320 || 12,155 || style="background-color:#DDA0DD;"|11,921 || – || – || – || – || – || – || 43,396
 |- style="background-color:#B9E5B9;"
 | style="text-align:left;"|ON || style="text-align:left;"|[[York North]]
@@ -1030,7 +1030,7 @@ x - less than 0.005% of the popular vote
 | style="text-align:left;"|QC || style="text-align:left;"|[[Argenteuil (electoral district)|Argenteuil]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 15,726 || 48.92% || 2,160 || 6.72% || {{Canadian party colour|CA|PC|background}}|  || style="text-align:left;"|PC || {{Canadian party colour|CA|NDP|background}}|  || style="text-align:left;"|NDP || 15,726 || style="background-color:#DCD0FF;" |13,566 || 1,696 || 1,158 || – || – || – || – || – || 32,146
 |-
-| style="text-align:left;"|QC || style="text-align:left;"|[[Beauce (electoral district)|Beauce]]
+| style="text-align:left;"|QC || style="text-align:left;"|[[Beauce (federal electoral district)|Beauce]]
 | {{Canadian party colour|CA|Ralliement créditiste|background}}|  || style="text-align:left;"|RC || 13,428 || 47.47% || 5,676 || 20.07% || {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || {{Canadian party colour|CA|PC|background}}|  || style="text-align:left;"|PC || style="background-color:#DCD0FF;" |7,752 || 6,207 || 639 || 13,428 || – || – || – || 260 || – || 28,286
 |-
 | style="text-align:left;"|QC || style="text-align:left;"|[[Beauharnois—Salaberry|Beauharnois]]

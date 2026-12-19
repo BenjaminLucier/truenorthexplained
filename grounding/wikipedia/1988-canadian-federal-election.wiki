@@ -45,19 +45,32 @@
 | popular_vote2 = 4,205,072
 | percentage2 = 31.92%
 | swing2 = {{increase}} 3.89 [[Percentage Point|pp]]
-| image3 = {{CSS image crop|Image = Ed Broadbent 1980 (cropped).jpg |bSize = 120|cWidth = 120|cHeight = 160|oTop = 0|oLeft = 0}}
-| colour3 = {{Canadian party colour|CA|NDP|nohash}}
-| leader3 = [[Ed Broadbent]]
-| leader_since3 = [[1975 New Democratic Party leadership election|July 7, 1975]]
-| party3 = {{Canadian party colour|CA|NDP|name}}
-| leaders_seat3 = [[Oshawa (federal electoral district)|Oshawa]]
-| last_election3 = 30 seats, 18.81%
-| seats_before3 = 32
-| seats3 = 43
-| seat_change3 = {{increase}} 11
-| popular_vote3 = 2,685,263
-| percentage3 = 20.38%
-| swing3 = {{increase}} 1.57 [[Percentage Point|pp]]
+| image4 = {{CSS image crop|Image = Ed Broadbent 1980 (cropped).jpg |bSize = 120|cWidth = 120|cHeight = 160|oTop = 0|oLeft = 0}}
+| colour4 = {{Canadian party colour|CA|NDP|nohash}}
+| leader4 = [[Ed Broadbent]]
+| leader_since4 = [[1975 New Democratic Party leadership election|July 7, 1975]]
+| party4 = {{Canadian party colour|CA|NDP|name}}
+| leaders_seat4 = [[Oshawa (federal electoral district)|Oshawa]]
+| last_election4 = 30 seats, 18.81%
+| seats_before4 = 32
+| seats4 = 43
+| seat_change4 = {{increase}} 11
+| popular_vote4 = 2,685,263
+| percentage4 = 20.38%
+| swing4 = {{increase}} 1.57 [[Percentage Point|pp]]
+| image5 = [[File:Preston Manning in 2004 (cropped).jpg|x160px]]
+| colour5 = {{Canadian party colour|CA|Reform|nohash}}
+| leader5 = [[Preston Manning]]
+| leader_since5 = {{nowrap|[[Reform Party of Canada#1987–1990: Foundation and early success|November 1, 1987]]}}
+| party5 = {{Canadian party colour|CA|Reform|name}}
+| leaders_seat5 = ''Ran in [[Yellowhead (electoral district)|Yellowhead]] (lost)''
+| last_election5 = ''pre-creation''
+| seats_before5 = 0
+| seats5 = 0
+| seat_change5 = {{steady}}0
+| popular_vote5 = 275,767
+| percentage5 = 2.09%{{efn|group=results0|Did not contest seats outside [[Western Canada]].}}
+| swing5 = ''pre-creation''
 | map = {{Switcher
 | [[File:1988 Canadian Federal Election.svg|350px]]
 | Results by electoral district
@@ -96,7 +109,7 @@ Turner strongly campaigned against free trade, arguing that it would cost many C
 == Opinion polling ==
 {{main|Opinion polling for the 1988 Canadian federal election}}
 
-[[File:Opinion polling for the 1988 Canadian federal election.svg|thumb|750px|left|Graph of opinion polls conducted]]
+[[File:Opinion polling for the 1988 Canadian federal election.svg|thumb|750px|left|Graph of opinion polls conducted]]{{-}}
 
 == National results ==
 The Progressive Conservatives won a reduced but strong majority government with 169 seats, and the free trade agreement would go into effect on January 1, 1989. [[Brian Mulroney|Mulroney]] was the first Conservative [[Prime Minister of Canada|prime minister]] since [[John A. Macdonald]] to win more than one majority. In an ironic reversal of most prior federal elections, the PCs owed their majority to their success in [[Quebec]], where they achieved the best result in party history by winning 63 of 75 seats.
@@ -826,7 +839,20 @@ The moribund [[Social Credit Party of Canada|Social Credit Party]] fielded nine 
 
 ==Results by province==
 {| class="wikitable" style="font-size:90%; width:690px;"
-! style="text-align:center;" colspan=3|Party name
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 1988.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 1988 & 1993 & 1997 & 2000 & 2004 & 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland Parliament 1988.svg|frameless|upright=0.2]]
+! colspan="2"| [[File:Canada the territories Parliament 1988 & 1993 & 1997.svg|frameless|upright=0.2]]
+! [[File:1988 Canadian parliament.svg|frameless|upright=0.2]]
+|-
 ! align="center"|[[British Columbia|BC]]
 ! align="center"|[[Alberta|AB]]
 ! align="center"|[[Saskatchewan|SK]]

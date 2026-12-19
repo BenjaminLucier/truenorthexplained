@@ -10,17 +10,17 @@
 | image_shield        = Coat of arms of Saskatchewan.svg
 | motto               = {{native phrase|la|Multis e Gentibus Vires}}<ref>{{cite web |archive-url=https://web.archive.org/web/20150317120951/http://www.gov.sk.ca/Default.aspx?DN=47dfeff1-17ae-49b9-a024-9e76764fd153 |archive-date=March 17, 2015 |url=http://www.gov.sk.ca/Default.aspx?DN=47dfeff1-17ae-49b9-a024-9e76764fd153 |title=Emblems of Saskatchewan |publisher=Government of Saskatchewan |access-date=July 22, 2014 }}</ref><br>"From Many Peoples, Strength"
 | image_map           = Saskatchewan in Canada 2.svg
-| Label_map           = yes
+| label_map           = yes
 | coordinates         = {{Coord|54|N|106|W|type:adm1st_scale:30000000_region:CA-SK|notes=<ref>{{Cite cgndb|HAWKP|Saskatchewan }}</ref>|display=inline,title}}
 | official_lang       = [[English language|English]]<ref>{{cite web |title=The legal context of Canada's official languages |publisher=University of Ottawa |url=https://slmc.uottawa.ca/?q=english_french_legal |access-date=March 7, 2019 |archive-url=https://web.archive.org/web/20171010214715/https://slmc.uottawa.ca/?q=english_french_legal |archive-date=October 10, 2017 |url-status=dead }}</ref>
 | capital             = [[Regina, Saskatchewan|Regina]]
 | largest_city        = [[Saskatoon]]
 | largest_metro       = [[Saskatoon metropolitan area|Greater Saskatoon]]
 | government_type     = Parliamentary [[constitutional monarchy]]
-| Premier             = [[Scott Moe]]
-| Viceroy             = [[Bernadette McIntyre]]
-| ViceroyType         = [[Lieutenant Governor of Saskatchewan|Lieutenant Governor]]
-| Legislature         = Legislature of Saskatchewan
+| premier             = [[Scott Moe]]
+| viceroy             = [[Bernadette McIntyre]]
+| viceroy_type         = [[Lieutenant Governor of Saskatchewan|Lieutenant Governor]]
+| legislature         = Legislature of Saskatchewan
 | area_rank           = 7th
 | area_total_km2      = 651900
 | area_land_km2       = 591670
@@ -30,30 +30,30 @@
 | population_total    = 1132505 <!--2021 StatCan federal census population only per [[WP:CANPOP]]. Do not update until 2026 census population released. Use "Population_est" below for latest StatCan quarterly estimate.-->
 | population_ref      = <ref name="StatCan2021">{{cite web |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101 |title=Population and dwelling counts: Canada, provinces and territories |publisher=[[Statistics Canada]] |date=February 9, 2022 |access-date=February 9, 2022 |url-status=live |archive-date=February 9, 2022 |archive-url=https://web.archive.org/web/20220209134802/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101 }}</ref>
 | population_as_of    = [[2021 Canadian census|2021]]
-| population_est      = 1278402<!-- Latest StatCan quarterly estimate only. -->
-| pop_est_as_of       = Q3 2026
+| population_est      = 1281014<!-- Latest StatCan quarterly estimate only. -->
+| pop_est_as_of       = Q4 2026
 | pop_est_ref         = <ref name="popest"/>
-| GDP_year            = 2015
-| GDP_total           = {{CAD|79.415&nbsp;billion}}<ref name="GDP2011">{{cite web |url=http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |title=Gross domestic product, expenditure-based, by province and territory (2015) |publisher=Statistics Canada |date=November 9, 2016 |access-date=January 26, 2017 |archive-date=September 19, 2012 |archive-url=https://web.archive.org/web/20120919211233/http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |url-status=live }}</ref>
-| GDP_rank            = 5th
-| GDP_per_capita      = {{CAD|70,138}}
-| GDP_per_capita_rank = 4th
-| HDI_year            = 2023
-| HDI                 = 0.932<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=May 24, 2026}}</ref>—<span style="color:#090">Very high</span>
-| HDI_rank            = [[List of Canadian provinces and territories by Human Development Index|6th]]
-| Former              = Districts of [[District of Assiniboia|Assiniboia]], [[District of Athabasca|Athabasca]], [[District of Saskatchewan|Saskatchewan]]
-| AdmittanceOrder     = 10th, with [[Alberta]]
-| AdmittanceDate      = September 1, 1905 (split from [[Northwest Territories|NWT]])
-| HouseSeats          = 14
-| SenateSeats         = 6
+| gdp_year            = 2015
+| gdp_total           = {{CAD|79.415&nbsp;billion}}<ref name="GDP2011">{{cite web |url=http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |title=Gross domestic product, expenditure-based, by province and territory (2015) |publisher=Statistics Canada |date=November 9, 2016 |access-date=January 26, 2017 |archive-date=September 19, 2012 |archive-url=https://web.archive.org/web/20120919211233/http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |url-status=live }}</ref>
+| gdp_rank            = 5th
+| gdp_per_capita      = {{CAD|70,138}}
+| gdp_per_capita_rank = 4th
+| hdi_year            = 2023
+| hdi                 = 0.932<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=May 24, 2026}}</ref>—<span style="color:#090">Very high</span>
+| hdi_rank            = [[List of Canadian provinces and territories by Human Development Index|6th]]
+| former              = Districts of [[District of Assiniboia|Assiniboia]], [[District of Athabasca|Athabasca]], [[District of Saskatchewan|Saskatchewan]]
+| admittance_order     = 10th, with [[Alberta]]
+| admittance_date      = September 1, 1905 (split from [[Northwest Territories|NWT]])
+| house_seats          = 14
+| senate_seats         = 6
 | time_zone1_location = [[Time in Saskatchewan|Most areas]]
 | time_zone1          = [[Central Time Zone|CST]]
 | utc_offset1         = −06:00
 | time_zone2_location = [[Creighton, Saskatchewan|Creighton]], [[Denare Beach]] and nearby areas
 | time_zone2          = [[Central Time Zone|CDT]]
 | utc_offset2         = −05:00
-| PostalAbbreviation  = SK
-| PostalCodePrefix    = [[List of S Postal Codes of Canada|S]]
+| postal_abbreviation  = SK
+| postal_code_prefix    = [[List of S Postal Codes of Canada|S]]
 | iso_code            = CA-SK
 | website             = [https://www.saskatchewan.ca/ saskatchewan.ca]
 | flower              = [[Western red lily]]
@@ -61,9 +61,9 @@
 | bird                = [[Sharp-tailed grouse]]
 }}
 
-'''Saskatchewan'''{{efn|{{IPAc-en|audio=Saskatchewan.ogg|s|ə|ˈ|s|k|æ|tʃ|(|ə|)|w|ə|n}} {{respell|sə|SKATCH|(ə|)wən}}; {{IPA|fr-CA|saskatʃəwan|label=[[Canadian French]]:}}}} is a [[Provinces and territories of Canada|province]] in [[Western Canada]]. It is bordered to the west by [[Alberta]], to the north by the [[Northwest Territories]], to the east by [[Manitoba]], to the northeast by [[Nunavut]], and to the south by the United States ([[Montana]] and [[North Dakota]]). Saskatchewan and neighbouring Alberta are the only [[landlocked]] provinces in Canada. In 2026, Saskatchewan's population was estimated at 1,278,402.<ref name="popest">{{Cite web |date=September 24, 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |access-date=September 24, 2026 |publisher=[[Statistics Canada]] |archive-url=https://web.archive.org/web/20260926001804/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |archive-date=September 26, 2026 |url-status=live}}</ref> Nearly 10% of Saskatchewan's total area of {{convert|651900|km2}} is fresh water, mostly rivers, reservoirs, and [[List of lakes in Saskatchewan|lakes]].
+'''Saskatchewan'''{{efn|{{IPAc-en|audio=Saskatchewan.ogg|s|ə|ˈ|s|k|æ|tʃ|(|ə|)|w|ə|n}} {{respell|sə|SKATCH|(ə|)wən}}; {{IPA|fr-CA|saskatʃəwan|label=[[Canadian French]]:}}}} is a [[Provinces and territories of Canada|province]] in [[Western Canada]]. It is bordered to the west by [[Alberta]], to the north by the [[Northwest Territories]], to the east by [[Manitoba]], to the northeast by [[Nunavut]], and to the south by the United States ([[Montana]] and [[North Dakota]]). Saskatchewan and neighbouring Alberta are Canada's only [[landlocked]] provinces. In 2026, Saskatchewan's population was estimated at 1,278,402.<ref name= "popest">{{Cite web |date=September 24, 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |access-date=September 24, 2026 |publisher= [[Statistics Canada]] |archive-url=https://web.archive.org/web/20260926001804/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |archive-date=September 26, 2026 |url-status= live}}</ref> Nearly 10% of Saskatchewan's total area of {{convert|651900|km2}} is fresh water, mostly rivers, reservoirs, and [[List of lakes in Saskatchewan|lakes]].
 
-Saskatchewanians live primarily in the southern prairie half of the province, while the northern half is mostly forested and sparsely populated. Roughly half live in Saskatchewan's two largest cities; [[Regina, Saskatchewan|Regina]] (the province's capital city) and [[Saskatoon]] (the province's largest city). Other notable cities in Saskatchewan include [[Prince Albert, Saskatchewan|Prince Albert]], [[Moose Jaw]], [[Yorkton]], [[Swift Current]], [[North Battleford]], [[Estevan]], [[Weyburn]], [[Melfort, Saskatchewan|Melfort]], and the border city of [[Lloydminster]].<ref name="StatsCan09">{{cite web |title=Statistics Canada, Quarterly demographic estimates, 2009 |url=http://www.statcan.gc.ca/daily-quotidien/091223/t091223b2-eng.htm |date=December 23, 2009 |website=150.statcan.gc |publisher=Statcan.gc.ca |access-date=February 23, 2011 |archive-date=October 5, 2017 |archive-url=https://web.archive.org/web/20171005135259/http://www.statcan.gc.ca/daily-quotidien/091223/t091223b2-eng.htm |url-status=live }}</ref> [[English language|English]] is the primary language of the province, with 82.4% of Saskatchewanians speaking English as their [[first language]].<ref>{{cite web |last=Government of Canada |first=Statistics Canada |date=February 8, 2017 |title=Census Profile, 2016 Census – Saskatchewan [Province] and Canada [Country] |url=https://www12.statcan.gc.ca/census-recensement/2016/dp-pd/prof/details/page.cfm?Lang=E&Geo1=PR&Code1=47&Geo2=PR&Code2=01&SearchText=Saskatchewan&SearchType=Begins&SearchPR=01&B1=Language&TABID=1&type=1 |access-date=May 27, 2021 |website=www12.statcan.gc.ca |archive-date=June 28, 2021 |archive-url=https://web.archive.org/web/20210628033512/https://www12.statcan.gc.ca/census-recensement/2016/dp-pd/prof/details/page.cfm?Lang=E |url-status=live }}</ref>
+Saskatchewanians live primarily in the southern prairie half of the province, while the northern half is mostly forested and sparsely populated. Roughly half live in Saskatchewan's two largest cities; [[Regina, Saskatchewan|Regina]] (the province's capital city) and [[Saskatoon]] (the province's largest city). Other notable cities in Saskatchewan include [[Prince Albert, Saskatchewan|Prince Albert]], [[Moose Jaw]], [[Yorkton]], [[Swift Current]], [[North Battleford]], [[Estevan]], [[Weyburn]], [[Melfort, Saskatchewan|Melfort]], and the border city of [[Lloydminster]].<ref name="StatsCan09">{{cite web |title=Statistics Canada, Quarterly demographic estimates, 2009 |url=http://www.statcan.gc.ca/daily-quotidien/091223/t091223b2-eng.htm |date=December 23, 2009 |website=150.statcan.gc |publisher=Statcan.gc.ca |access-date=February 23, 2011 |archive-date=October 5, 2017 |archive-url=https://web.archive.org/web/20171005135259/http://www.statcan.gc.ca/daily-quotidien/091223/t091223b2-eng.htm |url-status=live }}</ref> [[English language|English]] is the primary language of the province, with 82.4% of Saskatchewanians speaking English as their [[first language]].<ref>{{cite web |last=Government of Canada |first=Statistics Canada |date=February 8, 2017 |title=Census Profile, 2016 Census – Saskatchewan [Province] and Canada [Country] |url=https://www12.statcan.gc.ca/census-recensement/2016/dp-pd/prof/details/page.cfm?Lang=E&Geo1=PR&Code1=47&Geo2=PR&Code2=01&SearchText=Saskatchewan&SearchType=Begins&SearchPR=01&B1=Language&TABID=1&type=1 |access-date=May 27, 2021 |website=www12.statcan.gc.ca |archive-date= June 28, 2021 |archive-url=https://web.archive.org/web/20210628033512/https://www12.statcan.gc.ca/census-recensement/2016/dp-pd/prof/details/page.cfm?Lang=E |url-status=live }}</ref>
 
 Saskatchewan has been inhabited for thousands of years by [[Indigenous peoples in Canada|Indigenous peoples]]. Europeans first explored any part of the province in 1690 and first settled in the area in 1774. It became a province on September 1, 1905, carved out from the vast [[History of the Northwest Territories|North-West Territories]], which had until then included most of the [[Canadian Prairies]]. In the early 20th century, the province became known as a stronghold for Canadian social democracy, with the [[1944 Saskatchewan general election|1944 provincial election]] electing [[Co-operative Commonwealth Federation|North America's first socialist government]] to office.
 
@@ -309,7 +309,7 @@ In 1944, the [[Co-operative Commonwealth Federation]] (CCF), a left-wing agraria
 == Government and politics ==
 {{Main|Politics of Saskatchewan}}
 [[File:Saskatchewan Legislative Building Front.JPG|thumb|The [[Saskatchewan Legislative Building]] is the meeting place for the province's [[Legislative Assembly of Saskatchewan|legislative assembly]].]]
-Saskatchewan has the same form of government<ref>{{cite web |title=official page |url=http://www.gov.sk.ca |author=Government of Saskatchewan |website=gov.sk |access-date=February 15, 2007 |archive-date=February 24, 2011 |archive-url=https://web.archive.org/web/20110224091453/http://gov.sk.ca/ }}</ref> as the other Canadian provinces with a [[Lieutenant-Governor (Canada)|lieutenant-governor]] (who is the representative of the [[Monarchy in Saskatchewan|King in Right of Saskatchewan]]), [[premier]], and a unicameral [[legislature]].<ref>{{cite web |url=https://www.solon.org/Constitutions/Canada/English/sa_1905.html |title=The ''Saskatchewan Act'', SC 1905, c. 42, s. 12 defines the Legislature: "12. There shall be a Legislature for the said province consisting of the Lieutenant Governor and one House, to be styled the Legislative Assembly of Saskatchewan." |access-date=July 10, 2021 |archive-date=September 27, 2020 |archive-url=https://web.archive.org/web/20200927174422/https://www.solon.org/Constitutions/Canada/English/sa_1905.html |url-status=live }}</ref>
+Saskatchewan has the same form of government<ref>{{cite web |title=official page |url=http://www.gov.sk.ca |author=Government of Saskatchewan |website=gov.sk |access-date=February 15, 2007 |archive-date=February 24, 2011 |archive-url=https://web.archive.org/web/20110224091453/http://gov.sk.ca/ }}</ref> as the other Canadian provinces with a [[Lieutenant-Governor (Canada)|lieutenant-governor]] (who is the representative of the [[Monarchy in Saskatchewan|King in Right of Saskatchewan]]), [[premier]], and a unicameral [[legislature]].<ref>{{cite web |url=https://www.solon.org/Constitutions/Canada/English/sa_1905.html |title=The ''Saskatchewan Act'', SC 1905, c. 42, s. 12 defines the Legislature: "12. There shall be a Legislature for the said province consisting of the Lieutenant Governor and one House, to be styled the Legislative Assembly of Saskatchewan." |access-date=July 10, 2021 |archive-date=September 27, 2020 |archive-url=https://web.archive.org/web/20200927174422/https://www.solon.org/Constitutions/Canada/English/sa_1905.html |url-status=dead }}</ref>
 
 During the 20th century, Saskatchewan was one of Canada's more left-wing provinces, reflecting the slant of its many rural citizens which distrusted the distant capital government and which favoured a strong local government to attend to their issues. In 1944 [[Tommy Douglas]] became premier of the first avowedly [[socialism|socialist]] regional government in North America. Most of his [[Members of the Legislative Assembly]] (MLAs) represented rural and small-town ridings. Under his [[Cooperative Commonwealth Federation]] government, Saskatchewan became the first province to have [[Medicare (Canada)|Medicare]]. In 1961, Douglas left provincial politics to become the first leader of the federal [[New Democratic Party (Canada)|New Democratic Party]]. In the 21st century, Saskatchewan began to drift to the right-wing, generally attributed to the [[Petroleum industry in Canada#Saskatchewan|province's economy shifting toward oil and gas production]]. In the [[2015 Canadian federal election|2015 federal election]], the [[Conservative Party of Canada]] won ten of the province's fourteen seats, followed by the [[New Democratic Party]] with three and the [[Liberal Party of Canada]] with one; in the [[2019 Canadian federal election|2019 election]], the Conservatives won in all of Saskatchewan's 14 seats, sweeping their competition, and retained them all in the [[2021 Canadian federal election|2021 election]]; in the [[2025 Canadian federal election]], the Liberal Party won a single seat in northern Saskatchewan .
 
@@ -494,7 +494,7 @@ In 2005, Saskatchewan celebrated its centennial. To honour it, the [[Royal Canad
 * {{Official website|name=Official website of Government of Saskatchewan}}
 * [https://www.tourismsaskatchewan.com/ Tourism Saskatchewan]
 * [https://esask.uregina.ca/browse_by_subject.html Encyclopedia of Saskatchewan]
-* [https://www.saskhistoryonline.ca/ Saskatchewan History Online]
+* [https://web.archive.org/web/20250801015405/http://saskhistoryonline.ca/ Saskatchewan History Online]
 
 {{Saskatchewan topics}}
 {{Subdivisions of Saskatchewan}}
@@ -505,5 +505,4 @@ In 2005, Saskatchewan celebrated its centennial. To honour it, the [[Royal Canad
 [[Category:Saskatchewan| ]]
 [[Category:1905 establishments in Canada]]
 [[Category:Provinces and territories of Canada]]
-[[Category:States and territories established in 1905]]
 [[Category:Canadian Prairies]]

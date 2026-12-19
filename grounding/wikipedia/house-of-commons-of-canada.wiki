@@ -2,24 +2,24 @@
 {{Use Canadian English|date=April 2025}}
 {{Use mdy dates|date=April 2025}}
 {{Infobox legislature
-| background_color = #006030
+| header_color = #006030
 | name = House of Commons of Canada
-| native_name = {{nobold|{{lang|fr|Chambre des communes du Canada}}}}
+| native_name = <small>{{nobold|{{lang|fr|Chambre des communes du Canada}}}}</small>
 | native_name_lang = fr
 | legislature = ''[[45th Canadian Parliament|45th Parliament]]''
-| coa_pic = Commons Canada rendition.svg
-| coa_res = 75px
-| coa_alt = 
-| coa_caption = 
-| logo_pic = 
-| logo_res = 
+| coat_of_arms = Commons Canada rendition.svg
+| coat_of_arms_size = 75px
+| coat_of_arms_alt = 
+| coat_of_arms_caption = 
+| logo = 
+| logo_size = 
 | logo_alt = 
 | logo_caption = 
 | house_type = Lower house
 | body = Parliament of Canada
 | jurisdiction = 
 | term_limits = 
-| foundation = {{plainlist|
+| founded = {{plainlist|
 * {{Start date|1867|07|01}} (commencement of the ''[[Constitution Act, 1867|Constitution Act]]'')
 * {{Start date|1867|09|24}} ([[Opening of the Parliament of Canada|first summoned]])
 }}
@@ -43,10 +43,10 @@
 | leader5 = [[Andrew Scheer]]
 | leader5_type = [[Opposition House Leader]]
 | party5 = [[Conservative Party of Canada|Conservative]]
-| election5 = September 13, 2022 
-| members = 343 (''172 needed for a majority'')
-| structure1 = File:45th Canadian Parliament.svg
-| structure1_res = 300px
+| election5 = September 13, 2022
+| seats = 343 (''172 needed for a [[Majority government|majority]]'')
+| structure1_image = <!--Needs updating-->
+| structure1_size = 300px
 | structure1_alt = 
 | political_groups1 = {{Parliament of Canada political groups|Commons}}
 | salary = {{CAD}}209,800<ref>{{cite web |title=Indemnities, Salaries and Allowances |url=https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Salaries |website=Parlinfo |publisher=Parliament of Canada |access-date=May 10, 2025 |archive-date=July 12, 2018 |archive-url=https://web.archive.org/web/20180712224652/https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Salaries |url-status=live }}</ref>
@@ -55,22 +55,22 @@
 | last_election1 = [[2025 Canadian federal election|April 28, 2025]]
 | next_election1 = [[46th Canadian federal election|On or before October 15, 2029]]
 | redistricting = Every ten years, under the [[Electoral Boundaries Readjustment Act]]
-| session_room = West Block Temp House of Commons, 2022.jpg
-| session_res = 260px
-| session_alt = The House of Commons sits in the West Block in Ottawa
-| meeting_place = House of Commons Chamber<br />[[West Block]] – [[Parliament Hill]]<br />[[Ottawa]], [[Ontario]]<br />Canada
+| meeting_place_image = West Block Temp House of Commons, 2022.jpg
+| meeting_place_size = 260px
+| meeting_place_alt = The House of Commons sits in the West Block in Ottawa
+| meeting_place = House of Commons Chamber<br />[[West Block]] – [[Parliament Hill]]<br />[[Ottawa]], [[Ontario]]<br />[[Canada]]
 | website = {{URL|www.ourcommons.ca}}
 | constitution = ''[[Constitution Act, 1867]]''
 | rules = [https://www.ourcommons.ca/procedure/standing-orders/SOPDF.pdf Standing Orders of the House of Commons] (English, French)
 }}
 
-The '''House of Commons of Canada''' ({{langx|fr|Chambre des communes du Canada}}) is the [[lower house]] of the [[Parliament of Canada]]. Together with the [[Monarchy of Canada#Parliament (King-in-Parliament)|King]] and the [[Senate of Canada]], it forms the [[Bicameralism|bicameral]] legislature of [[Canada]].
+The '''House of Commons of Canada''' ({{langx|fr|Chambre des communes du Canada}}) is the [[lower house]] of the [[Parliament of Canada]]. Together with the [[Monarchy of Canada#Parliament (King-in-Parliament)|King]] and the [[Senate of Canada]], it forms the [[Bicameralism#Canada|bicameral]] [[legislature]] of [[Canada]].
 
 The House of Commons is a [[democratically]] elected body whose members are known as [[Member of Parliament (Canada)|members of Parliament]] (MPs). The number of MPs is adjusted periodically in alignment with each decennial [[Census in Canada|census]]. Since the [[2025 Canadian federal election|2025 federal election]], the number of seats in the House of Commons has been 343.<ref name=seats>{{Cite web|url=https://www.elections.ca/content.aspx?section=res&dir=cir/red/343list&document=index&lang=e|title=Canada's Federal Electoral Districts – Elections Canada}}</ref>
 
-Members are elected [[plurality voting|by simple plurality (the "first-past-the-post" system)]] in each of the country's [[Electoral district (Canada)|electoral districts]], which are colloquially known as ''ridings''.<ref>{{cite web|title=Elections Canada On-Line |work=Electoral Insight |date=November 21, 2006 |url=http://www.elections.ca/eca/eim/article_search/article.asp?id=72&lang=e&frmPageSize=&textonly=false |access-date=September 29, 2007 |url-status=dead |archive-url=https://web.archive.org/web/20080308161019/http://www.elections.ca/eca/eim/article_search/article.asp?id=72&lang=e&frmPageSize=&textonly=false |archive-date=March 8, 2008 }}</ref> MPs may hold office until Parliament is dissolved and serve for constitutionally limited terms of up to five years after an election. Historically, however, terms have ended before their expiry and the sitting government has typically dissolved parliament within four years of an election according to a long-standing convention. In any case, an act of Parliament now [[Fixed election dates in Canada|limits each term to four years]]. Seats in the House of Commons are distributed roughly in proportion to the population of each [[Provinces and territories of Canada|province and territory]]. However, some ridings are more populous than others, and the [[Constitution of Canada|Canadian constitution]] contains provisions regarding provincial representation. As a result, there is some interprovincial and regional [[malapportionment]] relative to the population.
+Members are elected by [[Canadian electoral system#Single-member plurality|single-member plurality]] (the "first-past-the-post" system) in each of the country's [[Electoral district (Canada)|electoral districts]], which are colloquially known as ''ridings''.<ref>{{cite web|title=Elections Canada On-Line |work=Electoral Insight |date=November 21, 2006 |url=http://www.elections.ca/eca/eim/article_search/article.asp?id=72&lang=e&frmPageSize=&textonly=false |access-date=September 29, 2007 |url-status=dead |archive-url=https://web.archive.org/web/20080308161019/http://www.elections.ca/eca/eim/article_search/article.asp?id=72&lang=e&frmPageSize=&textonly=false |archive-date=March 8, 2008 }}</ref> MPs may hold office until [[Dissolution of parliament#Canada|Parliament is dissolved]] and serve for constitutionally limited terms of up to five years after an election. Historically, however, terms have ended before their expiry and the sitting government has typically dissolved parliament within four years of an election according to a long-standing convention. In any case, an act of Parliament now [[Fixed election dates in Canada|limits each term to four years]]. Seats in the House of Commons are distributed roughly in proportion to the population of each [[Provinces and territories of Canada|province and territory]]. However, some ridings are more populous than others, and the [[Constitution of Canada|Canadian constitution]] contains provisions regarding provincial representation. As a result, there is some interprovincial and regional [[malapportionment]] relative to the population.
 
-The British North America Act 1867 (now called the ''[[Constitution Act, 1867]]'') created the House of Commons, modelling it on the [[British House of Commons]]. As the lower of the two houses of Parliament, the House of Commons holds far more power in practice than the [[upper house]], the Senate. Although the approval of both chambers is necessary for legislation to become law, the Senate only occasionally amends bills passed by the House of Commons and rarely rejects them. Moreover, the [[Cabinet of Canada|Cabinet]] is [[responsible government|responsible]] primarily to the House of Commons. The [[Government of Canada|government]] stays in office only as long as it retains the support, or "confidence", of the lower house.
+The British North America Act, 1867 (now called the ''[[Constitution Act, 1867]]'') created the House of Commons, modelling it on the [[British House of Commons]]. As the lower of the two houses of Parliament, the House of Commons holds far more power in practice than the [[upper house]], the Senate. Although the approval of both [[Legislature#Chambers|chambers]] is necessary for legislation to become law, the Senate only occasionally amends bills passed by the House of Commons and rarely rejects them. Moreover, the [[Cabinet of Canada|Cabinet]] is [[responsible government|responsible]] primarily to the House of Commons. The [[Government of Canada|government]] stays in office only as long as it retains the support, or "[[Vote of confidence|confidence]]", of the lower house.
 
 The traditional meeting chamber of the House of Commons is in the [[Centre Block]] of the [[Parliament Hill]] complex in [[Ottawa]]. However, {{As of|2026|lc=yes}}, Centre Block is undergoing renovations; the House of Commons is therefore meeting in a temporary chamber in the [[West Block]] of the complex.
 
@@ -254,8 +254,9 @@ Under the ''Constitution Act, 1867'', Parliament is empowered to determine the q
 The Act also prohibits certain officials from standing for the House of Commons. These officers include members of provincial and territorial legislatures (although this was not always the case), sheriffs, [[crown attorney]]s, most judges, and election officers. The [[Chief Electoral Officer (Canada)|chief electoral officer]] (the head of [[Elections Canada]], the federal agency responsible for conducting elections) is prohibited from standing as a candidate and, until recently, was prohibited from voting. Finally, under the ''Constitution Act, 1867'', a member of the Senate may not also become a member of the House of Commons, and MPs must give up their seats when appointed to the Senate or the bench.
 
 == General elections ==
-[[File:Canadian House of Commons 1916.jpg|right|thumb|The Canadian House of Commons, 1916|300px]]
 {{See also|Elections in Canada}}
+[[File:Canadian House of Commons 1916.jpg|right|thumb|The Canadian House of Commons, 1916|300px]]
+
 [[Elections Canada]] is the independent, non-partisan agency responsible for conducting federal elections and referendums.
  
 [[General election]]s occur whenever Parliament is dissolved by the [[Governor General of Canada|governor general]] on the monarch's behalf. The timing of the dissolution has historically been chosen by the [[Prime Minister of Canada|prime minister]]. The ''Constitution Act, 1867'' provides that a Parliament may last no longer than five years. Canadian election law requires that elections must be held on the third Monday in October in the fourth year after the last election, subject to the discretion of the Crown.<ref>[http://www.canlii.org/en/ca/laws/stat/sc-2000-c-9/latest/sc-2000-c-9.html ''Canada Elections Act'', Section 56.1(2)] {{webarchive|url=https://web.archive.org/web/20090924020100/http://www.canlii.org/en/ca/laws/stat/sc-2000-c-9/latest/sc-2000-c-9.html |date=September 24, 2009 }}.</ref> Campaigns must be at least 36 days long. Candidates are usually nominated by [[List of political parties in Canada|political parties]]. A candidate can run independently, although it is rare for such a candidate to win. Most successful independent candidates have been incumbents who were expelled from their political parties (for example, [[John Nunziata]] in 1997 or [[Jody Wilson-Raybould]] in 2019) or who failed to win their parties' nomination (for example, [[Chuck Cadman]] in 2004). Most Canadian candidates are chosen in meetings called by their party's local association. In practice, the candidate who signs up the most local party members generally wins the nomination. There is no set date for an election to take place.

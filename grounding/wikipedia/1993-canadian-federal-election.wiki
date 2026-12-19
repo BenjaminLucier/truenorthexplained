@@ -63,7 +63,7 @@
 | image3 = {{CSS image crop|Image =Preston Manning in 2004 (cropped).jpg|bSize = 120|cWidth = 120|cHeight = 160|oTop = 0|oLeft = 0}}
 | colour3 = {{Canadian party colour|CA|Reform|nohash}}
 | leader3 = [[Preston Manning]]
-| leader_since3 = {{nowrap|[[Reform Party of Canada#Political roots and the party's creation|November 1, 1987]]}}
+| leader_since3 = {{nowrap|[[Reform Party of Canada#1987–1990: Foundation and early success|November 1, 1987]]}}
 | party3 = {{Canadian party colour|CA|Reform|name}}
 | leaders_seat3 = ''Ran in [[Calgary Southwest]] (won)''
 | last_election3 = 0 seats, 2.09%
@@ -166,13 +166,22 @@ The PC campaign was headed by chair [[John Tory]] and chief strategist [[Allan G
 
 In addition, what remained of the initial euphoria over Campbell quickly wore off as the campaign progressed. Her style was initially seen as frank and honest, but as her numbers dropped she was seen as condescending and pretentious. The Tories also continued to be dogged by the long shadow of the unpopular Mulroney.
 
+
+
 ===Liberal===
 [[File:Liberal Party of Canada L logo-Parti Liberal du Canada logo de L (1990s-2004).svg|thumb|250px|Liberal Party logo during the election]]
 The Liberals had long prepared for the campaign. They had amassed a substantial campaign war chest, almost as large as that of the Tories. On September 19, the Liberals released their entire platform, which the media quickly named the [[Red Book (Liberal Party of Canada)|Red Book]]. This document gave a detailed account of exactly what a Liberal government would do in power. Several years of effort had gone into the creation of the document, which was unprecedented for a Canadian party.<ref>Clarkson 36.</ref> Several days later, the Progressive Conservatives released the hastily assembled ''A Taxpayer's Agenda'', but the Liberals had captured the reputation of being the party with ideas. The Liberals were also consistently well organized and on message, in contrast to the PC campaign, which the ''[[The Globe and Mail|Globe and Mail]]'' on September 25 stated was "shaping up to be the most incompetent campaign in modern political history."<ref>{{cite news |title=Fill in the Blanks |newspaper=[[The Globe and Mail]] |date=September 25, 1993 |page=D6}}</ref>
 
+
+|
+
+|}
+
 ===New Democratic===
 [[File:NDP logo, 1984-1993.svg|thumb|200px|The federal NDP logo during the election.]]
 The New Democratic Party suffered badly in the election. With the rising unpopularity of the Ontario NDP government of [[Bob Rae]], many traditional NDP voters were disenchanted and moved to the Liberal Party. In [[Western Canada]], a portion of the NDP vote was attracted to the right-wing Reform party as a protest vote, as that party's populism struck a chord despite the sharp ideological differences between the two parties (as the centre-left NDP and right-wing Reform were on completely opposite sides of the political spectrum), and some went to the Liberals as well. Nationally, frustration with the PC party was also so high that some traditional NDP voters moved to the Liberals as a [[tactical voting|strategic vote]]. Although McLaughlin was returned in her own seat (Yukon), elsewhere the NDP was only truly competitive in Saskatchewan - even there, they finished third place in the popular vote although it was still enough to tie the Liberals for a plurality of seats at five (one more than the Reform Party).
+
+en
 
 ===Bloc Québécois===
 [[File:Bloc Quebecois B logo 1990s.svg|thumb|130px|right|Logo of the Bloc Québécois during the election.]]
@@ -2146,7 +2155,7 @@ For a complete list of MPs elected in the 1993 election, see [[35th Canadian par
 |{{Canadian party colour|CA|Liberal|background}}|&nbsp; ||style="text-align:left;"|Lib
 | % || 14,234  || – || style="background-color:#DCD0FF;"|10,959  || 23,360  || 888  || – || – || – || – || – || – || 49,441 
 |-
-|style="text-align:left;"| [[Beauce (electoral district)|Beauce]] || QC
+|style="text-align:left;"| [[Beauce (federal electoral district)|Beauce]] || QC
 |{{Canadian party colour|CA|PC|background}}|&nbsp; ||style="text-align:left;"|PC
 |{{Canadian party colour|CA|Independent|background}}|&nbsp; ||style="text-align:left;"|Ind
 | 20,343  || 40.45% || 2,142  || 4.26%
@@ -2766,7 +2775,20 @@ For a complete list of MPs elected in the 1993 election, see [[35th Canadian par
 
 ===Results by province===
 {| class="wikitable" style="font-size:90%; width:690px;"
-! style="text-align:center;" colspan=3|Party name
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 1993.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 1988 & 1993 & 1997 & 2000 & 2004 & 2006.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland Parliament 1993.svg|frameless|upright=0.2]]
+! colspan="2"| [[File:Canada the territories Parliament 1988 & 1993 & 1997.svg|frameless|upright=0.2]]
+! [[File:1993 Canadian parliament.svg|frameless|upright=0.2]]
+|-
 ![[British Columbia|BC]]
 ![[Alberta|AB]]
 ![[Saskatchewan|SK]]
@@ -3211,7 +3233,7 @@ The election was a debacle for the Tories. Their popular vote plunged from 43% t
 
 Mulroney's "grand coalition" completely fell apart. The Tories' support in the West, with few exceptions, transferred to Reform, while their party's support in Quebec was split between the Liberals and the Bloc, and their support in Atlantic Canada and Ontario largely migrated to the Liberals. The PCs did win over two million votes, almost as many as Reform and far ahead of the Bloc or NDP. However, this support was spread out across the country. Due to the [[first past the post]] system, which awards power solely on the basis of seats won, the Tories' support was not concentrated in enough areas to translate into seats. The party was shut out of Ontario for the first time in its history. Mulroney's former riding, [[Charlevoix (federal electoral district)|Charlevoix]] in eastern Quebec, fell to Bloc candidate [[Gérard Asselin]] in a landslide; the Tory candidate only received 6,800 votes and almost lost his deposit.<ref>{{cite web |url=http://esm.ubc.ca/CA93/results.html |title=1993 Canadian Federal Election Results (Detail) |publisher=University of British Columbia |access-date=September 9, 2009 |archive-date=August 30, 2017 |archive-url=https://web.archive.org/web/20170830154131/http://esm.ubc.ca/CA93/results.html |url-status=dead }}</ref>
 
-Campbell was defeated in her Vancouver riding by rookie Liberal [[Hedy Fry]]<ref name="BriskinEliasson1999">{{cite book|editor-first1=Linda |editor-last1=Briskin|editor-first2=Mona |editor-last2=Eliasson|title=Women's Organizing and Public Policy in Canada and Sweden|url=https://books.google.com/books?id=jbRBNPfd6twC&pg=PA189|date=1999|publisher=McGill-Queen's Press - MQUP|isbn=978-0-7735-6789-4|page=189}}</ref>—only the third time in Canadian history that a sitting prime minister lost an election ''and'' was unseated at the same time (it previously happened to [[Arthur Meighen]] twice: in [[1921 Canadian federal election|1921]] and [[1926 Canadian federal election|1926]]). All other Cabinet members lost their seats except for [[Jean Charest]], who won re-election in [[Sherbrooke (federal electoral district)|Sherbrooke, Quebec]]; moreover, many prominent ministers such as [[Michael Wilson (Canadian politician)|Michael Wilson]], [[Don Mazankowski]], [[Joe Clark]], and [[John Crosbie]] did not seek re-election. The only other Progressive Conservative besides Charest to win a Commons seat was [[Elsie Wayne]], the popular mayor of [[Saint John, New Brunswick]]. [[Gilles Bernier (Quebec politician)|Gilles Bernier]], who had served two terms as a Progressive Conservative from [[Beauce (electoral district)|Beauce, Quebec]], was also re-elected, but was forced to run as an independent after Campbell barred him from running under the PC banner due to fraud charges. Famously, following their devastating defeat, Campbell joked "Gee, I'm glad I didn't sell my car" during her concession speech.<ref>{{cite web | url=https://www.youtube.com/watch?v=_vCM3nlvHc4&t=27s | title=PM Kim Campbell Leads PC Party to Defeat - Wins 2 Seats Only (1993) | website=[[YouTube]] | date=June 6, 2017 }}</ref> She resigned as party leader in December.
+Campbell was defeated in her Vancouver riding by rookie Liberal [[Hedy Fry]]<ref name="BriskinEliasson1999">{{cite book|editor-first1=Linda |editor-last1=Briskin|editor-first2=Mona |editor-last2=Eliasson|title=Women's Organizing and Public Policy in Canada and Sweden|url=https://books.google.com/books?id=jbRBNPfd6twC&pg=PA189|date=1999|publisher=McGill-Queen's Press - MQUP|isbn=978-0-7735-6789-4|page=189}}</ref>—only the third time in Canadian history that a sitting prime minister lost an election ''and'' was unseated at the same time (it previously happened to [[Arthur Meighen]] twice: in [[1921 Canadian federal election|1921]] and [[1926 Canadian federal election|1926]]). All other Cabinet members lost their seats except for [[Jean Charest]], who won re-election in [[Sherbrooke (federal electoral district)|Sherbrooke, Quebec]]; moreover, many prominent ministers such as [[Michael Wilson (Canadian politician)|Michael Wilson]], [[Don Mazankowski]], [[Joe Clark]], and [[John Crosbie]] did not seek re-election. The only other Progressive Conservative besides Charest to win a Commons seat was [[Elsie Wayne]], the popular mayor of [[Saint John, New Brunswick]]. [[Gilles Bernier (Quebec politician)|Gilles Bernier]], who had served two terms as a Progressive Conservative from [[Beauce (federal electoral district)|Beauce, Quebec]], was also re-elected, but was forced to run as an independent after Campbell barred him from running under the PC banner due to fraud charges. Famously, following their devastating defeat, Campbell joked "Gee, I'm glad I didn't sell my car" during her concession speech.<ref>{{cite web | url=https://www.youtube.com/watch?v=_vCM3nlvHc4&t=27s | title=PM Kim Campbell Leads PC Party to Defeat - Wins 2 Seats Only (1993) | website=[[YouTube]] | date=June 6, 2017 }}</ref> She resigned as party leader in December.
 
 In addition, 147 PC candidates failed to win 15% of the vote, losing their deposits and failing to qualify for funding from [[Elections Canada]]. The party as a whole was left deeply in debt, and came up ten seats short of [[official party status]] in the Commons. Without official party status, the Progressive Conservatives lost access to funding and had a considerably reduced role in Parliament.
 

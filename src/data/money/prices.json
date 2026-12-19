@@ -8,7 +8,7 @@
   ],
   "licence": "Open Government Licence – Canada",
   "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "script": "scripts/data/money.ts",
   "notes": [
    "All-items CPI, Canada, 2002=100. Annual averages from 1914; the latest month is not seasonally adjusted."
@@ -466,9 +466,9 @@
    }
   ],
   "latestMonth": {
-   "month": "2026-09",
-   "index": 170
+   "month": "2026-11",
+   "index": 169.3
   },
-  "latestYoY": 3.1
+  "latestYoY": 2.4
  }
 }

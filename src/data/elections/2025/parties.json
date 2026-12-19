@@ -3,7 +3,7 @@
   "source": "Elections Canada, Official Voting Results, 45th General Election (April 28, 2025): table 12 (candidates and their results), summed by party",
   "url": "https://www.elections.ca/res/rep/off/ovrGE45/62/data_donnees/table_tableau12.csv",
   "licence": "Open Government Licence – Canada (https://open.canada.ca/en/open-government-licence-canada). Elections Canada publishes its official voting results datasets under this licence on open.canada.ca.",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "status": "official",
   "notes": "Parties are normalized to lpc, cpc, bq, ndp, gpc and other (every other party, independents and candidates with no affiliation). share is the percentage of valid votes; seatShare is the percentage of the province's or country's seats."
  },

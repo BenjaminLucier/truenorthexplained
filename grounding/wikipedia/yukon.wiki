@@ -10,7 +10,7 @@
 | image_flag          = Flag of Yukon.svg
 | image_shield        = Coat of arms of Yukon.svg
 | image_map           = Yukon in Canada 2.svg
-| Label_map           = yes
+| label_map           = yes
 | coordinates         = {{Coord|63|N|135|W|type:adm1st_scale:30000000_region:CA-YT|display=inline,title}}<ref>{{Cite cgndb|KAIIM|Yukon}}</ref>
 | official_lang       = 
  {{hlist
@@ -18,11 +18,11 @@
 | capital             = [[Whitehorse]]
 | largest_city        = [[Whitehorse]]
 | largest_metro       = Whitehorse
-| Premier             = [[Currie Dixon]]
+| premier             = [[Currie Dixon]]
 | government_type     = [[Parliamentary system]]
-| Viceroy             = [[Adeline Webber]]
-| ViceroyType         = Commissioner
-| Legislature         = Yukon Legislative Assembly
+| viceroy             = [[Adeline Webber]]
+| viceroy_type         = Commissioner
+| legislature         = Yukon Legislative Assembly
 
 |  area_footnotes = &nbsp;(2016 / 2021{{Efn|Land area is from the 2021 census and the water area is from 2016<ref name=2021CensusYukon/><ref>{{cite web |url=https://www150.statcan.gc.ca/n1/pub/11-402-x/2010000/chap/geo/tbl/tbl07-eng.htm |title=Table 15.7 Land and freshwater area, by province and territory |date=October 7, 2016 |access-date=October 30, 2026}}</ref>}})
 
@@ -38,29 +38,29 @@
 | population_total    = 40232
 | population_ref      = <!-- 2021 StatCan census population only per [[WP:CANPOP]]. Do not update until 2026 census population released. Use "Population_est" below for latest StatCan quarterly estimate. --><ref name=2021CensusYukon/>
 | population_as_of    = [[2021 Canadian census|2021]]
-| population_est      = 50356<!-- Latest StatCan quarterly estimate only. -->
-| pop_est_as_of       = Q3 2026
+| population_est      = 50602<!-- Latest StatCan quarterly estimate only. -->
+| pop_est_as_of       = Q4 2026
 | pop_est_ref         = <ref name=SCEst/>
-| GDP_year            = 2024
-| GDP_total           = C$4.349&nbsp;billion<ref name="GDP2024">{{cite web |url=https://yukon.ca/sites/default/files/2025-12/fin-economic-accounts-2024.pdf |title=Yukon Economic Accounts 2024 |publisher=Yukon Bureau of Statistics |date=December 10, 2025 |access-date=September 1, 2026}}</ref>
-| GDP_rank            = 13th
-| GDP_per_capita      = C$91,375
-| GDP_per_capita_rank = 4th
-| HDI_year            = 2023
-| HDI                 = 0.933<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=24 May 2026}}</ref>—<span style="color:#090">Very high</span>
-| HDI_rank            = [[List of Canadian provinces and territories by Human Development Index|5th]]
-| Former              = District of Yukon
-| AdmittanceOrder     = 9th
-| AdmittanceDate      = June 13, 1898
-| HouseSeats          = 1
-| SenateSeats         = 1
+| gdp_year            = 2024
+| gdp_total           = C$4.349&nbsp;billion<ref name="GDP2024">{{cite web |url=https://yukon.ca/sites/default/files/2025-12/fin-economic-accounts-2024.pdf |title=Yukon Economic Accounts 2024 |publisher=Yukon Bureau of Statistics |date=December 10, 2025 |access-date=September 1, 2026}}</ref>
+| gdp_rank            = 13th
+| gdp_per_capita      = C$91,375
+| gdp_per_capita_rank = 4th
+| hdi_year            = 2023
+| hdi                 = 0.933<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=24 May 2026}}</ref>—<span style="color:#090">Very high</span>
+| hdi_rank            = [[List of Canadian provinces and territories by Human Development Index|5th]]
+| former              = District of Yukon
+| admittance_order     = 9th
+| admittance_date      = June 13, 1898
+| house_seats          = 1
+| senate_seats         = 1
 | time_zone_link      = Time in Canada
 | time_zone1          = [[Pacific Daylight Time]], officially called [[Time in Yukon|Yukon Standard Time]]
 | utc_offset1         = −07:00
-| time_zone1_DST      = 
-| utc_offset1_DST     = 
-| PostalAbbreviation  = YT
-| PostalCodePrefix    = [[List of Y Postal Codes of Canada|Y]]
+| time_zone1_dst      = 
+| utc_offset1_dst     = 
+| postal_abbreviation  = YT
+| postal_code_prefix    = [[List of Y Postal Codes of Canada|Y]]
 | iso_code            = CA-YT
 | website             = {{URL|https://yukon.ca/}}
 | flower              = [[Fireweed]]

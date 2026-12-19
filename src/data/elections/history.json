@@ -37,7 +37,7 @@
       "Women elected, 2019: Wikipedia's proportion table gives a total of 99 and party columns adding up to 97; its member tables give 98. 98 is used.",
       "Elections Canada footnote 1: In early elections, polling took place over several weeks or even months."
     ],
-    "fetched": "2026-11-13"
+    "fetched": "2026-12-19"
   },
   "elections": [
     {
@@ -2230,13 +2230,13 @@
       },
       "vote": {
         "lpc": 31.9,
-        "cpc": 43,
+        "cpc": 45.1,
         "progressive": 0,
         "socred": 0,
         "ndp": 20.4,
         "bq": 0,
         "gpc": 0,
-        "other": 4.7
+        "other": 2.6
       },
       "parties": [
         {
@@ -2256,6 +2256,12 @@
           "family": "ndp",
           "seats": 43,
           "vote": 20.38
+        },
+        {
+          "name": "Reform",
+          "family": "cpc",
+          "seats": 0,
+          "vote": 2.09
         }
       ],
       "turnout": 75.3,

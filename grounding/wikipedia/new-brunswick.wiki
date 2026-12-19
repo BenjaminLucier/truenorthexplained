@@ -10,17 +10,17 @@
 | image_shield        = Coat of arms of New Brunswick, Canada.svg
 | motto               = {{native phrase|la|Spem reduxit}}<br />"Hope restored"
 | image_map           = New Brunswick in Canada 2.svg
-| Label_map           = yes
+| label_map           = yes
 | coordinates         = {{Coord|46|30|N|66|00|W|type:adm1st_scale:30000000_region:CA-NB|notes=<ref>{{Cite cgndb|DBBWP|New Brunswick}}</ref>|display=inline,title}}
 | capital             = [[Fredericton]]
 | largest_city        = [[Moncton]]
 | largest_metro       = [[Greater Moncton]]
 | official_lang       = {{hlist|[[English language|English]]|[[French language|French]]<ref>{{cite web |title=My Linguistic Rights |publisher=Office of the Commissioner of Official Languages for New Brunswick |url=http://www.officiallanguages.nb.ca/ |access-date=7 March 2019 |archive-date=26 February 2019 |archive-url=https://web.archive.org/web/20190226211930/http://www.officiallanguages.nb.ca/ |url-status=live}}</ref>}}
-| Premier             = [[Susan Holt]]
+| premier             = [[Susan Holt]]
 | government_type     = Parliamentary [[constitutional monarchy]]
-| Viceroy             = [[Louise Imbeault]]
-| ViceroyType         = [[Lieutenant Governor of New Brunswick|Lieutenant Governor]]
-| Legislature         = Legislative Assembly of New Brunswick
+| viceroy             = [[Louise Imbeault]]
+| viceroy_type         = [[Lieutenant Governor of New Brunswick|Lieutenant Governor]]
+| legislature         = Legislative Assembly of New Brunswick
 | area_rank           = 11th
 | area_total_km2      = 72908
 | area_land_km2       = 71450
@@ -30,29 +30,29 @@
 | population_total    = 775610<!--2021 StatCan federal census population only per [[WP:CANPOP]]. Do not update until 2026 census population released. Use "Population_est" below for latest StatCan quarterly estimate.-->
 | population_ref      = <ref name=StatCan2021>{{cite web |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101 |title=Population and dwelling counts: Canada, provinces and territories |publisher=[[Statistics Canada]] |date=9 February 2022 |access-date=9 February 2022 |url-status=live |archive-date=9 February 2022 |archive-url=https://web.archive.org/web/20220209134802/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101}}</ref>
 | population_as_of    = [[2021 Canadian census|2021]]
-| GDP_year            = 2017
-| GDP_total           = [[Canadian dollar|CA$]]36.088&nbsp;billion<ref>{{cite web |last1=Statistics Canada |title=Table: 36-10-0222-01 Gross domestic product, expenditure-based, provincial and territorial, annual (x 1,000,000) |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022201&pickMembers[0]=1.5&pickMembers[1]=2.2 |access-date=11 September 2019 |date=11 September 2019 |archive-date=22 May 2020 |archive-url=https://web.archive.org/web/20200522163016/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022201&pickMembers%5B0%5D=1.5&pickMembers%5B1%5D=2.2 |url-status=dead}}</ref>
-| GDP_rank            = [[List of Canadian provinces and territories by gross domestic product|9th]]
-| GDP_per_capita      = [[Canadian dollar|CA$]]42,606
-| GDP_per_capita_rank = 11th
-| AdmittanceOrder     = 1st, with [[Nova Scotia]], [[Ontario]], [[Quebec]]
-| AdmittanceDate      = 1 July 1867
-| Former              = <nowiki>Province of New Brunswick</nowiki>
-| HouseSeats          = 10
-| SenateSeats         = 10
+| gdp_year            = 2017
+| gdp_total           = [[Canadian dollar|CA$]]36.088&nbsp;billion<ref>{{cite web |last1=Statistics Canada |title=Table: 36-10-0222-01 Gross domestic product, expenditure-based, provincial and territorial, annual (x 1,000,000) |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022201&pickMembers[0]=1.5&pickMembers[1]=2.2 |access-date=11 September 2019 |date=11 September 2019 |archive-date=22 May 2020 |archive-url=https://web.archive.org/web/20200522163016/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610022201&pickMembers%5B0%5D=1.5&pickMembers%5B1%5D=2.2 |url-status=dead}}</ref>
+| gdp_rank            = [[List of Canadian provinces and territories by gross domestic product|9th]]
+| gdp_per_capita      = [[Canadian dollar|CA$]]42,606
+| gdp_per_capita_rank = 11th
+| admittance_order     = 1st, with [[Nova Scotia]], [[Ontario]], [[Quebec]]
+| admittance_date      = 1 July 1867
+| former              = <nowiki>Province of New Brunswick</nowiki>
+| house_seats          = 10
+| senate_seats         = 10
 | time_zone1          = [[Atlantic Time Zone|AST]]
 | utc_offset1         = -04:00
-| time_zone1_DST      = [[Daylight saving time in Canada|ADT]]
-| utc_offset1_DST     = -03:00
-| PostalAbbreviation  = NB
-| PostalCodePrefix    = [[List of E postal codes of Canada|E]]
+| time_zone1_dst      = [[Daylight saving time in Canada|ADT]]
+| utc_offset1_dst     = -03:00
+| postal_abbreviation  = NB
+| postal_code_prefix    = [[List of E postal codes of Canada|E]]
 | iso_code            = CA-NB
-| HDI_year            = 2023
-| HDI_rank            = [[List of Canadian provinces and territories by Human Development Index|10th]]
-| HDI                 = 0.914<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=24 May 2026}}</ref>—<span style="color:#090">Very high</span>
-| population_est      = {{gain}} 883522<!-- Latest StatCan quarterly estimate only. -->
-| pop_est_as_of       = Q3 2026
-| pop_est_ref         = <ref>{{Cite web |date=24 September 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |access-date=26 September 2026 |publisher=[[Statistics Canada]] |archive-url=https://web.archive.org/web/20260926001804/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |archive-date=26 September 2026 |url-status=live}}</ref>
+| hdi_year            = 2023
+| hdi_rank            = [[List of Canadian provinces and territories by Human Development Index|10th]]
+| hdi                 = 0.914<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=24 May 2026}}</ref>—<span style="color:#090">Very high</span>
+| population_est      = {{gain}} 886694<!-- Latest StatCan quarterly estimate only. -->
+| pop_est_as_of       = Q4 2026
+| pop_est_ref         = <ref>{{Cite web |date=16 December 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |access-date=16 December 2026 |publisher=[[Statistics Canada]] |archive-url=https://web.archive.org/web/20260926001804/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |archive-date=26 September 2026 |url-status=live}}</ref>
 | flower              = [[Viola cucullata|Purple violet]]
 | tree                = [[Abies balsamea|Balsam fir]]
 | bird                = [[Black-capped chickadee]]
@@ -232,7 +232,7 @@ Biologists, academics and [[Eilish Cleary]], the province's former head of publi
 
 ===Primary sector===
 A large number of residents from New Brunswick are employed in the [[primary sector of industry]]. More than 13,000 New Brunswickers work in agriculture, shipping products worth over $1&nbsp;billion, half of which is from crops, and half of that from potatoes, mostly in the Saint John River valley. [[McCain Foods]] is one of the world's largest manufacturers of frozen potato products. Other products include apples, [[cranberries]], and [[maple syrup]].<ref>{{cite web |title=Crops |date=May 2013 |url=http://www2.gnb.ca/content/gnb/en/departments/10/agriculture/content/crops.html |publisher=Government of New Brunswick |access-date=17 November 2017 |url-status=live |archive-url=https://web.archive.org/web/20171117122134/http://www2.gnb.ca/content/gnb/en/departments/10/agriculture/content/crops.html |archive-date=17 November 2017}}</ref> New Brunswick was in 2015 the biggest producer of wild [[blueberries]] in Canada.<ref>[http://www.acadienouvelle.com/actualites/2016/04/20/production-de-bleuets-sauvages-prend-de-lexpansion-nouveau-brunswick/?pgnc=1 acadienouvelle.com: "La production de bleuets sauvages prend de l’expansion au Nouveau Brunswick"] {{webarchive|url=https://web.archive.org/web/20161221064347/http://www.acadienouvelle.com/actualites/2016/04/20/production-de-bleuets-sauvages-prend-de-lexpansion-nouveau-brunswick/?pgnc=1 |date=21 December 2016 }}, 21 April 2016</ref> The value of the livestock sector is about a quarter of a billion dollars, nearly half of which is dairy. Other sectors include poultry, fur, and goats, sheep, and pigs.
-[[File:PulpAndPaperMill.jpg|thumb|A New Brunswick [[pulp mill]] owned by [[J. D. Irving]]]]
+[[File:PulpAndPaperMill.jpg|thumb|A New Brunswick [[pulp mill]] owned by [[JD Irving]]]]
 About 85 to 90% of New Brunswick is forested. Historically important, it accounted for more than 80% of exports in the mid-1800s. By the end of the 1800s the industry, and shipbuilding, were declining due to external economic factors. The 1920s saw the development of a pulp and paper industry. In the mid-1960s, forestry practices changed from the controlled harvests of a commodity to the cultivation of the forests.<ref name="cenb">{{cite web |url=http://www.thecanadianencyclopedia.ca/en/article/new-brunswick/ |title=New Brunswick |first=Ernest R. |last=Forbes |access-date=29 June 2016 |url-status=live |archive-url=https://web.archive.org/web/20160622063828/http://www.thecanadianencyclopedia.ca/en/article/new-brunswick/ |archive-date=22 June 2016}}</ref> The industry employs nearly 12,000, generating revenues around $437&nbsp;million.<ref name="hc"/>
 
 Mining was historically unimportant in the province, but has grown since the 1950s.<ref>Cranstone, D. A., & Canada. (2002). ''A history of mining and mineral exploration in Canada and outlook for the future''. https://www.mineralsed.ca/site/assets/files/3452/ahistoryofmining_mineralexplorationincanada-nrcan.pdf {{Webarchive|url=https://web.archive.org/web/20200805011305/https://www.mineralsed.ca/site/assets/files/3452/ahistoryofmining_mineralexplorationincanada-nrcan.pdf |date=5 August 2020 }}</ref> The province's GDP from the Mining and Quarrying industry in 2015 was $299.5&nbsp;million.<ref>{{cite web |last1=Statistics Canada |title=Table: 36-10-0402-01 Gross domestic product (GDP) at basic prices, by industry, provinces and territories (x 1,000,000) |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610040201&pickMembers[0]=2.1&pickMembers[1]=3.26 |access-date=11 September 2019 |date=11 September 2019 |archive-date=22 May 2020 |archive-url=https://web.archive.org/web/20200522163016/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610040201&pickMembers%5B0%5D=2.1&pickMembers%5B1%5D=3.26 |url-status=live}}</ref> [[List of mines in New Brunswick|Mines in New Brunswick]] produce lead, zinc, copper, and potash.
@@ -341,7 +341,7 @@ There are 15 [[First Nations in New Brunswick|First Nations]] in New Brunswick,<
 |color6 = Gold
 }}
 
-The Crown corporation [[NB Power]] has a total generating capacity of about 3,800 MW from hydro, coal, oil, natural gas and diesel stations and the [[Point Lepreau Nuclear Generating Station]],<ref name="nbp-generation">{{cite web |title=Generation |url=https://www.nbpower.com/en/about-us/our-business/generation |website=[[NB Power]] |access-date=October 31, 2026 |language=en}}</ref> the only active nuclear plant outside of Ontario.<ref>{{cite news |last1=Brown |first1=Laura |title=N.B. begins three-year agreement with Ontario, to get nuclear plant operating reliably by 2029 |url=https://www.ctvnews.ca/canada/article/nb-begins-three-year-agreement-with-ontario-to-get-nuclear-plant-operating-reliably-by-2029/ |access-date=October 31, 2026 |work=[[CTV News]] |date=April 20, 2026 |language=en-CA}}</ref> Third-party producers supply 685 MW more, mostly from renewable sources, under purchase agreements. The largest stations are the oil-fired [[Coleson Cove Generating Station|Coleson Cove]] (972 MW), the hydroelectic [[Mactaquac Dam|Mactaquac]] (668 MW), Point Lepreau (~660 MW) and the coal-fired [[Belledune Generating Station|Belledune]] (467 MW).<ref name="nbpower-report"/><ref name="nbp-generation"/> There were 30 active natural gas production sites in 2012.<ref name="hc"/>
+The Crown corporation [[NB Power]] has a total generating capacity of about 3,800 MW from hydro, coal, oil, natural gas and diesel stations and the [[Point Lepreau Nuclear Generating Station]],<ref name="nbp-generation">{{cite web |title=Generation |url=https://www.nbpower.com/en/about-us/our-business/generation |website=[[NB Power]] |access-date=October 31, 2026 |language=en}}</ref> the only active nuclear plant outside of Ontario.<ref>{{cite news |last1=Brown |first1=Laura |title=N.B. begins three-year agreement with Ontario, to get nuclear plant operating reliably by 2029 |url=https://www.ctvnews.ca/canada/article/nb-begins-three-year-agreement-with-ontario-to-get-nuclear-plant-operating-reliably-by-2029/ |access-date=October 31, 2026 |work=[[CTV News]] |date=April 20, 2026 |language=en-CA}}</ref> Third-party producers supply 685 MW more, mostly from renewable sources, under purchase agreements. The largest stations are the oil-fired [[Coleson Cove Generating Station|Coleson Cove]] (972 MW), the hydroelectric [[Mactaquac Dam|Mactaquac]] (668 MW), Point Lepreau (~660 MW) and the coal-fired [[Belledune Generating Station|Belledune]] (467 MW).<ref name="nbpower-report"/><ref name="nbp-generation"/> There were 30 active natural gas production sites in 2012.<ref name="hc"/>
 
 ===Health care===
 
@@ -367,7 +367,7 @@ Multiple areas along the [[Saint John River (Bay of Fundy)|Saint John River]] co
 [[File:Via Ocean 14 Jacquet River NB July 31 2006.jpg|thumb|Via Ocean 14 Jacquet River NB 31 July 2006]]
 [[Via Rail]]'s [[Ocean (train)|Ocean]] service, which connects [[Montreal]] to [[Halifax, Nova Scotia|Halifax]], is currently the oldest continuously operated passenger route in North America, with stops from west to east at [[Campbellton station|Campbellton]], [[Charlo station|Charlo]], [[Jacquet River station|Jacquet River]], [[Petit Rocher station|Petit Rocher]], [[Bathurst station (New Brunswick)|Bathurst]], [[Miramichi station|Miramichi]], [[Rogersville station|Rogersville]], [[Moncton station|Moncton]], and [[Sackville station|Sackville]].
 
-[[Canadian National Railway]] operates freight services along the same route, as well as a subdivision from Moncton to Saint John. The [[New Brunswick Southern Railway]], a division of [[J. D. Irving Limited]], together with its sister company [[Eastern Maine Railway (1995)|Eastern Maine Railway]] form a continuous {{cvt|305|km|mi}} main line connecting Saint John and [[Brownville Junction, Maine|Brownville Junction]], Maine.
+[[Canadian National]] operates freight services along the same route, as well as a subdivision from Moncton to Saint John. The [[New Brunswick Southern Railway]], a division of [[JD Irving]], together with its sister company [[Eastern Maine Railway (1995)|Eastern Maine Railway]] form a continuous {{cvt|305|km|mi}} main line connecting Saint John and [[Brownville Junction, Maine|Brownville Junction]], Maine.
 
 == Cities, towns, villages, counties and parishes ==
 {{See also|List of cities in New Brunswick}}
@@ -458,7 +458,6 @@ There are [[List of radio stations in New Brunswick|34 radio stations]] licensed
 [[Category:1867 establishments in Canada]]
 [[Category:Former British colonies and protectorates in the Americas]]
 [[Category:Provinces and territories of Canada]]
-[[Category:States and territories established in 1867]]
 [[Category:The Maritimes]]
 [[Category:Atlantic Canada]]
 [[Category:1784 establishments in the British Empire]]

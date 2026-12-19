@@ -9,7 +9,7 @@
   ],
   "licence": "Bank of Canada terms of use (free use with attribution)",
   "licenceUrl": "https://www.bankofcanada.ca/terms/",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "script": "scripts/data/money.ts",
   "notes": [
    "Bank Rate: monthly, from 1935. Since February 1996 it has been the top of the Bank's operating band, a quarter point above the target for the overnight rate.",
@@ -4425,6 +4425,10 @@
   {
    "month": "2026-10",
    "value": 2.5
+  },
+  {
+   "month": "2026-11",
+   "value": 2.75
   }
  ],
  "overnightTarget": [
@@ -5907,11 +5911,15 @@
   {
    "month": "2026-10",
    "value": 2.5
+  },
+  {
+   "month": "2026-11",
+   "value": 2.5
   }
  ],
  "latestDecision": {
-  "date": "2026-10-29",
-  "value": 2.5
+  "date": "2026-12-10",
+  "value": 2.75
  },
  "targetBand": [
   {

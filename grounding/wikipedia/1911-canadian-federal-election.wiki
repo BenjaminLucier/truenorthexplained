@@ -1,5 +1,6 @@
 {{Short description|none}}
-{{Use mdy dates|date=September 2023}}
+{{Use mdy dates|date=December 2026}}
+{{Use Canadian English|date=December 2026}}
 {{Infobox election
 | election_name = 1911 Canadian federal election
 | country = Canada
@@ -910,7 +911,7 @@ The Conservatives dominated in Ontario, British Columbia and Manitoba. They also
 | style="text-align:left;"|ON || style="text-align:left;"|[[Victoria (Ontario electoral district)|Victoria]]
 | {{Canadian party colour|CA|Liberal-Conservative|background}}|  || style="text-align:left;"|Lib-Con || {{Canadian party colour|CA|Liberal-Conservative|background}}|  || style="text-align:left;"|Lib-Con || 4,001 || 59.65% || 1,294 || 19.29% || {{Canadian party colour|CA|Independent|background}}|  || style="text-align:left;"|Ind || – || style="background-color:#DCDCDC;" |4,001 || – || – || – || – || – || – || 2,707 || 6,708
 |-
-| style="text-align:left;"|ON || style="text-align:left;"|[[Waterloo North]]
+| style="text-align:left;"|ON || style="text-align:left;"|[[Waterloo North (federal electoral district)|Waterloo North]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || {{Canadian party colour|CA|Conservative (historical)|background}}|  || style="text-align:left;"|Con || 3,774 || 52.18% || 315 || 4.36% || {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 3,774 || – || – || – || style="background-color:#DCD0FF;" |3,459 || – || – || – || – || 7,233
 |-
 | style="text-align:left;"|ON || style="text-align:left;"|[[Waterloo South (federal electoral district)|Waterloo South]]
@@ -952,7 +953,7 @@ The Conservatives dominated in Ontario, British Columbia and Manitoba. They also
 | style="text-align:left;"|QC || style="text-align:left;"|[[Bagot (federal electoral district)|Bagot]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 1,845 || 51.32% || 95 || 2.64% || {{Canadian party colour|CA|Conservative (historical)|background}}|  || style="text-align:left;"|Con || 1,750 || – || – || – || style="background-color:#DCDCDC;" |1,845 || – || – || – || – || 3,595
 |-
-| style="text-align:left;"|QC || style="text-align:left;"|[[Beauce (electoral district)|Beauce]]
+| style="text-align:left;"|QC || style="text-align:left;"|[[Beauce (federal electoral district)|Beauce]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || 4,823 || 58.23% || 1,364 || 16.47% || {{Canadian party colour|CA|Conservative (historical)|background}}|  || style="text-align:left;"|Con || 3,459 || – || – || – || style="background-color:#7CFC00;" |4,823<ref group=a name="Beland">[[Henri Sévérin Béland]], incumbent in Beauce, campaigned in both Beauce (won) and Montmagny (lost).</ref> || – || – || – || – || 8,282
 |-
 | style="text-align:left;"|QC || style="text-align:left;"|[[Beauharnois (federal electoral district)|Beauharnois]]
@@ -1617,7 +1618,7 @@ The Conservatives dominated in Ontario, British Columbia and Manitoba. They also
 | style="text-align:left;"|ON || style="text-align:left;"|[[Victoria (Ontario electoral district)|Victoria]]
 | {{Canadian party colour|CA|Liberal-Conservative|background}}|  || style="text-align:left;"|Lib-Con || style="text-align:left;"|Hold || 59.65 || {{bartable|2.81||-1|1em|background:{{Canadian party colour|NB|Liberal-Conservative}}}} || style="text-align:left;"|Lib-Con || {{bartable|4.35||-1|1em|background:{{Canadian party colour|CA|Liberal-Conservative}}}}
 |-
-| style="text-align:left;"|ON || style="text-align:left;"|[[Waterloo North]]
+| style="text-align:left;"|ON || style="text-align:left;"|[[Waterloo North (federal electoral district)|Waterloo North]]
 | {{Canadian party colour|CA|Conservative (historical)|background}}|  || style="text-align:left;"|Con || style="text-align:left;"|Gain || 52.18 || {{bartable|4.50||-1|1em|background:{{Canadian party colour|NB|Conservative (historical)}}}} || style="text-align:left;"|Con || {{bartable|-4.13||-1|1em|background:{{Canadian party colour|CA|Conservative (historical)}}}}
 |-
 | style="text-align:left;"|ON || style="text-align:left;"|[[Waterloo South (federal electoral district)|Waterloo South]]
@@ -1659,7 +1660,7 @@ The Conservatives dominated in Ontario, British Columbia and Manitoba. They also
 | style="text-align:left;"|QC || style="text-align:left;"|[[Bagot (federal electoral district)|Bagot]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || style="text-align:left;"|Hold || 51.32 || {{bartable|-3.53||-1|1em|background:{{Canadian party colour|NB|Liberal}}}} || style="text-align:left;"|Con || {{bartable|-3.53||-1|1em|background:{{Canadian party colour|CA|Conservative (historical)}}}}
 |-
-| style="text-align:left;"|QC || style="text-align:left;"|[[Beauce (electoral district)|Beauce]]
+| style="text-align:left;"|QC || style="text-align:left;"|[[Beauce (federal electoral district)|Beauce]]
 | {{Canadian party colour|CA|Liberal|background}}|  || style="text-align:left;"|Lib || style="text-align:left;"|Hold || 58.23 || {{bartable|-37.47||-1|1em|background:{{Canadian party colour|NB|Liberal}}}} || style="text-align:left;"|Con || {{bartable|-37.47||-1|1em|background:{{Canadian party colour|CA|Conservative (historical)}}}}
 |-
 | style="text-align:left;"|QC || style="text-align:left;"|[[Beauharnois (federal electoral district)|Beauharnois]]

@@ -5,7 +5,7 @@
     "licence": "CC0 1.0 (Wikidata)",
     "query": "P36 capital, P150 (on Q16) start = joined, P2046 area, P1082 population, P41 flag, P6 head of government, P102 party",
     "script": "scripts/grounding/wikidata.ts",
-    "fetched": "2026-11-13"
+    "fetched": "2026-12-19"
   },
   "provinces": [
     {
@@ -54,13 +54,13 @@
       },
       "flagFile": "Flag of British Columbia.svg",
       "premier": {
-        "name": "David Eby",
-        "qid": "Q5233252",
-        "party": "British Columbia New Democratic Party",
-        "since": "2022-11-18",
+        "name": "Lorne Doerkson",
+        "qid": "Q100871151",
+        "party": null,
+        "since": "2026-11-20",
         "check": {
-          "wikidata": "David Eby",
-          "wikidataSince": "2022-11-18",
+          "wikidata": "Lorne Doerkson",
+          "wikidataSince": "2026-11-20",
           "agrees": true
         }
       },

@@ -3,7 +3,7 @@
   "source": "Elections Canada, Official Voting Results, 45th General Election (April 28, 2025): tables 11 (voting results by electoral district) and 12 (candidates and their results)",
   "url": "https://www.elections.ca/res/rep/off/ovrGE45/home.html",
   "licence": "Open Government Licence – Canada (https://open.canada.ca/en/open-government-licence-canada). Elections Canada publishes its official voting results datasets under this licence on open.canada.ca.",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "status": "official",
   "urls": [
    "https://www.elections.ca/res/rep/off/ovrGE45/62/data_donnees/table_tableau11.csv",

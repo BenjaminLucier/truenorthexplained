@@ -4,7 +4,7 @@
     "url": "https://commons.wikimedia.org/",
     "licence": "Per file; see each entry",
     "script": "scripts/grounding/flags.ts",
-    "fetched": "2026-11-13"
+    "fetched": "2026-12-19"
   },
   "flags": [
     {
@@ -111,8 +111,8 @@
       "commonsUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Nunavut.svg",
       "licence": "Public domain",
       "licenceUrl": null,
-      "author": "Kooma (original)",
-      "credit": null,
+      "author": "Original: Andrew Qappik Vector: Kooma",
+      "credit": "The Flag of Nunavut, assembly.nu.ca",
       "attributionRequired": false
     },
     {
