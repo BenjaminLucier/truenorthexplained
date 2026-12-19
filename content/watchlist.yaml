@@ -28,3 +28,9 @@ items:
     checkBy: 2027-06-30
     then: Update the prorogation paragraph on learn/crown/reserve-powers and its source; prefer the court's own decision over the appellants' website. If still pending, move checkBy.
     source: https://www.fca-caf.ca/en/pages/hearings/court-file-database (file A-131-25; hearing set for 2026-12-15 adjourned 2026-11-05)
+
+  - id: scc-sources-unchecked
+    what: The 25 decisions.scc-csc.ca citations and the Bill 21 judgment were not re-checked on 2026-12-19 (the site restricted access after an automated check)
+    checkBy: 2027-01-15
+    then: Open them in a browser by hand. From the Bill 21 judgment, confirm the neutral citation (reported as 2026 SCC 41) and how the justices divided; add `citation:` and the decision `url:` to case:bill-21-case-2026 in content/entities/cases.yaml, and replace the "reports differ" wording in learn/charter/notwithstanding-clause and event bill-21-decision-2026 with what the judgment says. `pnpm sources --check --host decisions.scc-csc.ca` lists the links.
+    source: https://www.scc-csc.ca/cases-dossiers/search-recherche/41231/

@@ -76,7 +76,7 @@ pending decision, a bill), add it to `content/watchlist.yaml` with a date to che
 **CI.** `.github/workflows/ci.yml` runs on pushes to `main` and on pull requests:
 `pnpm install --frozen-lockfile`, `pnpm check`, `pnpm validate`, `pnpm test`, install
 Chromium, `pnpm build`, then the browser tests against that build. The Playwright report
-is uploaded when it fails. There is no deploy workflow. Details in
+is uploaded when it fails. On `main`, the tested build is then deployed (see Deploying). Details in
 [ARCHITECTURE.md](ARCHITECTURE.md#ci).
 
 ## Project layout
