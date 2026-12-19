@@ -5,7 +5,7 @@
     "licence": "Images: per file, see each entry (free licences only). Wikidata: CC0 1.0",
     "processing": "v1: square crop (top-weighted portrait / attention landscape), WebP q72",
     "script": "scripts/data/portraits.ts",
-    "fetched": "2026-11-13"
+    "fetched": "2026-12-19"
   },
   "portraits": {
     "Q206": {
@@ -1260,14 +1260,14 @@
       "roles": [
         "premier"
       ],
-      "file": "Currie Dixon interview.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Currie_Dixon_interview.jpg",
-      "licence": "CC BY 3.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
-      "author": "Cross Border Network",
-      "attribution": "Cross Border Network, CC BY 3.0, via Wikimedia Commons",
-      "sha1": "8b3e638a54defc934234f1034af4b5fefbc14c64",
-      "fetched": "2026-11-13"
+      "file": "Currie Dixon 2026.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Currie_Dixon_2026.jpg",
+      "licence": "Public domain",
+      "licenceUrl": null,
+      "author": "Canada's Premiers",
+      "attribution": "Canada's Premiers, Public domain, via Wikimedia Commons",
+      "sha1": "db30a5dcf75cc78c2719fe91413b85cf1d4e496c",
+      "fetched": "2026-12-19"
     },
     "Q3013003": {
       "name": "Dan Albas",
@@ -1498,14 +1498,14 @@
       "roles": [
         "premier"
       ],
-      "file": "Paul.St-Pierre.Plamondon.cropped.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:Paul.St-Pierre.Plamondon.cropped.jpg",
+      "file": "Paul St-Pierre Plamondon.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Paul_St-Pierre_Plamondon.jpg",
       "licence": "CC BY-SA 4.0",
       "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "author": "UnPingouin",
-      "attribution": "UnPingouin, CC BY-SA 4.0, via Wikimedia Commons",
-      "sha1": "22eedb1d6b3d288fd7f38cdee2b6bf15cdac04d2",
-      "fetched": "2026-11-13"
+      "author": "Alexis G.",
+      "attribution": "Alexis G., CC BY-SA 4.0, via Wikimedia Commons",
+      "sha1": "d55a3a5ad955efb6d9a0f59a9706971adf1f55db",
+      "fetched": "2026-12-19"
     },
     "Q3386636": {
       "name": "Pierre Poilievre",
@@ -2124,6 +2124,20 @@
       "sha1": "23bbdaa4aff6eae8528d74a50edd3777942af9af",
       "fetched": "2026-11-13"
     },
+    "Q15300563": {
+      "name": "Ted Falk",
+      "roles": [
+        "mp"
+      ],
+      "file": "Ted Falk MP.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Ted_Falk_MP.png",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+      "author": "Andrew Scheer",
+      "attribution": "Andrew Scheer, CC BY 2.0, via Wikimedia Commons",
+      "sha1": "8b49546a9f191751c43b3969dcfc2c84528ea9a5",
+      "fetched": "2026-12-19"
+    },
     "Q16187047": {
       "name": "Kerry Diotte",
       "roles": [
@@ -2179,6 +2193,20 @@
       "attribution": "HelpMovingON, CC BY-SA 3.0, via Wikimedia Commons",
       "sha1": "05765ed85adc4d2fb49f1c14d38d1210194a5c9f",
       "fetched": "2026-11-13"
+    },
+    "Q16728371": {
+      "name": "Danielle Martin",
+      "roles": [
+        "mp"
+      ],
+      "file": "Danielle Martin (2017).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Danielle_Martin_(2017).png",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Roisterous Channel",
+      "attribution": "Roisterous Channel, CC BY 4.0, via Wikimedia Commons",
+      "sha1": "ca3682d16cd4d61db4492b1b19df07698f86dcf5",
+      "fetched": "2026-12-19"
     },
     "Q17174697": {
       "name": "Mario Beaulieu",
@@ -2306,6 +2334,20 @@
       "sha1": "e640e7644514a7926f79421d0137b09e2334e2ba",
       "fetched": "2026-11-13"
     },
+    "Q19966780": {
+      "name": "Heath MacDonald",
+      "roles": [
+        "mp"
+      ],
+      "file": "Heath MacDonald in 2026 (cropped).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Heath_MacDonald_in_2026_(cropped).jpg",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Nicolas Landemard",
+      "attribution": "© European Union, 2026, CC BY 4.0, via Wikimedia Commons",
+      "sha1": "3ec90c37e89b7821d778c5667f3dbab98e13382e",
+      "fetched": "2026-12-19"
+    },
     "Q20676568": {
       "name": "Nate Erskine-Smith",
       "roles": [
@@ -2375,6 +2417,20 @@
       "attribution": "US Embassy Canada, CC BY 2.0, via Wikimedia Commons",
       "sha1": "7b62d666f8e54c494f312220ec33f81f6f6355dc",
       "fetched": "2026-11-13"
+    },
+    "Q21159929": {
+      "name": "Rhéal Éloi Fortin",
+      "roles": [
+        "mp"
+      ],
+      "file": "Rhéal Fortin.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rh%C3%A9al_Fortin.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Nevmar",
+      "attribution": "Nevmar, CC BY-SA 4.0, via Wikimedia Commons",
+      "sha1": "79ee400d77aa2718c7b37fb555dbb14d08fe8465",
+      "fetched": "2026-12-19"
     },
     "Q21160212": {
       "name": "Gary Anandasangaree",
@@ -2670,6 +2726,20 @@
       "sha1": "be8c948f1e92e16971fb4c9fae75cd7c71f0c5aa",
       "fetched": "2026-11-13"
     },
+    "Q22002979": {
+      "name": "Ziad Aboultaif",
+      "roles": [
+        "mp"
+      ],
+      "file": "MPAboultaif.png",
+      "page": "https://commons.wikimedia.org/wiki/File:MPAboultaif.png",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Andrew Scheer",
+      "attribution": "Andrew Scheer, CC0, via Wikimedia Commons",
+      "sha1": "138e01481b78d7868378190b9433012e02d0c815",
+      "fetched": "2026-12-19"
+    },
     "Q22003182": {
       "name": "Mel Arnold",
       "roles": [
@@ -2725,6 +2795,20 @@
       "attribution": "Darren Fisher, CC0, via Wikimedia Commons",
       "sha1": "fa4d82dfa71fa85abc3aa12e52324314f4148e00",
       "fetched": "2026-11-13"
+    },
+    "Q22004431": {
+      "name": "Stephen Fuhr",
+      "roles": [
+        "mp"
+      ],
+      "file": "Stephen Fuhr.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stephen_Fuhr.jpg",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Geoffroy Van der Hasselt",
+      "attribution": "© European Union, 2026, CC BY 4.0, via Wikimedia Commons",
+      "sha1": "82580f3b0b46d46185fa3e01a6c1bcccf54fe4ed",
+      "fetched": "2026-12-19"
     },
     "Q22080847": {
       "name": "Angelo Iacono",
@@ -3160,20 +3244,6 @@
       "sha1": "84741d4832299cfe85853820047363d0eae57843",
       "fetched": "2026-11-13"
     },
-    "Q44080964": {
-      "name": "Sheilah Martin",
-      "roles": [
-        "supreme-court"
-      ],
-      "file": "SMARTIN.jpg",
-      "page": "https://commons.wikimedia.org/wiki/File:SMARTIN.jpg",
-      "licence": "CC BY-SA 2.0",
-      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "author": "Benjamin Locke",
-      "attribution": "Benjamin Locke, CC BY-SA 2.0, via Wikimedia Commons",
-      "sha1": "f950a7dca38f586101a55fafe045d0ee30867a49",
-      "fetched": "2026-11-13"
-    },
     "Q54862573": {
       "name": "Doly Begum",
       "roles": [
@@ -3341,6 +3411,20 @@
       "attribution": "Scott Aitchison Campaign, CC BY-SA 4.0, via Wikimedia Commons",
       "sha1": "a3e8646a1bca036c5c6c9bd3b67727c38e7f3ce0",
       "fetched": "2026-11-13"
+    },
+    "Q71920812": {
+      "name": "Dan Mazier",
+      "roles": [
+        "mp"
+      ],
+      "file": "MazierDan CPC copy.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MazierDan_CPC_copy.jpg",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "CivicChronicle806",
+      "attribution": "CivicChronicle806, CC0, via Wikimedia Commons",
+      "sha1": "bbe341e09b437b7e342875aff6386f00f58dfa3c",
+      "fetched": "2026-12-19"
     },
     "Q71920855": {
       "name": "Heather McPherson",
@@ -3930,6 +4014,20 @@
       "sha1": "67c9b34d320114be570c88bf7964221dcffbf5f8",
       "fetched": "2026-11-13"
     },
+    "Q130620786": {
+      "name": "Kathy Borrelli",
+      "roles": [
+        "mp"
+      ],
+      "file": "Kathy Borrelli at Remembrance Day ceremony, Windsor, Ontario, 2026-11-11 01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kathy_Borrelli_at_Remembrance_Day_ceremony,_Windsor,_Ontario,_2026-11-11_01.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Chris Woodrich",
+      "attribution": "Chris Woodrich, CC BY-SA 4.0, via Wikimedia Commons",
+      "sha1": "934de6427857ad65b93874476cf4c4859c876ec9",
+      "fetched": "2026-12-19"
+    },
     "Q134255591": {
       "name": "Kent MacDonald",
       "roles": [
@@ -3972,6 +4070,20 @@
       "sha1": "fc56438f844a75e75b6f824f15b4f07d53421c59",
       "fetched": "2026-11-13"
     },
+    "Q134263178": {
+      "name": "David Bexte",
+      "roles": [
+        "mp"
+      ],
+      "file": "DavidBexte.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:DavidBexte.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Brax892",
+      "attribution": "Brax892, CC BY-SA 4.0, via Wikimedia Commons",
+      "sha1": "0a8a40a239922f843902bcb7184d3907ce44362e",
+      "fetched": "2026-12-19"
+    },
     "Q134267314": {
       "name": "Wade Chang",
       "roles": [
@@ -3985,6 +4097,20 @@
       "attribution": "AncientMoon5, CC0, via Wikimedia Commons",
       "sha1": "ed009d679bbadf223051f726daf73d58313f0c3d",
       "fetched": "2026-11-13"
+    },
+    "Q134267315": {
+      "name": "Karim Bardeesy",
+      "roles": [
+        "mp"
+      ],
+      "file": "Karim Bardeesy at Roncy Polish Fest 2026.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Karim_Bardeesy_at_Roncy_Polish_Fest_2026.jpg",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+      "author": "Alaney2k",
+      "attribution": "Alaney2k, CC BY 4.0, via Wikimedia Commons",
+      "sha1": "35246a2eac834c010faa7f076c611caa89fa2596",
+      "fetched": "2026-12-19"
     },
     "Q134267318": {
       "name": "Harb Gill",
@@ -4014,6 +4140,20 @@
       "sha1": "e6e533de913d3b920cdf1965f0a9391b1fb18e45",
       "fetched": "2026-11-13"
     },
+    "Q134267469": {
+      "name": "Fares Al Soud",
+      "roles": [
+        "mp"
+      ],
+      "file": "2025-0525-BT-13-008 (cropped).jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2025-0525-BT-13-008_(cropped).jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "Ryrixe117",
+      "attribution": "Ryrixe117, CC BY-SA 4.0, via Wikimedia Commons",
+      "sha1": "aa4e403c6e94f2ad9e562cbc02425a246aa24ea9",
+      "fetched": "2026-12-19"
+    },
     "Q134267687": {
       "name": "Giovanna Mingarelli",
       "roles": [
@@ -4041,6 +4181,20 @@
       "attribution": "Robert T Bell from Oshawa, Canada, CC BY 2.0, via Wikimedia Commons",
       "sha1": "4b03a6e5bd25fb23bc4c8dfb20e17b42295519c6",
       "fetched": "2026-11-13"
+    },
+    "Q134267913": {
+      "name": "Jagsharan Singh Mahal",
+      "roles": [
+        "mp"
+      ],
+      "file": "Jagsharan Singh Mahal.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jagsharan_Singh_Mahal.jpg",
+      "licence": "CC0",
+      "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "author": "Jugraj8811",
+      "attribution": "Jugraj8811, CC0, via Wikimedia Commons",
+      "sha1": "f1ddfa3ae4abc12f2f872aeef6a735ccf424a356",
+      "fetched": "2026-12-19"
     },
     "Q134267917": {
       "name": "Eleanor Olszewski",
@@ -4167,6 +4321,20 @@
       "attribution": "Noisytude, CC0, via Wikimedia Commons",
       "sha1": "82506857c63fe882a1a70a42357b5d3f1240df0e",
       "fetched": "2026-11-13"
+    },
+    "Q136396208": {
+      "name": "Eric St-Pierre",
+      "roles": [
+        "mp"
+      ],
+      "file": "Eric St-Pierre.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Eric_St-Pierre.jpg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "author": "William Fétique",
+      "attribution": "William Fétique, CC BY-SA 4.0, via Wikimedia Commons",
+      "sha1": "66276815f3d72ccd951250988876b962865423de",
+      "fetched": "2026-12-19"
     }
   },
   "supremeCourt": [

@@ -3,7 +3,7 @@
   "source": "Elections Canada, Official Voting Results, 45th General Election (April 28, 2025): winners per electoral district, from tables 11 and 12",
   "url": "https://www.elections.ca/res/rep/off/ovrGE45/home.html",
   "licence": "Open Government Licence – Canada (https://open.canada.ca/en/open-government-licence-canada). Elections Canada publishes its official voting results datasets under this licence on open.canada.ca.",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "status": "official",
   "notes": "Keyed by FED number (2023 Representation Order; same as Statistics Canada FEDUID). name is the official English name, nameFr the French. party is the winner's normalized party key. margin is the winner's lead over the runner-up in percentage points of valid votes; marginVotes is the same lead in votes. turnout is the percentage of electors who cast a ballot."
  },

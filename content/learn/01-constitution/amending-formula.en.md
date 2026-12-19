@@ -101,7 +101,7 @@ Yes, but mostly for narrow changes:
 | General (7/50) | 1983: strengthening the protection of Aboriginal and treaty rights in [s. 35](doc:constitution-act-1982/s35) |
 | Bilateral (s. 43) | 1993: equality of New Brunswick's English and French communities ([s. 16.1](doc:charter/s16-1) of the Charter). 1997: removing denominational school guarantees in Quebec (s. 93A). 2001: [renaming Newfoundland as Newfoundland and Labrador](event:newfoundland-and-labrador-2001). |
 | Parliament alone (s. 44) | Changes to the formula for distributing House of Commons seats |
-| A province alone (s. 45) | 2022: Quebec's additions to the 1867 Act (ss. 90Q.1–90Q.2). 2023: Saskatchewan's (s. 90S.1). |
+| A province alone (s. 45) | 2022: Quebec's additions to the 1867 Act (ss. 90Q.1–90Q.2, and a provision on members' oath). 2023: Saskatchewan's (s. 90S.1). |
 
 The unanimity procedure has never been successfully used. Its one serious attempt, the
 [Meech Lake Accord](event:meech-lake-accord), failed. See [1982: Bringing the Constitution home](/learn/constitution/patriation-1982).

@@ -2,72 +2,72 @@
 {{Use Canadian English|date=October 2016}}
 {{Use mdy dates|date=February 2019}}
 {{Infobox legislature
- | background_color   = #A2070F
- | name               = Senate of Canada
- | native_name        = {{nobold|{{lang|fr|Sénat du Canada}}}}
- | legislature        = [[45th Canadian Parliament|45th Parliament]]
- | logo_pic           = Senate of Canada badge.png
- | logo_res           = 75px
- | house_type         = Upper house
- | body               = Parliament of Canada
- | jurisdiction       = 
- | term_limits        = 
- | foundation         = {{plainlist|
+| header_color = #A2070F
+| name = Senate of Canada
+| native_name = {{nobold|{{lang|fr|Sénat du Canada}}}}
+| legislature = [[45th Canadian Parliament|45th Parliament]]
+| logo = Senate of Canada badge.png
+| logo_size = 75px
+| house_type = Upper house
+| body = Parliament of Canada
+| jurisdiction = 
+| term_limits = 
+| founded = {{plainlist|
 * {{Start date|1867|07|01}} (commencement of the ''[[Constitution Act, 1867|Constitution Act]]'')
 * {{Start date|1867|10|27}} (first senators appointed)
 }}
- | new_session        = 
- | leader1_type       = [[Speaker of the Senate of Canada|Speaker]]
- | leader1            = [[Raymonde Gagné]]
- | party1             = [[Independent politician#Canada|Non-affiliated]]
- | election1          = May 16, 2023
- | leader2_type       = [[Speaker pro tempore of the Senate of Canada|Speaker Pro Tempore]]
- | leader2            = [[René Cormier]]
- | party2             = [[Independent Senators Group]]
- | election2          = June 5, 2025
- | leader3_type       = [[Representative of the Government in the Senate|Representative of the Government]]
- | leader3            = [[Pierre Moreau]]
- | party3             = [[Independent politician#Canada|Non-affiliated]]
- | election3          = July 18, 2025
- | leader4_type       = [[Leader of the Opposition in the Senate (Canada)|Senate Opposition Leader]]
- | leader4            = [[Leo Housakos]]
- | party4             = [[Conservative Party of Canada|Conservative]]
- | election4          = May 14, 2025
- | leader5_type       = [[Independent Senators Group|Facilitator of the ISG]]
- | leader5            = [[Lucie Moncion]]
- | election5          = January 1, 2026
- | leader6_type       = [[Canadian Senators Group#Leaders|Leader of the CSG]]
- | leader6            = [[Gigi Osler]] 
- | election6          = January 5, 2026
- | leader7_type       = [[Progressive Senate Group|Leader of the PSG]]
- | leader7            = [[Brian Francis (politician)|Brian Francis]]
- | election7          = May 15, 2025
- | members            = 105
- | structure1         = File:Senate of Canada - Seating Plan (45th Parliament).svg
- | structure1_res     = 250px
- | structure1_alt     = Current Structure of the Senate
- | political_groups1  = {{unbulleted list
+| new_session = 
+| leader1_type = [[Speaker of the Senate of Canada|Speaker]]
+| leader1 = [[Raymonde Gagné]]
+| party1 = [[Independent politician#Canada|Non-affiliated]]
+| election1 = May 16, 2023
+| leader2_type = [[Speaker pro tempore of the Senate of Canada|Speaker Pro Tempore]]
+| leader2 = [[René Cormier]]
+| party2 = [[Independent Senators Group]]
+| election2 = June 5, 2025
+| leader3_type = [[Representative of the Government in the Senate|Representative of the Government]]
+| leader3 = [[Pierre Moreau]]
+| party3 = [[Independent politician#Canada|Non-affiliated]]
+| election3 = July 18, 2025
+| leader4_type = [[Leader of the Opposition in the Senate (Canada)|Senate Opposition Leader]]
+| leader4 = [[Leo Housakos]]
+| party4 = [[Conservative Party of Canada|Conservative]]
+| election4 = May 14, 2025
+| leader5_type = [[Senate Centrist Coalition (Canada)|Interim Leader of the SCC]]
+| leader5 = [[Peter Harder (politician)|Peter Harder]]
+| election5 = December 18, 2026
+| leader6_type = [[Canadian Senators Group#Leaders|Leader of the CSG]]
+| leader6 = [[Gigi Osler]]
+| election6 = January 5, 2026
+| leader7_type = [[Independent Senators Group|Facilitator of the ISG]]
+| leader7 = [[Lucie Moncion]]
+| election7 = January 1, 2026
+| seats = 105
+| structure1_image = 
+| structure1_size = 250px
+| structure1_alt = Current Structure of the Senate
+| political_groups1 = {{unbulleted list
 | '''[[30th Canadian Ministry|His Majesty's Government]]'''
 | {{legend|{{Canadian party colour|CA|Senate GRO}}|Government Representative’s Office (5)}}
 | {{nowrap|'''[[Official Opposition (Canada)|His Majesty’s Loyal Opposition]]'''}}
 | {{legend|{{Canadian party colour|CA|Conservative}}|[[Conservative Party of Canada|Conservative Party]] (13)}}
 | '''Other groups'''
-| {{legend|{{Canadian party colour|CA|ISG}}|[[Independent Senators Group]] (37)}}
-| {{legend|{{Canadian party colour|CA|Progressive Senate Group}}|[[Progressive Senate Group]] (17)}}
-| {{legend|{{Canadian party colour|CA|Canadian Senators Group}}|[[Canadian Senators Group]] (15)}}
-| {{legend|{{Canadian party colour|CA|Non-affiliated}}|Non-affiliated (5)}}
+| {{legend|{{Canadian party colour|CA|Senate Centrist Coalition (Canada)}}|[[Senate Centrist Coalition (Canada)|Senate Centrist Coalition]] (31)}}
+| {{legend|{{Canadian party colour|CA|Canadian Senators Group}}|[[Canadian Senators Group]] (22)}}
+| {{legend|{{Canadian party colour|CA|ISG}}|[[Independent Senators Group]] (18)}}
+| {{legend|{{Canadian party colour|CA|Non-affiliated}}|Non-affiliated (3)}}
 | '''Vacancies'''
 | {{legend|{{Canadian party colour|CA|Vacant}}|Vacant (13)}}
 }}
- | salary             = {{CAD}}184,800<ref>{{cite web |title=Indemnities, Salaries and Allowances |url=https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Salaries |website=Parlinfo |publisher=Parliament of Canada |access-date=February 12, 2025}}</ref>
- | voting_system1     = Appointment by the [[Monarchy of Canada|King]] (represented by the [[Governor General of Canada|governor general]]) on the [[Advice (constitutional)|advice]] of the [[Prime Minister of Canada|prime minister]]
- | last_election1     =
- | session_room       = Senate of Canada temporary chamber, 2019.jpg
- | session_res        = 250px
- | session_alt        = The Senate of Canada sits in the Senate of Canada Building in Ottawa
- | meeting_place      = [[Senate of Canada Building]], Ottawa
- | website            = {{URL|sencanada.ca}}
- | rules              = [https://sencanada.ca/media/135117/rules-senate-reglement-senat.pdf Rules of the Senate] (English, French)
+| salary = {{CAD}}184,800<ref>{{cite web |title=Indemnities, Salaries and Allowances |url=https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Salaries |website=Parlinfo |publisher=Parliament of Canada |access-date=February 12, 2025}}</ref>
+| voting_system1 = Appointment by the [[Monarchy of Canada|King]] (represented by the [[Governor General of Canada|governor general]]) on the [[Advice (constitutional)|advice]] of the [[Prime Minister of Canada|prime minister]]
+| last_election1 = 
+| meeting_place_image = Senate of Canada temporary chamber, 2019.jpg
+| meeting_place_size = 250px
+| meeting_place_alt = The Senate of Canada sits in the Senate of Canada Building in Ottawa
+| meeting_place = [[Senate of Canada Building]], Ottawa
+| website = {{URL|sencanada.ca}}
+| rules = [https://sencanada.ca/media/135117/rules-senate-reglement-senat.pdf Rules of the Senate] (English, French)
 }}
 
 The '''Senate of Canada''' ({{langx|fr|Sénat du Canada}}) is the [[upper house]] of the [[Parliament of Canada]]. Together with the [[Monarchy of Canada#Parliament (King-in-Parliament)|Crown]] and the [[House of Commons of Canada|House of Commons]], they compose the [[Bicameralism|bicameral]] legislature of Canada.
@@ -88,7 +88,7 @@ In 2008 the [[Canadian Heraldic Authority]] granted the Senate, as an institutio
 {| class="wikitable" style="text-align:right;"
 |+ Change in number of senators over time
 |-
-!rowspan="2"|Modifying act!!rowspan="2"|Date enacted!!rowspan="2"|Normal total!!rowspan="2"|s.&nbsp;26 total!!rowspan="2"|Ont.!!rowspan="2"|Que.!!colspan="3"|Maritime Provinces!!colspan="4"|Western Provinces!!rowspan="2"|N.L.!!rowspan="2"|N.W.T.!!rowspan="2"|Y.T.!!rowspan="2"|Nu.
+!rowspan="2"|Modifying act!!rowspan="2"|Date enacted!!rowspan="2"|Normal total!!rowspan="2"|{{Abbr|s. 26|section 26}} total!!rowspan="2"|Ont.!!rowspan="2"|Que.!!colspan="3"|Maritime Provinces!!colspan="4"|Western Provinces!!rowspan="2"|N.L.!!rowspan="2"|N.W.T.!!rowspan="2"|Y.T.!!rowspan="2"|Nu.
 |-
 !N.S.!!N.B.!!P.E.I.!!Man.!!B.C.!!Sask.!!Alta.
 |-
@@ -119,6 +119,9 @@ In 2008 the [[Canadian Heraldic Authority]] granted the Senate, as an institutio
 |-
 |style="text-align:left;"|[[Constitution Act, 1999 (Nunavut)|''Constitution Act, 1999'' (Nunavut)]]||{{Start date|1999|04|01}}||105||113||24||24||10||10||4||6||6||6||6||6||1||1||1
 |}
+
+=== Senate of Canada Sesquicentennial Medal ===
+In 2017, after [[Minister of Canadian Heritage]] [[Mélanie Joly]] cancelled planned [[150th anniversary of Canada]] citizen medals, the Senate commissioned the [[Royal Canadian Mint]] to cast 1,500 honorary medallions.<ref>{{citation|url=https://nationalpost.com/news/politics/jolys-office-confirms-no-canada-150-medals-despite-enthusiasm-from-previous-minister|last=Smith|first=Marie-Danielle|title=Joly's office confirms no Canada 150 medals — despite 'enthusiasm' from previous minister|date=13 September 2016|newspaper=National Post|access-date=8 March 2024}}</ref> 1,500 medals were struck and 1,216 were given to Canadians.<ref>[[Senate_of_Canada]], (6 April 2017) [https://sencanada.ca/media/297091/com_nr_canada150medals_2017-04-06_e_final.pdf ''Senators to honour ‘unsung heroes’ for Canada’s 150th birthday'']</ref><ref>{{Cite web |last=Canada |first=Senate of |title=Debates, Issue 305 (June 18, 2019) |url=https://sencanada.ca/en/in-the-chamber/ |access-date=2026-12-06 |website=SenCanada |language=en}}</ref>
 
 ==Senate reform==
 Discussion of Senate reform dates back to at least 1874,<ref name=stillborn>{{cite web |author=Jack Stillborn |title=Senate Reform Proposals in Comparative Perspective |publisher=Library of Parliament |date=November 1992 |url=http://www.parl.gc.ca/information/library/PRBpubs/bp316-e.pdf |access-date=March 18, 2007 |archive-url=https://web.archive.org/web/20070630192503/http://www.parl.gc.ca/information/library/PRBpubs/bp316-e.pdf |archive-date=June 30, 2007 |url-status=dead  }}</ref> but there was little meaningful change until the Independent Advisory Board for Senate Appointments was created in 2016 by Prime Minister [[Justin Trudeau]].<ref>{{cite web |last1=Gilmore |first1=Scott |title=Kill the Senate |url=https://www.macleans.ca/politics/ottawa/kill-the-senate/ |website=www.macleans.ca |access-date=3 February 2020 |date=22 March 2018}}</ref>
@@ -347,11 +350,11 @@ Senators are organized into one of four recognized [[parliamentary group]]s (or 
 |-
 | {{Canadian party colour|CA|ISG|background}} | &nbsp;
 | [[Independent Senators Group]]
-| 40
+| 37
 |-
 | {{Canadian party colour|CA|Canadian Senators Group|background}} | &nbsp;
 | [[Canadian Senators Group]]
-| 18
+| 15
 |-
 | {{Canadian party colour|CA|Progressive Senate Group|background}} | &nbsp;
 | [[Progressive Senate Group]]
@@ -359,15 +362,15 @@ Senators are organized into one of four recognized [[parliamentary group]]s (or 
 |-
 | {{Canadian party colour|CA|Conservative|background}} | &nbsp;
 | [[Conservative Party of Canada#Senate Caucus|Conservative]]
-| 12
+| 13
 |-
 | {{Canadian party colour|CA|Independent|background}} | &nbsp;
 | [[Independent (politician)|Non-affiliated]]{{efn|name=NA|The non-affiliated senators include the Speaker of the Senate and the five members of the Government Representative Office.<ref name="senatorslist">{{cite web |url=https://sencanada.ca/en/senators/ |title=Senators |date=April 11, 2016 |publisher=Senate of Canada |access-date=29 April 2025}}</ref><ref name=gro>{{cite web |url=https://senate-gro.ca/about/ |title=About the Government Representative Office (GRO) |publisher=Government Representative Office |access-date=28 July 2020 |quote=Although the three senators represent the Government to the Senate, they do not sit in a partisan caucus and do not comprise a caucus of their own.}}</ref>}}
-| 8
+| 10
 |-
 | {{Canadian party colour|CA|vacant|background}} | &nbsp;
 | Vacant
-| 10
+| 13
 |-
 | colspan="2"| &nbsp;'''Total'''
 | '''105'''
@@ -454,7 +457,7 @@ In conformity with the British model, the Senate is not permitted to originate b
 
 The Senate tends to be less partisan and confrontational than the Commons and is more likely to come to a consensus on issues. It also often has more opportunity to study proposed bills in detail either as a whole or in committees. This careful review process is why the Senate is still today called the chamber of "sober second thought", though the term has a slightly different meaning from what it did when used by John A. Macdonald. The format of the Senate allows it to make many small improvements to legislation before its final reading.{{Citation needed|date=March 2022}}
 
-The Senate, at times, is more active at reviewing, amending, and even rejecting legislation. In the first 60 years following Confederation, approximately 180 bills were passed by the House of Commons and sent to the Senate that subsequently did not receive Royal Assent, either because they were rejected by the Senate or were passed by the Senate with amendments that were not accepted by the Commons. In contrast, fewer than one-quarter of that number of bills were lost for similar reasons in the sixty-year period from 1928 to 1987.<ref name=senfocus>{{cite news | title=THE CANADIAN SENATE IN FOCUS 1867–2001 | date=May 2001 | publisher=The Senate of Canada | url =http://www.parl.gc.ca/information/about/process/senate/legisfocus/focus-e.htm | access-date =August 4, 2007 }}</ref>{{Failed verification|date=October 2018}} The late 1980s and early 1990s was a period of contention. During this period, the Senate opposed legislation on issues such as the [[Canada-U.S. Free Trade Agreement|1988 free trade bill]] with the US (forcing the [[1988 Canadian federal election|Canadian federal election of 1988]]) and the [[Goods and Services Tax (Canada)|Goods and Services Tax]].<ref>{{cite web |url=http://www.fraserinstitute.ca/shared/readmore.asp?snav=pb&id=691 |title=Challenges in Senate Reform: Conflicts of Interest, Unintended Consequences, New Possibilities |access-date=August 4, 2007 |last=Gibson |first=Gordon |date=September 2004 |work=Public Policy Sources |publisher=Fraser Institute |url-status=dead |archive-url=https://web.archive.org/web/20070609064258/http://www.fraserinstitute.ca/shared/readmore.asp?snav=pb&id=691 |archive-date=June 9, 2007  }}</ref> In the 1990s, the Senate rejected four pieces of legislation: a bill passed by the Commons restricting [[Abortion in Canada|abortion]] (C-43),<ref>{{cite news |url=https://www.thestar.com/news/canada/2013/11/17/mulroneyera_cabinet_documents_reveal_struggle_to_replace_abortion_law_thrown_out_by_court.html |title=Mulroney-era cabinet documents reveal struggle to replace abortion law thrown out by court | work=Toronto Star}}</ref> a proposal to streamline federal agencies (C-93), a bill to redevelop the [[Toronto Pearson International Airport|Lester B. Pearson Airport]] (C-28), and a bill on profiting from authorship as it relates to crime (C-220). From 2000 to 2013, the Senate rejected 75 bills in total.<ref>{{cite web|url=http://www.parl.gc.ca/Parlinfo/compilations/houseofcommons/legislation/billsbyresults.aspx?Parliament=&BillResult=03d93c58-f843-49b3-9653-84275c23f3fb|title=House of Commons bills sent to the Senate that did not receive Royal Assent|date=November 16, 2010|publisher=parl.gc.ca|archive-url=https://web.archive.org/web/20150420151815/http://www.parl.gc.ca/Parlinfo/compilations/houseofcommons/legislation/billsbyresults.aspx?Parliament=&BillResult=03d93c58-f843-49b3-9653-84275c23f3fb|archive-date=April 20, 2015|url-status=dead|access-date=April 7, 2014|df=mdy-all}}</ref>{{Failed verification|date=October 2018}}
+The Senate, at times, is more active at reviewing, amending, and even rejecting legislation. In the first 60 years following Confederation, approximately 180 bills were passed by the House of Commons and sent to the Senate that subsequently did not receive Royal Assent, either because they were rejected by the Senate or were passed by the Senate with amendments that were not accepted by the Commons. In contrast, fewer than one-quarter of that number of bills were lost for similar reasons in the sixty-year period from 1928 to 1987.<ref name=senfocus>{{cite news | title=THE CANADIAN SENATE IN FOCUS 1867–2001 | date=May 2001 | publisher=The Senate of Canada | url =http://www.parl.gc.ca/information/about/process/senate/legisfocus/focus-e.htm | access-date =August 4, 2007 }}</ref>{{Failed verification|date=October 2018}} The late 1980s and early 1990s was a period of contention. During this period, the Senate opposed legislation on issues such as the [[Canada-U.S. Free Trade Agreement|1988 free trade bill]] with the US (forcing the [[1988 Canadian federal election|Canadian federal election of 1988]]) and the [[Goods and Services Tax (Canada)|Goods and Services Tax]].<ref>{{cite web |url=http://www.fraserinstitute.ca/shared/readmore.asp?snav=pb&id=691 |title=Challenges in Senate Reform: Conflicts of Interest, Unintended Consequences, New Possibilities |access-date=August 4, 2007 |last=Gibson |first=Gordon |date=September 2004 |work=Public Policy Sources |publisher=Fraser Institute |url-status=dead |archive-url=https://web.archive.org/web/20070609064258/http://www.fraserinstitute.ca/shared/readmore.asp?snav=pb&id=691 |archive-date=June 9, 2007  }}</ref> In the 1990s, the Senate rejected four pieces of legislation: a bill passed by the Commons restricting [[Abortion in Canada|abortion]] (C-43),<ref>{{cite news |url=https://www.thestar.com/news/canada/mulroney-era-cabinet-documents-reveal-struggle-to-replace-abortion-law-thrown-out-by-court/article_de77ec09-7c2e-51fc-a28f-672c3335326f.html |title=Mulroney-era cabinet documents reveal struggle to replace abortion law thrown out by court |archive-date=2013-11-21 |archive-url=https://web.archive.org/web/20131121012144/http://www.thestar.com/news/canada/2013/11/17/mulroneyera_cabinet_documents_reveal_struggle_to_replace_abortion_law_thrown_out_by_court.html |url-access=subscription |url-status=live | work=Toronto Star}}</ref> a proposal to streamline federal agencies (C-93), a bill to redevelop the [[Toronto Pearson International Airport|Lester B. Pearson Airport]] (C-28), and a bill on profiting from authorship as it relates to crime (C-220). From 2000 to 2013, the Senate rejected 75 bills in total.<ref>{{cite web|url=http://www.parl.gc.ca/Parlinfo/compilations/houseofcommons/legislation/billsbyresults.aspx?Parliament=&BillResult=03d93c58-f843-49b3-9653-84275c23f3fb|title=House of Commons bills sent to the Senate that did not receive Royal Assent|date=November 16, 2010|publisher=parl.gc.ca|archive-url=https://web.archive.org/web/20150420151815/http://www.parl.gc.ca/Parlinfo/compilations/houseofcommons/legislation/billsbyresults.aspx?Parliament=&BillResult=03d93c58-f843-49b3-9653-84275c23f3fb|archive-date=April 20, 2015|url-status=dead|access-date=April 7, 2014|df=mdy-all}}</ref>{{Failed verification|date=October 2018}}
 
 In December 2010, the Senate rejected [[Climate Change Accountability Act (Bill C-311)|Bill C-311]], involving [[greenhouse gas]] regulation that would have committed Canada to a 25 per cent reduction in emissions by 2020 and an 80 per cent reduction by 2050.<ref>{{cite web |url=http://www.davidsuzuki.org/blogs/panther-lounge/2010/11/senate-vote-to-kill-climate-act-disrespects-canadians-and-democracy/ |title=Senate vote to kill Climate Act disrespects Canadians and democracy |publisher=davidsuzuki.org |date=October 19, 2010 |access-date=May 9, 2011 |url-status=dead |archive-url=https://web.archive.org/web/20110503164126/http://www.davidsuzuki.org/blogs/panther-lounge/2010/11/senate-vote-to-kill-climate-act-disrespects-canadians-and-democracy/ |archive-date=May 3, 2011  }}</ref> The bill was passed by all the parties except the Conservatives in the House of Commons and was rejected by the majority Conservatives in the Senate on a vote of 43 to 32.<ref>{{cite web|url=https://sencanada.ca/en/Content/Sen/chamber/403/debates/065db_2010-11-16-e#43 |title=Debates of the Senate, November 16, 2010 |website=Senate of Canada}}</ref>
 

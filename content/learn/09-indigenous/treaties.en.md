@@ -83,8 +83,8 @@ constitutionally protected.
 | [Nunavut Land Claims Agreement](term:nunavut-agreement) | 1993 | The largest land claim settlement in Canada's history. It led to the creation of the territory of [Nunavut](/provinces/nunavut) in 1999. |
 | [Nisga'a Final Agreement](term:nisgaa-final-agreement) | 2000 (in effect) | The first modern treaty in BC, and a direct result of the Nisga'a's decades-long effort that included *Calder* |
 
-> **As of 2026:** Canada describes itself as implementing roughly two dozen modern
-> treaties (CIRNAC lists {{modern-treaties.count}}), and more are being negotiated.
+> **As of 2026:** Canada describes itself as implementing {{modern-treaties.count}} modern
+> treaties, and more are being negotiated.
 
 ### Unceded territory
 

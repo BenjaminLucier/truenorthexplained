@@ -277,7 +277,20 @@ Of the four major party leaders, only Trudeau would remain in place for the foll
 ==Results by province==
 {| class="wikitable"
 |- style="background:#e9e9e9;"
-! align="center" colspan="3"|Party name
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 1974.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 1972 & 1974.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 1974.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 1974.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 1974.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 1974.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 1974.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 1974 & 1979.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 1972 & 1974.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland Parliament 1974.svg|frameless|upright=0.2]]
+! colspan="2"| [[File:Canada the territories Parliament 1972 & 1974.svg|frameless|upright=0.2]]
+! [[File:1974 Canadian parliament.svg|frameless|upright=0.2]]
+|-
 ! align="center"|[[British Columbia|BC]]
 ! align="center"|[[Alberta|AB]]
 ! align="center"|[[Saskatchewan|SK]]

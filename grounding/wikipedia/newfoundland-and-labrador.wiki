@@ -11,17 +11,17 @@
 | image_shield        = Coat of arms of Newfoundland and Labrador.svg
 | motto               = {{nowrap|{{native name|la|Quaerite prime regnum Dei}}<br />"Seek ye first the kingdom of God" ([[Gospel of Matthew|Matthew]] 6:33)}}
 | image_map           = Newfoundland and Labrador in Canada 2.svg
-| Label_map           = yes
+| label_map           = yes
 | coordinates         = {{Coord|53|13|48|N|59|59|57|W|type:adm1st_scale:30000000_region:CA-NL|notes=<ref>{{Cite cgndb|ACPVY|Newfoundland and Labrador}}</ref>|display=inline,title}}
 | official_lang       = English (''[[de facto]]'')<ref>{{cite web | title = The Legal Context of Canada's Official Languages | publisher = University of Ottawa | url = https://slmc.uottawa.ca/?q=english_french_legal | access-date = March 7, 2019 | archive-url = https://web.archive.org/web/20161221032458/https://slmc.uottawa.ca/?q=english_french_legal | archive-date = December 21, 2016 | url-status = dead | df = mdy-all }}</ref>
 | capital             = [[St. John's, Newfoundland and Labrador|St. John's]]
 | largest_city        = [[St. John's, Newfoundland and Labrador|St. John's]]
 | largest_metro       = [[St. John's metropolitan area|Greater St. John's]]
 | government_type     = Parliamentary [[constitutional monarchy]]
-| ViceroyType         = [[Lieutenant Governor of Newfoundland and Labrador|Lieutenant governor]]
-| Viceroy             = [[Joan Marie Aylward]]
-| Premier             = [[Tony Wakeham]]
-| Legislature         = Newfoundland and Labrador House of Assembly
+| viceroy_type         = [[Lieutenant Governor of Newfoundland and Labrador|Lieutenant Governor]]
+| viceroy             = [[Joan Marie Aylward]]
+| premier             = [[Tony Wakeham]]
+| legislature         = Newfoundland and Labrador House of Assembly
 | area_rank           = 10th
 | area_total_km2      = 405212
 | area_land_km2       = 373872
@@ -31,39 +31,39 @@
 | population_total    = 510550<!--2021 StatCan federal census population only per [[WP:CANPOP]]. Do not update until 2026 census population released. Use "Population_est" below for latest StatCan quarterly estimate.-->
 | population_ref      = <ref name=StatCan2021>{{cite web |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101 |title=Population and dwelling counts: Canada, provinces and territories |publisher=[[Statistics Canada]] |date=February 9, 2022 |access-date=February 9, 2022 |url-status=live |archive-date=February 9, 2022 |archive-url=https://web.archive.org/web/20220209134802/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101 }}</ref>
 | population_as_of    = [[2021 Canadian census|2021]]
-| population_est      = 552462<!-- Latest StatCan quarterly estimate only. -->
-| pop_est_as_of       = Q3 2026
+| population_est      = 553156<!-- Latest StatCan quarterly estimate only. -->
+| pop_est_as_of       = Q4 2026
 | pop_est_ref         = <ref name="popest"/>
-| GDP_year            = 2011
-| GDP_total           = {{CAD}}33.624&nbsp;billion<ref name=GDP2011>{{cite web |url=http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |title=Gross domestic product, expenditure-based, by province and territory (2011) |publisher=Statistics Canada |date=November 19, 2013 |access-date=September 26, 2013 |archive-date=September 19, 2012 |archive-url=https://web.archive.org/web/20120919211233/http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |url-status=live }}</ref>
-| GDP_rank            = 8th
-| GDP_per_capita      = {{CAD}}65,556
-| GDP_per_capita_rank = 5th
-| Former              = Dominion of Newfoundland
-| AdmittanceOrder     = 12th
-| AdmittanceDate      = March 31, 1949
-| HouseSeats          = 7
-| SenateSeats         = 6
+| gdp_year            = 2011
+| gdp_total           = {{CAD}}33.624&nbsp;billion<ref name=GDP2011>{{cite web |url=http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |title=Gross domestic product, expenditure-based, by province and territory (2011) |publisher=Statistics Canada |date=November 19, 2013 |access-date=September 26, 2013 |archive-date=September 19, 2012 |archive-url=https://web.archive.org/web/20120919211233/http://www.statcan.gc.ca/tables-tableaux/sum-som/l01/cst01/econ15-eng.htm |url-status=live }}</ref>
+| gdp_rank            = 8th
+| gdp_per_capita      = {{CAD}}65,556
+| gdp_per_capita_rank = 5th
+| former              = Dominion of Newfoundland
+| admittance_order     = 12th
+| admittance_date      = March 31, 1949
+| house_seats          = 7
+| senate_seats         = 6
 | time_zone1_location = Newfoundland
 | time_zone1          = [[Newfoundland Time Zone|NST]]
 | utc_offset1         = -03:30
-| time_zone1_DST      = [[Newfoundland Time Zone|NDT]]
-| utc_offset1_DST     = -02:30
+| time_zone1_dst      = [[Newfoundland Time Zone|NDT]]
+| utc_offset1_dst     = -02:30
 | time_zone2_location = Labrador ([[Black Tickle]] and North)
 | time_zone2          = [[Atlantic Time Zone|AST]]
 | utc_offset2         = -04:00
-| time_zone2_DST      = [[Atlantic Time Zone|ADT]]
-| utc_offset2_DST     = -03:00
-| PostalAbbreviation  = NL (formerly NF)
-| PostalCodePrefix    = [[List of A Postal Codes of Canada|A]]
+| time_zone2_dst      = [[Atlantic Time Zone|ADT]]
+| utc_offset2_dst     = -03:00
+| postal_abbreviation  = NL (formerly NF)
+| postal_code_prefix    = [[List of A Postal Codes of Canada|A]]
 | iso_code            = CA-NL
 | website             = {{URL|https://www.gov.nl.ca/|gov.nl.ca}}
 | flower              = [[Sarracenia purpurea|Pitcher plant]]
 | tree                = [[Black spruce]]
 | bird                = [[Atlantic puffin]]
-| HDI_year            = 2023
-| HDI                 = 0.929<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=24 May 2026}}</ref>—<span style="color:#090">Very high</span>
-| HDI_rank            = [[List of Canadian provinces and territories by Human Development Index|7th]]
+| hdi_year            = 2023
+| hdi                 = 0.929<ref>{{cite report | last=Shariati | first=Alisaleh | date=October 2025 | title=The Human Development Index in Canada: Ranking the Provinces and Territories Internationally | url=https://www.csls.ca/reports/csls2025-03.pdf#page=36 | page=35 | publisher=Centre for the Study of Living Standards | work=Centre for the Study of Living Standards Research Report 2025-03 | access-date=24 May 2026}}</ref>—<span style="color:#090">Very high</span>
+| hdi_rank            = [[List of Canadian provinces and territories by Human Development Index|7th]]
 }}
 
 '''Newfoundland and Labrador'''{{efn|{{IPAc-en|ˈ|nj|uː|f|ən|(|d|)|l|æ|n|d|...|'|l|æ|b|r|ə|d|ɔːr}} {{respelling|NEW|fən(d)|land|,_..._|LAB|rə|dor}}, {{IPAc-en|local|ˌ|n|uː|f|ən|ˈ|l|æ|n|d|...}} {{respelling|NEW|fən|LAND|_...}}; {{langx|fr|Terre-Neuve-et-Labrador}} {{IPA|fr|tɛʁ nœv e labʁadɔʁ|}}, {{Literal translation|New Land and Labrador}}; frequently abbreviated as '''NL'''}} is the easternmost [[provinces and territories of Canada|province of Canada]], in the country's [[Atlantic Canada|Atlantic region]]. It comprises the island of [[Newfoundland (island)|Newfoundland]] and the continental region of [[Labrador]], with an area of {{cvt|405,212|km2}} and a population of 552,462 in {{As of|2026|bare=Yes}}.<ref name="popest">{{Cite web |date=September 24, 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |access-date=September 26, 2026 |publisher=[[Statistics Canada]] |archive-url=https://web.archive.org/web/20260926001804/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |archive-date=September 26, 2026 |url-status=live}}</ref> Newfoundland with its neighbouring islands has 94% of the province's population, with more than half in the [[Avalon Peninsula]]. Labrador has a land border with the province of [[Quebec]] and a short border with [[Nunavut]] on [[Killiniq Island]]. The French [[overseas collectivity]] of [[Saint Pierre and Miquelon]] lies about {{cvt|20|km}} west of the [[Burin Peninsula]].
@@ -632,9 +632,9 @@ According to the [[2021 Canadian census|2021 census]], religious groups in Newfo
 
 The largest single religious denomination by number of adherents according to the [[Canada 2011 Census|2011 National Household Survey]] was the [[Catholic Church|Roman Catholic Church]], at 35.8% of the province's population (181,590 members). The major Protestant denominations made up 57.3% of the population, with the largest groups being the [[Anglican Church of Canada]] at 25.1% of the total population (127,255 members), the [[United Church of Canada]] at 15.5% (78,380 members), and the [[Pentecostalism|Pentecostal]] churches at 6.5% (33,195 members), with other Protestant denominations in much smaller numbers. Non-Christians constituted only 6.8% of the population, with the majority of those respondents indicating "no religious affiliation" (6.2% of the population).<ref name="NHS Profile, Newfoundland and Labrador, 2011">{{cite web|url=http://www12.statcan.gc.ca/nhs-enm/2011/dp-pd/prof/details/Page.cfm?Lang=E&Geo1=PR&Code1=10&Data=Count&SearchText=Newfoundland%20and%20Labrador&SearchType=Begins&SearchPR=01&A1=All&B1=All&GeoLevel=PR&GeoCode=10|title=NHS Profile, Newfoundland and Labrador, 2011|publisher=Statistics Canada|access-date=November 12, 2014|archive-date=December 4, 2014|archive-url=https://web.archive.org/web/20141204235149/http://www12.statcan.gc.ca/nhs-enm/2011/dp-pd/prof/details/Page.cfm?Lang=E&Geo1=PR&Code1=10&Data=Count&SearchText=Newfoundland%20and%20Labrador&SearchType=Begins&SearchPR=01&A1=All&B1=All&GeoLevel=PR&GeoCode=10|url-status=live}}</ref>
 
-The [[Orange Order in Canada|Orange Order]] is a Protestant [[fraternity]], the lodge in Newfoundland is known as the [[Orange Order|Loyal Orange Lodge]]. The [[Heritage Foundation of Newfoundland and Labrador]] designated the Loyal Orange Association's Hall in [[Bonavista, Newfoundland and Labrador|Bonavista]], built in 1907, a Heritage Structure in May 1997.<ref>{{Cite web |title=Heritage Foundation of Newfoundland & Labrador Loyal Orange Lodge LOL #4 Municipal Heritage Site |url=https://heritagenl.ca/heritage-property/loyal-orange-lodge-lol-4-municipal-heritage-site/ |access-date=2025-09-12 |website=heritagenl.ca}}</ref><ref>{{CRHP|5938|Society of United Fishermen SUF Lodge #9 Municipal Heritage Building|18 June 2026}}</ref><ref>{{Cite journal |last=Jones |first=Loyal |date=September 1997 |title=The Brightest and Best |url=https://doi.org/10.1353/aph.1997.0105 |journal=Appalachian Heritage |volume=25 |issue=4 |pages=45–46 |doi=10.1353/aph.1997.0105 |issn=1940-5081|url-access=subscription }}</ref> The lodge serves as a central hub for social life, particularly in rural outport communities.<ref>{{Cite book |last=Guigné |first=Anna Kearney |url=https://doi.org/10.2307/j.ctt1ws7x2v |title=The Forgotten Songs of the Newfoundland Outports |date=2016-12-12 |publisher=University of Ottawa Press |isbn=978-0-7766-2385-6}}</ref> Members gather for [[meeting]]s, [[dance]]s, and [[social event]]s.<ref>{{Citation |title=Canada |date=2007-01-31 |work=Canadian Insurance Claims Directory 2007 |pages=1–2 |url=https://doi.org/10.3138/9781442684133-004 |access-date=2025-09-12 |place=Toronto |publisher=University of Toronto Press}}</ref> The [[The Twelfth|Twelfth of July]], also known as Orangemen's Day, is a provincial [[public holiday]] in Newfoundland and Labrador, and [[school]]s and most businesses are closed.<ref>{{Cite web |title=Orangemen's Day 2025 in Canada |url=https://www.timeanddate.com/holidays/canada/orangemen-day |access-date=2025-09-12 |website=www.timeanddate.com |language=en}}</ref><ref>{{Citation |title=Newfoundland Orange |date=2023-05-11 |url=https://www.ulster.ac.uk/conference/festival-of-phd-research |access-date=2025-09-12 |archive-date=May 21, 2025 |archive-url=https://web.archive.org/web/20250521115615/https://www.ulster.ac.uk/conference/festival-of-phd-research |url-status=dead }}</ref>
+The [[Orange Order in Canada|Orange Order]] is a Protestant [[fraternity]], the lodges in Newfoundland are governed by the Provincial Grand Orange Lodge of Newfoundland & Labrador. The [[Heritage Foundation of Newfoundland and Labrador]] designated the Loyal Orange Association's Hall in [[Bonavista, Newfoundland and Labrador|Bonavista]], built in 1907, a Heritage Structure in May 1997.<ref>{{Cite web |title=Heritage Foundation of Newfoundland & Labrador Loyal Orange Lodge LOL #4 Municipal Heritage Site |url=https://heritagenl.ca/heritage-property/loyal-orange-lodge-lol-4-municipal-heritage-site/ |access-date=2025-09-12 |website=heritagenl.ca}}</ref><ref>{{CRHP|5938|Society of United Fishermen SUF Lodge #9 Municipal Heritage Building|18 June 2026}}</ref><ref>{{Cite journal |last=Jones |first=Loyal |date=September 1997 |title=The Brightest and Best |url=https://doi.org/10.1353/aph.1997.0105 |journal=Appalachian Heritage |volume=25 |issue=4 |pages=45–46 |doi=10.1353/aph.1997.0105 |issn=1940-5081|url-access=subscription }}</ref> The lodge serves as a central hub for social life, particularly in rural outport communities.<ref>{{Cite book |last=Guigné |first=Anna Kearney |url=https://doi.org/10.2307/j.ctt1ws7x2v |title=The Forgotten Songs of the Newfoundland Outports |date=2016-12-12 |publisher=University of Ottawa Press |isbn=978-0-7766-2385-6}}</ref> Members gather for [[meeting]]s, [[dance]]s, and [[social event]]s.<ref>{{Citation |title=Canada |date=2007-01-31 |work=Canadian Insurance Claims Directory 2007 |pages=1–2 |url=https://doi.org/10.3138/9781442684133-004 |access-date=2025-09-12 |place=Toronto |publisher=University of Toronto Press}}</ref> The [[The Twelfth|Twelfth of July]], also known as Orangemen's Day, is a provincial [[public holiday]] in Newfoundland and Labrador, and [[school]]s and most businesses are closed.<ref>{{Cite web |title=Orangemen's Day 2025 in Canada |url=https://www.timeanddate.com/holidays/canada/orangemen-day |access-date=2025-09-12 |website=www.timeanddate.com |language=en}}</ref><ref>{{Citation |title=Newfoundland Orange |date=2023-05-11 |url=https://www.ulster.ac.uk/conference/festival-of-phd-research |access-date=2025-09-12 |archive-date=May 21, 2025 |archive-url=https://web.archive.org/web/20250521115615/https://www.ulster.ac.uk/conference/festival-of-phd-research |url-status=dead }}</ref>
 
-The [[Royal Black Institution]], closely linked with the Orange Order, has particularly strong preceptories in Newfoundland, with 73 preceptories.<ref>{{Cite web |title=Ulster-Scots & Irish Unionist Resource - Locations of The Royal Black Institution |url=https://www.ulster-scots.co.uk/docs/orange/rbilocations.htm |access-date=2026-01-09 |website=www.ulster-scots.co.uk}}</ref> They base their scripture and values on the [[Protestant Reformation]]. The governing body for the province is the Grand Black Chapter of Newfoundland, overseeing the local Preceptories.<ref>{{Cite web |title=IMPERIAL GRAND BLACK CHAPTER OF THE BRITISH COMMONWEALTH |url=https://www.orange-pages.tk/imperial1.htm |access-date=2026-01-09 |website=www.orange-pages.tk |archive-date=December 31, 2025 |archive-url=https://web.archive.org/web/20251231181336/https://www.orange-pages.tk/imperial1.htm |url-status=dead }}</ref> The Institution was introduced to Newfoundland in the mid-19th century, following the rapid expansion of the Orange Order across the colony. Unlike the Orange Order, which often took a prominent role in the political and sectarian debates of 19th-century Newfoundland, the Royal Black Institution historically positioned itself as a more contemplative and religious body, founded by the [[Church of Ireland]].<ref>{{Citation |chapter=‘TRADITION’, CONTROL AND RESISTANCE |date=2015-11-30 |title=Orange Parades |pages=155–172 |chapter-url=https://doi.org/10.2307/j.ctt18fs351.15 |access-date=2026-01-09 |publisher=Pluto Books |isbn=978-1-8496-4046-6}}</ref><ref>{{Cite journal |last=Brennan |first=Rory |last2=Haddick-Flynn |first2=Kevin |last3=Doherty |first3=Gabriel |last4=Keogh |first4=Dermot |last5=Kiely |first5=Benedict |last6=Augusteijn |first6=Joost |date=2004 |title=Books as Gravestones |url=https://doi.org/10.2307/20632738 |journal=Books Ireland |issue=269 |pages=185 |doi=10.2307/20632738 |issn=0376-6039|url-access=subscription }}</ref>
+The [[Royal Black Institution]], closely linked with the Orange Order, has particularly strong preceptories in Newfoundland, with 73 preceptories.<ref>{{Cite web |title=Ulster-Scots & Irish Unionist Resource - Locations of The Royal Black Institution |url=https://www.ulster-scots.co.uk/docs/orange/rbilocations.htm |access-date=2026-01-09 |website=www.ulster-scots.co.uk}}</ref> They base their scripture and values on the [[Protestant Reformation]]. The governing body for the province is the Grand Black Chapter of Newfoundland, overseeing the local Preceptories.<ref>{{Cite web |title=IMPERIAL GRAND BLACK CHAPTER OF THE BRITISH COMMONWEALTH |url=https://www.orange-pages.tk/imperial1.htm |access-date=2026-01-09 |website=www.orange-pages.tk |archive-date=December 31, 2025 |archive-url=https://web.archive.org/web/20251231181336/https://www.orange-pages.tk/imperial1.htm |url-status=dead }}</ref> The Institution was introduced to Newfoundland in the mid-19th century, following the rapid expansion of the Orange Order across the colony. Unlike the Orange Order, which often took a prominent role in the political and sectarian debates of 19th-century Newfoundland, the Royal Black Institution historically positioned itself as a more contemplative and religious body.<ref>{{Citation |chapter=‘TRADITION’, CONTROL AND RESISTANCE |date=2015-11-30 |title=Orange Parades |pages=155–172 |chapter-url=https://doi.org/10.2307/j.ctt18fs351.15 |access-date=2026-01-09 |publisher=Pluto Books |isbn=978-1-8496-4046-6}}</ref><ref>{{Cite journal |last=Brennan |first=Rory |last2=Haddick-Flynn |first2=Kevin |last3=Doherty |first3=Gabriel |last4=Keogh |first4=Dermot |last5=Kiely |first5=Benedict |last6=Augusteijn |first6=Joost |date=2004 |title=Books as Gravestones |url=https://doi.org/10.2307/20632738 |journal=Books Ireland |issue=269 |pages=185 |doi=10.2307/20632738 |issn=0376-6039|url-access=subscription }}</ref>
 
 ==Economy==
 [[File:Lobsters from Salvage, Newfoundland.jpg|thumb|Fishing boats and [[lobster trap]]s in [[Salvage, Newfoundland]]]]
@@ -881,4 +881,3 @@ The [[Newfoundland Railway]] operated on the island of [[Newfoundland (island)|N
 [[Category:Atlantic Canada]]
 [[Category:Former Norwegian colonies]]
 [[Category:Provinces and territories of Canada]]
-[[Category:States and territories established in 1949]]

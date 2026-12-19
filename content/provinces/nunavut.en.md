@@ -139,14 +139,14 @@ See [Municipalities](/learn/federalism/municipalities).
 - [Members of the Legislative Assembly](https://www.assembly.nu.ca/members/mla)
 - [Consensus government](https://www.premier.gov.nu.ca/sites/default/files/public/Files/About_Nunavut/consensus_government.pdf) (Office of the Premier, Government of Nunavut)
 - [Nunavut Act (S.C. 1993, c. 28)](https://laws-lois.justice.gc.ca/eng/acts/N-28.6/page-1.html): s. 5 (Commissioner appointed by the Governor in Council), s. 6 (written instructions), ss. 12–13 (the Legislature)
-- [Nunavut devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352471770723) (Crown-Indigenous Relations and Northern Affairs Canada)
-- [Nunavut Lands and Resources Devolution Agreement](https://www.rcaanc-cirnac.gc.ca/eng/1702495657169)
+- [Nunavut devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352471770723/1537900871295) (Crown-Indigenous Relations and Northern Affairs Canada)
+- [Nunavut Lands and Resources Devolution Agreement](https://www.rcaanc-cirnac.gc.ca/eng/1702495657169/1702495761711)
 - [Nunavut Tunngavik Incorporated](https://www.tunngavik.com/)
 - [Nunavut Courts](https://www.nunavutcourts.ca/): Court of Appeal judges from the Nunavut Court of Justice and the courts of Alberta, the NWT and Yukon
 - [Indigenous population continues to grow](https://www150.statcan.gc.ca/n1/daily-quotidien/220921/dq220921a-eng.htm) (Statistics Canada, The Daily, September 21, 2022): 30,865 Inuit living in Nunavut, of a [2021 population of 36,858](https://www150.statcan.gc.ca/n1/daily-quotidien/220209/dq220209a-eng.htm)
 - [Office of the Languages Commissioner: history](https://www.langcom.nu.ca/about/olc-history): Official Languages Act adopted June 4, 2008; Inuit Language Protection Act adopted September 17, 2008
 - [Inuktut Protection Act, official consolidation](https://www.nunavutlegislation.ca/en/consolidated-law/inuktut-protection-act-official-consolidation) and [Official Languages Act, official consolidation](https://www.nunavutlegislation.ca/en/consolidated-law/official-languages-act-official-consolidation) (Nunavut Legislation)
-- [Nunavut communities](https://www.nunavut.ca/nunavut-communities) (Nunavut Planning Commission): 25 municipalities
+- [Nunavut communities](https://www.nunavut.ca/en/nunavut-communities) (Nunavut Planning Commission): 25 municipalities
 - [Land and freshwater area, by province and territory](https://www150.statcan.gc.ca/n1/pub/11-402-x/2012000/chap/geo/tbl/tbl06-eng.htm) (Statistics Canada): Nunavut is 21.0% of Canada's area
 - [The judicial structure](https://www.justice.gc.ca/eng/csj-sjc/just/07.html) (Department of Justice): the Nunavut Court of Justice as a single-level trial court
 - [Nunavut](https://en.wikipedia.org/wiki/Nunavut) (Wikipedia, as of November 2026): few or no roads or rail links to the region

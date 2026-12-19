@@ -424,7 +424,20 @@ The [[Revolutionary Workers League/Ligue Ouvrière Révolutionnaire|Revolutionar
 ==Results by province==
 
 {| class="wikitable"
-! align="center" colspan="3"|Party name
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 1979 & 1980 & 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland Parliament 1984.svg|frameless|upright=0.2]]
+! colspan="2"| [[File:Canada the territories Parliament 1984.svg|frameless|upright=0.2]]
+! [[File:1984 Canadian parliament.svg|frameless|upright=0.2]]
+|-
 ! align="center"|[[British Columbia|BC]]
 ! align="center"|[[Alberta|AB]]
 ! align="center"|[[Saskatchewan|SK]]

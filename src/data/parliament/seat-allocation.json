@@ -3,7 +3,7 @@
   "source": "Elections Canada, Federal electoral districts redistribution 2022: allocation of seats in the House of Commons",
   "url": "https://www.redecoupage-redistribution-2022.ca/red/allo/index_e.aspx",
   "licence": "Open Government Licence – Canada (https://open.canada.ca/en/open-government-licence-canada)",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "notes": "Seats per province used from the 2025 general election. Population is Statistics Canada's July 1, 2021 estimate, as used by the Chief Electoral Officer. initial = population ÷ electoral quotient, rounded up. Then the senatorial clause (no province has fewer MPs than senators, Constitution Act, 1867, s. 51A), the grandfather clause (no province has fewer seats than in the 43rd Parliament, as amended in 2022) and the representation rule. Each territory has one seat."
  },
  "quotient": 121891,

@@ -14,17 +14,17 @@
 | motto               = {{langx|la|Gloriosus et Liber}}<br/>''"Glorious and free"''
 | image_map           = Manitoba in Canada 2.svg
 | map_alt             = Map showing Manitoba's location in the centre of Southern Canada
-| Label_map           = yes
+| label_map           = yes
 | coordinates         = {{Coord|55|N|97|W|type:adm1st_scale:30000000_region:CA-MB|notes=<ref>{{Cite cgndb|GBGYI|Manitoba}}</ref>|display=inline,title}}
 | capital             = [[Winnipeg]]
 | largest_city        = [[Winnipeg]]
 | largest_metro       = [[Winnipeg Metropolitan Region]]
 | official_lang       = [[English language|English]]<ref>{{cite web | title = The legal context of Canada's official languages | publisher = University of Ottawa | url = https://slmc.uottawa.ca/?q=english_french_legal | accessdate = 7 March 2019 | archiveurl = https://web.archive.org/web/20171010214715/https://slmc.uottawa.ca/?q=english_french_legal | archivedate = 10 October 2017 | url-status = dead }}</ref>
 | government_type     = Parliamentary [[constitutional monarchy]]
-| Viceroy             = [[Anita Neville]]
-| ViceroyType         = [[Lieutenant Governor of Manitoba|Lieutenant Governor]]
-| Premier             = [[Wab Kinew]]
-| Legislature         = Legislative Assembly of Manitoba
+| viceroy             = [[Anita Neville]]
+| viceroy_type         = [[Lieutenant Governor of Manitoba|Lieutenant Governor]]
+| premier             = [[Wab Kinew]]
+| legislature         = Legislative Assembly of Manitoba
 | area_rank           = 8th
 | area_total_km2      = 647797
 | area_land_km2       = 553556
@@ -34,19 +34,19 @@
 | population_rank     = 5th
 | population_total    = 1342153<ref name=2021census>{{cite web|publisher=Statistics Canada|url=https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&SearchText=Manitoba&DGUIDlist=2021A000246&GENDERlist=1&STATISTIClist=1&HEADERlist=0|title=Data table, Census Profile, 2021 Census of Population – Manitoba| date=9 February 2022 |accessdate=9 February 2022|archivedate=10 February 2022|archiveurl=https://web.archive.org/web/20220210045722/https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/prof/details/page.cfm?Lang=E&SearchText=Manitoba&DGUIDlist=2021A000246&GENDERlist=1&STATISTIClist=1&HEADERlist=0}}</ref>
 | population_as_of    = [[2021 Canadian census|2021]]
-| population_est      = 1517379
+| population_est      = 1519968
 <!-- Latest StatCan quarterly estimate only. -->
-| pop_est_as_of       = Q3 2026
-| pop_est_ref         = <ref>{{Cite web |date=24 September 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |publisher=[[Statistics Canada]] |archive-url=https://web.archive.org/web/20260926001804/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |archive-date=26 September 2026 |url-status=live}}</ref>
-| GDP_year            = 2024
-| GDP_total           = C$96.125&nbsp;billion<ref>{{Cite web|url=https://www150.statcan.gc.ca/t1/tbl1/en/cv.action?pid=3610022101|title=Gross domestic product, expenditure-based, provincial and territorial, annual|publisher=Statistics Canada|date=6 November 2025}}</ref>
-| GDP_rank            = 6th
-| GDP_per_capita      = C$64,421
-| GDP_per_capita_rank = 10th
-| AdmittanceOrder     = 5th, with [[Northwest Territories]]
-| AdmittanceDate      = 15 July 1870<ref>{{cite book |author=Brawn, Dale |title=The Court of Queen's Bench of Manitoba, 1870&ndash;1950: A Biographical History |date=2006 |publisher=University of Toronto Press |isbn=978-0-8020-9225-0 |page=22 |url=https://books.google.com/books?id=QJKthp0H6GAC }}</ref>
-| HouseSeats          = 14
-| SenateSeats         = 6
+| pop_est_as_of       = Q4 2026
+| pop_est_ref         = <ref>{{Cite web |date=16 December 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |publisher=[[Statistics Canada]] |archive-url=https://web.archive.org/web/20260926001804/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901 |archive-date=26 September 2026 |url-status=live}}</ref>
+| gdp_year            = 2024
+| gdp_total           = C$96.125&nbsp;billion<ref>{{Cite web|url=https://www150.statcan.gc.ca/t1/tbl1/en/cv.action?pid=3610022101|title=Gross domestic product, expenditure-based, provincial and territorial, annual|publisher=Statistics Canada|date=6 November 2025}}</ref>
+| gdp_rank            = 6th
+| gdp_per_capita      = C$64,421
+| gdp_per_capita_rank = 10th
+| admittance_order     = 5th, with [[Northwest Territories]]
+| admittance_date      = 15 July 1870<ref>{{cite book |author=Brawn, Dale |title=The Court of Queen's Bench of Manitoba, 1870&ndash;1950: A Biographical History |date=2006 |publisher=University of Toronto Press |isbn=978-0-8020-9225-0 |page=22 |url=https://books.google.com/books?id=QJKthp0H6GAC }}</ref>
+| house_seats          = 14
+| senate_seats         = 6
 | time_zone1          = [[Central Daylight Time]], officially called Manitoba Standard Time
 | utc_offset1         = −05:00
 | website             = {{URL|https://www.gov.mb.ca/|gov.mb.ca}}
@@ -103,7 +103,7 @@ Winnipeg was inundated during the [[1950 Red River Flood]] and had to be partial
 
 In 1990, Prime Minister [[Brian Mulroney]] attempted to pass the [[Meech Lake Accord]], a series of constitutional amendments to persuade [[Quebec]] to endorse the ''[[Canada Act 1982]]''. Unanimous support in the legislature was needed to bypass public consultation. Cree politician [[Elijah Harper]] opposed because he did not believe First Nations had been adequately involved in the Accord's process, and thus the Accord failed.<ref>{{cite book|author=Hawkes, David C; Devine, Marina|title=How Ottawa Spends, 1991–1992: The Politics of Fragmentation|editor=Abele, Frances|publisher=McGill-Queen's University Press|year=1991|pages=33–45|chapter=Meech Lake and Elijah Harper: Native-State Relations in the 1990s|isbn=978-0-8862-9146-4}}</ref>
 
-[[Glen Murray (politician)|Glen Murray]], elected in Winnipeg in 1998, became the first openly [[gay]] mayor of a large North American city.<ref>{{cite news | author= Girard, Daniel | title =Reverse brain drain brings urban expert to U of T | newspaper =[[Toronto Star]] | date =11 July 2007 | url =https://www.thestar.com/news/2007/07/11/reverse_brain_drain_brings_urban_expert_to_u_of_t.html | archivedate =24 March 2021 | archiveurl =https://web.archive.org/web/20210324040108/https://www.thestar.com/news/2007/07/11/reverse_brain_drain_brings_urban_expert_to_u_of_t.html }}</ref> The province was impacted by major flooding in [[2009 Red River flood|2009]] and [[2011 Red River flood|2011]].<ref>{{cite web|url=https://globalnews.ca/news/1438743/the-5-worst-floods-in-canadian-history/|publisher=Global News|date=8 July 2014|author=Mortillaro, Nicole|title=5 of the worst floods in Canadian history|archivedate=11 April 2021|archiveurl=https://web.archive.org/web/20210411063705/https://globalnews.ca/news/1438743/the-5-worst-floods-in-canadian-history/}}</ref> In 2004, Manitoba became the first province in Canada to ban indoor smoking in public places.<ref>{{cite web|title=Manitoba Moves Toward Province-Wide Smoking Ban|url=https://www.cbc.ca/news/canada/manitoba-moves-towards-province-wide-smoking-ban-1.480077|publisher=CBC|date=3 March 2004|archivedate=8 February 2022|archiveurl=https://web.archive.org/web/20220208214059/https://www.cbc.ca/news/canada/manitoba-moves-towards-province-wide-smoking-ban-1.480077}}</ref> In 2013, Manitoba was the second province to introduce accessibility legislation, protecting the rights of persons with disabilities.<ref>{{cite web|url=http://www.aodaalliance.org/strong-effective-aoda/05212015.asp|date=21 May 2015|title=Please support a barrier-free Canada|publisher=AODA Alliance|url-status=dead|archiveurl=https://web.archive.org/web/20160416085143/http://www.aodaalliance.org/strong-effective-aoda/05212015.asp|archivedate=16 April 2016}}</ref>
+[[Glen Murray (politician)|Glen Murray]], elected in Winnipeg in 1998, became the first openly [[gay]] mayor of a large North American city.<ref>{{cite news | author= Girard, Daniel | title =Reverse brain drain brings urban expert to U of T | newspaper =[[Toronto Star]] | date =11 July 2007 | url =https://www.thestar.com/news/reverse-brain-drain-brings-urban-expert-to-u-of-t/article_eb58b4f9-ba2b-5605-a09d-cba7cc7b23e7.html | archive-date =24 March 2021 | url-access= subscription | url-status= live | archive-url =https://web.archive.org/web/20210324040108/https://www.thestar.com/news/2007/07/11/reverse_brain_drain_brings_urban_expert_to_u_of_t.html }}</ref> The province was impacted by major flooding in [[2009 Red River flood|2009]] and [[2011 Red River flood|2011]].<ref>{{cite web|url=https://globalnews.ca/news/1438743/the-5-worst-floods-in-canadian-history/|publisher=Global News|date=8 July 2014|author=Mortillaro, Nicole|title=5 of the worst floods in Canadian history|archivedate=11 April 2021|archiveurl=https://web.archive.org/web/20210411063705/https://globalnews.ca/news/1438743/the-5-worst-floods-in-canadian-history/}}</ref> In 2004, Manitoba became the first province in Canada to ban indoor smoking in public places.<ref>{{cite web|title=Manitoba Moves Toward Province-Wide Smoking Ban|url=https://www.cbc.ca/news/canada/manitoba-moves-towards-province-wide-smoking-ban-1.480077|publisher=CBC|date=3 March 2004|archivedate=8 February 2022|archiveurl=https://web.archive.org/web/20220208214059/https://www.cbc.ca/news/canada/manitoba-moves-towards-province-wide-smoking-ban-1.480077}}</ref> In 2013, Manitoba was the second province to introduce accessibility legislation, protecting the rights of persons with disabilities.<ref>{{cite web|url=http://www.aodaalliance.org/strong-effective-aoda/05212015.asp|date=21 May 2015|title=Please support a barrier-free Canada|publisher=AODA Alliance|url-status=dead|archiveurl=https://web.archive.org/web/20160416085143/http://www.aodaalliance.org/strong-effective-aoda/05212015.asp|archivedate=16 April 2016}}</ref>
 
 == Geography ==
 {{Main|Geography of Manitoba}}
@@ -169,11 +169,9 @@ Two sections of the province are not dominated by forest. The province's northea
 
 Manitoba is especially noted for its northern [[polar bear]] population; [[Churchill, Manitoba|Churchill]] is commonly referred to as the "Polar Bear Capital".<ref>{{cite book|author=Stirling, Ian; Guravich, Dan |title=Polar Bears|publisher=University of Michigan Press|year=1998|page=208|isbn=978-0-4720-8108-0}}</ref> In the waters off the northern coast of the province are numerous marine species, including the [[beluga whale]]. Other populations of animals, including [[moose]], [[white-tailed deer]], [[mule deer]], [[American black bear|black]] and [[grizzly bear|brown bears]], [[coyote]], [[cougar]], [[red fox]], [[Canada lynx]], and [[grey wolf]], are distributed throughout the province, especially in the provincial and national [[List of protected areas of Manitoba|parks]].
 
-There is a large population of [[garter snake|red-sided garter snakes]] near [[Narcisse, Manitoba|Narcisse]]; the overwintering dens there are seasonally home to the world's largest concentration of snakes.<ref>{{cite book|author=LeMaster, MP; Mason, RT|title=Chemical signals in vertebrates|editor=Marchlewska-Koj, Anna; Lepri, John J; Müller-Schwarze, Dietland |publisher=Springer|year=2001|page=370|volume=9|chapter=Annual and seasonal variation in the female sexual attractiveness pheromone of the red-sided garter snake, ''Thamnophis sirtalis parietalis''|isbn=978-0-3064-6682-3}}</ref>
+There is a large population of [[garter snake|red-sided garter snakes]] near [[Narcisse, Manitoba|Narcisse]]; the overwintering dens there are seasonally home to the world's largest concentration of snakes.<ref>{{cite book|author1=LeMaster, MP|author2= Mason, RT|title=Chemical signals in vertebrates|editor=Marchlewska-Koj, Anna; Lepri, John J; Müller-Schwarze, Dietland |publisher=Springer|year=2001|page=370|volume=9|chapter=Annual and seasonal variation in the female sexual attractiveness pheromone of the red-sided garter snake, ''Thamnophis sirtalis parietalis''|isbn=978-0-3064-6682-3}}</ref>
 
-Manitoba's bird diversity is enhanced by its position on two major migration routes, with 391 confirmed identified species; 287 of these nest within the province.<ref>{{cite web |url=http://www.naturemanitoba.ca/sites/default/files/MB_bird_checklist.pdf |author=Manitoba Avian Research Committee |title=Checklist of the Birds of Manitoba |publisher=Nature Manitoba |accessdate=26 July 2016 |url-status=live|archiveurl=https://web.archive.org/web/20160421155557/http://www.naturemanitoba.ca/sites/default/files/MB_bird_checklist.pdf |archivedate=21 April 2016  }}</ref> These include the [[great grey owl]], the province's official bird, and the endangered [[peregrine falcon]].<ref>{{cite book|author=Bezener, Andy; De Smet, Ken D|title=Manitoba birds|publisher=Lone Pine|year=2000|pages=1–10|isbn=978-1-5510-5255-7}}</ref>
-
-Manitoba's lakes host 18 species of game fish, particularly species of [[trout]], [[Pike (fish)|pike]], and [[goldeye]], as well as many smaller fish.<ref>{{cite web|url=http://www.manitoba.ca/waterstewardship/fisheries/recreation/09guide.pdf|title=Angler's Guide 2009|year=2009|publisher=Manitoba Fisheries|page=5|url-status=dead|archiveurl=https://web.archive.org/web/20110720135819/http://www.manitoba.ca/waterstewardship/fisheries/recreation/09guide.pdf|archivedate=20 July 2011}}</ref>
+Manitoba's bird diversity is enhanced by its position on two major migration routes, with 391 confirmed identified species; 287 of these nest within the province.<ref>{{cite web |url=http://www.naturemanitoba.ca/sites/default/files/MB_bird_checklist.pdf |author=Manitoba Avian Research Committee |title=Checklist of the Birds of Manitoba |publisher=Nature Manitoba |accessdate=26 July 2016 |url-status=live|archiveurl=https://web.archive.org/web/20160421155557/http://www.naturemanitoba.ca/sites/default/files/MB_bird_checklist.pdf |archivedate=21 April 2016  }}</ref> These include the [[great grey owl]], the province's official bird, and the endangered [[peregrine falcon]].<ref>{{cite book|author=Bezener, Andy; De Smet, Ken D|title=Manitoba birds|publisher=Lone Pine|year=2000|pages=1–10|isbn=978-1-5510-5255-7}}</ref> Manitoba's lakes and rivers host 93 species of fish.<ref>{{cite book|isbn=9780887559785|title=Freshwater Fishes of Manitoba|author1=Stewart, Kenneth|author2=Watkinson, Douglas|date=2004|publisher=University of Manitoba Press}}</ref>
 
 == Demography ==
 {{Main|Demographics of Manitoba}}
@@ -368,4 +366,3 @@ Although not as prominent as ice hockey and curling, [[long track speed skating]
 [[Category:Provinces and territories of Canada]]
 [[Category:1870 establishments in Canada]]
 [[Category:Canadian Prairies]]
-[[Category:States and territories established in 1870]]

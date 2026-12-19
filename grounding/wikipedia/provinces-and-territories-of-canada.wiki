@@ -36,7 +36,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 ! scope="col" | Capital<ref name="canada1"/>
 ! scope="col" | Largest<ref>{{cite web |url=http://www12.statcan.gc.ca/census-recensement/2011/dp-pd/prof/index.cfm?Lang=E |title=Census Profile |publisher=Statistic Canada |year=2013 |access-date=August 6, 2013 |archive-url=https://web.archive.org/web/20130208074653/http://www12.statcan.gc.ca/census-recensement/2011/dp-pd/prof/index.cfm?Lang=E |archive-date=February 8, 2013 |url-status=live}}</ref>
 ! scope="col" |2021 census<ref name=StatCan2021>{{cite web |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101 |title=Population and dwelling counts: Canada, provinces and territories |publisher=[[Statistics Canada]] |date=October 11, 2022 |access-date=October 11, 2022 |url-status=live |archive-date=February 9, 2022 |archive-url=https://web.archive.org/web/20220209134802/https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000101}}</ref>
-! scope="col" |Q3 2026<br>estimates<ref name="pop">{{Cite web |date=September 24, 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901&cubeTimeFrame.startMonth=10&cubeTimeFrame.startYear=2025&cubeTimeFrame.endMonth=04&cubeTimeFrame.endYear=2026&referencePeriods=20260101%2C20260701 |access-date=September 26, 2026 |publisher=[[Statistics Canada]]}}</ref>
+! scope="col" |Q4 2026<br>estimates<ref name="pop">{{Cite web |date=December 16, 2026 |title=Population estimates, quarterly |url=https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901&cubeTimeFrame.startMonth=10&cubeTimeFrame.startYear=2025&cubeTimeFrame.endMonth=04&cubeTimeFrame.endYear=2026&referencePeriods=20260101%2C20261001 |access-date=December 16, 2026 |publisher=[[Statistics Canada]]}}</ref>
 ! scope="col" | Land
 ! scope="col" | Water
 ! scope="col" | Total
@@ -49,7 +49,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | rowspan="4" |{{dts|July 1, 1867}}
 | [[Canadian English|English]]{{efn|name=english|De facto; French has limited constitutional status.}}
 | {{right|14,223,942}}
-| {{right|16,262,121}}
+| {{right|16,283,081}}
 | {{right|917,741}}
 | {{right|158,654}}
 | {{right|1,076,395}}
@@ -62,7 +62,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | [[Montreal]]
 | [[Quebec French|French]]{{efn|As established under the [[Charter of the French Language]]. English has limited constitutional status in Quebec.}}
 | {{right|8,501,833}}
-| {{right|9,067,114}}
+| {{right|9,071,046}}
 | {{right|1,356,128}}
 | {{right|185,928}}
 | {{right|1,542,056}}
@@ -74,7 +74,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | colspan="2" | [[Halifax, Nova Scotia|Halifax]]{{efn|Nova Scotia dissolved cities in 1996 in favour of [[Administrative divisions of Nova Scotia|regional municipalities]]; its largest regional municipality is therefore substituted.}}
 | English{{efn|name=english}}
 | {{right|969,383}}
-| {{right|1,103,419}}
+| {{right|1,105,798}}
 | {{right|53,338}}
 | {{right|1,946}}
 | {{right|55,284}}
@@ -87,7 +87,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | [[Moncton]]
 | English,<br>[[Acadian French|French]]{{efn|As established under [[Section 16 of the Canadian Charter of Rights and Freedoms]].}}
 | {{right|775,610}}
-| {{right|883,522}}
+| {{right|886,694}}
 | {{right|71,450}}
 | {{right|1,458}}
 | {{right|72,908}}
@@ -100,7 +100,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | {{dts|July 15, 1870}}
 | English{{efn|name=english}}
 | {{right|1,342,153}}
-| {{right|1,517,379}}
+| {{right|1,519,968}}
 | {{right|553,556}}
 | {{right|94,241}}
 | {{right|647,797}}
@@ -114,7 +114,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | {{dts|July 20, 1871}}
 | English{{efn|name=english}}
 | {{right|5,000,879}}
-| {{right|5,710,598}}
+| {{right|5,717,969}}
 | {{right|925,186}}
 | {{right|19,549}}
 | {{right|944,735}}
@@ -127,7 +127,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | {{dts|July 1, 1873}}
 | English{{efn|name=english}}
 | {{right|154,331}}
-| {{right|182,989}}
+| {{right|183,586}}
 | {{right|5,660}}
 | {{right|0}}
 | {{right|5,660}}
@@ -141,7 +141,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | rowspan=2| {{dts|September 1, 1905}}
 | English{{efn|name=abandsk}}
 | {{right|1,132,505}}
-| {{right|1,278,402}}
+| {{right|1,281,014}}
 | {{right|591,670}}
 | {{right|59,366}}
 | {{right|651,036}}
@@ -154,7 +154,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | [[Calgary]]
 | English{{efn|name=abandsk|As established under Languages Acts passed by Alberta and Saskatchewan's respective legislatures in 1988. French has limited constitutional status.}}
 | {{right|4,262,635}}
-| {{right|5,101,050}}
+| {{right|5,117,816}}
 | {{right|642,317}}
 | {{right|19,531}}
 | {{right|661,848}}
@@ -167,7 +167,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 | {{dts|March 31, 1949}}
 | English{{efn|name=english}}
 | {{right|510,550}}
-| {{right|552,462}}
+| {{right|553,156}}
 | {{right|373,872}}
 | {{right|31,340}}
 | {{right|405,212}}
@@ -176,7 +176,7 @@ In modern [[Federalism in Canada|Canadian constitutional theory]], the provinces
 |- class="sortbottom"
 ! scope="row" colspan="6" | Total provinces
 ! {{right|{{nts|36873821}}}}
-! {{right|{{nts|41659056}}}}
+! {{right|{{nts|41720128}}}}
 ! {{right|{{nts|5490918}}}}
 ! {{right|{{nts|572013}}}}
 ! {{right|{{nts|6062931}}}}
@@ -204,7 +204,7 @@ The Northwest Territories has varied in size substantially through the years. In
 ! scope="col" | Capital
 ! scope="col" | Largest
 ! scope="col" |2021 census<ref name=StatCan2021/>
-! scope="col" |Q3 2026<br>estimates<ref name="pop"/>
+! scope="col" |Q4 2026<br>estimates<ref name="pop"/>
 ! scope="col" | Land
 ! scope="col" | Water
 ! scope="col" | Total
@@ -217,7 +217,7 @@ The Northwest Territories has varied in size substantially through the years. In
 | {{dts|July 15, 1870}}
 | [[Chipewyan language|Chipewyan]], [[Cree language|Cree]], English, French, [[Gwichʼin language|Gwichʼin]], [[Inuinnaqtun]], [[Inuktitut]], [[Inuvialuktun]], [[Slavey language|North Slavey]], [[Slavey language|South Slavey]], [[Dogrib language|Tłįchǫ]]<ref name="lang">{{Cite canlaw |short title=Official Languages Act |abbr=R.S.N.W.T. |year=1988 |chapter=O-1 |link=https://www.canlii.org/en/nt/laws/stat/rsnwt-1988-c-o-1/latest/rsnwt-1988-c-o-1.html |linkloc=Canlii |amended1=S.N.W.T., c. 23, s. 5}}</ref>
 | {{right|41,070}}
-| {{right|45,904}}
+| {{right|45,973}}
 | {{right|1,183,085}}
 | {{right|163,021}}
 | {{right|1,346,106}}
@@ -230,7 +230,7 @@ The Northwest Territories has varied in size substantially through the years. In
 | {{dts|June 13, 1898}}
 | English, French<ref>{{Cite canlaw |short title=Languages Act |abbr=R.S.Y. |year=2002 |chapter=133 |link=https://www.canlii.org/en/ca/laws/stat/sc-2002-c-7/latest/sc-2002-c-7.html |linkloc=Canlii |wikilink=Languages Act (Yukon)}}</ref>
 | {{right|40,232}}
-| {{right|50,356}}
+| {{right|50,602}}
 | {{right|474,391}}
 | {{right|8,052}}
 | {{right|482,443}}
@@ -243,7 +243,7 @@ The Northwest Territories has varied in size substantially through the years. In
 | {{dts|April 1, 1999}}
 | [[Inuit languages#In Nunavut|Inuktut]] ([[Inuinnaqtun]], [[Inuktitut]]), English, French<ref>{{Cite canlaw |short title=Official Languages Act |abbr=C.S.N.u. |chapter=O-20 |link=https://www.canlii.org/en/nu/laws/stat/csnu-c-o-20/latest/csnu-c-o-20.html |linkloc=Canlii}}</ref>
 | {{right|36,858}}
-| {{right|43,091}}
+| {{right|43,233}}
 | {{right|1,936,113}}
 | {{right|157,077}}
 | {{right|2,093,190}}
@@ -252,7 +252,7 @@ The Northwest Territories has varied in size substantially through the years. In
 |- class="sortbottom"
 ! scope="row" colspan="6" | Total territories
 ! {{right|{{nts|118160}}}}
-! {{right|{{nts|139351}}}}
+! {{right|{{nts|139808}}}}
 ! {{right|{{nts|3593589}}}}
 ! {{right|{{nts|328150}}}}
 ! {{right|{{nts|3921739}}}}
@@ -286,9 +286,9 @@ In 1880, the British claims to the Arctic islands were transferred to Canada, ad
 
 In 1869, the people of Newfoundland voted to remain a [[British Empire|British colony]] over fears that taxes would increase with Confederation, and that the economic policy of the Canadian government would favour mainland industries.<ref>{{cite web |url=http://www.heritage.nf.ca/law/debate.html |title=Confederation Rejected: Newfoundland and the Canadian Confederation, 1864–1869: Newfoundland and Labrador Heritage |publisher=Newfoundland and Labrador Heritage |year=2000 |access-date=July 29, 2013 |archive-url=https://web.archive.org/web/20130922063836/http://www.heritage.nf.ca/law/debate.html |archive-date=September 22, 2013 |url-status=live}}</ref> In 1907, Newfoundland acquired dominion status.<ref name="Clarke2010">{{cite book |first=Sandra |last=Clarke |title=Newfoundland and Labrador English |url=https://books.google.com/books?id=moDVp5TTpgcC&pg=PA7 |year=2010 |publisher=Edinburgh University Press |isbn=978-0-7486-2617-5 |page=7 |access-date=November 22, 2015 |archive-url=https://web.archive.org/web/20160512031858/https://books.google.com/books?id=moDVp5TTpgcC&pg=PA7 |archive-date=May 12, 2016 |url-status=live}}</ref> In the middle of the [[Great Depression in Canada]], Newfoundland underwent a prolonged [[financial crisis|economic crisis]], and the legislature turned over political control to the [[Newfoundland Commission of Government]] in 1933.<ref name="FriesenHarrison2010">{{cite book |first1=John W. |last1=Friesen |first2=Trevor W. |last2=Harrison |title=Canadian Society in the Twenty-first Century: An Historical Sociological Approach |url=https://books.google.com/books?id=EVGDUAP3LjAC&pg=PA115 |year=2010 |publisher=Canadian Scholars' Press |isbn=978-1-55130-371-0 |page=115 |access-date=November 22, 2015 |archive-url=https://web.archive.org/web/20160429195319/https://books.google.com/books?id=EVGDUAP3LjAC&pg=PA115 |archive-date=April 29, 2016 |url-status=live}}</ref> Following [[Canada in World War II|Canada's participation in the Second World War]], in a [[1948 Newfoundland referendums|1948 referendum]], a narrow majority of Newfoundland citizens voted to enter into Confederation, and on March 31, 1949, Newfoundland became Canada's tenth province.<ref name="Blake1994">{{cite book |first=Raymond Benjamin |last=Blake |title=Canadians at Last: Canada Integrates Newfoundland As a Province |url=https://books.google.com/books?id=-bv8AVgdK1UC&pg=PA4 |year=1994 |publisher=University of Toronto Press |isbn=978-0-8020-6978-8 |page=4 |access-date=November 22, 2015 |archive-url=https://web.archive.org/web/20160623221933/https://books.google.com/books?id=-bv8AVgdK1UC&pg=PA4 |archive-date=June 23, 2016 |url-status=live}}</ref> The province was renamed Newfoundland and Labrador in 2001.<ref name="Shelley2013">{{cite book |first=Fred M. |last=Shelley |title=Nation Shapes: The Story behind the World's Borders |url=https://books.google.com/books?id=5qlXatHRJtMC&pg=PA175 |year=2013 |publisher=ABC-CLIO |isbn=978-1-61069-106-2 |page=175 |access-date=November 22, 2015 |archive-url=https://web.archive.org/web/20160428164804/https://books.google.com/books?id=5qlXatHRJtMC&pg=PA175 |archive-date=April 28, 2016 |url-status=live}}</ref>
 
-[[Bermuda]], the last British North American colony,<ref>{{cite magazine |author=<!--Staff writer(s); no by-line.--> |title=Civil List of the Province of Lower-Canada 1828: Governor |url= |magazine=The Quebec Almanack and British American Royal Kalendar For The Year 1828 |location=Quebec |publisher=Neilson and Cowan, No. 3 Mountain Street |date=1812 |access-date=}}</ref><ref>{{cite magazine |author=<!--Staff writer(s); no by-line.--> |title=STAFF of the ARMY in the Provinces of Nova-Scotia, New-Brunswick, and their Dependencies, including the Island of Newfoundland, Cape Breton, Prince Edward and Bermuda |url= |magazine=The Quebec Almanack and British American Royal Kalendar For The Year 1828 |location=Quebec |publisher=Neilson and Cowan, No. 3 Mountain Street |date=1812 |access-date=}}</ref><ref>{{cite book |author=<!--Staff writer(s); no by-line.--> |date=1890 |title=Meteorological Observations at the Foreign and Colonial Stations of the Royal Engineers and the Army Medical Department 1852—1886. |location=London |publisher=Meteorological Council. HMSO |page= |isbn=}}</ref><ref>{{cite book |last=Young |first=Douglas MacMurray |author-link= |date=1961 |title=The Colonial Office in The Early Nineteenth Century |url= |location=London |publisher=Published for the Royal Commonwealth Society by Longmans |page=55 |isbn=}}</ref> which had been somewhat subordinated to Nova Scotia, was one of two [[Imperial fortress]] colonies in British North America{{snd}} the other being Nova Scotia, and more particularly the city of Halifax.<ref>{{cite book |last=Keith |first=Arthur Berriedale |author-link= |date=1909 |title=Responsible Government in The Dominions |location=London |publisher=Stevens and Sons Ltd |page=5 |isbn= |quote=<!--Bermuda is still an Imperial fortress-->}}</ref><ref>{{cite book |first=Lieutenant-Colonel Sir Edward Sinclair |last=May |author-link=|date=1903 |title=Principles and Problems of Imperial Defence |url= |location=London |publisher=Swan Sonnenschein & Co. |page=145 |isbn= |quote=<!-- In the North American and West Indian station the naval base is at the Imperial fortress of Bermuda, with a garrison numbering 3068 men, of whom 1011 are Colonials; while at Halifax, Nova Scotia, we have another naval base of the first importance which is to be classed amongst our Imperial fortresses, and has a garrison of 1783 men.-->}}</ref> Halifax and Bermuda were the sites of the [[Royal Navy]]'s [[North America and West Indies Station]] main bases, dockyards, and Admiralty Houses (called variously the ''River St. Lawrence and Coast of America and North America and West Indies Station'', the ''North America and Newfoundland Station'', the ''North America and West Indies Station'', and the ''America and West Indies Station''). The squadron of the station was based at [[Royal Naval Dockyard, Halifax]], during the summers and [[Royal Naval Dockyard, Bermuda]], in the winters. In the 1820s, Bermuda, which was better located to control the [[East Coast of the United States|Atlantic Seaboard of the United States]], impossible to attack over land, and almost impregnable against attack over water, became the main base year round.<ref>{{cite book |last=Stranack, Royal Navy |first=Lieutenant-Commander B. Ian D |date=1977 |title=The Andrew and The Onions: The Story of The Royal Navy in Bermuda, 1795–1975 |url= |location=Bermuda |publisher=Island Press Ltd <!--., Bermuda, 1977 (1st Edition); Bermuda Maritime Museum Press, Royal Naval Dockyard Bermuda, Ireland Island, Sandys, Bermuda, 1990 (2nd Edition)--> |page= |isbn=9780921560036}}</ref><ref>{{cite web |url=https://whc.unesco.org/en/list/983/multiple=1&unique_number=1147 |title=World Heritage List: Historic Town of St George and Related Fortifications, Bermuda |author=<!--Not stated--> |date=<!--Not stated--> |publisher=UNESCO |access-date=July 28, 2021}}</ref><ref>{{cite book |last=Ingham-Hind |first=Jennifer M. |title=Defence, Not Defiance: A History Of The Bermuda Volunteer Rifle Corps |year=1992 |location=Bermuda |publisher=The Island Press |isbn=0969651716}}</ref><ref>{{cite book |last=Harris |first=Edward C. |author-link=Edward C. Harris |title=Bermuda Forts 1612–1957 |year=1997 |location=Bermuda |publisher=The Bermuda Maritime Museum Press |isbn=9780921560111}}</ref>
+[[Bermuda]], the last British North American colony,<ref>{{cite magazine |author=<!--Staff writer(s); no by-line.--> |title=Civil List of the Province of Lower-Canada 1828: Governor |url= |magazine=The Quebec Almanack and British American Royal Kalendar For The Year 1828 |location=Quebec |publisher=Neilson and Cowan, No. 3 Mountain Street |date=1812 |access-date=}}</ref><ref>{{cite magazine |author=<!--Staff writer(s); no by-line.--> |title=STAFF of the ARMY in the Provinces of Nova-Scotia, New-Brunswick, and their Dependencies, including the Island of Newfoundland, Cape Breton, Prince Edward and Bermuda |url= |magazine=The Quebec Almanack and British American Royal Kalendar For The Year 1828 |location=Quebec |publisher=Neilson and Cowan, No. 3 Mountain Street |date=1812 |access-date=}}</ref><ref>{{cite book |author=<!--Staff writer(s); no by-line.--> |date=1890 |title=Meteorological Observations at the Foreign and Colonial Stations of the Royal Engineers and the Army Medical Department 1852—1886. |location=London |publisher=Meteorological Council. HMSO |page= |isbn=}}</ref><ref>{{cite book |last=Young |first=Douglas MacMurray |author-link= |date=1961 |title=The Colonial Office in The Early Nineteenth Century |url= |location=London |publisher=Published for the Royal Commonwealth Society by Longmans |page=55 |isbn=}}</ref> which had been somewhat subordinated to Nova Scotia, was one of two [[Imperial fortress]] colonies in British North America{{snd}} the other being Nova Scotia, and more particularly the city of Halifax.<ref>{{cite book |last=Keith |first=Arthur Berriedale |author-link= |date=1909 |title=Responsible Government in The Dominions |location=London |publisher=Stevens and Sons Ltd |page=5 |isbn= |quote=<!--Bermuda is still an Imperial fortress-->}}</ref><ref>{{cite book |first=Lieutenant-Colonel Sir Edward Sinclair |last=May |author-link=|date=1903 |title=Principles and Problems of Imperial Defence |url= |location=London |publisher=Swan Sonnenschein & Co. |page=145 |isbn= |quote=<!-- In the North American and West Indian station the naval base is at the Imperial fortress of Bermuda, with a garrison numbering 3068 men, of whom 1011 are Colonials; while at Halifax, Nova Scotia, we have another naval base of the first importance which is to be classed amongst our Imperial fortresses, and has a garrison of 1783 men.-->}}</ref> Halifax and Bermuda were the sites of the [[Royal Navy]]'s [[North America and West Indies Station]] main bases, dockyards, and Admiralty Houses (called variously the ''River St. Lawrence and Coast of America and North America and West Indies Station'', the ''North America and Newfoundland Station'', the ''North America and West Indies Station'', and the ''America and West Indies Station''). The squadron of the station was based at [[Royal Naval Dockyard, Halifax]], during the summers and [[Royal Naval Dockyard, Bermuda]], in the winters. In the 1820s, Bermuda, which was better located to control the [[East Coast of the United States|Atlantic Seaboard of the United States]], impossible to attack over land, and almost impregnable against attack over water, became the main base year round.<ref>{{cite book |last=Stranack, Royal Navy |first=Lieutenant-Commander B. Ian D |date=1977 |title=The Andrew and The Onions: The Story of The Royal Navy in Bermuda, 1795–1975 |url= |location=Bermuda |publisher=Island Press Ltd <!--., Bermuda, 1977 (1st Edition); Bermuda Maritime Museum Press, Royal Naval Dockyard Bermuda, Ireland Island, Sandys, Bermuda, 1990 (2nd Edition)--> |page= |isbn=978-0-921560-03-6}}</ref><ref>{{cite web |url=https://whc.unesco.org/en/list/983/multiple=1&unique_number=1147 |title=World Heritage List: Historic Town of St George and Related Fortifications, Bermuda |author=<!--Not stated--> |date=<!--Not stated--> |publisher=UNESCO |access-date=July 28, 2021}}</ref><ref>{{cite book |last=Ingham-Hind |first=Jennifer M. |title=Defence, Not Defiance: A History Of The Bermuda Volunteer Rifle Corps |year=1992 |location=Bermuda |publisher=The Island Press |isbn=0-9696517-1-6}}</ref><ref>{{cite book |last=Harris |first=Edward C. |author-link=Edward C. Harris |title=Bermuda Forts 1612–1957 |year=1997 |location=Bermuda |publisher=The Bermuda Maritime Museum Press |isbn=978-0-921560-11-1}}</ref>
 
-A large [[Bermuda Garrison|British Army garrison in Bermuda]], which fell under the [[Commander-in-Chief, North America#Commanders-in-Chief, Maritime provinces 1783–1875|commander-in-chief in Nova Scotia]], existed to defend the colony as a naval base, and to prevent it becoming as useful a base to the navy of an adversary, and to support amphibious operations throughout the region, such as the [[Chesapeake campaign]] during the American [[War of 1812]].<ref>{{cite news |last=Harris |first=Edward Cecil |date=January 21, 2012 |title=Bermuda's role in the Sack of Washington |url=https://www.royalgazette.com/archive/lifestyle/article/20120121/bermudas-role-in-the-sack-of-washington/ |work=The Royal Gazette |location=City of Hamilton, Pembroke, Bermuda |access-date=August 8, 2021}}</ref><ref>{{cite magazine |last=Grove |first=Tim |date=January 22, 2021 |title=Fighting The Power |url=https://chesapeakebaymagazine.com/fighting-the-power/ |magazine=Chesapeake Bay Magazine |location=Annapolis |publisher=Chesapeake Bay Media, LLC |access-date=August 8, 2021}}</ref> Bermuda was consequently the most important British naval and military base in the Americas.<ref>{{cite book |last=Willock [[United States Marine Corps|USMC]] |first=Lieutenant-Colonel Roger |title=Bulwark Of Empire: Bermuda's Fortified Naval Base 1860–1920 |year=1988 |location=Bermuda |publisher=The Bermuda Maritime Museum Press |isbn=9780921560005}}</ref><ref>{{cite book |last=Gordon |first=Donald Craigie |date=1965 |title=The Dominion Partnership in Imperial Defense, 1870-1914 |location=Baltimore, Maryland, US |publisher=Johns Hopkins Press |page=14 |isbn= |quote=<!-- There were more than 44,000 troops stationed overseas in colonial garrisons, and slightly more than half of these were in imperial fortresses: in the Mediterranean, Bermuda, Halifax, St. Helena, and Mauritius. The rest of the forces were in colonies proper, with a heavy concentration in New Zealand and South Africa. The imperial government paid approximately £1,715,000 per annum toward the maintenance of these forces, and the various colonial governments contributed £370,000, the largest amounts coming from Ceylon and Victoria in Australia.-->}}</ref>
+A large [[Bermuda Garrison|British Army garrison in Bermuda]], which fell under the [[Commander-in-Chief, North America#Commanders-in-Chief, Maritime provinces 1783–1875|commander-in-chief in Nova Scotia]], existed to defend the colony as a naval base, and to prevent it becoming as useful a base to the navy of an adversary, and to support amphibious operations throughout the region, such as the [[Chesapeake campaign]] during the American [[War of 1812]].<ref>{{cite news |last=Harris |first=Edward Cecil |date=January 21, 2012 |title=Bermuda's role in the Sack of Washington |url=https://www.royalgazette.com/archive/lifestyle/article/20120121/bermudas-role-in-the-sack-of-washington/ |work=The Royal Gazette |location=City of Hamilton, Pembroke, Bermuda |access-date=August 8, 2021}}</ref><ref>{{cite magazine |last=Grove |first=Tim |date=January 22, 2021 |title=Fighting The Power |url=https://chesapeakebaymagazine.com/fighting-the-power/ |magazine=Chesapeake Bay Magazine |location=Annapolis |publisher=Chesapeake Bay Media, LLC |access-date=August 8, 2021}}</ref> Bermuda was consequently the most important British naval and military base in the Americas.<ref>{{cite book |last=Willock [[United States Marine Corps|USMC]] |first=Lieutenant-Colonel Roger |title=Bulwark Of Empire: Bermuda's Fortified Naval Base 1860–1920 |year=1988 |location=Bermuda |publisher=The Bermuda Maritime Museum Press |isbn=978-0-921560-00-5}}</ref><ref>{{cite book |last=Gordon |first=Donald Craigie |date=1965 |title=The Dominion Partnership in Imperial Defense, 1870-1914 |location=Baltimore, Maryland, US |publisher=Johns Hopkins Press |page=14 |isbn= |quote=<!-- There were more than 44,000 troops stationed overseas in colonial garrisons, and slightly more than half of these were in imperial fortresses: in the Mediterranean, Bermuda, Halifax, St. Helena, and Mauritius. The rest of the forces were in colonies proper, with a heavy concentration in New Zealand and South Africa. The imperial government paid approximately £1,715,000 per annum toward the maintenance of these forces, and the various colonial governments contributed £370,000, the largest amounts coming from Ceylon and Victoria in Australia.-->}}</ref>
 
 [[Canadian Confederation]] resulted in the [[Canadian Militia]] becoming responsible for the defence of [[the Maritimes]], the abolition of the [[British Army]]'s commander-in-chief there, and the reduction of British military forces in the Maritimes to a small garrison for the protection of the Halifax dockyard, which was withdrawn when the dockyard was handed over to the Dominion government in 1905 for use by the new Canadian naval service. Britain retained control of Bermuda as an imperial fortress, with the governor and commander-in-chief of Bermuda (a military officer previously ranking between lieutenant-colonel and major-general) becoming a lieutenant-general termed a ''[[general officer commanding]]'' and the Bermuda garrison becoming a command in its own right.<ref>{{cite book |last=MacFarlane |first=Thomas |author-link= |date=1891 |title=Within the Empire; An Essay on Imperial Federation |location=Ottawa |publisher=James Hope & Co. |page=29 |isbn= |quote=<!-- Besides the Imperial fortress of Malta, Gibraltar, Halifax and Bermuda it has to maintain and arm coaling stations and forts at Siena Leone, St. Helena, Simons Bay (at the Cape of Good Hope), Trincomalee, Jamaica and Port Castries (in the island of Santa Lucia).-->}}</ref><ref>{{cite magazine |last=Kennedy, R.N. |first=Captain W. R. |date=July 1, 1885 |title=An Unknown Colony: Sport, Travel and Adventure in Newfoundland and the West Indies |url= |magazine=Blackwood's Edinburgh Magazine |publisher=William Blackwood & Sons |access-date= |page=111 |quote=<!--As a fortress, Bermuda is of the first importance. It is situated almost exactly half-way between the northern and the southern naval stations; while nature has made it practically impregnable. The only approach lies through that labyrinth of reefs and narrow channels which Captain Kennedy has described. The local pilots are sworn to secrecy; and, what is more reassuring, by lifting buoys and laying down torpedoes, hostile vessels trying to thread the passage must come to inevitable grief, So far Bermuda may be considered safe, whatever may be the condition of the fortifications and the cannon in the batteries. Yet the universal neglect of our colonial defences is apparent in the fact that no telegraphic communication has hitherto been established with the West Indies on the one side, or with the Dominion of Canada on the other.-->}}</ref><ref>{{cite magazine |last=VERAX |first=(anonymous) |date=May 1, 1889 |title=The Defense of Canada. (From Colburn's United Service Magazine) |url= |magazine=The United Service: A Quarterly Review of Military and Naval Affairs |location= |publisher=LR Hamersly & Co. |access-date= |page=552 |quote=<!--The objectives for America are clearly marked,—Halifax, Quebec, Montreal, Prescott, Kingston, Ottawa, Toronto, Winnipeg, and Vancouver. Halifax and Vancouver are certain to be most energetically attacked, for they will be the naval bases, besides Bermuda, from which England would carry on her naval attack on the American coasts and commerce.-->}}</ref><ref>{{cite book |last1=Dawson |first1=George M. |last2=Sutherland |first2=Alexander |date=1898 |title=MacMillan's Geographical Series: Elementary Geography of the British Colonies |location=London |publisher=MacMillan and Co. |page=184 |isbn= |quote=<!--There is a strongly fortified dockyard, and the defensive works, together with the intricate character of the approaches to the harbour, render the islands an almost impregnable fortress. Bermuda is governed as a Crown colony by a Governor who is also Commander-in-Chief, assisted by an appointed Executive Council and a representative House of Assembly.-->}}</ref>
 
@@ -531,13 +531,13 @@ The provincial political climate of Quebec is different: the main split is betwe
 | data-sort-value="2027-10-18"|[[32nd Alberta general election|2027]]
 |-
 ! scope="row" | British Columbia
-| {{sortname|David|Eby}}
-| {{Canadian party colour|BC|NDP|background}} |
+| {{sortname|Lorne|Doerkson}}
+| {{Canadian party colour|BC|Conservative|background}} |
+| [[British Columbia Conservative Party|Conservative]]
+| [[Conservatism]]
+| [[Centre-right]] to [[right-wing]]
+| Majority
 | [[British Columbia New Democratic Party|New Democratic]]
-| [[Social democracy]]
-| [[Centre-left politics|Centre-left]]
-| ''Legislature dissolved''
-| [[Conservative Party of British Columbia|Conservative]]
 | {{sortname|Wendy|Lisogar-Cocchia}}
 | data-sort-value="2026-10-24"|[[2026 British Columbia general election|2026]]
 | data-sort-value="2030-10-19"|[[45th British Columbia general election|2030]]
@@ -588,7 +588,7 @@ The provincial political climate of Quebec is different: the main split is betwe
 | [[Nova Scotia New Democratic Party|New Democratic]] 
 | {{sortname|Mike|Savage|dab=politician}}
 | data-sort-value="2024-11-26"|[[2024 Nova Scotia general election|2024]]
-| data-sort-value="2029-12-07"|[[66th Nova Scotia general election|2029]]
+| data-sort-value="2029-12-07"|[[66th Nova Scotia general election|No fixed date]]
 |-
 ! scope="row" | Ontario
 | {{sortname|Doug|Ford}}
@@ -600,7 +600,7 @@ The provincial political climate of Quebec is different: the main split is betwe
 | [[Ontario New Democratic Party|New Democratic]]
 | {{sortname|Edith|Dumont}}
 | data-sort-value="2025-02-27"|[[2025 Ontario general election|2025]]
-| data-sort-value="2029-06-07"|[[45th Ontario general election|2029]]
+| data-sort-value="2030-04-11"|[[45th Ontario general election|No fixed date]]
 |-
 ! scope="row" | Prince Edward Island
 | {{sortname|Rob|Lantz}}

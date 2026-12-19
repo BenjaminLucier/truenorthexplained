@@ -10,7 +10,7 @@
 | native_name = Parti progressiste-conservateur du Canada
 | logo = Parti PC Party Canada 1996.svg
 | caption = 
-| colorcode = #9999FF
+| color_code = #9999FF
 | abbreviation = PC<br />''PPC''
 | leader1_title = Leader
 | leader1_name = [[#Party leaders|Full list]]
@@ -19,10 +19,10 @@
 | registered = 
 | dissolved = Parliament: December 7, 2003<br/>({{age in years and days|2003|12|07}}){{efn|However, Joe Clark continued to be recognized in parliament as a Progressive Conservative until February 2, 2004.<ref>[https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Profile?personId=6804 https://lop.parl.ca/sites/ParlInfo/default/en_CA/People/Profile?personId=6804]</ref>}}
 Senate: February 17, 2016<br/>({{age in years and days|2016|2|17}})
-| merger = 
-| split = 
+| merger_of = 
+| split_from = 
 | predecessor = [[Conservative Party of Canada (1867)]]
-| merged = [[Conservative Party of Canada|Conservative Party (2003)]]
+| merged_into = [[Conservative Party of Canada|Conservative Party (2003)]]
 | successor = [[Progressive Canadian Party]] (minority)
 | headquarters = 806-141 [[Laurier Avenue|Laurier Avenue West]], [[Ottawa]], Ontario
 | newspaper = 
@@ -41,14 +41,13 @@ Senate: February 17, 2016<br/>({{age in years and days|2016|2|17}})
 | membership_year = 2003
 | membership = 40,000{{efn|Party members that were [[Elections in Canada|eligible to vote]].<ref>{{Cite news |first=David |last=Orchard |title='A blatant swindle' |url=https://www.davidorchard.com/online/articles-2003/blatentswindle-031023.html |date=October 23, 2003 |work=[[Toronto Star]] |via=www.davidorchard.com}}</ref>}}
 | ideology = {{ubl|class=nowrap|
- |[[Conservatism]] ([[Conservatism in Canada|Canadian]])
- |[[Economic liberalism]]
+ |[[Conservatism]] ([[Conservatism in Canada|Canadian]])<br>[[Liberal conservatism]]<br>[[Economic liberalism]]
 }}
-| position = [[Centre-right politics|Centre-right]]<ref name="w129"/>
-| national = 
-| regional = 
-| continental = 
-| international = [[International Democracy Union|International Democrat Union]]
+| political_position = [[Centre-right politics|Centre-right]]<ref name="w129"/>
+| national_affiliation = 
+| regional_affiliation = 
+| continental_affiliation = 
+| international_affiliation = [[International Democracy Union|International Democrat Union]]
 | affiliation1_title = 
 | affiliation1 = 
 | affiliation2_title = 

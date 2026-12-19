@@ -41,12 +41,14 @@ candidates. The Minister of Justice then makes recommendations to cabinet from a
 candidates the committees have assessed.
 
 **Supreme Court judges.** Since 2016, an **Independent Advisory Board** reviews
-applications and gives the Prime Minister a non-binding shortlist of three to five
-candidates. The board has been asked to recommend only candidates who are **functionally
-bilingual** in English and French. The Prime Minister makes the final choice.
+applications and gives the Prime Minister a non-binding shortlist, normally of three to
+five candidates. (For the 2026 vacancy the board recommended two.) The board has been
+asked to recommend only candidates who are **functionally bilingual** in English and
+French. The Prime Minister makes the final choice.
 
 > **As of 2026:** The advisory board process has been used for every Supreme Court
-> appointment since 2016. It is a government policy, not a requirement in the
+> appointment since 2016, most recently for Justice Glenn Joyal, who replaced Justice
+> Sheilah Martin in 2026. It is a government policy, not a requirement in the
 > Constitution or the *[Supreme Court Act](doc:supreme-court-act)*, so a future government could change it.
 
 ### Judicial independence: the three supports
@@ -102,3 +104,5 @@ usually through a provincial judicial council.
 - [Federal judicial appointments](https://www.fja-cmf.gc.ca/appointments-nominations/index-eng.html) (Office of the Commissioner for Federal Judicial Affairs)
 - [New process for judicial appointments to the Supreme Court of Canada](https://www.pm.gc.ca/en/news/backgrounders/2016/08/02/new-process-judicial-appointments-supreme-court-canada) (Prime Minister's Office, 2016)
 - [Canadian Judicial Council](https://cjc-ccm.ca/en)
+- [Independent Advisory Board for Supreme Court of Canada Judicial Appointments: report on the 2026 process](https://fja-cmf.gc.ca/scc-csc/2026/report-rapport-eng.html): the three-to-five range in its terms of reference; two candidates recommended in 2026
+- [Prime Minister announces appointment of the Honourable Glenn D. Joyal](https://www.pm.gc.ca/en/news/news-releases/2026/06/30/prime-minister-carney-announces-appointment-honourable-glenn-d-joyal) (June 30, 2026)

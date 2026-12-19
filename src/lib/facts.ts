@@ -16,6 +16,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import { parse } from "yaml";
+import { slugify } from "./ids";
 import { fromRoot } from "./project-root";
 
 export interface Fact {
@@ -142,7 +143,13 @@ function deriveFacts(): Map<string, Fact> {
 	{
 		const file = "src/data/parliament/senate.json";
 		const d = readJson(file);
-		set("senate.seats", d["seats"] as number, file, d["_meta"].fetched);
+		const fetched = d["_meta"].fetched;
+		set("senate.seats", d["seats"] as number, file, fetched);
+		const sitting = (d["byProvince"] as { senators: number }[]).reduce((n, p) => n + p.senators, 0);
+		set("senate.sitting", sitting, file, fetched);
+		set("senate.vacant", (d["seats"] as number) - sitting, file, fetched);
+		for (const a of d["affiliations"] as { en: string; senators: number }[])
+			set(`senate.group.${slugify(a.en)}`, a.senators, file, fetched);
 		for (const p of d["byProvince"] as { province: string; seats: number }[]) {
 			set(
 				`senate.seats.${PROVINCE_CODES[p.province] ?? p.province.toLowerCase()}`,

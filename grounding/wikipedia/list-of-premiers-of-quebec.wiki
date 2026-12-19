@@ -12,7 +12,7 @@ This article only covers the time since the [[Canadian Confederation]] was creat
 
 ==Premiers of Quebec since 1867==
 
-{{Canadian first minister list/top}}
+{{Canadian first minister list/top|cabinet=yes}}
 {{Canadian first minister list
 |name            = [[Pierre-Joseph-Olivier Chauveau]]
 |jurisdiction    = QC
@@ -34,6 +34,7 @@ This article only covers the time since the [[Canadian Confederation]] was creat
 |event3          = election
 |event3_year     = 1871
 |event3_assembly = 2nd
+|cabinet         = [[:fr:Gouvernement Chauveau|Chauveau ministry]]
 |accomplishments = Resigned to accept appointment to the [[Senate of Canada]].
 }}
 {{Canadian first minister list
@@ -52,6 +53,7 @@ Honorable Gédéon Ouimet, Superintendant de l'Instruction publique 1874-1895, P
 |event1          = appointment
 |event1_year     = 1873
 |event1_assembly = 2nd
+|cabinet         = [[:fr:Gouvernement Ouimet|Ouimet ministry]]
 |accomplishments = Resigned over [[Tanneries scandal]].
 }}
 {{Canadian first minister list
@@ -73,6 +75,7 @@ Honorable Gédéon Ouimet, Superintendant de l'Instruction publique 1874-1895, P
 |event2          = election
 |event2_year     = 1875
 |event2_assembly = 3rd
+|cabinet         = [[:fr:Gouvernement Boucher de Boucherville I|Boucher de Boucherville I ministry]]
 |accomplishments = Dismissed by [[Lieutenant Governor]] [[Luc Letellier de St-Just]] after Letellier refused to approve legislation. 
 }}
 {{Canadian first minister list
@@ -94,6 +97,7 @@ Henri Joly de Lotbinière - BANQ.png
 |event2          = election
 |event2_year     = 1878
 |event2_assembly = 4th
+|cabinet         = [[:fr:Gouvernement Joly de Lotbinière|Joly de Lotbinière ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Joseph-Adolphe Chapleau]]
@@ -114,6 +118,7 @@ Henri Joly de Lotbinière - BANQ.png
 |event2          = election
 |event2_year     = 1881
 |event2_assembly = 5th
+|cabinet         = [[:fr:Gouvernement Chapleau|Chapleau ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Joseph-Alfred Mousseau]]
@@ -130,6 +135,7 @@ Henri Joly de Lotbinière - BANQ.png
 |event1          = appointment
 |event1_year     = 1882
 |event1_assembly = 5th
+|cabinet         = [[:fr:Gouvernement Mousseau|Mousseau ministry]]
 }}
 {{Canadian first minister list
 |name            = [[John Jones Ross]]
@@ -150,6 +156,7 @@ Henri Joly de Lotbinière - BANQ.png
 |event2          = election
 |event2_year     = 1886
 |event2_assembly = 6th
+|cabinet         = [[:fr:Gouvernement Ross|J. Ross ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Louis-Olivier Taillon]]
@@ -168,6 +175,7 @@ Louis-Olivier Taillon vers 1900.jpg
 |event1          = appointment
 |event1_year     = 1887
 |event1_assembly = 6th
+|cabinet         = [[:fr:Gouvernement Taillon I|Taillon I ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Honoré Mercier]]
@@ -191,6 +199,7 @@ Honoré Mercier (cropped).png
 |event2          = election
 |event2_year     = 1890
 |event2_assembly = 7th
+|cabinet         = [[:fr:Gouvernement Mercier|Mercier ministry]]
 |accomplishments = Dismissed by Lieutenant Governor over charges of corruption.
 }}
 {{Canadian first minister list
@@ -212,6 +221,7 @@ Honoré Mercier (cropped).png
 |event2          = election
 |event2_year     = 1892
 |event2_assembly = 8th
+|cabinet         = [[:fr:Gouvernement Boucher de Boucherville II|Boucher de Boucherville II ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Louis-Olivier Taillon]]
@@ -230,6 +240,7 @@ Louis-Olivier Taillon vers 1900.jpg
 |event1          = appointment
 |event1_year     = 1892
 |event1_assembly = 8th
+|cabinet         = [[:fr:Gouvernement Taillon II|Taillon II ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Edmund James Flynn]]
@@ -247,6 +258,7 @@ Louis-Olivier Taillon vers 1900.jpg
 |event1          = appointment
 |event1_year     = 1896
 |event1_assembly = 8th
+|cabinet         = [[:fr:Gouvernement Flynn|Flynn ministry]]
 |accomplishments = Last Conservative premier.
 }}
 {{Canadian first minister list
@@ -265,6 +277,7 @@ Louis-Olivier Taillon vers 1900.jpg
 |event1          = election
 |event1_year     = 1897
 |event1_assembly = 9th
+|cabinet         = [[:fr:Gouvernement Marchand|Marchand ministry]]
 |accomplishments = Died in office.
 }}
 {{Canadian first minister list
@@ -288,6 +301,7 @@ Louis-Olivier Taillon vers 1900.jpg
 |event3          = election
 |event3_year     = 1904
 |event3_assembly = 11th
+|cabinet         = [[:fr:Gouvernement Parent|Parent ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Lomer Gouin]]
@@ -320,6 +334,7 @@ Lomer Gouin, 1920.png
 |event5          = election
 |event5_year     = 1919
 |event5_assembly = 15th
+|cabinet         = [[:fr:Gouvernement Lomer Gouin|L. Gouin ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Louis-Alexandre Taschereau]]
@@ -349,6 +364,7 @@ Lomer Gouin, 1920.png
 |event5          = election
 |event5_year     = 1935
 |event5_assembly = 19th
+|cabinet         = [[:fr:Gouvernement Taschereau|Taschereau ministry]]
 |accomplishments = Established [[Société des alcools du Québec|Quebec Liquor Commission]]; attempted to create a Jewish school board; [[Great Depression in Canada|Great Depression]].
 }}
 {{Canadian first minister list
@@ -368,6 +384,7 @@ Lomer Gouin, 1920.png
 |event1          = appointment
 |event1_year     = 1936
 |event1_assembly = 19th
+|cabinet         = [[:fr:Gouvernement Godbout I|Godbout I ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Maurice Duplessis]]
@@ -386,6 +403,7 @@ Lomer Gouin, 1920.png
 |event1          = election
 |event1_year     = 1936
 |event1_assembly = 20th
+|cabinet         = [[:fr:Gouvernement Duplessis I|Duplessis I ministry]]
 |accomplishments = [[Padlock Law]].
 }}
 {{Canadian first minister list
@@ -405,6 +423,7 @@ Lomer Gouin, 1920.png
 |event1          = election
 |event1_year     = 1939
 |event1_assembly = 21st
+|cabinet         = [[:fr:Gouvernement Godbout II|Godbout II ministry]]
 |accomplishments = [[Women's suffrage]]; established province's first labour code; nationalized [[Montreal Light, Heat & Power]].
 }}
 {{Canadian first minister list
@@ -433,6 +452,7 @@ Lomer Gouin, 1920.png
 |event4          = election
 |event4_year     = 1956
 |event4_assembly = 25th
+|cabinet         = [[:fr:Gouvernement Duplessis II|Duplessis II ministry]]
 |accomplishments = "[[Grande Noirceur]]", [[Duplessis Orphans]]. Died in office.
 }}
 {{Canadian first minister list
@@ -452,6 +472,7 @@ Paul Sauvé, vers 1950.jpg
 |event1          = appointment
 |event1_year     = 1959
 |event1_assembly = 25th
+|cabinet         = [[:fr:Gouvernement Sauvé|Sauvé ministry]]
 |accomplishments = "100 Days of Change". Died in office.
 }}
 {{Canadian first minister list
@@ -470,6 +491,7 @@ Paul Sauvé, vers 1950.jpg
 |event1          = appointment
 |event1_year     = 1960
 |event1_assembly = 25th
+|cabinet         = [[:fr:Gouvernement Barrette|Barrette ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Jean Lesage]]
@@ -490,6 +512,7 @@ Paul Sauvé, vers 1950.jpg
 |event2          = election
 |event2_year     = 1962
 |event2_assembly = 27th
+|cabinet         = [[:fr:Gouvernement Lesage|Lesage ministry]]
 |accomplishments = [[Quiet Revolution]]; established [[Ministry of Education and Higher Education (Quebec)|Ministry of Education]]; heavy investment in [[Hydro-Québec]];
 }}
 {{Canadian first minister list
@@ -508,6 +531,7 @@ Paul Sauvé, vers 1950.jpg
 |event1          = election
 |event1_year     = 1966
 |event1_assembly = 28th
+|cabinet         = [[:fr:Gouvernement Daniel Johnson (père)|D. Johnson Sr. ministry]]
 |accomplishments = [[CEGEP]]; died in office.
 }}
 {{Canadian first minister list
@@ -526,6 +550,7 @@ Paul Sauvé, vers 1950.jpg
 |event1          = appointment
 |event1_year     = 1966
 |event1_assembly = 28th
+|cabinet         = [[:fr:Gouvernement Bertrand|Bertrand ministry]]
 |accomplishments = Abolished the [[Legislative Council of Quebec|Legislative Council]] and renamed the Legislative Assembly to the [[National Assembly of Quebec|National Assembly]]; [[An Act to promote the French language in Québec|Bill 63]]; last Union Nationale premier.
 }}
 {{Canadian first minister list
@@ -547,6 +572,7 @@ Paul Sauvé, vers 1950.jpg
 |event2          = election
 |event2_year     = 1973
 |event2_assembly = 30th
+|cabinet         = [[:fr:Gouvernement Bourassa I|Bourassa I ministry]]
 |accomplishments = [[October Crisis]]; [[Official Language Act (Quebec)|Official Languages Act (Bill 22)]]; [[James Bay and Northern Quebec Agreement]]; Cliche commission.
 }}
 {{Canadian first minister list
@@ -567,6 +593,7 @@ Paul Sauvé, vers 1950.jpg
 |event2          = election
 |event2_year     = 1981
 |event2_assembly = 32nd
+|cabinet         = [[:fr:Gouvernement Lévesque|Lévesque ministry]]
 |accomplishments = [[Charter of the French Language|Charter of the French Language (Bill 101)]]; [[1980 Quebec referendum]]; [[Patriation]] of the Canadian constitution discussions; [[beau risque]].
 }}
 {{Canadian first minister list
@@ -584,6 +611,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = appointment
 |event1_year     = 1985
 |event1_assembly = 32nd
+|cabinet         = [[:fr:Gouvernement Pierre Marc Johnson|P. Johnson ministry]]
 }}
 {{Canadian first minister list
 |name            = [[Robert Bourassa]]
@@ -604,6 +632,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event2          = election
 |event2_year     = 1989
 |event2_assembly = 34th
+|cabinet         = [[:fr:Gouvernement Bourassa II|Bourassa II ministry]]
 |accomplishments = [[Meech Lake Accord]]; [[Oka Crisis]]; [[Charlottetown Accord]].
 }}
 {{Canadian first minister list
@@ -620,6 +649,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = appointment
 |event1_year     = 1994
 |event1_assembly = 34th
+|cabinet         = [[:fr:Gouvernement Daniel Johnson (fils)|D. Johnson Jr. ministry]]
 |accomplishments = [[Mont-Sainte-Anne|Privatisation of the Mont-Sainte-Anne]]
 }}
 
@@ -638,6 +668,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = election
 |event1_year     = 1994
 |event1_assembly = 35th
+|cabinet         = [[:fr:Gouvernement Parizeau|Parizeau ministry]]
 |accomplishments = [[:fr:Commission de la capitale nationale du Québec|Creation of the Commission de la capitale nationale du Québec]]; [[:fr:Carrefour jeunesse-emploi|Creation of the Carrefour jeunesse-emploi network]]; [[1995 Quebec referendum]]; resigned after referendum loss.
 }}
 {{Canadian first minister list
@@ -657,6 +688,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event2          = election
 |event2_year     = 1998
 |event2_assembly = 36th
+|cabinet         = [[:fr:Gouvernement Bouchard|Bouchard ministry]]
 |accomplishments = "Winning conditions"; implemented universal childcare and pharmacare; [[:fr:Régime_public_d%27assurance_médicaments|Establishment of the Public Prescription Drug Insurance Plan (RPAM)]]; [[Saguenay flood]]; [[:fr:Régie de l'énergie du Québec|Creation of the Régie de l'énergie]]; [[Épargne Placements Québec|Creation of the Épargne Placements Québec]]; [[Calgary Declaration]]; [[January 1998 North American ice storm]]; [[Clarity Act]]; [[2000–2006 municipal reorganization in Quebec|2000–2006 municipal reorganization]].
 }}
 {{Canadian first minister list
@@ -674,6 +706,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = appointment
 |event1_year     = 2001
 |event1_assembly = 36th
+|cabinet         = [[:fr:Gouvernement Landry|Landry ministry]]
 |accomplishments = [[Paix des Braves]]; [[Kyoto Protocol]].
 }}
 {{Canadian first minister list
@@ -696,12 +729,13 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event3          = election
 |event3_year     = 2008
 |event3_assembly = 39th
+|cabinet         = [[:fr:Gouvernement Charest|Charest ministry]]
 |accomplishments = [[2004 Quebec municipal referendums]]; [[Council of the Federation]]; [[2005 Quebec student protests]]; [[Bouchard-Taylor Commission]]; [[Ethics_and_religious_culture|Implementation of the Ethics and Religious Culture program]]; [[Plan Nord]]; [[Charbonneau Commission]]; [[2012 Quebec student protests]], lost his own seat in 2012.
 }}
 {{Canadian first minister list
 |name            = [[Pauline Marois]]
 |jurisdiction    = QC
-|number          = [[Marois ministry|30]]
+|number          = 30
 |image           = Photographie officielle de Pauline Marois (cropped 2).png
 |birth_year      = 1949
 |party           = PQ
@@ -712,6 +746,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = election
 |event1_year     = 2012
 |event1_assembly = 40th
+|cabinet         = [[Marois ministry]]
 |accomplishments = First woman to hold the office; [[2012 Montreal shooting|2012 Quebec election shooting]]; [[Quebec_Charter_of_Values|Quebec Charter of Values (Bill 60)]]; [[Gentilly_Nuclear_Generating_Station|Decommissioning of the Gentilly Nuclear Generating Station]]; [[Lac-Mégantic rail disaster]]; [[:fr:Sommet_sur_l%27enseignement_supérieur|Summit on Higher Education]]; [[Pastagate|Pastagate incident]]; Lost her own seat in 2014.
 }}
 {{Canadian first minister list
@@ -728,12 +763,13 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = election
 |event1_year     = 2014
 |event1_assembly = 41st
+|cabinet         = [[:fr:Gouvernement Couillard|Couillard ministry]]
 |accomplishments = [[Quebec ban on religious symbols#Bill 62|Ban on face coverings (Bill 62)]]; Healthcare Reforms (Barrette Reforms).
 }}
 {{Canadian first minister list
 |name            = [[François Legault]]
 |jurisdiction    = QC
-|number          = [[Legault ministry|32]]
+|number          = 32
 |image           = François Legault (2022).jpg
 |birth_year      = 1957
 |party           = CAQ
@@ -747,12 +783,13 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event2          = election
 |event2_year     = 2022
 |event2_assembly = 43rd
+|cabinet         = [[Legault ministry]]
 |accomplishments = [[Quebec ban on religious symbols|Ban on religious symbols (Bill 21)]]; [[:fr:Troisième lien entre Québec et Lévis|Québec‑Lévis third link]]; [[Battery_industry_in_Quebec|Creation of a battery sector]]; [[COVID-19 pandemic in Quebec|COVID-19 pandemic]]; [[School service centre|Implementing School service centre]]; [[Charter_of_the_French_Language#2021_amendments_(Bill_96)|Amendment to the Charter of the French Language (Bill 96)]]; [[2022_Quebec_general_election#Cancelled_electoral_reform_referendum|Cancelled electoral reform referendum]]; [[:fr:Culture_et_citoyenneté_québécoise|Implementation of the Culture and Citizenship in Québec (CCQ) program]]; [[:fr:Loi modifiant principalement la loi sur l'instruction publique et édictant la loi sur l'Institut national d'excellence en éducation|Drainville Reforms (Bill 23)]]; [[Quebec_family_reunification_delays|Family reunification delays]]; [[Roxham Road|Roxham Road closure]]; [[:fr:Santé Québec|Santé Québec]]; [[:fr:Commission Gallant|Gallant Commission]]; [[:fr:Programme de l'expérience québécoise|Reform of PEQ immigration program]]; [[Constitution of Quebec|Québec Constitution Act (Bill 1)]].
 }}
 {{Canadian first minister list
 |name            = [[Christine Fréchette]]
 |jurisdiction    = QC
-|number          = [[Fréchette ministry|33]]
+|number          = 33
 |image           = Christine_Fréchette_2024.jpg
 |birth_year      = 1970
 |party           = CAQ
@@ -763,12 +800,13 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = appointment
 |event1_year     = 2026
 |event1_assembly = 43rd
+|cabinet         = [[Fréchette ministry]]
 |accomplishments = First [[Generation X]] premier of the province; renewal of the notwithstanding clause protections around [[Bill 96]]. Lost her own seat in 2026.
 }}
 {{Canadian first minister list
 |name            = [[Paul St-Pierre Plamondon]]
 |jurisdiction    = QC
-|number          = [[St-Pierre Plamondon ministry|34]]
+|number          = 34
 |image           = Paul.St-Pierre.Plamondon.cropped.jpg
 |birth_year      = 1977
 |party           = PQ
@@ -779,6 +817,7 @@ Pierre Marc Johnson 2019 (cropped).jpg
 |event1          = election
 |event1_year     = 2026
 |event1_assembly = 44th
+|cabinet         = [[St-Pierre Plamondon ministry]]
 |accomplishments = 
 }}
 {{Canadian first minister list/bottom|colspan=10|notes=

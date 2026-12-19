@@ -112,7 +112,7 @@ People disagree, and opinion varies by region and generation.
 - [Constitutional Amendment Approval Act](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96067_01), R.S.B.C. 1996, c. 67, s. 1 (British Columbia): referendum before a resolution for an amendment
 - [Referendum Act](https://kings-printer.alberta.ca/documents/Acts/R08P4.pdf), R.S.A. 2000, c. R-8.4 (Alberta), and [Elections Alberta's summary of the 2025 changes](https://www.elections.ab.ca/uploads/Referendum-Act-Fact-Sheet.pdf): the referendum requirement (former s. 2) was repealed in 2025
 - [Succession to the Throne Act, 2013](https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2013_6/FullText.html), S.C. 2013, c. 6
-- *Motard c. Procureur général du Canada*, 2019 QCCA 1826 (Quebec Court of Appeal); leave to appeal to the Supreme Court refused, April 23, 2020 ([file 38986](https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=38986))
+- *Motard c. Procureur général du Canada*, 2019 QCCA 1826 (Quebec Court of Appeal); leave to appeal to the Supreme Court refused, April 23, 2020 ([file 38986](https://www.scc-csc.ca/cases-dossiers/search-recherche/38986/))
 - [House of Commons Vote No. 199](https://www.ourcommons.ca/members/en/votes/44/1/199), October 26, 2022: opposition motion on ties with the monarchy (negatived, 44–266)
 - [Endnotes to the Constitution Acts](https://laws-lois.justice.gc.ca/eng/const/endNotes.html): Quebec's 2022 oath law (S.Q. 2022, c. 30)
 - [The Monarch](https://www.canada.ca/en/canadian-heritage/services/crown-canada/monarch.html) (Canadian Heritage): royal style and titles

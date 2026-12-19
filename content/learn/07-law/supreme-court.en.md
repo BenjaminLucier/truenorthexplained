@@ -78,8 +78,8 @@ flowchart TD
   the appeal at all. It grants leave when a case raises an issue of **public importance**
   (s. 40(1)), for example a major constitutional question, or when courts of appeal in
   different provinces disagree. The Court usually doesn't give reasons for granting or
-  refusing leave. Only a small share of applications are granted. In 2025, the judges
-  considered 474 applications and granted 35, about 7%.
+  refusing leave. Only a small share of applications are granted. In 2025, the Court
+  received 474 applications and granted 35, about 7%.
 - **[Appeals as of right](term:appeal-as-of-right).** In a few situations, no permission is needed. One example is
   certain criminal cases where a judge of the court of appeal dissented on a point of
   law.

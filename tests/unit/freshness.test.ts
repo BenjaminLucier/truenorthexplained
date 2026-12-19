@@ -12,6 +12,7 @@ import {
 	findDatedPhrases,
 	freshnessReport,
 	freshnessSummary,
+	groundingStep,
 	parseDate,
 	ruleFor,
 	watchStatus,
@@ -112,5 +113,14 @@ describe("summary", () => {
 	});
 	it("counts days between dates", () => {
 		expect(daysBetween(d("2026-11-13"), d("2026-11-20"))).toBe(7);
+	});
+});
+
+describe("groundingStep", () => {
+	it("maps grounding outputs to the step whose run time dates them", () => {
+		expect(groundingStep("src/data/wikidata/premiers.json")).toBe("wikidata");
+		expect(groundingStep("src/data/statcan/population.json")).toBe("statcan");
+		expect(groundingStep("src/data/flags.json")).toBe("flags");
+		expect(groundingStep("src/data/money/prices.json")).toBeUndefined();
 	});
 });

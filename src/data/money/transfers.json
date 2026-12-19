@@ -12,7 +12,7 @@
   ],
   "licence": "Open Government Licence – Canada",
   "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "script": "scripts/data/money.ts",
   "notes": [
    "Millions of dollars, not adjusted for inflation. Equalization includes payments and additional amounts, as in Finance Canada's table; it excludes Total Transfer Protection (2010-11 to 2013-14) and the 2009-10 transition adjustment to Nova Scotia.",
@@ -90,7 +90,8 @@
    "2023-24",
    "2024-25",
    "2025-26",
-   "2026-27"
+   "2026-27",
+   "2027-28"
   ],
   "provinces": {
    "NL": [
@@ -163,7 +164,8 @@
     0,
     218,
     113,
-    182
+    182,
+    0
    ],
    "PE": [
     3,
@@ -235,7 +237,8 @@
     561,
     610,
     666,
-    723
+    723,
+    711
    ],
    "NS": [
     17,
@@ -307,7 +310,8 @@
     2803,
     3284,
     3465,
-    3538
+    3538,
+    3632
    ],
    "NB": [
     9,
@@ -379,7 +383,8 @@
     2631,
     2897,
     3123,
-    3360
+    3360,
+    3511
    ],
    "QC": [
     46,
@@ -451,7 +456,8 @@
     14037,
     13316,
     13567,
-    13907
+    13907,
+    14239
    ],
    "ON": [
     0,
@@ -523,7 +529,8 @@
     421,
     576,
     546,
-    406
+    406,
+    1159
    ],
    "MB": [
     14,
@@ -595,7 +602,8 @@
     3510,
     4352,
     4689,
-    5044
+    5044,
+    5148
    ],
    "SK": [
     20,
@@ -667,6 +675,7 @@
     0,
     0,
     0,
+    0,
     0
    ],
    "AB": [
@@ -678,6 +687,7 @@
     12,
     7,
     1,
+    0,
     0,
     0,
     0,
@@ -811,6 +821,7 @@
     0,
     0,
     0,
+    0,
     0
    ]
   },
@@ -884,116 +895,117 @@
    23963,
    25253,
    26170,
-   27160
+   27160,
+   28400
   ]
  },
  "latest": {
-  "year": 2026,
-  "label": "2026-27",
+  "year": 2027,
+  "label": "2027-28",
   "provinces": [
    {
     "province": "NL",
-    "population": 553000,
-    "cht": 755,
-    "cst": 236,
-    "equalization": 182,
+    "population": 555000,
+    "cht": 797,
+    "cst": 244,
+    "equalization": 0,
     "tff": 0
    },
    {
     "province": "PE",
-    "population": 186000,
-    "cht": 254,
-    "cst": 79,
-    "equalization": 723,
+    "population": 184000,
+    "cht": 265,
+    "cst": 81,
+    "equalization": 711,
     "tff": 0
    },
    {
     "province": "NS",
-    "population": 1104000,
-    "cht": 1507,
-    "cst": 471,
-    "equalization": 3538,
+    "population": 1112000,
+    "cht": 1596,
+    "cst": 489,
+    "equalization": 3632,
     "tff": 0
    },
    {
     "province": "NB",
-    "population": 881000,
-    "cht": 1203,
-    "cst": 376,
-    "equalization": 3360,
+    "population": 892000,
+    "cht": 1281,
+    "cst": 393,
+    "equalization": 3511,
     "tff": 0
    },
    {
     "province": "QC",
-    "population": 9122000,
-    "cht": 12457,
-    "cst": 3892,
-    "equalization": 13907,
+    "population": 9083000,
+    "cht": 13042,
+    "cst": 3997,
+    "equalization": 14239,
     "tff": 0
    },
    {
     "province": "ON",
-    "population": 16373000,
-    "cht": 22359,
-    "cst": 6985,
-    "equalization": 406,
+    "population": 16307000,
+    "cht": 23415,
+    "cst": 7176,
+    "equalization": 1159,
     "tff": 0
    },
    {
     "province": "MB",
-    "population": 1527000,
-    "cht": 2086,
-    "cst": 652,
-    "equalization": 5044,
+    "population": 1526000,
+    "cht": 2191,
+    "cst": 672,
+    "equalization": 5148,
     "tff": 0
    },
    {
     "province": "SK",
-    "population": 1286000,
-    "cht": 1757,
-    "cst": 549,
+    "population": 1291000,
+    "cht": 1853,
+    "cst": 568,
     "equalization": 0,
     "tff": 0
    },
    {
     "province": "AB",
-    "population": 5153000,
-    "cht": 7036,
-    "cst": 2198,
+    "population": 5179000,
+    "cht": 7436,
+    "cst": 2279,
     "equalization": 0,
     "tff": 0
    },
    {
     "province": "BC",
-    "population": 5724000,
-    "cht": 7817,
-    "cst": 2442,
+    "population": 5719000,
+    "cht": 8211,
+    "cst": 2516,
     "equalization": 0,
     "tff": 0
    },
    {
     "province": "YT",
-    "population": 49000,
-    "cht": 67,
-    "cst": 21,
+    "population": 52000,
+    "cht": 74,
+    "cst": 23,
     "equalization": 0,
-    "tff": 1579
+    "tff": 1715
    },
    {
     "province": "NT",
-    "population": 47000,
-    "cht": 64,
+    "population": 46000,
+    "cht": 66,
     "cst": 20,
     "equalization": 0,
-    "tff": 1907
+    "tff": 2015
    },
    {
     "province": "NU",
-    "population": 42000,
-    "cht": 58,
-    "cst": 18,
+    "population": 44000,
+    "cht": 63,
+    "cst": 19,
     "equalization": 0,
-    "tff": 2358
+    "tff": 2472
    }
   ]
  }

@@ -1,4 +1,4 @@
-{{short description|Canadian government accountability agency}}
+{{Short description|Federal government accountability agency}}
 {{Use Canadian English|date=December 2018}}
 {{Infobox official post
 | post = Auditor General of Canada
@@ -45,6 +45,7 @@
 | native_name       = {{lang|fr|Bureau du verificauteur general du Canada}}
 | seal              = 
 | logo              = Office of the Auditor General of Canada logo.svg
+| logo_class = logo-nobg skin-invert-image
 | formed            = 1878
 | jurisdiction      = 
 | headquarters      = [[C.D. Howe Building]], [[Ottawa]], [[Ontario]], Canada

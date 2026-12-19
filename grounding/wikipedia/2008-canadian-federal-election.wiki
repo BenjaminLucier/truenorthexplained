@@ -88,7 +88,7 @@
 | [[File:2008 Canadian General Election.svg|400px]]
 | Results by electoral district, shaded by winners' vote share
 | [[File:Canada 2008 Federal Election.svg|400px]]
-| Results by province and territory}}
+| Results by province and territory{{Efn|*[[2008 Canadian federal election in Quebec]]}}}}
 | title = Prime Minister
 | posttitle = Prime Minister after election
 | before_election = [[Stephen Harper]]
@@ -335,7 +335,7 @@ During the Leaders' Debates Harper repeatedly came under fire for lack of an eco
 
 Shortly after the election was called, Harper was criticized for using a four-vehicle [[motorcade]] that included a van and [[Sport utility vehicle|SUV]] to travel the {{convert|395|m|abbr=on}} across the street from the door of [[24 Sussex Drive]] to the door of [[Rideau Hall]] to dissolve parliament.<ref name="drive"/> In return, the Conservatives criticized the Liberal party's decision to use a 29-year-old [[Boeing 737-200]] for campaigning, saying that the older airplane's poor fuel efficiency demonstrates hypocrisy on environmental matters. Daniel Lauzon, a spokesperson for the Liberals, denied their airplane was substantially less efficient than the Conservatives' [[Airbus A319]].<ref name="nationalpostfuel">{{cite news |url=https://nationalpost.com/news/canada/story.html?id=776106 |title=Fuel use of Liberal campaign jet under attack |access-date=September 12, 2008 |date=September 8, 2008 |first=Peter |last=Kuitenbrouwer |publisher=[[The National Post]] }}{{dead link|date=October 2025|bot=medic}}{{cbignore|bot=medic}}</ref>
 
-The Tories have been previously criticized for backing out of Canada's commitments under the [[Kyoto Protocol]].<ref name="slate canada">{{cite news |url=http://www.slate.com/id/2199929/ |title=What's the Matter With Canada? |first=Christopher |last=Flavelle |date=September 12, 2008 |publisher=[[Slate (magazine)|Slate]] |access-date=September 12, 2008}}</ref> Their new plan requires industries to reduce the rate at which they generate [[greenhouse gases]], with a goal of reducing overall emissions by 45 to 65 percent by 2050.<ref name="cbc cleanair">{{cite news |url=https://www.cbc.ca/news/canada/tory-bill-aimed-at-cutting-greenhouse-gases-in-half-by-2050-1.588711 |title=Tory bill aimed at cutting greenhouse gases in half by 2050 |publisher=CBC News |date=October 9, 2006 |access-date=September 13, 2008}}</ref> The plan has been criticized by groups such as the [[Sierra Club]], who called it "completely inadequate".<ref name="Sierra Club Report Card">{{cite news
+The Tories have been previously criticized for backing out of Canada's commitments under the [[Kyoto Protocol]].<ref name="slate canada">{{cite news |url=https://slate.com/news-and-politics/2008/09/what-s-the-matter-with-canada.html |title=What's the Matter With Canada? |first=Christopher |last=Flavelle |date=September 12, 2008 |publisher=[[Slate (magazine)|Slate]] |archive-date=September 13, 2008 |archive-url=https://web.archive.org/web/20080913031919/http://www.slate.com/id/2199929/ |url-status=live |access-date=September 12, 2008}}</ref> Their new plan requires industries to reduce the rate at which they generate [[greenhouse gases]], with a goal of reducing overall emissions by 45 to 65 percent by 2050.<ref name="cbc cleanair">{{cite news |url=https://www.cbc.ca/news/canada/tory-bill-aimed-at-cutting-greenhouse-gases-in-half-by-2050-1.588711 |title=Tory bill aimed at cutting greenhouse gases in half by 2050 |publisher=CBC News |date=October 9, 2006 |access-date=September 13, 2008}}</ref> The plan has been criticized by groups such as the [[Sierra Club]], who called it "completely inadequate".<ref name="Sierra Club Report Card">{{cite news
 | title=Greens tops, Tories flops in Sierra Club climate-change report card
 | url=https://www.cbc.ca/news/canada/greens-tops-tories-flops-in-sierra-club-climate-change-report-card-1.771299
 | work=[[CBC News]]
@@ -346,7 +346,7 @@ The Liberals have developed a "[[Ecotax|Green Shift]]" plan, creating a [[carbon
 
 One [[truck]]ing association claimed the Liberal carbon tax plan could put up to 10,000 jobs in jeopardy in Moncton alone.<ref name="canadaeast truckers">{{cite news |url=http://timestranscript.canadaeast.com/news/article/408284 |title=Atlantic director says Liberal proposal jeopardizes 10,000 Hub City jobs, will cost industry another $500M a year |publisher=Canadaeast News Service |first=David |last=Shipley |date=September 8, 2008 |access-date=September 12, 2008 |url-status=dead |archive-url=https://web.archive.org/web/20080913142914/http://timestranscript.canadaeast.com/news/article/408284 |archive-date=September 13, 2008  }}</ref> Environmental activist [[David Suzuki]] has come out in support of Dion's plan, saying "To oppose [the carbon tax plan], it's just nonsense. It's certainly the way we got to go"<ref name="Suzuki For Dion">{{cite news |url=https://www.ctvnews.ca/suzuki-slams-ndp-tories-backs-dion-s-carbon-tax-1.296690 |title=Suzuki slams NDP, Tories, backs Dion's carbon tax |publisher=[[Canadian Press]] |date=May 18, 2008 |access-date=September 12, 2008 |url-status=dead |archive-url=https://web.archive.org/web/20080529141851/http://www.ctv.ca/servlet/ArticleNews/story/CTVNews/20080518/carbontax_liberals_080518?s_name=&no_ads= |archive-date=May 29, 2008  }}</ref> and giving an interview explaining why it is the most effective way to solve the environmental crisis.<ref name="cbc Suzuki explains carbon tax">{{cite news|url=https://www.cbc.ca/news/canada/david-suzuki-explains-why-he-thinks-a-carbon-tax-is-the-way-to-go-1.722737 |title=David Suzuki explains why he thinks a carbon tax is the way to go |publisher=[[Canadian Broadcasting Corporation]] |date=October 1, 2008 |access-date=October 2, 2008 |url-status=dead |archive-url=https://web.archive.org/web/20081006132344/https://www.cbc.ca/news/canada/david-suzuki-explains-why-he-thinks-a-carbon-tax-is-the-way-to-go-1.722737 |archive-date=October 6, 2008 }}</ref>
 
-The NDP's plan for the environment has focused on [[emissions trading]], claiming their system will decrease greenhouse emissions by 80% by 2050.<ref name="tostar ndp environment">{{cite news |url=https://www.thestar.com/FederalElection/article/497925 |title=Layton hypes green strategy |first=Richard |last=Brennan |publisher=[[The Toronto Star]] |date=September 12, 2008 |access-date=September 13, 2008}}</ref> The plan includes a series of financial incentives to retrofit [[public transit]] systems and transition the economy to be "[[Green-collar worker|green-collar]]". The plan would also halt new [[Athabasca Oil Sands|oil sands]] development until emissions have been capped.<ref name="np ndp environment">{{cite news |url=http://network.nationalpost.com/np/blogs/posted/archive/2008/09/11/ndp-calls-for-80-greenhouse-gas-emission-reduction-by-2050.aspx |title=Layton lays out NDP's environment platform |publisher=The [[National Post]] |first=Chris |last=Boutet |date=September 11, 2008 |access-date=September 13, 2008 }}{{dead link|date=October 2025|bot=medic}}{{cbignore|bot=medic}}</ref> Layton has also criticized the Liberal carbon tax plan, stating it taxes families instead of polluters.<ref name="ctv layton carbon">{{cite news |url=https://www.ctvnews.ca/layton-calls-liberal-carbon-tax-wrong-1.322791 |archive-url=https://web.archive.org/web/20140302111956/https://www.ctvnews.ca/layton-calls-liberal-carbon-tax-wrong-1.322791 |url-status=dead |archive-date=March 2, 2014 |title=Layton calls Liberal carbon tax 'wrong' |publisher=[[Canadian Press]] |date=September 11, 2008 |access-date=September 13, 2008 }}</ref>
+The NDP's plan for the environment has focused on [[emissions trading]], claiming their system will decrease greenhouse emissions by 80% by 2050.<ref name="tostar ndp environment">{{cite news |url=https://www.thestar.com/FederalElection/article/497925 |archive-url=https://web.archive.org/web/20080915022256/http://www.thestar.com/FederalElection/article/497925 |url-status=dead |archive-date=September 15, 2008 |title=Layton hypes green strategy |first=Richard |last=Brennan |publisher=[[The Toronto Star]] |date=September 12, 2008 |access-date=September 13, 2008}}</ref> The plan includes a series of financial incentives to retrofit [[public transit]] systems and transition the economy to be "[[Green-collar worker|green-collar]]". The plan would also halt new [[Athabasca Oil Sands|oil sands]] development until emissions have been capped.<ref name="np ndp environment">{{cite news |url=http://network.nationalpost.com/np/blogs/posted/archive/2008/09/11/ndp-calls-for-80-greenhouse-gas-emission-reduction-by-2050.aspx |title=Layton lays out NDP's environment platform |publisher=The [[National Post]] |first=Chris |last=Boutet |date=September 11, 2008 |access-date=September 13, 2008 }}{{dead link|date=October 2025|bot=medic}}{{cbignore|bot=medic}}</ref> Layton has also criticized the Liberal carbon tax plan, stating it taxes families instead of polluters.<ref name="ctv layton carbon">{{cite news |url=https://www.ctvnews.ca/layton-calls-liberal-carbon-tax-wrong-1.322791 |archive-url=https://web.archive.org/web/20140302111956/https://www.ctvnews.ca/layton-calls-liberal-carbon-tax-wrong-1.322791 |url-status=dead |archive-date=March 2, 2014 |title=Layton calls Liberal carbon tax 'wrong' |publisher=[[Canadian Press]] |date=September 11, 2008 |access-date=September 13, 2008 }}</ref>
 
 ====Equalization====
 {{main|Anything But Conservative}}
@@ -359,7 +359,7 @@ Since before the election was announced, the Conservative party ran attack ads a
 
 On October 9, Stephen Harper called into question the abilities of Liberal leader Dion after footage from the false starts of an interview on [[CTV Atlantic]], and later rebroadcast on ''[[Mike Duffy Live]]'', were aired to the public, and criticized Dion's grasp of the English language and the strength of the Liberals' plan for the Canadian economy. In the footage Dion repeatedly failed to understand the [[conditional perfect]] construction used by the interviewer in a single repeatedly asked question.
 
-The footage shows interviewer [[Steve Murphy (Canadian news anchor)|Steve Murphy]] asking Dion the question: "If you were the Prime Minister now, what would you have done about the economy, and this crisis, that Mr. Harper has not done?".  Dion had difficulty in understanding the question, repeatedly asking Murphy to clarify if he meant if Dion was Prime Minister now, next Tuesday on election day, last week, last month, 60 weeks ago, or two and a half years ago.  Eventually, after three start overs to the interview, Dion responded with what he would do if elected Prime Minister in the future. CTV initially agreed to restart the interviews and not air the false starts but changed their minds and announced that they felt it was their responsibility to show it.<ref>{{cite news|url=http://network.nationalpost.com/np/blogs/posted/archive/2008/10/10/stephane-dion-responds-to-interview-gaffe-it-was-difficult-to-understand-and-harper-has-no-class.aspx|title=Stéphane Dion responds to interview gaffe: It was 'difficult to understand' and Harper has 'no class'|last=Yum|first=Kenny|date=October 10, 2008|publisher=National Post|access-date=October 12, 2008}}{{dead link|date=October 2025|bot=medic}}{{cbignore|bot=medic}}</ref> Harper responded to the clips by saying that "When you're running a trillion-and-a-half-dollar economy you don't get a chance to have do-overs, over and over again" and "What this incident actually indicates very clearly is Mr. Dion and the Liberal Party really don't know what they would do on the economy", and when told that the difficulties were in part due to English being Dion's second language, Harper said: "I don't think this is a question of language at all. The question was very clear. It was asked repeatedly".<ref>{{cite web |url=http://network.nationalpost.com/np/blogs/fullcomment/archive/2008/10/09/not-st-233-phane-dion-s-finest-hour.aspx |title=Not Stéphane Dion's finest hour - Full Comment |publisher=Network.nationalpost.com |access-date=October 16, 2008 }}{{dead link|date=October 2025|bot=medic}}{{cbignore|bot=medic}}</ref><ref>{{cite news|url=https://www.thestar.com/article/515212 |title=TheStar.com - Federal Election - Tories show video to play up Dion's language difficulties |work=Thestar.com |author=ATV |date= October 9, 2008|access-date=October 16, 2008 | location=Toronto}}</ref><ref>{{cite news|url=https://www.cbc.ca/news/canada/conservatives-jump-on-dion-interview-1.765901 |title=CBC.ca - Canada Votes - Conservatives jump on Dion interview |publisher=Cbc.ca |author=CBC News |date= October 9, 2008|access-date=October 16, 2008}}</ref><ref>{{cite news|url=https://www.theglobeandmail.com/servlet/story/RTGAM.20081009.welxndionatv1009/BNStory/politics/home?cid=al_gam_mostview |title=Liberals slam Tories for 'shamelessly' attacking Dion |publisher=Theglobeandmail.com |author=Tu Thanh Ha And Jane Taber And Steven Chase |access-date=October 16, 2008 |location=Toronto}}</ref>
+The footage shows interviewer [[Steve Murphy (Canadian news anchor)|Steve Murphy]] asking Dion the question: "If you were the Prime Minister now, what would you have done about the economy, and this crisis, that Mr. Harper has not done?".  Dion had difficulty in understanding the question, repeatedly asking Murphy to clarify if he meant if Dion was Prime Minister now, next Tuesday on election day, last week, last month, 60 weeks ago, or two and a half years ago.  Eventually, after three start overs to the interview, Dion responded with what he would do if elected Prime Minister in the future. CTV initially agreed to restart the interviews and not air the false starts but changed their minds and announced that they felt it was their responsibility to show it.<ref>{{cite news|url=http://network.nationalpost.com/np/blogs/posted/archive/2008/10/10/stephane-dion-responds-to-interview-gaffe-it-was-difficult-to-understand-and-harper-has-no-class.aspx|title=Stéphane Dion responds to interview gaffe: It was 'difficult to understand' and Harper has 'no class'|last=Yum|first=Kenny|date=October 10, 2008|publisher=National Post|access-date=October 12, 2008}}{{dead link|date=October 2025|bot=medic}}{{cbignore|bot=medic}}</ref> Harper responded to the clips by saying that "When you're running a trillion-and-a-half-dollar economy you don't get a chance to have do-overs, over and over again" and "What this incident actually indicates very clearly is Mr. Dion and the Liberal Party really don't know what they would do on the economy", and when told that the difficulties were in part due to English being Dion's second language, Harper said: "I don't think this is a question of language at all. The question was very clear. It was asked repeatedly".<ref>{{cite web |url=http://network.nationalpost.com/np/blogs/fullcomment/archive/2008/10/09/not-st-233-phane-dion-s-finest-hour.aspx |title=Not Stéphane Dion's finest hour - Full Comment |publisher=Network.nationalpost.com |access-date=October 16, 2008 }}{{dead link|date=October 2025|bot=medic}}{{cbignore|bot=medic}}</ref><ref>{{cite news|url=https://www.thestar.com/article/515212 |archive-url=https://web.archive.org/web/20081011025412/http://www.thestar.com/article/515212 |url-status=dead |archive-date=October 11, 2008 |title=TheStar.com - Federal Election - Tories show video to play up Dion's language difficulties |work=Thestar.com |author=ATV |date= October 9, 2008|access-date=October 16, 2008 | location=Toronto}}</ref><ref>{{cite news|url=https://www.cbc.ca/news/canada/conservatives-jump-on-dion-interview-1.765901 |title=CBC.ca - Canada Votes - Conservatives jump on Dion interview |publisher=Cbc.ca |author=CBC News |date= October 9, 2008|access-date=October 16, 2008}}</ref><ref>{{cite news|url=https://www.theglobeandmail.com/servlet/story/RTGAM.20081009.welxndionatv1009/BNStory/politics/home?cid=al_gam_mostview |title=Liberals slam Tories for 'shamelessly' attacking Dion |publisher=Theglobeandmail.com |author=Tu Thanh Ha And Jane Taber And Steven Chase |access-date=October 16, 2008 |location=Toronto}}</ref>
 
 [[Mark Dunn]], a spokesman for Dion, accused the Tories of making fun of the Liberal leader's hearing issues. Dion responded to Harper's comments, saying Harper had "no class", saying "I did not understand the question", and "Maybe it's because I have a hearing problem, maybe because [English is] my second language, but I did not understand the question".<ref name="cbc Dion Strikes Back">{{cite news|url=https://www.cbc.ca/news/canada/dion-strikes-back-at-harper-s-criticisms-of-his-leadership-1.743230 |title=Dion strikes back at Harper's criticisms of his leadership |access-date=October 10, 2008 |last=[[Canadian Broadcasting Corporation]] |date=October 2008 |work=CBC News |url-status=dead |archive-url=https://web.archive.org/web/20081013162714/https://www.cbc.ca/news/canada/dion-strikes-back-at-harper-s-criticisms-of-his-leadership-1.743230 |archive-date=October 13, 2008 }}</ref> Both the Conservatives and the CTV have come under criticism for their handling of the footage, but they have stated they stand by their actions.<ref name="cbc Dion Strikes Back" /> Duceppe has called Harper's comments a "double standard", saying that many English-speaking politicians have little or no ability to speak French, yet francophones are somehow always expected to be perfect, and that the attack was an attempted "low blow".  But Duceppe also took the opportunity to criticise Dion, suggesting he understood the question.  "The real question is that I think Dion understood the question.  The real problem wasn't the language, it was the substance," Duceppe said, "He had nothing to say".<ref name="cbc Harper's Double Standards: Duceppe">{{cite news|url=https://www.cbc.ca/news/canada/harper-s-criticism-of-dion-interview-double-standard-duceppe-1.757601 |title=Harper's criticism of Dion interview 'double standard': Duceppe |access-date=October 10, 2008 |last=[[Canadian Broadcasting Corporation]] |date=October 2008 |work=CBC News |url-status=dead |archive-url=https://web.archive.org/web/20081014215530/https://www.cbc.ca/news/canada/harper-s-criticism-of-dion-interview-double-standard-duceppe-1.757601 |archive-date=October 14, 2008 }}</ref> Layton also defended Dion, saying he has "struggled with questions, too".<ref name="cbc Harper's Double Standards: Duceppe" />
 
@@ -393,7 +393,7 @@ He stated:
 
 On October 3, there was a second plagiarism allegation from the Liberals, who said that Harper had copied several sentences from a speech by former Ontario premier [[Mike Harris]]. Harper denied the allegation, saying "we're talking about a couple of sentences of fairly standard political rhetoric".<ref>[https://www.cbc.ca/news/canada/harper-denies-latest-allegations-of-speech-plagiarism-1.771257 Harper denies latest allegations of speech plagiarism]. ''CBC News''. October 4, 2008.</ref>
 
-On October 6, the Conservatives contended that Dion had also committed plagiarism when, as Minister of the Environment in 2005, he went to a [[United Nations]] conference on climate change to deliver a speech which had substantial similarities to the executive summary of a year old UN report.  The Liberal party did not respond to the plagiarism allegation.<ref>{{cite news|url=https://www.thestar.com/FederalElection/article/513799 |title=TheStar.com - Tories accuse Dion of plagiarism |work=Thestar.com |date= October 8, 2008|access-date=October 16, 2008 | location=Toronto | first=Les | last=Whittington}}</ref><ref>{{cite web |url=https://toronto.citynews.ca/2008/10/07/turnaround-tories-claim-stephane-dion-plagiarized-someone-elses-speech/ |title=CityNews: Turnaround: Tories Claim Stéphane Dion Plagiarized Someone Else's Speech |publisher=Citynews.ca |author=CityNews.ca Staff |date=October 7, 2008 |access-date=October 16, 2008 |url-status=live |archive-url=https://web.archive.org/web/20081011053121/http://www.citynews.ca/news/news_27724.aspx |archive-date=October 11, 2008  }}</ref>
+On October 6, the Conservatives contended that Dion had also committed plagiarism when, as Minister of the Environment in 2005, he went to a [[United Nations]] conference on climate change to deliver a speech which had substantial similarities to the executive summary of a year old UN report.  The Liberal party did not respond to the plagiarism allegation.<ref>{{cite news|url=https://www.thestar.com/FederalElection/article/513799 |archive-url=https://web.archive.org/web/20081009124934/http://www.thestar.com/FederalElection/article/513799 |url-status=dead |archive-date=October 9, 2008 |title=TheStar.com - Tories accuse Dion of plagiarism |work=Thestar.com |date= October 8, 2008|access-date=October 16, 2008 | location=Toronto | first=Les | last=Whittington}}</ref><ref>{{cite web |url=https://toronto.citynews.ca/2008/10/07/turnaround-tories-claim-stephane-dion-plagiarized-someone-elses-speech/ |title=CityNews: Turnaround: Tories Claim Stéphane Dion Plagiarized Someone Else's Speech |publisher=Citynews.ca |author=CityNews.ca Staff |date=October 7, 2008 |access-date=October 16, 2008 |url-status=live |archive-url=https://web.archive.org/web/20081011053121/http://www.citynews.ca/news/news_27724.aspx |archive-date=October 11, 2008  }}</ref>
 
 ==Controversies==
 
@@ -409,6 +409,9 @@ In [[Quebec City]], several ballot boxes containing votes from advance polls dis
 |location=Toronto
 |work=The Globe and Mail}}</ref> Although there was no tampering of the boxes or the votes, three deputy returning officers were fired.<ref name="ROfired">{{cite news
 |url=https://www.thestar.com/FederalElection/article/516760
+|archive-url=https://web.archive.org/web/20081016055627/http://www.thestar.com/FederalElection/article/516760
+|url-status=dead
+|archive-date=October 16, 2008
 |title=Elections Canada fires 3 officials over missing ballot boxes
 |publisher=[[Toronto Star]]
 |date=October 14, 2008
@@ -434,12 +437,15 @@ A number of political leaders and popular websites supported [[strategic voting]
 |date=October 9, 2008
 |access-date=October 14, 2008}}</ref> The premise of that organization is that eligible voters in different electoral districts may exchange their votes, so that an opponent of a Conservative candidate in each district might have a better chance of being elected in that district. Elections Canada deemed the practice legal.<ref name="legal_swap">{{cite news
 |url=https://www.thestar.com/FederalElection/article/516769
+|archive-url=https://web.archive.org/web/20081016055647/http://www.thestar.com/FederalElection/article/516769
+|url-status=dead
+|archive-date=October 16, 2008
 |title=7,000 ready to swap votes
 |publisher=[[Toronto Star]]
 |date=October 14, 2008
 |access-date=October 14, 2008}}</ref>
 
-Green Party leader Elizabeth May sent out mixed signals about strategic voting. On October 12, she recommended that in close ridings, supporters of green policies should consider voting for the NDP or Liberals to defeat the Conservatives,<ref>Tutton, Michael. [https://www.thestar.com/federalelection/article/516393 May says to vote NDP or Liberal in close ridings]. ''The Toronto Star''. October 12, 2008.</ref> but on the same day she said: "I do not support strategic voting and I have not advised voters to choose any candidate other than Green".<ref>[http://news.aol.ca/article/may-strategic/377529/ Green party says leader not calling for strategic voting to block Tories] {{Webarchive|url=https://web.archive.org/web/20081014120430/http://news.aol.ca/article/may-strategic/377529/ |date=October 14, 2008 }}. ''CBC News''. October 12, 2008.</ref> In addition, during the final days of the campaign the Liberals attempted to attract strategic NDP and Green votes to stop the Conservatives, and the Conservatives attempted to attract Bloc votes to stop the Liberals.<ref>[http://canadianpress.google.com/article/ALeqM5jqbY2PX4an9d4mAwcAheUmCmasxA Dion urges Greens to go red, May muddies waters]. ''The Canadian Press''. October 12, 2008. {{webarchive |url=https://web.archive.org/web/20081017005354/http://canadianpress.google.com/article/ALeqM5jqbY2PX4an9d4mAwcAheUmCmasxA |date=October 17, 2008 }}</ref>
+Green Party leader Elizabeth May sent out mixed signals about strategic voting. On October 12, she recommended that in close ridings, supporters of green policies should consider voting for the NDP or Liberals to defeat the Conservatives,<ref>{{cite news |last=Tutton |first=Michael |title=May says to vote NDP or Liberal in close ridings |date=October 12, 2008 |work=The Toronto Star |url=https://www.thestar.com/federalelection/article/516393|archive-url=https://web.archive.org/web/20081013103135/http://www.thestar.com/FederalElection/article/516393|url-status=dead|archive-date=October 13, 2008}}</ref> but on the same day she said: "I do not support strategic voting and I have not advised voters to choose any candidate other than Green".<ref>[http://news.aol.ca/article/may-strategic/377529/ Green party says leader not calling for strategic voting to block Tories] {{Webarchive|url=https://web.archive.org/web/20081014120430/http://news.aol.ca/article/may-strategic/377529/ |date=October 14, 2008 }}. ''CBC News''. October 12, 2008.</ref> In addition, during the final days of the campaign the Liberals attempted to attract strategic NDP and Green votes to stop the Conservatives, and the Conservatives attempted to attract Bloc votes to stop the Liberals.<ref>[http://canadianpress.google.com/article/ALeqM5jqbY2PX4an9d4mAwcAheUmCmasxA Dion urges Greens to go red, May muddies waters]. ''The Canadian Press''. October 12, 2008. {{webarchive |url=https://web.archive.org/web/20081017005354/http://canadianpress.google.com/article/ALeqM5jqbY2PX4an9d4mAwcAheUmCmasxA |date=October 17, 2008 }}</ref>
 
 ===Voter identification===
 
@@ -641,7 +647,7 @@ In a sixth riding, the recount was cancelled when the elector who had requested 
 ====Candidates====
 
 =====Conservative=====
-Chris Reid, the Conservative candidate from [[Toronto Centre (federal electoral district)|Toronto Centre]], resigned over controversial statements on his blog, which advocated revising Canadian [[gun control]] legislation to legalize [[concealed carry|concealed carriage]] of handguns.<ref>{{cite news|url=https://www.thestar.com/FederalElection/article/504069 |title=TheStar.com |date=September 23, 2008 |access-date=February 2, 2012 |location=Toronto |first=Petti |last=Fong}}</ref> He was replaced by David Gentili.
+Chris Reid, the Conservative candidate from [[Toronto Centre (federal electoral district)|Toronto Centre]], resigned over controversial statements on his blog, which advocated revising Canadian [[gun control]] legislation to legalize [[concealed carry|concealed carriage]] of handguns.<ref>{{cite news|url=https://www.thestar.com/FederalElection/article/504069 |archive-url=https://web.archive.org/web/20080924073938/http://www.thestar.com/FederalElection/article/504069 |url-status=dead |archive-date=September 24, 2008 |title=TheStar.com |date=September 23, 2008 |access-date=February 2, 2012 |location=Toronto |first=Petti |last=Fong}}</ref> He was replaced by David Gentili.
 
 The Conservatives apologized after an aide to [[Pontiac (federal electoral district)|Pontiac]] candidate [[Lawrence Cannon]] told [[Aboriginal peoples in Canada|Aboriginal]] protesters that they were free to meet with Cannon "if you behave and you're sober and there's no problems and if you don't do a sit down and whatever".<ref>{{cite news| last = Curry| first = Bill| title = Tories apologize for 'sober' remark to aboriginal protester| publisher = [[The Globe and Mail]]| date = September 18, 2008| url = https://www.theglobeandmail.com/servlet/story/RTGAM.20080918.welxncanapolgy0918/BNStory/Front| access-date = November 28, 2008| location=Toronto}}</ref>
 
@@ -662,15 +668,15 @@ John Shavluk, the Green candidate in [[Newton—North Delta]], was removed from 
 At an all-candidates debate staged for a high school student audience in [[Sudbury (federal electoral district)|Sudbury]] on September 29, independent candidate David Popescu responded to a question about same-sex marriage by stating that "homosexuals should be executed". His remarks were widely criticized across Canada, and the [[Greater Sudbury Police Service]] announced an investigation into whether the comments constituted a crime under Canadian [[hate speech]] legislation.<ref name=Canwest1>[http://www.canada.com/topics/news/features/decisioncanada/story.html?id=015205ac-a93c-4239-8e4f-abbc1d6bb836 Sudbury police investigate independent candidate over gay comments] {{webarchive|url=https://web.archive.org/web/20081210195118/http://www.canada.com/topics/news/features/decisioncanada/story.html?id=015205ac-a93c-4239-8e4f-abbc1d6bb836 |date=December 10, 2008 }}, Canwest News Service, October 1, 2008.</ref> He was subsequently investigated by the [[Toronto Police]] as well, after a radio interview on October 2 in which he specifically advocated the execution of [[Egale Canada]] executive director [[Helen Kennedy]].<ref>[https://web.archive.org/web/20110522130243/http://toronto.ctv.ca/servlet/an/local/CTVNews/20081007/Sudbury_remarks_081007/20081007/?hub=TorontoNewHome "Sudbury candidate probed after second anti-gay remark"], [[CTV Television Network|ctv.ca]], October 8, 2008.</ref>
 
 ====Vandalism====
-Supporters of Ontario Liberal MPs [[Carolyn Bennett]] ([[St. Paul's (electoral district)|St. Paul's]]) and [[Gerard Kennedy]] ([[Parkdale—High Park (federal electoral district)|Parkdale—High Park]]) who had Liberal signs outside their houses were subject to [[vandalism]] during the later hours of October 3, including graffiti, phone and cable lines being cut, and damage to vehicles that included brake cutting. Toronto police reported over 30 incidents of vandalism as of October 6.<ref>[https://www.cbc.ca/news/canada/more-cars-damaged-as-election-vandalism-spreads-in-toronto-1.714328 More cars damaged as election vandalism spreads in Toronto], ''[[CBCnews.ca]]'', October 6, 2008</ref> Some of the victims did not realize their brakes had been cut until they were in traffic, and there was at least one near-accident.<ref>[https://www.theglobeandmail.com/servlet/story/LAC.20081006.ELECTIONVANDALS6/TPStory/National Vandals target Toronto Liberals], ''[[The Globe and Mail]]'', October 6, 2008</ref> Liberal Senator [[Jerry Grafstein]] was one of the residents who reported vandalism to his car.<ref name="grafstein">[https://www.thestar.com/FederalElection/article/516047 "Liberal senator's Cadillac damaged"], ''[[Toronto Star]]'', October 11, 2008.</ref>
+Supporters of Ontario Liberal MPs [[Carolyn Bennett]] ([[St. Paul's (electoral district)|St. Paul's]]) and [[Gerard Kennedy]] ([[Parkdale—High Park (federal electoral district)|Parkdale—High Park]]) who had Liberal signs outside their houses were subject to [[vandalism]] during the later hours of October 3, including graffiti, phone and cable lines being cut, and damage to vehicles that included brake cutting. Toronto police reported over 30 incidents of vandalism as of October 6.<ref>[https://www.cbc.ca/news/canada/more-cars-damaged-as-election-vandalism-spreads-in-toronto-1.714328 More cars damaged as election vandalism spreads in Toronto], ''[[CBCnews.ca]]'', October 6, 2008</ref> Some of the victims did not realize their brakes had been cut until they were in traffic, and there was at least one near-accident.<ref>[https://www.theglobeandmail.com/servlet/story/LAC.20081006.ELECTIONVANDALS6/TPStory/National Vandals target Toronto Liberals], ''[[The Globe and Mail]]'', October 6, 2008</ref> Liberal Senator [[Jerry Grafstein]] was one of the residents who reported vandalism to his car.<ref name="grafstein">{{cite news |title=Liberal senator's Cadillac damaged |date=October 11, 2008 |work=[[Toronto Star]] |url=https://www.thestar.com/FederalElection/article/516047|archive-url=https://web.archive.org/web/20081012062806/http://www.thestar.com/FederalElection/article/516047|url-status=dead|archive-date=October 12, 2008}}</ref>
 
 Vandalism was also reported at the campaign offices of Trinity—Spadina Liberal candidate Christine Innes and Beaches—East York [[New Democratic Party (Canada)|New Democratic Party]] candidate [[Marilyn Churley]],<ref name="grafstein"/> as well as in Niagara Falls.<ref name="Niagara Falls Review">[http://www.niagarafallsreview.ca/ArticleDisplay.aspx?e=1237572 Police confirm three reports of brakes damage] {{Webarchive|url=https://web.archive.org/web/20081020101609/http://www.niagarafallsreview.ca/ArticleDisplay.aspx?e=1237572 |date=October 20, 2008 }}, Niagara Falls Review, October 8, 2008.</ref>
 
 ====Legality of the election====
 
-After the election was called, [[Democracy Watch (Canada)|Democracy Watch]], an Ottawa-based advocacy group, filed a legal suit claiming that the election call was illegal<ref>{{cite news|url=https://www.thestar.com/article/692575|title=Judge to rule if 2008 Harper election call legal | work=The Star | location=Toronto | first=Sue | last=Bailey | date=September 8, 2009 | access-date=April 28, 2010}}</ref> because it violated the 2007 amendments to the [[Canada Elections Act]]. These amendments, introduced by the Harper government, set fixed dates for elections, and fulfilled a 2006 promise made by Harper to end the Prime Minister's ability to call snap elections.
+After the election was called, [[Democracy Watch (Canada)|Democracy Watch]], an Ottawa-based advocacy group, filed a legal suit claiming that the election call was illegal<ref>{{cite news|url=https://www.thestar.com/article/692575|archive-url=https://web.archive.org/web/20110606082017/http://www.thestar.com/article/692575|url-status=dead|archive-date=June 6, 2011|title=Judge to rule if 2008 Harper election call legal | work=The Star | location=Toronto | first=Sue | last=Bailey | date=September 8, 2009 | access-date=April 28, 2010}}</ref> because it violated the 2007 amendments to the [[Canada Elections Act]]. These amendments, introduced by the Harper government, set fixed dates for elections, and fulfilled a 2006 promise made by Harper to end the Prime Minister's ability to call snap elections.
 
-On September 17, 2009, the [[Federal Court of Canada]] ruled that the election was not unfair, and therefore not illegal. Democracy Watch's appeal to the Federal Court of Appeal was also dismissed, and the Supreme Court denied leave to hear a further appeal.<ref>{{cite news |first=Sue |last=Bailey |title=Supreme Court will not weigh in on Harper fixed-election case |url=https://www.thestar.com/news/canada/article/925158--supreme-court-will-not-weigh-in-on-harper-fixed-election-case |agency=The Canadian Press |newspaper=The Toronto Star |date=January 20, 2011 |access-date=April 12, 2011 }}</ref>
+On September 17, 2009, the [[Federal Court of Canada]] ruled that the election was not unfair, and therefore not illegal. Democracy Watch's appeal to the Federal Court of Appeal was also dismissed, and the Supreme Court denied leave to hear a further appeal.<ref>{{cite news |first=Sue |last=Bailey |title=Supreme Court will not weigh in on Harper fixed-election case |url=https://www.thestar.com/news/canada/article/925158--supreme-court-will-not-weigh-in-on-harper-fixed-election-case |archive-url=https://web.archive.org/web/20121024002113/http://www.thestar.com/news/canada/article/925158--supreme-court-will-not-weigh-in-on-harper-fixed-election-case |url-status=dead |archive-date=October 24, 2012 |agency=The Canadian Press |newspaper=The Toronto Star |date=January 20, 2011 |access-date=April 12, 2011 }}</ref>
 
 ==Target seats==
 The following is a list of ridings which had narrowly been lost by the indicated party in the 2006 election. For instance, under the Liberal column are the 15 seats in which they came closest to winning but did not. Listed is the name of the riding, followed by the party which was victorious (in parentheses) and the margin, in terms of percentage of the vote, by which the party lost.
@@ -826,7 +832,7 @@ On December 4, 2008, Jean granted Harper's request to [[Prorogation in Canada|pr
 |6
 {{Canadian party colour|CA|Liberal|row-name}}
 | style="text-align:left;" |[[Stéphane Dion]]
-| 307{{efn|The Liberals opted not to field a candidate in [[Central Nova]], so as not to oppose [[Elizabeth May]] in her campaign for a Green seat.}}{{efn|Lesley Hughes of [[Kildonan—St. Paul]] was nominated as a Liberal, but lost party support after the nomination deadline and continued to run as an independent; she was listed as a Liberal on the ballot.<ref>{{cite news | url=https://www.thestar.com/FederalElection/article/506806 | title=Dion drops candidate over 9/11 remarks | newspaper=The Toronto Star | date=September 26, 2008 }}</ref><ref>{{cite news |title=Both Conservatives, NDP gain in Manitoba |url=https://www.cbc.ca/news/canada/both-conservatives-ndp-gain-in-manitoba-1.764907 |access-date=March 15, 2020 |work=CBC News |date=October 15, 2008}}</ref>}}  || 3,633,185  || 846,230{{decrease}} || 26.26
+| 307{{efn|The Liberals opted not to field a candidate in [[Central Nova]], so as not to oppose [[Elizabeth May]] in her campaign for a Green seat.}}{{efn|Lesley Hughes of [[Kildonan—St. Paul]] was nominated as a Liberal, but lost party support after the nomination deadline and continued to run as an independent; she was listed as a Liberal on the ballot.<ref>{{cite news | url=https://www.thestar.com/FederalElection/article/506806 | archive-url=https://web.archive.org/web/20080927222658/http://www.thestar.com/FederalElection/article/506806 | url-status=dead | archive-date=September 27, 2008 | title=Dion drops candidate over 9/11 remarks | newspaper=The Toronto Star | date=September 26, 2008 }}</ref><ref>{{cite news |title=Both Conservatives, NDP gain in Manitoba |url=https://www.cbc.ca/news/canada/both-conservatives-ndp-gain-in-manitoba-1.764907 |access-date=March 15, 2020 |work=CBC News |date=October 15, 2008}}</ref>}}  || 3,633,185  || 846,230{{decrease}} || 26.26
 | {{bartable| -3.97||-5|1em|background:red}}
 |103
 |{{Composition bar|77|308|{{Canadian party colour|CA|Liberal}}}}
@@ -921,6 +927,238 @@ On December 4, 2008, Jean granted Harper's request to [[Prorogation in Canada|pr
 | colspan="4" style="text-align:left;" | Registered voters
 |23,677,639 ||623,024{{increase}}
 |}
+
+===Results by province===
+{| class="wikitable"
+! colspan="3" ! rowspan="2"|Party name
+! [[File:Canada British Columbia Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada Alberta Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada Saskatchewan Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada Manitoba Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada Ontario Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada Quebec Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada New Brunswick Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada Nova Scotia Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:Canada Prince Edward Island Parliament 2008 & 2011.svg|frameless|upright=0.2]]
+! [[File:Canada Newfoundland and Labrador Parliament 2008.svg|frameless|upright=0.2]]
+! colspan="3"| [[File:Canada the territories Parliament 2008.svg|frameless|upright=0.2]]
+! [[File:2008 Canadian parliament.svg|frameless|upright=0.2]]
+|-
+! [[British Columbia|BC]]
+! [[Alberta|AB]]
+! [[Saskatchewan|SK]]
+! [[Manitoba|MB]]
+! [[Ontario|ON]]
+! [[2008 Canadian federal election in Quebec|QC]]
+! [[New Brunswick|NB]]
+! [[Nova Scotia|NS]]
+! [[Prince Edward Island|PE]]
+! [[Newfoundland and Labrador|NL]]
+! [[Nunavut|NU]]
+! [[Northwest Territories|NT]]
+! [[Yukon|YT]]
+! Total
+{{Canadian party colour|CA|Conservative|row}}
+| rowspan="2"|[[Conservative Party of Canada|Conservative]]
+| Seats:
+| style="text-align:right;"|'''22'''
+| style="text-align:right;"|'''27'''
+| style="text-align:right;"|'''13'''
+| style="text-align:right;"|'''9'''
+| style="text-align:right;"|'''51'''
+| style="text-align:right;"|'''10'''
+| style="text-align:right;"|'''6'''
+| style="text-align:right;"|'''3'''
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|'''-'''
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|-
+| style="text-align:right;"|-
+| style="text-align:right;"|'''143'''
+{{Canadian party colour|CA|Conservative|row}}
+| Vote:
+| style="text-align:right;"|44.5
+| style="text-align:right;"|64.7
+| style="text-align:right;"|53.8
+| style="text-align:right;"|48.9
+| style="text-align:right;"|39.2
+| style="text-align:right;"|21.7
+| style="text-align:right;"|39.4
+| style="text-align:right;"|26.1
+| style="text-align:right;"|36.2
+| style="text-align:right;"|16.6
+| style="text-align:right;"|34.9
+| style="text-align:right;"|37.6
+| style="text-align:right;"|32.7
+| style="text-align:right;"|37.7
+{{Canadian party colour|CA|Liberal|row}}
+| rowspan="2"|[[Liberal Party of Canada|Liberal]]
+| Seats:
+| style="text-align:right;"|'''5'''
+| style="text-align:right;"|-
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|'''38'''
+| style="text-align:right;"|'''14'''
+| style="text-align:right;"|'''3'''
+| style="text-align:right;"|'''5'''
+| style="text-align:right;"|'''3'''
+| style="text-align:right;"|'''6'''
+| style="text-align:right;"|-
+| style="text-align:right;"|-
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|'''77'''
+{{Canadian party colour|CA|Liberal|row}}
+| Vote:
+| style="text-align:right;"|19.3
+| style="text-align:right;"|11.4
+| style="text-align:right;"|14.9
+| style="text-align:right;"|19.1
+| style="text-align:right;"|33.8
+| style="text-align:right;"|23.8
+| style="text-align:right;"|32.5
+| style="text-align:right;"|29.8
+| style="text-align:right;"|47.7
+| style="text-align:right;"|46.8
+| style="text-align:right;"|29.1
+| style="text-align:right;"|13.6
+| style="text-align:right;"|45.8
+| style="text-align:right;"|26.3
+{{Canadian party colour|CA|BQ|row}}
+| rowspan="2"|[[Bloc Québécois]]
+| Seats:
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|'''49'''
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|'''49'''
+{{Canadian party colour|CA|BQ|row}}
+| Vote:
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|38.1
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|10.0
+{{Canadian party colour|CA|NDP|row}}
+| rowspan="2"|[[New Democratic Party|New Democratic]]
+| Seats:
+| style="text-align:right;"|'''9'''
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|-
+| style="text-align:right;"|'''4'''
+| style="text-align:right;"|'''17'''
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|'''2'''
+| style="text-align:right;"|-
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|-
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|-
+| style="text-align:right;"|'''37'''
+{{Canadian party colour|CA|NDP|row}}
+| Vote:
+| style="text-align:right;"|26.1
+| style="text-align:right;"|12.7
+| style="text-align:right;"|25.5
+| style="text-align:right;"|24.0
+| style="text-align:right;"|18.2
+| style="text-align:right;"|12.2
+| style="text-align:right;"|21.9
+| style="text-align:right;"|28.9
+| style="text-align:right;"|9.8
+| style="text-align:right;"|33.7
+| style="text-align:right;"|27.6
+| style="text-align:right;"|41.4
+| style="text-align:right;"|8.7
+| style="text-align:right;"|18.2
+{{Canadian party colour|CA|Green|row-name}}
+| Vote:
+| style="text-align:right;"|9.4
+| style="text-align:right;"|8.8
+| style="text-align:right;"|5.5
+| style="text-align:right;"|6.8
+| style="text-align:right;"|8.0
+| style="text-align:right;"|3.5
+| style="text-align:right;"|6.1
+| style="text-align:right;"|8.0
+| style="text-align:right;"|4.7
+| style="text-align:right;"|1.7
+| style="text-align:right;"|8.3
+| style="text-align:right;"|5.5
+| style="text-align:right;"|12.8
+| style="text-align:right;"|6.8
+{{Canadian party colour|CA|Inde|row}}
+| rowspan="2"|[[Independent (politics)|Independent / No affiliation]]
+| Seats:
+| style="text-align:right;"| 
+| style="text-align:right;"|
+| style="text-align:right;"|
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|
+| style="text-align:right;"|'''1'''
+| style="text-align:right;"|
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|'''2'''
+{{Canadian party colour|CA|Inde|row}}
+| Vote:
+| style="text-align:right;"|
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|
+| style="text-align:right;"|0.6
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|6.6
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|&nbsp;
+| style="text-align:right;"|0.7
+{{Canadian party colour|CA|Inde|row}}
+|Total seats:
+! style="text-align:right;"| 
+! style="text-align:right;"|36
+! style="text-align:right;"|28
+! style="text-align:right;"|14
+! style="text-align:right;"|14
+! style="text-align:right;"|106
+! style="text-align:right;"|75
+! style="text-align:right;"|10
+! style="text-align:right;"|11
+! style="text-align:right;"|4
+! style="text-align:right;"|7
+! style="text-align:right;"|1
+! style="text-align:right;"|1
+! style="text-align:right;"|1
+! style="text-align:right;"|308
+|}
+
+Source: [[Elections Canada]]<ref>{{cite web|title=Official Voting Results: Forthieth General Election 2008|publisher=[[Elections Canada]]|url=https://www.elections.ca/scripts/OVR2008/default.html|access-date=22 May 2025}}</ref>
 
 ===Synopsis of results===
 {| class="wikitable sortable mw-collapsible" style="text-align:right; font-size:85%"
@@ -2066,7 +2304,7 @@ On December 4, 2008, Jean granted Harper's request to [[Prorogation in Canada|pr
 |style="color:inherit;background-color:#87CEFA;" | || style="text-align:left;" | BQ
 | 26,821  || 54.67% || 17,917  || 36.52% || style="background-color:#D8BFD8;"|65.45% || 8,904  || 7,987  || 4,010  || 26,821  || 1,334  || – || – || 49,056 
 |-
-| style="text-align:left;" | QC || style="text-align:left;" | [[Beauce (electoral district)|Beauce]]
+| style="text-align:left;" | QC || style="text-align:left;" | [[Beauce (federal electoral district)|Beauce]]
 |style="color:inherit;background-color:#6495ED;" | || style="text-align:left;" |Con
 |style="color:inherit;background-color:#6495ED;" | || style="text-align:left;" |Con
 | 31,883  || 62.41% || 24,740  || 48.43% || style="background-color:#D8BFD8;"|62.38% || 31,883  || 5,270  || 4,352  || 7,143  || 2,436  || – || – || 51,084 
@@ -2686,225 +2924,6 @@ Those candidates not belonging to a major party, receiving more than 1,000 votes
 | [[Stormont—Dundas—South Glengarry (federal electoral district)|Stormont—Dundas—South Glengarry]] ||{{Canadian party colour|CA|Independent|colour&name|short}}  || [[Howard Galganov]] || style="text-align:right;" |2,581 ||4th
 |}
 
-===Results by province===
-{| class="wikitable"
-! colspan="3"|Party name
-! [[British Columbia|BC]]
-! [[Alberta|AB]]
-! [[Saskatchewan|SK]]
-! [[Manitoba|MB]]
-! [[Ontario|ON]]
-! [[Quebec|QC]]
-! [[New Brunswick|NB]]
-! [[Nova Scotia|NS]]
-! [[Prince Edward Island|PE]]
-! [[Newfoundland and Labrador|NL]]
-! [[Nunavut|NU]]
-! [[Northwest Territories|NT]]
-! [[Yukon|YT]]
-! Total
-{{Canadian party colour|CA|Conservative|row}}
-| rowspan="2"|[[Conservative Party of Canada|Conservative]]
-| Seats:
-| style="text-align:right;"|'''22'''
-| style="text-align:right;"|'''27'''
-| style="text-align:right;"|'''13'''
-| style="text-align:right;"|'''9'''
-| style="text-align:right;"|'''51'''
-| style="text-align:right;"|'''10'''
-| style="text-align:right;"|'''6'''
-| style="text-align:right;"|'''3'''
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|'''-'''
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|-
-| style="text-align:right;"|-
-| style="text-align:right;"|'''143'''
-{{Canadian party colour|CA|Conservative|row}}
-| Vote:
-| style="text-align:right;"|44.5
-| style="text-align:right;"|64.7
-| style="text-align:right;"|53.8
-| style="text-align:right;"|48.9
-| style="text-align:right;"|39.2
-| style="text-align:right;"|21.7
-| style="text-align:right;"|39.4
-| style="text-align:right;"|26.1
-| style="text-align:right;"|36.2
-| style="text-align:right;"|16.6
-| style="text-align:right;"|34.9
-| style="text-align:right;"|37.6
-| style="text-align:right;"|32.7
-| style="text-align:right;"|37.7
-{{Canadian party colour|CA|Liberal|row}}
-| rowspan="2"|[[Liberal Party of Canada|Liberal]]
-| Seats:
-| style="text-align:right;"|'''5'''
-| style="text-align:right;"|-
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|'''38'''
-| style="text-align:right;"|'''14'''
-| style="text-align:right;"|'''3'''
-| style="text-align:right;"|'''5'''
-| style="text-align:right;"|'''3'''
-| style="text-align:right;"|'''6'''
-| style="text-align:right;"|-
-| style="text-align:right;"|-
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|'''77'''
-{{Canadian party colour|CA|Liberal|row}}
-| Vote:
-| style="text-align:right;"|19.3
-| style="text-align:right;"|11.4
-| style="text-align:right;"|14.9
-| style="text-align:right;"|19.1
-| style="text-align:right;"|33.8
-| style="text-align:right;"|23.8
-| style="text-align:right;"|32.5
-| style="text-align:right;"|29.8
-| style="text-align:right;"|47.7
-| style="text-align:right;"|46.8
-| style="text-align:right;"|29.1
-| style="text-align:right;"|13.6
-| style="text-align:right;"|45.8
-| style="text-align:right;"|26.3
-{{Canadian party colour|CA|BQ|row}}
-| rowspan="2"|[[Bloc Québécois]]
-| Seats:
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|'''49'''
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|'''49'''
-{{Canadian party colour|CA|BQ|row}}
-| Vote:
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|38.1
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|10.0
-{{Canadian party colour|CA|NDP|row}}
-| rowspan="2"|[[New Democratic Party|New Democratic]]
-| Seats:
-| style="text-align:right;"|'''9'''
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|-
-| style="text-align:right;"|'''4'''
-| style="text-align:right;"|'''17'''
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|'''2'''
-| style="text-align:right;"|-
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|-
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|-
-| style="text-align:right;"|'''37'''
-{{Canadian party colour|CA|NDP|row}}
-| Vote:
-| style="text-align:right;"|26.1
-| style="text-align:right;"|12.7
-| style="text-align:right;"|25.5
-| style="text-align:right;"|24.0
-| style="text-align:right;"|18.2
-| style="text-align:right;"|12.2
-| style="text-align:right;"|21.9
-| style="text-align:right;"|28.9
-| style="text-align:right;"|9.8
-| style="text-align:right;"|33.7
-| style="text-align:right;"|27.6
-| style="text-align:right;"|41.4
-| style="text-align:right;"|8.7
-| style="text-align:right;"|18.2
-{{Canadian party colour|CA|Green|row-name}}
-| Vote:
-| style="text-align:right;"|9.4
-| style="text-align:right;"|8.8
-| style="text-align:right;"|5.5
-| style="text-align:right;"|6.8
-| style="text-align:right;"|8.0
-| style="text-align:right;"|3.5
-| style="text-align:right;"|6.1
-| style="text-align:right;"|8.0
-| style="text-align:right;"|4.7
-| style="text-align:right;"|1.7
-| style="text-align:right;"|8.3
-| style="text-align:right;"|5.5
-| style="text-align:right;"|12.8
-| style="text-align:right;"|6.8
-{{Canadian party colour|CA|Inde|row}}
-| rowspan="2"|[[Independent (politics)|Independent / No affiliation]]
-| Seats:
-| style="text-align:right;"| 
-| style="text-align:right;"|
-| style="text-align:right;"|
-| style="text-align:right;"| 
-| style="text-align:right;"| 
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|
-| style="text-align:right;"|'''1'''
-| style="text-align:right;"|
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|'''2'''
-{{Canadian party colour|CA|Inde|row}}
-| Vote:
-| style="text-align:right;"|
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|
-| style="text-align:right;"|0.6
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|6.6
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|&nbsp;
-| style="text-align:right;"|0.7
-{{Canadian party colour|CA|Inde|row}}
-|Total seats:
-! style="text-align:right;"| 
-! style="text-align:right;"|36
-! style="text-align:right;"|28
-! style="text-align:right;"|14
-! style="text-align:right;"|14
-! style="text-align:right;"|106
-! style="text-align:right;"|75
-! style="text-align:right;"|10
-! style="text-align:right;"|11
-! style="text-align:right;"|4
-! style="text-align:right;"|7
-! style="text-align:right;"|1
-! style="text-align:right;"|1
-! style="text-align:right;"|1
-! style="text-align:right;"|308
-|}
-
-Source: [[Elections Canada]]<ref>{{cite web|title=Official Voting Results: Forthieth General Election 2008|publisher=[[Elections Canada]]|url=https://www.elections.ca/scripts/OVR2008/default.html|access-date=22 May 2025}}</ref>
-
 ==Seats that changed hands==
 
 ===Incumbent MPs not running for re-election===
@@ -3081,7 +3100,7 @@ Source: [[Elections Canada]]<ref>{{cite web|title=Official Voting Results: Forth
 | style="background:whitesmoke;"|ON
 | style="background:whitesmoke;"|[[Newmarket—Aurora (federal electoral district)|Newmarket—Aurora]]
 |{{Canadian party colour|CA|Liberal|background}}| &nbsp;
-|[[Belinda Stronach]]<ref>[https://www.thestar.com/Article/202105 Belinda Stronach to quit politics], ''[[Toronto Star]]'', April 11, 2007</ref>
+|[[Belinda Stronach]]<ref>{{cite news |title=Belinda Stronach to quit politics |date=April 11, 2007 |work=[[Toronto Star]] |url=https://www.thestar.com/Article/202105|archive-url=https://web.archive.org/web/20080916190321/http://www.thestar.com/Article/202105|url-status=dead|archive-date=September 16, 2008}}</ref>
 |{{Canadian party colour|CA|Conservative|background}}| &nbsp;
 |[[Lois Brown]]
 |-
@@ -3518,11 +3537,12 @@ Student votes are [[mock election]]s that run parallel to actual elections, in w
 | colspan="3" style="text-align: left;" | '''Total'''
 | '''289''' || '''100.00''' || '''404,848''' || '''100.00'''
 |-
-| colspan="7" style="text-align: left;" | '''Source''': CBC <ref name="StudentVoteCBC"/>
+| colspan="7" style="text-align: left;" | '''Source''': CBC<ref name="StudentVoteCBC"/>
 |}
 
 ==See also==
 {{Portal|Canada|Politics}}
+*[[2008 Canadian federal election in Quebec]]
 *[[List of Canadian federal general elections]]
 *[[List of political parties in Canada]]
 *[[Federal political financing in Canada]]

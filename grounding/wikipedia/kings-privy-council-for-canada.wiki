@@ -9,10 +9,10 @@
 | image_size          = 
 | image_alt           = 
 | caption             = The [[Office of the Prime Minister and Privy Council]] building is the seat of the Privy Council
-| logo                = 
-| logo_size           = 
+| logo                = Canadian Arms Modified 2.png
+| logo_size           = 130px
 | logo_alt            = 
-| logo_caption        = 
+| logo_caption        = [[Coat of arms of Canada|Arms of His Majesty The King in Right of Canada]]
 | map                 = 
 | map_size            = 
 | map_alt             = 
@@ -27,7 +27,7 @@
 | extinction          = 
 | merger              = 
 | type                = 
-| status              = [[Council of State|Advisory body]]
+| status              = [[Privy council|Advisory council]]
 | purpose             = 
 | headquarters        = 
 | location            = 
@@ -37,7 +37,7 @@
 | products            = 
 | methods             = 
 | fields              = 
-| num_members         = [[List of current members of the King's Privy Council for Canada|List of current members]]
+| num_members         = See ''[[List of current members of the King's Privy Council for Canada|List of current members]]''
 | num_members_year    = 
 | language            = 
 | secretary_general   = 
@@ -49,11 +49,15 @@
 | leader_name3        = [[Michael Sabia]]
 | leader_title4       = 
 | leader_name4        = 
-| num_staff           = 
+| num_staff           = [[Privy Council Office (Canada)|Privy Council Office]]
 | key_people          = 
 | main_organ          = 
 | parent_organization = 
-| subsidiaries        = 
+| subsidiaries        = {{ubil|
+| [[Cabinet of Canada|Canadian Ministry]]
+| Committee on Sustainable Development
+| [[Treasury Board of Canada]]
+}}
 | secessions          = 
 | affiliations        = 
 | budget              = 
@@ -81,7 +85,7 @@ The [[Government of Canada]], which is formally referred to as ''His Majesty's G
 While the Cabinet specifically deals with the regular, day-to-day functions of the King-in-Council, occasions of wider national importance—such as the proclamation of a new Canadian sovereign following a [[demise of the Crown]] or conferring on royal marriages—will be attended to by more senior officials in the Privy Council, such as the prime minister, the [[Chief Justice of Canada|chief justice of Canada]], and other senior statesmen; though all privy councillors are invited to such meetings in theory, in practice, the composition of the gathering is determined by the prime minister of the day. The [[quorum]] for Privy Council meetings is four.<ref name=Palango>{{Cite news| last=Palango| first=Paul| title=Privy Council nod on royal betrothal 'medieval'| newspaper=Globe and Mail| date=8 May 1981}}</ref>
 
 ==Membership==
-The ''[[Constitution Act, 1867]]'', outlines that persons are to be summoned and appointed for life to the King's Privy Council by the governor general,<ref name=BNA/> though convention dictates that this be done on the advice of the sitting prime minister. As its function is to provide the vehicle for advising the Crown, the members of the Privy Council are predominantly all living current and former ministers of the Crown. In addition, the chief justices of Canada and former governors general are appointed. From time to time, the [[Leader of the Opposition (Canada)|leader of His Majesty's Loyal Opposition]] and heads of other [[Opposition (parliamentary)|opposition]] parties will be appointed to the Privy Council, either as an honour or to facilitate the distribution of sensitive information under the ''[[Security of Information Act]]''. Similarly, it was required by law that the members of the [[Security Intelligence Review Committee]] be made privy councillors if they were not already, though this has not been required of the SIRC's successor since 2019, the [[National Security and Intelligence Review Agency]].
+The ''[[Constitution Act, 1867]]'', outlines that persons are to be summoned and appointed for life to the King's Privy Council by the governor general,<ref name=BNA/> though convention dictates that this be done on the advice of the sitting prime minister. The latter thus presides over [[Minister of the Crown|ministers of the crown]] who constitute the [[Cabinet of Canada|Canadian Ministry]], an active committee of the King’s Privy Council<ref>''s. 69(2), Access to Information Act (R.S.C., 1985, c. A-1), last amended on 2021-08-12''</ref> alongside the [[Treasury Board of Canada|Treasury Board]],<ref>''s. 5(1), Financial Administration Act (<abbr>R.S.C.</abbr>, 1985, c. F-11)''</ref> which is also a [[Cabinet committee (Canada)|cabinet committee]] for said ministry. As its function is to provide the vehicle for advising the Crown, the members of the Privy Council are predominantly all living current and former ministers of the Crown. In addition, the chief justices of Canada and former governors general are appointed. From time to time, the [[Leader of the Opposition (Canada)|leader of His Majesty's Loyal Opposition]] and heads of other [[Opposition (parliamentary)|opposition]] parties will be appointed to the Privy Council, either as an honour or to facilitate the distribution of sensitive information under the ''[[Security of Information Act]]''. Similarly, it was required by law that the members of the [[Security Intelligence Review Committee]] be made privy councillors if they were not already, though this has not been required of the SIRC's successor since 2019, the [[National Security and Intelligence Review Agency]].
 
 To date, only Prime Minister [[Paul Martin]] advised that [[Parliamentary Secretary|parliamentary secretaries]] be admitted to the Privy Council.
 [[File:Swearing In - Assermentation (37356449481).jpg|thumb|[[Andrew Scheer]], then [[Leader of the Official Opposition (Canada)|leader of the opposition]], being sworn into the Privy Council at [[Rideau Hall]] in 2017]]

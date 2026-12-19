@@ -10,7 +10,7 @@
   ],
   "licence": "Open Government Licence – Canada",
   "licenceUrl": "https://open.canada.ca/en/open-government-licence-canada",
-  "fetched": "2026-11-13",
+  "fetched": "2026-12-19",
   "script": "scripts/data/money.ts",
   "notes": [
    "Fiscal years run April 1 to March 31; year 1966 is 1966-67.",
@@ -1167,7 +1167,7 @@
  "latest": {
   "year": 2025,
   "label": "2025-26",
-  "population": 41652000,
+  "population": 41610000,
   "revenue": {
    "total": 526412,
    "items": [

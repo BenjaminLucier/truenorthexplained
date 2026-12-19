@@ -27,7 +27,10 @@
 | founder             = 
 | founding_location   = 
 | merger              = 
-| type                = Cabinet committee
+| type                = {{hlist|
+| [[Cabinet committee (Canada)| Cabinet committee]]
+| committee of the King’s Privy Council for Canada
+}}
 | status              = 
 | purpose             = 
 | headquarters        = 
@@ -48,7 +51,7 @@
 | leader_name2        = 
 | key_people          = 
 | main_organ          = 
-| parent_organization = {{hlist|[[Queen's Privy Council for Canada|Privy Council]]|[[Cabinet of Canada|Cabinet]]}}
+| parent_organization = {{hlist|[[King's Privy Council for Canada]]|[[Cabinet of Canada|Canadian Ministry]]}}
 | subsidiaries        = 
 | secessions          = 
 | affiliations        = 
@@ -61,13 +64,13 @@
 | expenses_year       = 
 | endowment           = 
 | num_staff           = [[Treasury Board of Canada Secretariat]]
-| website             = {{URL|https://www.canada.ca/en/treasury-board-secretariat/corporate/about-treasury-board.html}}
+| website             = {{URL| https://www.canada.ca/en/treasury-board-secretariat.html| www.canada.ca/en/treasury-board-secretariat.html}}
 | remarks             = 
 | former_name         = 
 | footnotes           = 
 | extinction          = 
 }}
-The '''Treasury Board''' '''of Canada''' ({{langx|fr|Conseil du Trésor du Canada}}) is the [[Cabinet of Canada|Cabinet]] committee of the [[Queen's Privy Council for Canada|Privy Council of Canada]] which oversees the spending and operation of the [[Government of Canada]] and is the principal employer of the core [[Public Service of Canada|public service]].<ref name=":0">{{Cite web|last=Smith|first=Alex|date=23 April 2009|title=The Roles and Responsibilities of Central Agencies|url=https://central.bac-lac.gc.ca/.item?id=2009-01-eng&op=pdf&app=Library|publisher=[[Library of Parliament]]|type=Background paper}}</ref> The committee is supported by the [[Treasury Board of Canada Secretariat]], its administrative branch and a department within the government itself.
+The '''Treasury Board''' '''of Canada''' ({{langx|fr|Conseil du Trésor du Canada}}) is a [[Cabinet committee (Canada)|cabinet committee]] of the [[Cabinet of Canada|Canadian Ministry]],<ref>{{cite web|url=http://pm.gc.ca/sites/pm/files/docs/Cab_committee-comite.pdf|title=Cabinet Committee Mandate and Membership|publisher=Government of Canada|accessdate=25 January 2017|archive-date=20 January 2017|archive-url=https://web.archive.org/web/20170120044319/http://pm.gc.ca/sites/pm/files/docs/Cab_committee-comite.pdf|url-status=dead}}</ref> alongside which it is also a committee of the [[Queen's Privy Council for Canada|King’s Privy Council for Canada]]''','''<ref>''s. 5(1), Financial Administration Act (<abbr>R.S.C.</abbr>, 1985, c. F-11)''</ref>  overseeing the spending and operation of the [[Government of Canada]] and is the principal employer of the core [[Public Service of Canada|public service]].<ref name=":0">{{Cite web|last=Smith|first=Alex|date=23 April 2009|title=The Roles and Responsibilities of Central Agencies|url=https://central.bac-lac.gc.ca/.item?id=2009-01-eng&op=pdf&app=Library|publisher=[[Library of Parliament]]|type=Background paper}}</ref> The committee is supported by the [[Treasury Board of Canada Secretariat]], its administrative branch and a department within the government itself.
 
 The committee is chaired by the [[president of the Treasury Board]], currently [[Shafqat Ali]], who is also the minister responsible for the Treasury Board of Canada Secretariat.
 

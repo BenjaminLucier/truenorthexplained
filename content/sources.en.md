@@ -68,10 +68,10 @@ Indigenous-specific statutes are listed under [Indigenous relations](#indigenous
 - [Living Tree Doctrine](https://www.constitutionalstudies.ca/2019/07/living-tree-doctrine/) (Centre for Constitutional Studies)
 - [Reservation and Disallowance](https://www.constitutionalstudies.ca/2019/07/reservation-and-disallowance/): last disallowance 1943 (Alberta), reservation in Saskatchewan in 1961 (Centre for Constitutional Studies)
 - [Disallowance](https://www.thecanadianencyclopedia.ca/en/article/disallowance): 112 provincial Acts disallowed, the last in 1943 (The Canadian Encyclopedia)
-- [Bastedo, Frank Lindsay](https://www.esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.html): the 1961 reservation, "the last in the country" (Encyclopedia of Saskatchewan)
+- [Bastedo, Frank Lindsay](https://www.esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.php): the 1961 reservation, "the last in the country" (Encyclopedia of Saskatchewan)
 - ["The Supreme Court of Canada and Basic Constitutional Amendment"](https://lawjournal.mcgill.ca/wp-content/uploads/pdf/2257741-lederman.pdf): 27 McGill L.J.: quotes the Court's use of the Jennings test and its "substantial measure of provincial consent" passage (1982)
 - ["Senate Representation: The Political Dimension"](https://revparl.ca/english/issue_param_134_art_869.html): *Canadian Parliamentary Review* (1990): Abbott and Bowell, Prime Ministers from the Senate
-- [Explainer on whether a non-MP can be prime minister](https://globalnews.ca/news/10962362/can-mark-carney-be-prime-minister/amp): Turner had no seat when he became Prime Minister in 1984 (Global News, January 16, 2025)
+- [Explainer on whether a non-MP can be prime minister](https://globalnews.ca/news/10962362/can-mark-carney-be-prime-minister/): Turner had no seat when he became Prime Minister in 1984 (Global News, January 16, 2025)
 - ["Some highlights from the life and career of former prime minister John Turner"](https://cfjctoday.com/2020/09/19/some-highlights-from-the-life-and-career-of-former-prime-minister-john-turner/): Turner won Vancouver Quadra in the September 4, 1984 election (The Canadian Press, 2020)
 - [Schedule to the Constitution Act, 1982](https://laws-lois.justice.gc.ca/eng/const/page-14.html): the thirty Acts and orders listed under s. 52(2)(b)
 - [Letter from Premier Lévesque to Prime Minister Thatcher, December 19, 1981](https://primarydocuments.ca/letter-from-premier-levesque-to-prime-minister-thatcher-19-december-1981/): text of the National Assembly resolution adopted December 1, 1981 (primarydocuments.ca)
@@ -97,9 +97,9 @@ Indigenous-specific statutes are listed under [Indigenous relations](#indigenous
 - [House of Commons Journals, November 27, 2006](https://www.ourcommons.ca/documentviewer/en/39-1/house/sitting-87/journals): the motion recognizing the Québécois as a nation within a united Canada
 - [Strengthening Democracy in Canada](https://www.ourcommons.ca/DocumentViewer/en/42-1/ERRE/report-3): the 2016 report of the Special Committee on Electoral Reform
 - [Special Committee on Electoral Reform (ERRE)](https://www.ourcommons.ca/Committees/en/ERRE): the committee's page
-- [LEGISinfo](https://www.parl.ca/legisinfo/en/index): Parliament's tracker for every bill
-- [To Be or Not to Be an Officer of Parliament, That Is the Question](https://hillnotes.ca/2018/04/26/to-be-or-not-to-be-an-officer-of-parliament-that-is-the-question/): Library of Parliament explainer on officers of Parliament (HillNotes)
-- [Transition to the 45th Parliament: Key Roles, Government Formation and Other Issues](https://lop.parl.ca/sites/PublicWebsite/default/en_CA/ResearchPublications/202509E): the 1917 Union Government as the only federal coalition; the 2022–2024 Liberal–NDP agreement (Library of Parliament, 2025)
+- [LEGISinfo](https://www.parl.ca/legisinfo/en/overview): Parliament's tracker for every bill
+- [Executive Summary: Appointment of Officers of Parliament](https://hillnotes.ca/2021/11/02/executive-summary-appointment-of-officers-of-parliament/): Library of Parliament explainer on officers of Parliament (HillNotes)
+- [Transition to the 45th Parliament: Key Roles, Government Formation and Other Issues](https://lop.parl.ca/en/researchpublications/202509e): the 1917 Union Government as the only federal coalition; the 2022–2024 Liberal–NDP agreement (Library of Parliament, 2025)
 - [Standing Orders of the House of Commons, ch. XIII: Committees](https://www.ourcommons.ca/procedure/standing-orders/chap13-e.html): SO 106(2) (opposition chairs), SO 108(1) (power to "send for persons, papers and records")
 - [Prime Minister Mark Carney](https://www.pm.gc.ca/en/about): Canada's 24th Prime Minister (Office of the Prime Minister)
 
@@ -152,7 +152,7 @@ Provincial Lieutenant Governors' own sites are listed under [Provinces and terri
 - [Nunavut Act](https://laws-lois.justice.gc.ca/eng/acts/N-28.6/page-1.html)
 - [The King](https://www.royal.uk/the-king)
 - [The Coronation](https://www.royal.uk/coronation)
-- [Supreme Court of Canada docket 38986](https://www.scc-csc.ca/case-dossier/info/dock-regi-eng.aspx?cas=38986): leave to appeal in *Motard* refused, April 23, 2020
+- [Supreme Court of Canada docket 38986](https://www.scc-csc.ca/cases-dossiers/search-recherche/38986/): leave to appeal in *Motard* refused, April 23, 2020
 - [House of Commons Procedure and Practice, 4th ed., Appendix 6: Government Ministries and Prime Ministers](https://www.ourcommons.ca/procedure-and-practice-4/app06-e.html): dates of the 1926 request, resignation, new government, defeat and dissolution (note 7)
 - [House of Commons Procedure and Practice (2000), ch. 2: Duration of a Parliament and a Ministry](https://www.ourcommons.ca/MarleauMontpetit/DocumentViewer.aspx?Language=E&Sec=Ch02&Seq=4): King's resignation on June 28, 1926; Meighen's defeat by 96 to 95
 - [History of Election Outcomes](https://www.elections.ca/content.aspx?section=vot&dir=bkg&document=heo&lang=e): dissolution on July 2, 1926, and election on September 14, 1926 (Elections Canada)
@@ -160,7 +160,7 @@ Provincial Lieutenant Governors' own sites are listed under [Provinces and terri
 - [Report 18 on the August 2020 prorogation](https://www.ourcommons.ca/documentviewer/en/43-2/PROC/report-18/page-72): the 1873 and 2008 prorogations (House of Commons Standing Committee on Procedure and House Affairs)
 - [House of Commons Debates, January 26, 2009](https://www.ourcommons.ca/DocumentViewer/en/40-2/house/sitting-1/hansard): Parliament, prorogued on December 4, 2008, meets again
 - [Letellier de Saint-Just, Luc](http://www.biographi.ca/en/bio/letellier_de_saint_just_luc_11E.html): dismissal of the Boucher de Boucherville government, March 2, 1878 (Dictionary of Canadian Biography)
-- [Bastedo, Frank Lindsay](https://esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.html): the 1961 reservation of Bill 56, the last in Canada (Encyclopedia of Saskatchewan)
+- [Bastedo, Frank Lindsay](https://esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.php): the 1961 reservation of Bill 56, the last in Canada (Encyclopedia of Saskatchewan)
 
 ## Courts and cases
 
@@ -174,7 +174,7 @@ Provincial Lieutenant Governors' own sites are listed under [Provinces and terri
 - [New process for judicial appointments to the Supreme Court of Canada](https://www.pm.gc.ca/en/news/backgrounders/2016/08/02/new-process-judicial-appointments-supreme-court-canada): the 2016 appointment process (Prime Minister's Office)
 - [Federal judicial appointments](https://www.fja-cmf.gc.ca/appointments-nominations/index-eng.html): how federally appointed judges are chosen (Office of the Commissioner for Federal Judicial Affairs)
 - [Canadian Judicial Council](https://cjc-ccm.ca/en): the body that oversees the conduct of federally appointed judges
-- [Federal Court](https://www.fct-cf.ca/en/home), [Federal Court of Appeal](https://www.fca-caf.ca/en/home), [Tax Court of Canada](https://www.tcc-cci.gc.ca/en/home) and [Court Martial Appeal Court of Canada](https://www.cmac-cacm.ca/en/home): the specialized federal courts
+- [Federal Court](https://www.fct-cf.ca/en/home), [Federal Court of Appeal](https://www.fca-caf.ca/en/home), [Tax Court of Canada](https://www.tcc-cci.ca/en/home) and [Court Martial Appeal Court of Canada](https://www.cmac-cacm.ca/en/home): the specialized federal courts
 
 Provincial and territorial courts are listed under [Provinces and territories](#provinces-and-territories).
 - [Where our legal system comes from](https://www.justice.gc.ca/eng/csj-sjc/just/03.html): the common law as a system of rules based on precedent (Department of Justice)
@@ -244,10 +244,9 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 - [Overview of federal organizations and interests](https://www.canada.ca/en/treasury-board-secretariat/services/reporting-government-spending/inventory-government-organizations/overview-institutional-forms-definitions.html): the types of federal organizations (Treasury Board Secretariat)
 - [Directors of Crown corporations: an introductory guide](https://www.canada.ca/en/treasury-board-secretariat/services/guidance-crown-corporations/directors-crown-corporations-introductory-guide-roles-responsibilities.html): how Crown corporations are governed (Treasury Board Secretariat)
 - [About the Bank of Canada](https://www.bankofcanada.ca/about/): the central bank's own overview
-- [Inflation targeting](https://www.bankofcanada.ca/core-functions/monetary-policy/inflation-targeting/): the 2% inflation target and how it's renewed (Bank of Canada)
-- [Royal Canadian Mint](https://www.mint.ca/): the Crown corporation that makes coins
+- [Royal Canadian Mint](https://www.mint.ca/en): the Crown corporation that makes coins
 - [Royal Canadian Mint: our company](https://www.mint.ca/en/company): the Mint's description of itself
-- [Office of the Auditor General of Canada](https://www.canada.ca/en/auditor-general/): Parliament's independent auditor
+- [Office of the Auditor General of Canada](https://www.canada.ca/en/auditor-general.html): Parliament's independent auditor
 - [About the Parliamentary Budget Officer](https://www.pbo-dpb.ca/en/about--a-propos): Parliament's independent budget analyst
 - [Office of the Conflict of Interest and Ethics Commissioner](https://www.ethicscanada.ca/en/home): the ethics watchdog for MPs and public office holders
 - [About the Public Prosecution Service of Canada](https://www.ppsc-sppc.gc.ca/eng/bas/index.html): the federal prosecutor and its role in the provinces and territories
@@ -284,9 +283,9 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 - [Self-government](https://www.rcaanc-cirnac.gc.ca/eng/1100100032275/1529354547314): models of self-government and the agreements in place (CIRNAC)
 - [The Government of Canada's Approach to Implementation of the Inherent Right and the Negotiation of Aboriginal Self-Government](https://www.rcaanc-cirnac.gc.ca/eng/1100100031843/1539869205136): the 1995 federal self-government policy (CIRNAC)
 - [Highlights from the Report of the Royal Commission on Aboriginal Peoples](https://www.rcaanc-cirnac.gc.ca/eng/1100100014597/1572547985018): summary of the 1996 royal commission (CIRNAC)
-- [Delivering on Truth and Reconciliation Commission Calls to Action](https://www.rcaanc-cirnac.gc.ca/eng/1450124405592/1529106060525): federal progress on the Calls to Action (CIRNAC)
+- [Delivering on Truth and Reconciliation Commission Calls to Action](https://www.rcaanc-cirnac.gc.ca/eng/1524494530110/1557511412801): federal progress on the Calls to Action (CIRNAC)
 - [About Indian status](https://www.sac-isc.gc.ca/eng/1100100032463/1572459644986): who has status under the Indian Act (Indigenous Services Canada)
-- [Truth and Reconciliation Commission reports](https://nctr.ca/records/reports/): the Commission's final reports (National Centre for Truth and Reconciliation)
+- [Truth and Reconciliation Commission reports](https://nctr.ca/publications-and-reports/reports/): the Commission's final reports (National Centre for Truth and Reconciliation)
 - [Indian Act](https://laws-lois.justice.gc.ca/eng/acts/I-5/): the federal law governing status and reserves (R.S.C. 1985, c. I-5)
 - [United Nations Declaration on the Rights of Indigenous Peoples Act](https://laws-lois.justice.gc.ca/eng/acts/U-2.2/): the 2021 federal law on implementing the Declaration
 - [Implementing the UN Declaration Act](https://www.justice.gc.ca/eng/declaration/index.html) and [the Action Plan](https://www.justice.gc.ca/eng/declaration/ap-pa/index.html): how the federal government is carrying out that law (Department of Justice)
@@ -305,7 +304,7 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 - [Guerin Case](https://www.thecanadianencyclopedia.ca/en/article/guerin-case)
 - [Van der Peet Case](https://www.thecanadianencyclopedia.ca/en/article/van-der-peet-case)
 - [Powley Case](https://www.thecanadianencyclopedia.ca/en/article/powley-case)
-- [Reference re An Act respecting First Nations, Inuit and Métis children, youth and families*, 2024 SCC 5: case in brief](https://www.scc-csc.ca/case-dossier/cb/2024/40061-eng.aspx): the Act upheld as a whole, February 9, 2024 (Supreme Court of Canada)
+- [Reference re An Act respecting First Nations, Inuit and Métis children, youth and families*, 2024 SCC 5: case in brief](https://www.scc-csc.ca/judgments-jugements/cb/2024/40061/): the Act upheld as a whole, February 9, 2024 (Supreme Court of Canada)
 - [shíshálh Nation Self-Government Act, S.C. 1986, c. 27](https://laws-lois.justice.gc.ca/eng/acts/S-6.6/) (Justice Laws)
 - [Labrador Inuit Land Claims Agreement Act](https://laws-lois.justice.gc.ca/eng/acts/L-4.3/): the Nunatsiavut Government (Justice Laws)
 - [Métis](https://www.thecanadianencyclopedia.ca/en/article/metis): the 2019 self-government agreements with the Métis Nation of Alberta, Métis Nation of Ontario and Métis Nation-Saskatchewan (The Canadian Encyclopedia)
@@ -339,7 +338,7 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 
 - [Legislative Assembly of British Columbia](https://www.leg.bc.ca/): the provincial legislature
 - [Lieutenant Governor of British Columbia](https://www.ltgov.bc.ca/): the King's representative in BC
-- [Government of British Columbia](https://www2.gov.bc.ca/): the provincial government's main site
+- [Government of British Columbia](https://www2.gov.bc.ca/gov/content/home): the provincial government's main site
 - [Declaration on the Rights of Indigenous Peoples Act](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/19044): BC's law adopting the UN Declaration (BC Laws)
 - [Recall and Initiative Act](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96398_00) and [Elections BC: recall and initiative](https://elections.bc.ca/recall-initiative/): BC's recall and initiative rules
 - [BC Courts](https://www.bccourts.ca/): the province's courts
@@ -366,7 +365,7 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 - [Government of New Brunswick](https://www2.gnb.ca/): the provincial government's main site
 - [Office of the Commissioner of Official Languages for New Brunswick](https://www.officiallanguages.nb.ca/): the watchdog for Canada's only officially bilingual province
 - [New Brunswick Courts](https://www.courtsnb-coursnb.ca/): the province's courts
-- [Local Governance Act](https://laws.gnb.ca/en/showtdm/cs/2017-c.18): New Brunswick's municipal law
+- [Local Governance Act](https://laws.gnb.ca/en/tdm/cs/2017-c.18): New Brunswick's municipal law
 - [Local Governments Establishment Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-50)
 - [Rural Districts Establishment Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-45)
 - [Regions Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-46): under the Regional Service Delivery Act (12 regional service commissions)
@@ -418,7 +417,7 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 
 ### Quebec
 
-- [Assemblée nationale du Québec](https://www.assnat.qc.ca/en/) and its [ABC of the Assembly](https://www.assnat.qc.ca/en/abc-assemblee/index.html): the provincial legislature and its plain-language guide
+- [Assemblée nationale du Québec](https://www.assnat.qc.ca/en/index.html) and its [ABC of the Assembly](https://www.assnat.qc.ca/en/abc-assemblee/index.html): the provincial legislature and its plain-language guide
 - [Québec at a glance](https://www.quebec.ca/en/government/quebec-at-a-glance): the provincial government's overview (Gouvernement du Québec)
 - [Electoral map: final boundaries](https://www.electionsquebec.qc.ca/en/electoral-maps/review-of-quebecs-electoral-map/electoral-map-final-boundaries/): the increase from 125 to 127 electoral divisions (Élections Québec)
 - [Civil Code of Québec](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991): Quebec's code of private law
@@ -440,42 +439,42 @@ Provincial and territorial courts are listed under [Provinces and territories](#
 - [Municipal administration](https://www.saskatchewan.ca/government/municipal-administration): how local government works in Saskatchewan (Government of Saskatchewan)
 - [The Saskatchewan Doctors' Strike of 1962 National Historic Event](https://www.parks.canada.ca/culture/designation/evenement-event/greve-medecins-doctors-strike): the 1962 doctors' strike against Saskatchewan's medicare plan (Parks Canada)
 - [Canada Health Act Annual Report 2022–2023](https://www.canada.ca/en/health-canada/services/publications/health-system-services/canada-health-act-annual-report-2022-2023.html): Saskatchewan hospital insurance (1947) and physician insurance (1962); Medical Care Act (1966); all plans covered physician services by 1972 (Health Canada)
-- [The Saskatchewan Human Rights Code, 2018](https://publications.saskatchewan.ca/api/v1/products/91969/formats/108911/download): Part 1, Bill of Rights; s. 59 repeals the 1979 Code (Publications Saskatchewan)
+- [The Saskatchewan Human Rights Code, 2018](https://publications.saskatchewan.ca/api/v1/products/91969/formats/108911/download): Part 2, Bill of Rights (ss. 4 to 8); s. 59 repeals the 1979 Code (Publications Saskatchewan)
 - [The Treaties in Saskatchewan](https://otc.ca/treaties/): Treaties 2, 4, 5, 6, 8 and 10 (Office of the Treaty Commissioner)
 - [New constituency maps for 2024 general election](https://elections.sk.ca/media/news-releases/new-constituency-maps-for-2024-general-election-now-online): 59 southern constituencies plus Athabasca and Cumberland (Elections Saskatchewan)
 
 ### Northwest Territories
 
 - [Legislative Assembly of the Northwest Territories](https://www.ntlegislativeassembly.ca/): the territorial legislature
-- [What is Consensus Government?](https://www.ntlegislativeassembly.ca/node/2966): how government works without parties (Legislative Assembly of the NWT)
-- [Government of the Northwest Territories](https://www.gov.nt.ca/): the territorial government's main site
-- [Northwest Territories devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352398433161): the transfer of land and resource powers from Ottawa (CIRNAC)
-- [Official Languages](https://www.ece.gov.nt.ca/en/services/official-languages): the NWT's 11 official languages (GNWT Education, Culture and Employment)
-- [Courts of the Northwest Territories](https://www.nwtcourts.ca/): the territory's courts
+- [What is Consensus Government?](https://www.ntlegislativeassembly.ca/legislative-business/how-legislative-assembly-works/consensus-government): how government works without parties (Legislative Assembly of the NWT)
+- [Government of the Northwest Territories](https://gnwt.ca/): the territorial government's main site
+- [Northwest Territories devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352398433161/1539625360223): the transfer of land and resource powers from Ottawa (CIRNAC)
+- [Official Languages](https://gnwt.ca/arts-culture-and-languages/indigenous-languages/official-languages): the NWT's 11 official languages (GNWT Education, Culture and Employment)
+- [Courts of the Northwest Territories](https://www.nwtcourts.ca/en/): the territory's courts
 - [Court of Appeal for the Northwest Territories](https://www.nwtcourts.ca/en/courts/court-of-appeal/)
-- [Communities](https://www.maca.gov.nt.ca/en/communitylist): 33 communities; 1 city, 4 towns, 1 village, 12 hamlets, 1 charter community, 9 designated authorities, 5 self-government communities (GNWT Municipal and Community Affairs)
+- [Communities](https://gnwt.ca/communities/community-governments/profiles-and-contacts): 33 communities; 1 city, 4 towns, 1 village, 12 hamlets, 1 charter community, 9 designated authorities, 5 self-government communities (GNWT Municipal and Community Affairs)
 
 ### Nunavut
 
 - [Legislative Assembly of Nunavut](https://www.assembly.nu.ca/): the territorial legislature
 - [Members of the Legislative Assembly](https://www.assembly.nu.ca/members/mla): Nunavut's MLAs
 - [Consensus government](https://www.premier.gov.nu.ca/sites/default/files/public/Files/About_Nunavut/consensus_government.pdf): how government works without parties (Office of the Premier, Government of Nunavut)
-- [Nunavut devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352471770723): the transfer of land and resource powers from Ottawa (CIRNAC)
-- [Nunavut Lands and Resources Devolution Agreement](https://www.rcaanc-cirnac.gc.ca/eng/1702495657169): the 2024 devolution agreement (CIRNAC)
+- [Nunavut devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352471770723/1537900871295): the transfer of land and resource powers from Ottawa (CIRNAC)
+- [Nunavut Lands and Resources Devolution Agreement](https://www.rcaanc-cirnac.gc.ca/eng/1702495657169/1702495761711): the 2024 devolution agreement (CIRNAC)
 - [Nunavut Tunngavik Incorporated](https://www.tunngavik.com/): the Inuit organization that represents beneficiaries of the Nunavut Agreement
 - [Nunavut Courts](https://www.nunavutcourts.ca/): the territory's single-level trial court
 - [2021 Census population counts (Nunavut: 36,858)](https://www150.statcan.gc.ca/n1/daily-quotidien/220209/dq220209a-eng.htm)
 - [Office of the Languages Commissioner: history](https://www.langcom.nu.ca/about/olc-history): Official Languages Act adopted June 4, 2008; Inuit Language Protection Act adopted September 17, 2008
 - [Inuktut Protection Act, official consolidation](https://www.nunavutlegislation.ca/en/consolidated-law/inuktut-protection-act-official-consolidation)
 - [Official Languages Act, official consolidation](https://www.nunavutlegislation.ca/en/consolidated-law/official-languages-act-official-consolidation)
-- [Nunavut communities](https://www.nunavut.ca/nunavut-communities): 25 municipalities (Nunavut Planning Commission)
+- [Nunavut communities](https://www.nunavut.ca/en/nunavut-communities): 25 municipalities (Nunavut Planning Commission)
 - [Land and freshwater area, by province and territory](https://www150.statcan.gc.ca/n1/pub/11-402-x/2012000/chap/geo/tbl/tbl06-eng.htm): Nunavut is 21.0% of Canada's area (Statistics Canada)
 
 ### Yukon
 
 - [Yukon Legislative Assembly](https://yukonassembly.ca/): the territorial legislature
 - [How the government works](https://yukon.ca/en/your-government/about-yukon/how-government-works): the territorial government's overview (Government of Yukon)
-- [Yukon devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352470994098): the transfer of land and resource powers from Ottawa (CIRNAC)
+- [Yukon devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352470994098/1535467403471): the transfer of land and resource powers from Ottawa (CIRNAC)
 - [2025 Electoral Districts: 21 Districts](https://electionsyukon.ca/en/electoral-districts-21): Yukon's current electoral map (Elections Yukon)
 - [Yukon Courts](https://www.yukoncourts.ca/): the territory's courts
 - [Court of Appeal of Yukon](https://www.yukoncourts.ca/en/court-appeal)

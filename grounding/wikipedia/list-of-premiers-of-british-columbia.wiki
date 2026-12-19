@@ -1,14 +1,14 @@
 {{Short description|None}}
 {{Use Canadian English|date=January 2023}}
 {{Use mdy dates|date=May 2016}}
-[[File:David Eby - 2022 (52507022370) (cropped).png|thumb|[[David Eby]] has been premier of British Columbia since 2022.]]
+[[File:Lorne Doerkson on September 28 2026 (3x4 cropped).jpg|thumb|[[Lorne Doerkson]] has been premier of British Columbia since 2026.]]
 The [[premier of British Columbia]] is the [[first minister]] for the [[Provinces and territories of Canada|Canadian province]] of [[British Columbia]]. The province was a British crown colony governed by the [[governors of British Columbia]]<ref>{{cite web|url=http://www.britishcolumbia.com/history/ |title=History and Heritage of British Columbia |publisher=BritishColumbia.com |access-date=November 5, 2008 |archive-url=https://web.archive.org/web/20081102193708/http://www.britishcolumbia.com/history/ |archive-date=November 2, 2008 |url-status=dead }}</ref> before joining [[Canadian Confederation]] in 1871.<ref>{{cite web|url=http://www.collectionscanada.gc.ca/confederation/023001-2185-e.html |title=British Columbia – Canadian Confederation |publisher=Library and Archives Canada |access-date=November 5, 2008 |date=August 9, 2006 |archive-url=https://web.archive.org/web/20080621230955/http://www.collectionscanada.gc.ca/confederation/023001-2185-e.html |archive-date=June 21, 2008 |url-status=dead }}</ref> Since then, it has had a [[unicameral]] [[Westminster System|Westminster-style]] [[parliamentary government]], in which the premier is the leader of the party that controls the most seats in the [[Legislative Assembly of British Columbia|legislative assembly]]. The premier is British Columbia's [[head of government]], and the [[Monarchy of Canada|{{lcfirst:{{Canadian monarch, current|title=*}}}} of Canada]] is its [[head of state]] and is represented by the [[Lieutenant Governor of British Columbia|lieutenant governor of British Columbia]]. The premier picks a cabinet from the elected members to form the [[Executive Council of British Columbia]] and presides over that body.<ref name="office">{{cite web|url=http://www.gov.bc.ca/govt/lieutenant_governor_legislature.html|title=The Office of the Lieutenant Governor and the Legislature – Province of British Columbia|publisher=Province of British Columbia|access-date=November 5, 2008}}</ref>
 
 Members are first elected to the legislature during [[List of British Columbia general elections|general elections]]. General elections must be conducted every four years from the date of the last election. An election may take place before the four-year mark if the governing party loses the confidence of the legislature by the defeat of a supply bill or the passage of a no-confidence motion, provided that there is no alternative configuration in the legislature that the lieutenant governor believes can command confidence.{{efn|''See the [[2017 British Columbia general election]] and aftermath.''}}<ref name="office" />
 
 Before 1903, British Columbia did not use a party system; instead, premiers of British Columbia had no official party affiliation and were chosen by elected members of the legislative assembly from among themselves. Candidates ran as "Government", "Opposition", "Independent", or in formulations such as "Opposition independent", indicating their respective positions to the incumbent regime.
 
-British Columbia has had 36 individuals serve as premier since joining Confederation, of which 14 individuals had no party affiliation, three were [[British Columbia Conservative Party|Conservatives]], eight were [[British Columbia Liberal Party|Liberals]], four were [[British Columbia Social Credit Party|Socreds]], and seven were [[British Columbia New Democratic Party|New Democrats]]. The first premier was [[John Foster McCreight]], who was inaugurated in 1871. [[Joseph Martin (Canadian politician)|Joseph Martin]] spent the shortest time in office, at 106 days. At over twenty years, [[W. A. C. Bennett]] spent the longest time in office and is the only premier to serve in more than five parliaments. The incumbent premier is [[David Eby]], who was sworn in on November 18, 2022.
+British Columbia has had 36 individuals serve as premier since joining Confederation, of which 14 individuals had no party affiliation, three were [[British Columbia Conservative Party|Conservatives]], eight were [[British Columbia Liberal Party|Liberals]], four were [[British Columbia Social Credit Party|Socreds]], and seven were [[British Columbia New Democratic Party|New Democrats]]. The first premier was [[John Foster McCreight]], who was inaugurated in 1871. [[Joseph Martin (Canadian politician)|Joseph Martin]] spent the shortest time in office, at 106 days. At over twenty years, [[W. A. C. Bennett]] spent the longest time in office and is the only premier to serve in more than five parliaments. The incumbent premier is [[Lorne Doerkson]], who was sworn in on November 19, 2026.
 
 ==Premiers of British Columbia==
 {{Canadian first minister list/top|cabinet=yes|references=yes}}
@@ -30,8 +30,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1871
 |event2_assembly = 1st
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Amor De Cosmos]]
 |jurisdiction    = BC
@@ -47,6 +46,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1872
 |event1_assembly = 1st
+|references      = &nbsp;
 }}
 {{Canadian first minister list
 |name            = [[George Anthony Walkem]]
@@ -67,8 +67,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1875
 |event2_assembly = 2nd
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Andrew Charles Elliott]]
 |jurisdiction    = BC
@@ -84,8 +83,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1876
 |event1_assembly = 2nd
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[George Anthony Walkem]]
 |jurisdiction    = BC
@@ -102,8 +100,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = election
 |event1_year     = 1878
 |event1_assembly = 3rd
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Robert Beaven]]
 |jurisdiction    = BC
@@ -122,8 +119,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1882
 |event2_assembly = 4th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[William Smithe]]
 |jurisdiction    = BC
@@ -142,8 +138,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1886
 |event2_assembly = 5th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Alexander Edmund Batson Davie]]
 |jurisdiction    = BC
@@ -159,8 +154,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1887
 |event1_assembly = 5th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[John Robson (politician)|John Robson]]
 |jurisdiction    = BC
@@ -182,8 +176,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1890
 |event2_assembly = 6th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Theodore Davie]]
 |jurisdiction    = BC
@@ -202,8 +195,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1894
 |event2_assembly = 7th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[John Herbert Turner]]
 |jurisdiction    = BC
@@ -221,8 +213,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1895
 |event1_assembly = 7th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Charles Augustus Semlin]]
 |jurisdiction    = BC
@@ -238,8 +229,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = election
 |event1_year     = 1898
 |event1_assembly = 8th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Joseph Martin (Canadian politician)|Joseph Martin]]
 |jurisdiction    = BC
@@ -257,7 +247,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1900
 |event1_assembly = 8th
-|references      =
+|references      = &nbsp;
 |accomplishments = Immediately lost a [[confidence vote]] 28 to 1 upon being appointed but formed a cabinet and governed for another three months anyway
 }}
 {{Canadian first minister list
@@ -275,8 +265,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = election
 |event1_year     = 1900
 |event1_assembly = 9th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Edward Gawler Prior]]
 |jurisdiction    = BC
@@ -292,8 +281,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1902
 |event1_assembly = 9th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |title           = Sir
 |name            = [[Richard McBride]]
@@ -328,8 +316,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event5          = election
 |event5_year     = 1912
 |event5_assembly = 13th
-|references      = 
-|accomplishments = Led first partisan administration. During First World War, the provincial government purchased and took possession of two submarines to defend the province from the threat of German attack; quickly transferred by order of the federal government to the Royal Canadian Navy in August 1914. Created the province's first university, the [[University of British Columbia]].
+|references      = &nbsp;|accomplishments = Led first partisan administration. During First World War, the provincial government purchased and took possession of two submarines to defend the province from the threat of German attack; quickly transferred by order of the federal government to the Royal Canadian Navy in August 1914. Created the province's first university, the [[University of British Columbia]].
 }}
 {{Canadian first minister list
 |name            = [[William John Bowser]]
@@ -347,8 +334,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1915
 |event1_assembly = 13th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Harlan Carey Brewster]]
 |jurisdiction    = BC
@@ -365,8 +351,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = election
 |event1_year     = 1916
 |event1_assembly = 14th
-|references      = 
-|accomplishments = Brought in [[women's suffrage]], instituted [[prohibition]], and combatted political corruption
+|references      = &nbsp;|accomplishments = Brought in [[women's suffrage]], instituted [[prohibition]], and combatted political corruption
 }}
 {{Canadian first minister list
 |name            = [[John Oliver (British Columbia politician)|John Oliver]]
@@ -395,8 +380,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event3          = election
 |event3_year     = 1924
 |event3_assembly = 16th
-|references      = 
-|accomplishments = Developed the produce industry in the [[Okanagan Valley]], and tried to persuade the federal government to lower the freight rate for rail transport. In 1923, hosted the visit of [[Warren Harding]] to Vancouver, the first ever visit of a sitting United States President to Canada.
+|references      = &nbsp;|accomplishments = Developed the produce industry in the [[Okanagan Valley]], and tried to persuade the federal government to lower the freight rate for rail transport. In 1923, hosted the visit of [[Warren Harding]] to Vancouver, the first ever visit of a sitting United States President to Canada.
 }}
 {{Canadian first minister list
 |name            = [[John Duncan MacLean]]
@@ -414,8 +398,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1927
 |event1_assembly = 16th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Simon Fraser Tolmie]]
 |jurisdiction    = BC
@@ -432,8 +415,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = election
 |event1_year     = 1928
 |event1_assembly = 17th
-|references      = 
-|accomplishments = Attempted to apply "business principles to the business of government" during the [[Great Depression]] hit. Unemployment reached 28% – the highest in Canada. Set up [[relief camps]]. The Kidd Report recommended such sharp cuts to social services that the Conservative Party split and decided to run no candidates in the 1933 election. Local riding associations that supported Tolmie ran "Unionist" candidates while those supporting former premier Bowser stood "non-partisan" candidates and others ran as Independent Conservatives, resulting in electoral collapse and only 2 Conservative MLAs (one pro-Bowser, one pro-Tolmie) being returned and Tolmie losing his own seat. 
+|references      = &nbsp;|accomplishments = Attempted to apply "business principles to the business of government" during the [[Great Depression]] hit. Unemployment reached 28% – the highest in Canada. Set up [[relief camps]]. The Kidd Report recommended such sharp cuts to social services that the Conservative Party split and decided to run no candidates in the 1933 election. Local riding associations that supported Tolmie ran "Unionist" candidates while those supporting former premier Bowser stood "non-partisan" candidates and others ran as Independent Conservatives, resulting in electoral collapse and only 2 Conservative MLAs (one pro-Bowser, one pro-Tolmie) being returned and Tolmie losing his own seat. 
 }}
 {{Canadian first minister list
 |name            = [[Thomas Dufferin Pattullo]]
@@ -457,8 +439,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event3          = election
 |event3_year     = 1941
 |event3_assembly = 20th
-|references      = 
-|accomplishments = Attempted to extend government services and relief to the unemployed during the [[Great Depression]]. Re-elected in 1937 using the slogan "socialized capitalism". Failed to win a majority in 1941 and removed as leader by his party when he was unwilling to form a [[coalition government]] with the Conservative Party to keep the [[Co-operative Commonwealth Federation]] out of power.
+|references      = &nbsp;|accomplishments = Attempted to extend government services and relief to the unemployed during the [[Great Depression]]. Re-elected in 1937 using the slogan "socialized capitalism". Failed to win a majority in 1941 and removed as leader by his party when he was unwilling to form a [[coalition government]] with the Conservative Party to keep the [[Co-operative Commonwealth Federation]] out of power.
 }}
 {{Canadian first minister list
 |name            = [[John Hart (Canadian politician)|John Hart]]
@@ -538,8 +519,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event7          = election
 |event7_year     = 1969
 |event7_assembly = 29th
-|references      = 
-|accomplishments = Longest-serving premier. Oversaw rapid expansion of the province's highway system and [[BC Rail]], creation of [[BC Ferries]], [[BC Hydro]], and the [[Bank of British Columbia]], hydro-electric dam-building projects on the Columbia and Peace Rivers and the creation of the [[University of Victoria]] and [[Simon Fraser University]]. 
+|references      = &nbsp;|accomplishments = Longest-serving premier. Oversaw rapid expansion of the province's highway system and [[BC Rail]], creation of [[BC Ferries]], [[BC Hydro]], and the [[Bank of British Columbia]], hydro-electric dam-building projects on the Columbia and Peace Rivers and the creation of the [[University of Victoria]] and [[Simon Fraser University]]. 
 }}
 {{Canadian first minister list
 |name            = [[Dave Barrett]]
@@ -557,8 +537,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = election
 |event1_year     = 1972
 |event1_assembly = 30th
-|references      = 
-|accomplishments = Reformed the welfare system, established the province's Labour Relations Board, and expanded the public sector. Reformed Legislative Assembly by introducing [[question period]] and full [[Hansard]] transcripts of legislative proceedings. Brought in the [[Agricultural Land Reserve]] (ALR) to protect the supply of farm land and [[Insurance Corporation of British Columbia]] to provide [[public car insurance]]. 
+|references      = &nbsp;|accomplishments = Reformed the welfare system, established the province's Labour Relations Board, and expanded the public sector. Reformed Legislative Assembly by introducing [[question period]] and full [[Hansard]] transcripts of legislative proceedings. Brought in the [[Agricultural Land Reserve]] (ALR) to protect the supply of farm land and [[Insurance Corporation of British Columbia]] to provide [[public car insurance]]. 
 }}
 {{Canadian first minister list
 |name            = [[Bill Bennett]]
@@ -585,8 +564,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event3          = election
 |event3_year     = 1983
 |event3_assembly = 33rd
-|references      = 
-|accomplishments = Implemented significant cuts to social services and education and repealed labour laws, resulting in a [[general strike]]. Spent hundreds of millions of dollars on [[Expo 86]] and the construction of [[BC Place]], Vancouver's [[SkyTrain (Vancouver)|SkyTrain]] rapid transit system, and the [[Vancouver Convention Centre]]. Built the [[Coquihalla Highway]]. 
+|references      = &nbsp;|accomplishments = Implemented significant cuts to social services and education and repealed labour laws, resulting in a [[general strike]]. Spent hundreds of millions of dollars on [[Expo 86]] and the construction of [[BC Place]], Vancouver's [[SkyTrain (Vancouver)|SkyTrain]] rapid transit system, and the [[Vancouver Convention Centre]]. Built the [[Coquihalla Highway]]. 
 }}
 {{Canadian first minister list
 |name            = [[Bill Vander Zalm]]
@@ -606,8 +584,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1986
 |event2_assembly = 34th
-|references      = 
-|accomplishments = Granted five community colleges authority to grant baccalaureate degrees ([[Thompson Rivers University|Cariboo]], [[University of the Fraser Valley|Fraser Valley]], [[Kwantlen Polytechnic University|Kwantlen]], [[Vancouver Island University|Malaspina]], and [[Okanagan University College|Okanagan]]). Built [[British Columbia Highway 97C|Phase 3 of the Coquihalla Highway]]. Forced to resign due to [[Fantasy Gardens]] conflict of interest controversy.
+|references      = &nbsp;|accomplishments = Granted five community colleges authority to grant baccalaureate degrees ([[Thompson Rivers University|Cariboo]], [[University of the Fraser Valley|Fraser Valley]], [[Kwantlen Polytechnic University|Kwantlen]], [[Vancouver Island University|Malaspina]], and [[Okanagan University College|Okanagan]]). Built [[British Columbia Highway 97C|Phase 3 of the Coquihalla Highway]]. Forced to resign due to [[Fantasy Gardens]] conflict of interest controversy.
 }}
 {{Canadian first minister list
 |name            = [[Rita Johnston]]
@@ -624,8 +601,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1991
 |event1_assembly = 34th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Mike Harcourt]]
 |jurisdiction    = BC
@@ -641,8 +617,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = election
 |event1_year     = 1991
 |event1_assembly = 35th
-|references      = 
-|accomplishments = Reformed the welfare system. Resigned due to [[David Stupich|Bingogate]].
+|references      = &nbsp;|accomplishments = Reformed the welfare system. Resigned due to [[David Stupich|Bingogate]].
 }}
 {{Canadian first minister list
 |name            = [[Glen Clark]]
@@ -662,8 +637,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2          = election
 |event2_year     = 1996
 |event2_assembly = 36th
-|references      = 
-|accomplishments = Signed the [[Nisga'a Final Agreement]], continued welfare reform. Resigned due to the [[Fast Ferry Scandal]] and [[Glen Clark#Scandals|Casinogate]].
+|references      = &nbsp;|accomplishments = Signed the [[Nisga'a Final Agreement]], continued welfare reform. Resigned due to the [[Fast Ferry Scandal]] and [[Glen Clark#Scandals|Casinogate]].
 }}
 {{Canadian first minister list
 |name            = [[Dan Miller (Canadian politician)|Dan Miller]]
@@ -680,8 +654,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 1999
 |event1_assembly = 36th
-|references      = 
-}}
+|references      = &nbsp;}}
 {{Canadian first minister list
 |name            = [[Ujjal Dosanjh]]
 |jurisdiction    = BC
@@ -697,8 +670,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event1          = appointment
 |event1_year     = 2000
 |event1_assembly = 36th
-|references      = 
-|accomplishments = Created the Sex Offenders Registry
+|references      = &nbsp;|accomplishments = Created the Sex Offenders Registry
 }}
 {{Canadian first minister list
 |name            = [[Gordon Campbell (Canadian politician)|Gordon Campbell]]
@@ -721,8 +693,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event3          = election
 |event3_year     = 2009
 |event3_assembly = 39th
-|references      = 
-|accomplishments = Privatized [[BC Rail]], hosted the [[2010 Winter Olympics]], oversaw the launch of the [[Canada Line]], introduced the provincial [[carbon tax]], oversaw the completion of [[Golden Ears Bridge]], resigned in [[HST in BC|HST controversy]]
+|references      = &nbsp;|accomplishments = Privatized [[BC Rail]], hosted the [[2010 Winter Olympics]], oversaw the launch of the [[Canada Line]], introduced the provincial [[carbon tax]], oversaw the completion of [[Golden Ears Bridge]], resigned in [[HST in BC|HST controversy]]
 }}
 {{Canadian first minister list
 |name            = [[Christy Clark]]
@@ -790,7 +761,7 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |riding          = [[Vancouver-Point Grey]]
 |cabinet         = [[Eby ministry]]
 |term_start      = 2022-11-18
-|term_end        = 
+|term_end        = 2026-11-20
 |event1          = appointment
 |event1_year     = 2022
 |event1_assembly = 42nd
@@ -799,7 +770,27 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |event2_assembly = 43rd
 |accomplishments = Introduced housing reforms permitting higher-density residential development, particularly near public transit, restricted [[short-term rental]]s, and implemented a [[home flipping]] tax. Expanded access to free prescription contraception and publicly funded [[in vitro fertilisation]]. Oversaw changes to the province's drug decriminalization pilot project, including restrictions on public drug use. Led the NDP to a narrow majority in the [[2024 British Columbia general election]]. Introduced legislation to expedite major infrastructure and renewable energy projects and measures responding to [[Tariffs in the second Trump administration|United States tariffs]].
 |references      = {{efn|Eby called a [[2026 British Columbia general election|snap election]] for October 24, 2026, less than two years into his government's four-year mandate. Eby cited economic threats from the United States under President [[Donald Trump]] as justification for the early election. The election was called amid divisions within the opposition [[Conservative Party of British Columbia]], whose leader, [[Kerry-Lynne Findlay]], had resigned two days earlier.<ref>{{cite news |last=Depner |first=Wolfgang |title=B.C. Premier Eby calls early election for Oct. 24, says Trump is 'existential' threat |url=https://vancouver.citynews.ca/2026/09/22/b-c-premier-eby-to-deliver-address-amid-rumours-of-possible-election-call/ |work=The Canadian Press |date=September 22, 2026 |access-date=November 1, 2026}}</ref>}}
-
+}}
+{{Canadian first minister list
+|name            = [[Lorne Doerkson]] 
+|jurisdiction    = BC
+|number          = 38
+|image           = Lorne_Doerkson_on_September_28_2026_(3x4_cropped).jpg
+|birth_year      = 1968
+|party           = Conservative
+|leadership      = 2026; interim
+|riding          = [[Cariboo-Chilcotin (provincial electoral district)|Cariboo-Chilcotin]]
+|cabinet         = [[Doerkson ministry]]
+|term_start      = 2026-11-20
+|term_end        = 
+|event1          = election
+|event1_year     = 2026
+|event1_assembly = 44th
+|event2          = 
+|event2_year     = 
+|event2_assembly = 
+|accomplishments = 
+|references      = &nbsp;
 }}
 {{Canadian first minister list/bottom|colspan=11|notes=
 :{{note_label|minority|Min.}} Led a [[minority government]]
@@ -920,11 +911,11 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 | {{dts|1883|1|29}} – {{dts|1887|3|28}}
 | style="text-align:center;" | 2
 | {{Canadian party colour|BC|Non-partisan|colour&name}}
-|- bgcolor="ccccff"
+|- 
 | style="text-align:center;" | '''16'''
-| '''{{sortname|David|Eby}}'''
-| {{ayd|2022|11|18}} 
-| {{dts|2022|11|18}} – present
+| {{sortname|David|Eby}}
+| {{ayd|2022|11|18|2026|11|19}} 
+| {{dts|2022|11|18}} – {{dts|2026|11|20}}
 | style="text-align:center;" | 2
 | {{Canadian party colour|BC|NDP|colour&name}}
 |-
@@ -1068,6 +1059,14 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 | style="text-align:center;" | 1
 | {{Canadian party colour|BC|Non-partisan|colour&name}}
 |-
+|-bgcolor="ccccff"
+| style="text-align:center;" | '''38'''
+| '''{{sortname|Lorne|Doerkson|Lorne Doerkson}}''' ''(Incumbent)''
+| {{ayd|2026|11|20}}
+| {{dts|2026|11|20}} – present
+| style="text-align:center;" | 1
+| {{Canadian party colour|BC|Conservative|colour&name}}
+|-
 |}
 
 === Political parties by time in office ===
@@ -1102,27 +1101,28 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |style="text-align:center;" |4
 | [[W.&nbsp;A.&nbsp;C. Bennett]], [[Bill Bennett]], [[Bill Vander Zalm]], and [[Rita Johnston]]
 |-{{Canadian party colour|BC|NDP|row}}
-| bgcolor="ccccff"|[[British Columbia New Democratic Party|New Democratic Party]]
-| style="text-align:center;" bgcolor="ccccff"|{{formatnum:{{#expr:
+| |[[British Columbia New Democratic Party|New Democratic Party]]
+| style="text-align:center|{{formatnum:{{#expr:
 {{age in days|1972|09|15|1975|12|22}} + 1 + <!-- Barrett -->
 {{age in days|1991|11|05|1996|02|22}} + 1 + <!-- Harcourt -->
 {{age in days|1996|02|22|1999|08|25}} + 1 + <!-- Glen Clark -->
 {{age in days|1999|08|25|2000|02|24}} + 1 + <!-- Miller -->
 {{age in days|2000|02|24|2001|06|05}} + 1 + <!-- Dosanjh -->
 {{age in days|2017|07|18|2022|11|18}} + 1 + <!-- Horgan -->
-{{age in days|2022|11|18}} + 1 <!-- Eby -->
+{{age in days|2022|11|18|2026|11|20}} + 1 <!-- Eby -->
 }}}}
-|style="text-align:center;" bgcolor="ccccff"|7
-| bgcolor="ccccff"|[[Dave Barrett]], [[Mike Harcourt]], [[Glen Clark]], [[Dan Miller (Canadian politician)|Dan Miller]], [[Ujjal Dosanjh]], [[John Horgan]], and '''[[David Eby]] (incumbent)'''
-|-{{Canadian party colour|BC|Conservative|row}}
+|style="text-align:center|7
+| |[[Dave Barrett]], [[Mike Harcourt]], [[Glen Clark]], [[Dan Miller (Canadian politician)|Dan Miller]], [[Ujjal Dosanjh]], [[John Horgan]], and [[David Eby]]
+|-" bgcolor="ccccff"{{Canadian party colour|BC|Conservative|row}}
 | [[British Columbia Conservative Party|Conservative Party]]
 | style="text-align:center;" |{{formatnum:{{#expr:
 {{age in days|1903|06|01|1915|12|15}} + 1 + <!-- McBride -->
 {{age in days|1915|12|15|1916|11|23}} + 1 + <!-- Bowser -->
-{{age in days|1928|08|21|1933|11|15}} + 1 <!-- Tolmie -->
+{{age in days|1928|08|21|1933|11|15}} + 1 + <!-- Tolmie -->
+{{age in days|2026|11|20}} + 1 <!--Doerkson-->
 }}}}
-|style="text-align:center;" |3
-| [[Richard McBride]], [[William John Bowser]], and [[Simon Fraser Tolmie]]
+|style="text-align:center;" |4
+| [[Richard McBride]], [[William John Bowser]], [[Simon Fraser Tolmie]] and '''[[Lorne Doerkson]] (Incumbent)'''
 |-
 |}
 
@@ -1156,27 +1156,28 @@ British Columbia has had 36 individuals serve as premier since joining Confedera
 |style="text-align:center;" |4
 | [[W. A. C. Bennett ministry|W.&nbsp;A.&nbsp;C. Bennett]], [[Bill Bennett ministry|B. Bennett]], [[Vander Zalm ministry|Vander Zalm]], and [[Johnston ministry|Johnston]]
 |-{{Canadian party colour|BC|NDP|row}}
-| bgcolor="ccccff"|[[British Columbia New Democratic Party|New Democratic Party]]
-| style="text-align:center;" bgcolor="ccccff"|{{formatnum:{{#expr:
+| |[[British Columbia New Democratic Party|New Democratic Party]]
+| style="text-align:center;" |{{formatnum:{{#expr:
 {{age in days|1972|09|15|1975|12|22}} + 1 + <!-- Barrett -->
 {{age in days|1991|11|05|1996|02|22}} + 1 + <!-- Harcourt -->
 {{age in days|1996|02|22|1999|08|25}} + 1 + <!-- Glen Clark -->
 {{age in days|1999|08|25|2000|02|24}} + 1 + <!-- Miller -->
 {{age in days|2000|02|24|2001|06|05}} + 1 + <!-- Dosanjh -->
 {{age in days|2017|07|18|2022|11|18}} + 1 + <!-- Horgan -->
-{{age in days|2022|11|18}} + 1 <!-- Eby -->
+{{age in days|2022|11|18|2026|11|20}} + 1 <!-- Eby -->
 }}}}
-|style="text-align:center;" bgcolor="ccccff"|7
-| bgcolor="ccccff"|[[Barrett ministry|Barrett]], [[Harcourt ministry|Harcourt]], [[Glen Clark ministry|G. Clark]], [[Miller ministry (British Columbia)|Miller]], [[Dosanjh ministry|Dosanjh]], [[Horgan ministry|Horgan]], and '''[[Eby ministry|Eby]] (incumbent)'''
-|-{{Canadian party colour|BC|Conservative|row}}
+|style="text-align:center"|7
+| |[[Barrett ministry|Barrett]], [[Harcourt ministry|Harcourt]], [[Glen Clark ministry|G. Clark]], [[Miller ministry (British Columbia)|Miller]], [[Dosanjh ministry|Dosanjh]], [[Horgan ministry|Horgan]], and [[Eby ministry|Eby]]
+|-bgcolor="ccccff"{{Canadian party colour|BC|Conservative|row}}
 | [[British Columbia Conservative Party|Conservative Party]]
 | style="text-align:center;" |{{formatnum:{{#expr:
 {{age in days|1903|06|01|1915|12|15}} + 1 + <!-- McBride -->
 {{age in days|1915|12|15|1916|11|23}} + 1 + <!-- Bowser -->
-{{age in days|1928|08|21|1933|11|15}} + 1 <!-- Tolmie -->
+{{age in days|1928|08|21|1933|11|15}} + 1 + <!-- Tolmie -->
+{{age in days|2026|11|20}} + 1 <!-- Doerkson -->
 }}}}
-|style="text-align:center;" |3
-| [[McBride ministry]], [[Bowser ministry]], and [[Tolmie ministry]]
+|style="text-align:center;" |4
+| [[McBride ministry]], [[Bowser ministry]], [[Tolmie ministry]] and '''[[Doerkson ministry]] (Incumbent)'''
 |-
 | bgcolor="{{Canadian party colour|BC|Coalition}}" | 
 | ''[[Coalition government#Provincial|Liberal–Conservative coalition]]''

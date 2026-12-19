@@ -1,49 +1,49 @@
 {{Short description|None}}
 {{More citations needed|date=June 2008}}
 {{Infobox political system
-| name                          = Politics of Quebec
-| image                         = Coat of arms of Quebec (without crown).svg
-| image_size                    = 100
-| caption                       = [[Coat of arms of Quebec]]
-| type                          = [[Provinces and territories of Canada|Province]] within a [[Federation|federal]] [[Parliamentary system|parliamentary]] [[constitutional monarchy]]
-| constitution                  = [[Constitution of Canada]]
-| legislature                   = [[Quebec Legislature|Parliament]]
+| name = Politics of Quebec
+| image = Coat of arms of Quebec (without crown).svg
+| image_size = 100
+| caption = [[Coat of arms of Quebec]]
+| type = [[Provinces and territories of Canada|Province]] within a [[Federation|federal]] [[Parliamentary system|parliamentary]] [[constitutional monarchy]]
+| constitution = [[Constitution of Canada]]
+| legislature = [[Quebec Legislature|Parliament]]
 {{Bulleted list
 |[[National Assembly of Quebec|National Assembly]]
 }}
-| legislature_type              = [[Unicameralism|Unicameral]]
-| legislature_place             = [[Parliament Building (Quebec)|Parliament Building]], [[Quebec City]]
-| legislature_speaker           = [[President of the National Assembly of Quebec|President of the National Assembly]]
-| legislature_speaker_title     = 
-| upperhouse                    = 
-| upperhouse_speaker            = 
-| upperhouse_speaker_title      = 
-| upperhouse_appointer          = 
-| lowerhouse                    = 
-| lowerhouse_speaker            = 
-| lowerhouse_speaker_title      = 
-| current_hos                     = [[Monarchy in Quebec|King]] {{Current Canadian monarch |Charles III}}<br>represented by <br> [[Manon Jeannotte]], <br> [[Lieutenant Governor of Quebec|Lieutenant Governor]]
-| current_hog                     = [[Premier of Quebec|Premier]]<br>[[Christine Fréchette]]
-| appointer_hog                 = Lieutenant Governor
-| title_hosag                   =
-| current_hosag                 =
-| appointer_hosag               =
-| cabinet                       = [[Executive Council of Quebec|Executive Council]]
-| current_cabinet               = 
-| cabinet_leader                = Premier (as President of the Executive Council)
-| cabinet_deputyleader          = 
-| cabinet_appointer             = Lieutenant Governor
-| cabinet_hq                    = Quebec City
-| cabinet_ministries            = 
-| judiciary                     = 
-| judiciary_head                = 
-| courts                        =
-| court                         = [[Quebec Court of Appeal|Court of Appeal]]
-| chief_judge                   = [[Manon Savard]]
-| court_seat                    = 
-| court1                        =
-| chief_judge1                  =
-| court_seat1                   = Quebec City
+| legislature_type = [[Unicameralism|Unicameral]]
+| legislature_place = [[Parliament Building (Quebec)|Parliament Building]], [[Quebec City]]
+| legislature_speaker = [[President of the National Assembly of Quebec|President of the National Assembly]]
+| legislature_speaker_title = 
+| upperhouse = 
+| upperhouse_speaker = 
+| upperhouse_speaker_title = 
+| upperhouse_appointer = 
+| lowerhouse = 
+| lowerhouse_speaker = 
+| lowerhouse_speaker_title = 
+| current_hos = [[Monarchy in Quebec|King]] {{Current Canadian monarch |Charles III}}<br>represented by <br> [[Manon Jeannotte]], <br> [[Lieutenant Governor of Quebec|Lieutenant Governor]]
+| current_hog = [[Premier of Quebec|Premier]]<br>[[Paul St-Pierre Plamondon]]
+| appointer_hog = Lieutenant Governor
+| title_hosag = 
+| current_hosag = 
+| appointer_hosag = 
+| cabinet = [[Executive Council of Quebec|Executive Council]]
+| current_cabinet = 
+| cabinet_leader = Premier (as President of the Executive Council)
+| cabinet_deputyleader = 
+| cabinet_appointer = Lieutenant Governor
+| cabinet_hq = Quebec City
+| cabinet_ministries = 
+| judiciary = 
+| judiciary_head = 
+| courts = 
+| court = [[Quebec Court of Appeal|Court of Appeal]]
+| chief_judge = [[Manon Savard]]
+| court_seat = 
+| court1 = 
+| chief_judge1 = 
+| court_seat1 = Quebec City
 }}
 The '''politics of Quebec''' are centred on a provincial government resembling that of the other [[Provinces and territories of Canada|Canadian provinces]], namely a [[constitutional monarchy]] and [[parliamentary democracy]]. The [[capital city|capital]] of [[Quebec]] is [[Quebec City]], where the [[Lieutenant Governor of Québec|Lieutenant Governor]], [[premier of Quebec|Premier]], the [[Quebec Legislature|legislature]], and [[Executive Council of Quebec|cabinet]] reside.
 

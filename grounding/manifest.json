@@ -1,10 +1,10 @@
 {
   "description": "Fetch log for `pnpm grounding`. Run times live here and nowhere else, so per-page files stay diff-friendly.",
   "runs": {
-    "flags": "2026-11-13T04:11:21Z",
-    "statcan": "2026-11-13T04:00:51Z",
-    "wikidata": "2026-11-13T03:56:27Z",
-    "wikipedia": "2026-11-13T05:19:52Z"
+    "flags": "2026-12-19T05:49:31Z",
+    "statcan": "2026-12-19T05:49:34Z",
+    "wikidata": "2026-12-19T05:51:32Z",
+    "wikipedia": "2026-12-19T05:49:37Z"
   },
   "wikipedia": {
     "pages": {
@@ -13,9 +13,9 @@
         "requested": "1867 Canadian federal election",
         "topic": "election-history",
         "pageid": 445732,
-        "revid": 1374278670,
+        "revid": 1391371893,
         "url": "https://en.wikipedia.org/wiki/1867_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1872-canadian-federal-election": {
         "title": "1872 Canadian federal election",
@@ -112,9 +112,9 @@
         "requested": "1911 Canadian federal election",
         "topic": "election-history",
         "pageid": 596380,
-        "revid": 1382303708,
+        "revid": 1391374324,
         "url": "https://en.wikipedia.org/wiki/1911_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1917-canadian-federal-election": {
         "title": "1917 Canadian federal election",
@@ -139,9 +139,9 @@
         "requested": "1925 Canadian federal election",
         "topic": "election-history",
         "pageid": 524278,
-        "revid": 1355486028,
+        "revid": 1391371937,
         "url": "https://en.wikipedia.org/wiki/1925_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1926-canadian-federal-election": {
         "title": "1926 Canadian federal election",
@@ -211,9 +211,9 @@
         "requested": "1957 Canadian federal election",
         "topic": "election-history",
         "pageid": 465004,
-        "revid": 1370749021,
+        "revid": 1390699118,
         "url": "https://en.wikipedia.org/wiki/1957_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1958-canadian-federal-election": {
         "title": "1958 Canadian federal election",
@@ -256,9 +256,9 @@
         "requested": "1968 Canadian federal election",
         "topic": "election-history",
         "pageid": 465360,
-        "revid": 1368760885,
+        "revid": 1391310777,
         "url": "https://en.wikipedia.org/wiki/1968_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1972-canadian-federal-election": {
         "title": "1972 Canadian federal election",
@@ -274,144 +274,144 @@
         "requested": "1974 Canadian federal election",
         "topic": "election-history",
         "pageid": 626478,
-        "revid": 1342578986,
+        "revid": 1391633914,
         "url": "https://en.wikipedia.org/wiki/1974_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1979-canadian-federal-election": {
         "title": "1979 Canadian federal election",
         "requested": "1979 Canadian federal election",
         "topic": "election-history",
         "pageid": 626306,
-        "revid": 1354347576,
+        "revid": 1391629224,
         "url": "https://en.wikipedia.org/wiki/1979_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1980-canadian-federal-election": {
         "title": "1980 Canadian federal election",
         "requested": "1980 Canadian federal election",
         "topic": "election-history",
         "pageid": 581699,
-        "revid": 1359121884,
+        "revid": 1391316846,
         "url": "https://en.wikipedia.org/wiki/1980_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1984-canadian-federal-election": {
         "title": "1984 Canadian federal election",
         "requested": "1984 Canadian federal election",
         "topic": "election-history",
         "pageid": 428505,
-        "revid": 1365895400,
+        "revid": 1391316841,
         "url": "https://en.wikipedia.org/wiki/1984_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1988-canadian-federal-election": {
         "title": "1988 Canadian federal election",
         "requested": "1988 Canadian federal election",
         "topic": "election-history",
         "pageid": 370615,
-        "revid": 1380698622,
+        "revid": 1391353458,
         "url": "https://en.wikipedia.org/wiki/1988_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1993-canadian-federal-election": {
         "title": "1993 Canadian federal election",
         "requested": "1993 Canadian federal election",
         "topic": "election-history",
         "pageid": 293340,
-        "revid": 1368760822,
+        "revid": 1391511948,
         "url": "https://en.wikipedia.org/wiki/1993_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "1997-canadian-federal-election": {
         "title": "1997 Canadian federal election",
         "requested": "1997 Canadian federal election",
         "topic": "election-history",
         "pageid": 274508,
-        "revid": 1380442194,
+        "revid": 1391520098,
         "url": "https://en.wikipedia.org/wiki/1997_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2000-canadian-federal-election": {
         "title": "2000 Canadian federal election",
         "requested": "2000 Canadian federal election",
         "topic": "election-history",
         "pageid": 250982,
-        "revid": 1380301619,
+        "revid": 1391513370,
         "url": "https://en.wikipedia.org/wiki/2000_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2004-canadian-federal-election": {
         "title": "2004 Canadian federal election",
         "requested": "2004 Canadian federal election",
         "topic": "election-history",
         "pageid": 312153,
-        "revid": 1380301474,
+        "revid": 1391513741,
         "url": "https://en.wikipedia.org/wiki/2004_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2006-canadian-federal-election": {
         "title": "2006 Canadian federal election",
         "requested": "2006 Canadian federal election",
         "topic": "election-history",
         "pageid": 1145326,
-        "revid": 1384324708,
+        "revid": 1392282482,
         "url": "https://en.wikipedia.org/wiki/2006_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2008-canadian-federal-election": {
         "title": "2008 Canadian federal election",
         "requested": "2008 Canadian federal election",
         "topic": "election-history",
         "pageid": 3827068,
-        "revid": 1380365895,
+        "revid": 1391514141,
         "url": "https://en.wikipedia.org/wiki/2008_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2011-canadian-federal-election": {
         "title": "2011 Canadian federal election",
         "requested": "2011 Canadian federal election",
         "topic": "election-history",
         "pageid": 19769307,
-        "revid": 1385316832,
+        "revid": 1391566469,
         "url": "https://en.wikipedia.org/wiki/2011_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2015-canadian-federal-election": {
         "title": "2015 Canadian federal election",
         "requested": "2015 Canadian federal election",
         "topic": "election-history",
         "pageid": 31662519,
-        "revid": 1383804391,
+        "revid": 1391512200,
         "url": "https://en.wikipedia.org/wiki/2015_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2019-canadian-federal-election": {
         "title": "2019 Canadian federal election",
         "requested": "2019 Canadian federal election",
         "topic": "election-history",
         "pageid": 48456232,
-        "revid": 1380094580,
+        "revid": 1391512653,
         "url": "https://en.wikipedia.org/wiki/2019_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2021-canadian-federal-election": {
         "title": "2021 Canadian federal election",
         "requested": "2021 Canadian federal election",
         "topic": "election-history",
         "pageid": 62152827,
-        "revid": 1384414720,
+        "revid": 1391632340,
         "url": "https://en.wikipedia.org/wiki/2021_Canadian_federal_election",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "2025-canadian-federal-election": {
         "title": "2025 Canadian federal election",
         "requested": "2025 Canadian federal election",
         "topic": "elections",
         "pageid": 68483222,
-        "revid": 1381781183,
+        "revid": 1391632274,
         "url": "https://en.wikipedia.org/wiki/2025_Canadian_federal_election",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "aboriginal-title": {
         "title": "Aboriginal title",
@@ -427,99 +427,99 @@
         "requested": "Act respecting the laicity of the State",
         "topic": "charter",
         "pageid": 60358521,
-        "revid": 1379803230,
+        "revid": 1391828283,
         "url": "https://en.wikipedia.org/wiki/Act_respecting_the_laicity_of_the_State",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "alberta": {
         "title": "Alberta",
         "requested": "Alberta",
         "topic": "provinces",
         "pageid": 717,
-        "revid": 1384204433,
+        "revid": 1392206048,
         "url": "https://en.wikipedia.org/wiki/Alberta",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "alberta-act": {
         "title": "Alberta Act",
         "requested": "Alberta Act",
         "topic": "provinces",
         "pageid": 461970,
-        "revid": 1369413038,
+        "revid": 1386668446,
         "url": "https://en.wikipedia.org/wiki/Alberta_Act",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "amendments-to-the-constitution-of-canada": {
         "title": "Amendments to the Constitution of Canada",
         "requested": "Amendments to the Constitution of Canada",
         "topic": "constitution",
         "pageid": 2696625,
-        "revid": 1382275232,
+        "revid": 1390157085,
         "url": "https://en.wikipedia.org/wiki/Amendments_to_the_Constitution_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "auditor-general-of-canada": {
         "title": "Auditor General of Canada",
         "requested": "Auditor General of Canada",
         "topic": "government",
         "pageid": 464427,
-        "revid": 1374572252,
+        "revid": 1389352086,
         "url": "https://en.wikipedia.org/wiki/Auditor_General_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "bank-of-canada": {
         "title": "Bank of Canada",
         "requested": "Bank of Canada",
         "topic": "government",
         "pageid": 3230405,
-        "revid": 1378816070,
+        "revid": 1392251441,
         "url": "https://en.wikipedia.org/wiki/Bank_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "bloc-quebecois": {
         "title": "Bloc Québécois",
         "requested": "Bloc Québécois",
         "topic": "elections",
         "pageid": 60338,
-        "revid": 1383929223,
+        "revid": 1389877382,
         "url": "https://en.wikipedia.org/wiki/Bloc_Qu%C3%A9b%C3%A9cois",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "british-columbia": {
         "title": "British Columbia",
         "requested": "British Columbia",
         "topic": "provinces",
         "pageid": 3392,
-        "revid": 1384693762,
+        "revid": 1392204994,
         "url": "https://en.wikipedia.org/wiki/British_Columbia",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "cabinet-of-canada": {
         "title": "Cabinet of Canada",
         "requested": "Cabinet of Canada",
         "topic": "executive",
         "pageid": 261417,
-        "revid": 1384986218,
+        "revid": 1389517234,
         "url": "https://en.wikipedia.org/wiki/Cabinet_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "calder-v-british-columbia-ag": {
         "title": "Calder v British Columbia (AG)",
         "requested": "Calder v British Columbia (AG)",
         "topic": "indigenous",
         "pageid": 3207460,
-        "revid": 1358452136,
+        "revid": 1391413485,
         "url": "https://en.wikipedia.org/wiki/Calder_v_British_Columbia_(AG)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "canada": {
         "title": "Canada",
         "requested": "Canada",
         "topic": "canada",
         "pageid": 5042916,
-        "revid": 1385080399,
+        "revid": 1389645936,
         "url": "https://en.wikipedia.org/wiki/Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "canada-health-act": {
         "title": "Canada Health Act",
@@ -535,9 +535,9 @@
         "requested": "Canada Health Transfer",
         "topic": "federalism",
         "pageid": 6615588,
-        "revid": 1365412908,
+        "revid": 1390429582,
         "url": "https://en.wikipedia.org/wiki/Canada_Health_Transfer",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "canadian-bill-of-rights": {
         "title": "Canadian Bill of Rights",
@@ -562,9 +562,9 @@
         "requested": "Canadian Confederation",
         "topic": "canada",
         "pageid": 79774,
-        "revid": 1384348187,
+        "revid": 1390543436,
         "url": "https://en.wikipedia.org/wiki/Canadian_Confederation",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "canadian-federal-budget": {
         "title": "Canadian federal budget",
@@ -580,9 +580,9 @@
         "requested": "Canadian Indian residential school system",
         "topic": "indigenous",
         "pageid": 949755,
-        "revid": 1382490246,
+        "revid": 1389539459,
         "url": "https://en.wikipedia.org/wiki/Canadian_Indian_residential_school_system",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "canadian-western-bank-v-alberta": {
         "title": "Canadian Western Bank v Alberta",
@@ -598,18 +598,18 @@
         "requested": "Carter v Canada (AG)",
         "topic": "charter",
         "pageid": 45325220,
-        "revid": 1369307494,
+        "revid": 1387137444,
         "url": "https://en.wikipedia.org/wiki/Carter_v_Canada_(AG)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "charlottetown-accord": {
         "title": "Charlottetown Accord",
         "requested": "Charlottetown Accord",
         "topic": "constitution",
         "pageid": 370395,
-        "revid": 1381437203,
+        "revid": 1389352465,
         "url": "https://en.wikipedia.org/wiki/Charlottetown_Accord",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "charter-of-the-french-language": {
         "title": "Charter of the French Language",
@@ -634,9 +634,9 @@
         "requested": "Civil Code of Quebec",
         "topic": "law",
         "pageid": 215261,
-        "revid": 1371348645,
+        "revid": 1392078367,
         "url": "https://en.wikipedia.org/wiki/Civil_Code_of_Quebec",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "clarity-act": {
         "title": "Clarity Act",
@@ -652,9 +652,9 @@
         "requested": "Confidence and supply",
         "topic": "parliament",
         "pageid": 9493642,
-        "revid": 1379615439,
+        "revid": 1392276214,
         "url": "https://en.wikipedia.org/wiki/Confidence_and_supply",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "consensus-government-in-canada": {
         "title": "Consensus government in Canada",
@@ -670,36 +670,36 @@
         "requested": "Conservative Party of Canada",
         "topic": "elections",
         "pageid": 308647,
-        "revid": 1384728614,
+        "revid": 1391779737,
         "url": "https://en.wikipedia.org/wiki/Conservative_Party_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "constitution-act-1867": {
         "title": "Constitution Act, 1867",
         "requested": "Constitution Act, 1867",
         "topic": "constitution",
         "pageid": 876280,
-        "revid": 1374059516,
+        "revid": 1389706220,
         "url": "https://en.wikipedia.org/wiki/Constitution_Act%2C_1867",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "constitution-act-1982": {
         "title": "Constitution Act, 1982",
         "requested": "Constitution Act, 1982",
         "topic": "constitution",
         "pageid": 299360,
-        "revid": 1383300413,
+        "revid": 1386489155,
         "url": "https://en.wikipedia.org/wiki/Constitution_Act%2C_1982",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "constitution-of-canada": {
         "title": "Constitution of Canada",
         "requested": "Constitution of Canada",
         "topic": "constitution",
         "pageid": 7411,
-        "revid": 1384254242,
+        "revid": 1389952652,
         "url": "https://en.wikipedia.org/wiki/Constitution_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "convention-political-norm": {
         "title": "Convention (political norm)",
@@ -715,9 +715,9 @@
         "requested": "Council of the Federation",
         "topic": "federalism",
         "pageid": 992190,
-        "revid": 1381337321,
+        "revid": 1386940471,
         "url": "https://en.wikipedia.org/wiki/Council_of_the_Federation",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "court-system-of-canada": {
         "title": "Court system of Canada",
@@ -751,9 +751,9 @@
         "requested": "Crown corporation",
         "topic": "government",
         "pageid": 15316438,
-        "revid": 1381573475,
+        "revid": 1392275504,
         "url": "https://en.wikipedia.org/wiki/Crown_corporation",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "declaration-on-the-rights-of-indigenous-peoples-act-british-columbia": {
         "title": "Declaration on the Rights of Indigenous Peoples Act (British Columbia)",
@@ -778,9 +778,9 @@
         "requested": "Demographics of Canada",
         "topic": "canada",
         "pageid": 5193,
-        "revid": 1384404352,
+        "revid": 1392124330,
         "url": "https://en.wikipedia.org/wiki/Demographics_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "duty-to-consult-and-accommodate": {
         "title": "Duty to consult and accommodate",
@@ -796,99 +796,99 @@
         "requested": "Persons Case",
         "topic": "law",
         "pageid": 2631542,
-        "revid": 1380828210,
+        "revid": 1387832663,
         "url": "https://en.wikipedia.org/wiki/Edwards_v_Canada_(AG)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "elections-canada": {
         "title": "Elections Canada",
         "requested": "Elections Canada",
         "topic": "elections",
         "pageid": 368124,
-        "revid": 1383923109,
+        "revid": 1389352121,
         "url": "https://en.wikipedia.org/wiki/Elections_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "elections-in-canada": {
         "title": "Elections in Canada",
         "requested": "Elections in Canada",
         "topic": "elections",
         "pageid": 924141,
-        "revid": 1384444177,
+        "revid": 1391313452,
         "url": "https://en.wikipedia.org/wiki/Elections_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "electoral-district-canada": {
         "title": "Electoral district (Canada)",
         "requested": "Electoral district (Canada)",
         "topic": "elections",
         "pageid": 732798,
-        "revid": 1380111450,
+        "revid": 1387526060,
         "url": "https://en.wikipedia.org/wiki/Electoral_district_(Canada)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "equalization-payments-in-canada": {
         "title": "Equalization payments in Canada",
         "requested": "Equalization payments in Canada",
         "topic": "federalism",
         "pageid": 24731958,
-        "revid": 1382122453,
+        "revid": 1387115865,
         "url": "https://en.wikipedia.org/wiki/Equalization_payments_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "federalism-in-canada": {
         "title": "Federalism in Canada",
         "requested": "Canadian federalism",
         "topic": "federalism",
         "pageid": 221156,
-        "revid": 1381840495,
+        "revid": 1391012963,
         "url": "https://en.wikipedia.org/wiki/Federalism_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "first-nations-in-canada": {
         "title": "First Nations in Canada",
         "requested": "First Nations in Canada",
         "topic": "indigenous",
         "pageid": 315239,
-        "revid": 1384882392,
+        "revid": 1391490349,
         "url": "https://en.wikipedia.org/wiki/First_Nations_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "first-past-the-post-voting": {
         "title": "First-past-the-post voting",
         "requested": "First-past-the-post voting",
         "topic": "elections",
         "pageid": 261709,
-        "revid": 1384228971,
+        "revid": 1390513348,
         "url": "https://en.wikipedia.org/wiki/First-past-the-post_voting",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "ford-v-quebec-ag": {
         "title": "Ford v Quebec (AG)",
         "requested": "Ford v Quebec (AG)",
         "topic": "charter",
         "pageid": 220469,
-        "revid": 1358627583,
+        "revid": 1387830153,
         "url": "https://en.wikipedia.org/wiki/Ford_v_Quebec_(AG)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "governor-general-of-canada": {
         "title": "Governor General of Canada",
         "requested": "Governor General of Canada",
         "topic": "crown",
         "pageid": 38152,
-        "revid": 1384971292,
+        "revid": 1390324851,
         "url": "https://en.wikipedia.org/wiki/Governor_General_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "green-party-of-canada": {
         "title": "Green Party of Canada",
         "requested": "Green Party of Canada",
         "topic": "elections",
         "pageid": 286271,
-        "revid": 1384305740,
+        "revid": 1392137726,
         "url": "https://en.wikipedia.org/wiki/Green_Party_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "haida-nation-v-british-columbia-minister-of-forests": {
         "title": "Haida Nation v British Columbia (Minister of Forests)",
@@ -904,153 +904,153 @@
         "requested": "House of Commons of Canada",
         "topic": "parliament",
         "pageid": 64313,
-        "revid": 1382643630,
+        "revid": 1390289326,
         "url": "https://en.wikipedia.org/wiki/House_of_Commons_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "immigration-to-canada": {
         "title": "Immigration to Canada",
         "requested": "Immigration to Canada",
         "topic": "canada",
         "pageid": 4319287,
-        "revid": 1383957868,
+        "revid": 1391256598,
         "url": "https://en.wikipedia.org/wiki/Immigration_to_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "indian-act": {
         "title": "Indian Act",
         "requested": "Indian Act",
         "topic": "indigenous",
         "pageid": 544064,
-        "revid": 1382270419,
+        "revid": 1386956978,
         "url": "https://en.wikipedia.org/wiki/Indian_Act",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "indigenous-peoples-in-canada": {
         "title": "Indigenous peoples in Canada",
         "requested": "Indigenous peoples in Canada",
         "topic": "indigenous",
         "pageid": 196075,
-        "revid": 1382288445,
+        "revid": 1390341493,
         "url": "https://en.wikipedia.org/wiki/Indigenous_peoples_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "inuit": {
         "title": "Inuit",
         "requested": "Inuit",
         "topic": "indigenous",
         "pageid": 15704166,
-        "revid": 1384880366,
+        "revid": 1390684611,
         "url": "https://en.wikipedia.org/wiki/Inuit",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "judicial-committee-of-the-privy-council": {
         "title": "Judicial Committee of the Privy Council",
         "requested": "Judicial Committee of the Privy Council",
         "topic": "law",
         "pageid": 15960,
-        "revid": 1382864320,
+        "revid": 1392235457,
         "url": "https://en.wikipedia.org/wiki/Judicial_Committee_of_the_Privy_Council",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "judicial-independence": {
         "title": "Judicial independence",
         "requested": "Judicial independence",
         "topic": "law",
         "pageid": 59563,
-        "revid": 1384577146,
+        "revid": 1391092384,
         "url": "https://en.wikipedia.org/wiki/Judicial_independence",
-        "fetched": "2026-11-13T03:54:46Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "king-byng-affair": {
         "title": "King–Byng affair",
         "requested": "King–Byng affair",
         "topic": "crown",
         "pageid": 880268,
-        "revid": 1369864862,
+        "revid": 1385539174,
         "url": "https://en.wikipedia.org/wiki/King%E2%80%93Byng_affair",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "kings-privy-council-for-canada": {
         "title": "King's Privy Council for Canada",
         "requested": "King's Privy Council for Canada",
         "topic": "executive",
         "pageid": 520178,
-        "revid": 1383329903,
+        "revid": 1390462338,
         "url": "https://en.wikipedia.org/wiki/King's_Privy_Council_for_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "liberal-party-of-canada": {
         "title": "Liberal Party of Canada",
         "requested": "Liberal Party of Canada",
         "topic": "elections",
         "pageid": 149536,
-        "revid": 1383145053,
+        "revid": 1392128892,
         "url": "https://en.wikipedia.org/wiki/Liberal_Party_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "lieutenant-governor-canada": {
         "title": "Lieutenant governor (Canada)",
         "requested": "Lieutenant governor (Canada)",
         "topic": "crown",
         "pageid": 5063360,
-        "revid": 1385090367,
+        "revid": 1390883854,
         "url": "https://en.wikipedia.org/wiki/Lieutenant_governor_(Canada)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-canadian-federal-elections": {
         "title": "List of Canadian federal elections",
         "requested": "List of Canadian federal elections",
         "topic": "election-history",
         "pageid": 467913,
-        "revid": 1374692646,
+        "revid": 1389216469,
         "url": "https://en.wikipedia.org/wiki/List_of_Canadian_federal_elections",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-canadian-monarchs": {
         "title": "List of Canadian monarchs",
         "requested": "List of Canadian monarchs",
         "topic": "crown",
         "pageid": 10089348,
-        "revid": 1373616586,
+        "revid": 1387536556,
         "url": "https://en.wikipedia.org/wiki/List_of_Canadian_monarchs",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-federal-political-parties-in-canada": {
         "title": "List of federal political parties in Canada",
         "requested": "List of Canadian federal political parties",
         "topic": "elections",
         "pageid": 10005501,
-        "revid": 1381592234,
+        "revid": 1392258928,
         "url": "https://en.wikipedia.org/wiki/List_of_federal_political_parties_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-governors-general-of-canada": {
         "title": "List of governors general of Canada",
         "requested": "List of governors general of Canada",
         "topic": "crown",
         "pageid": 255825,
-        "revid": 1384086008,
+        "revid": 1387536930,
         "url": "https://en.wikipedia.org/wiki/List_of_governors_general_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-alberta": {
         "title": "List of premiers of Alberta",
         "requested": "List of premiers of Alberta",
         "topic": "premiers",
         "pageid": 70615,
-        "revid": 1380851388,
+        "revid": 1387003670,
         "url": "https://en.wikipedia.org/wiki/List_of_premiers_of_Alberta",
-        "fetched": "2026-11-13T05:19:52Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-british-columbia": {
         "title": "List of premiers of British Columbia",
         "requested": "List of premiers of British Columbia",
         "topic": "premiers",
         "pageid": 70453,
-        "revid": 1383202674,
+        "revid": 1390375552,
         "url": "https://en.wikipedia.org/wiki/List_of_premiers_of_British_Columbia",
-        "fetched": "2026-11-13T05:19:52Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-manitoba": {
         "title": "List of premiers of Manitoba",
@@ -1075,9 +1075,9 @@
         "requested": "List of premiers of Newfoundland and Labrador",
         "topic": "premiers",
         "pageid": 170949,
-        "revid": 1381883922,
+        "revid": 1391067329,
         "url": "https://en.wikipedia.org/wiki/List_of_premiers_of_Newfoundland_and_Labrador",
-        "fetched": "2026-11-13T05:19:52Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-nova-scotia": {
         "title": "List of premiers of Nova Scotia",
@@ -1102,36 +1102,36 @@
         "requested": "List of premiers of Ontario",
         "topic": "premiers",
         "pageid": 149545,
-        "revid": 1381559849,
+        "revid": 1387537524,
         "url": "https://en.wikipedia.org/wiki/List_of_premiers_of_Ontario",
-        "fetched": "2026-11-13T05:19:52Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-prince-edward-island": {
         "title": "List of premiers of Prince Edward Island",
         "requested": "List of premiers of Prince Edward Island",
         "topic": "premiers",
         "pageid": 77408,
-        "revid": 1381584343,
+        "revid": 1387537531,
         "url": "https://en.wikipedia.org/wiki/List_of_premiers_of_Prince_Edward_Island",
-        "fetched": "2026-11-13T05:19:52Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-quebec": {
         "title": "List of premiers of Quebec",
         "requested": "List of premiers of Quebec",
         "topic": "premiers",
         "pageid": 72096,
-        "revid": 1381403434,
+        "revid": 1388671928,
         "url": "https://en.wikipedia.org/wiki/List_of_premiers_of_Quebec",
-        "fetched": "2026-11-13T05:19:52Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-saskatchewan": {
         "title": "List of premiers of Saskatchewan",
         "requested": "List of premiers of Saskatchewan",
         "topic": "premiers",
         "pageid": 170952,
-        "revid": 1380141270,
+        "revid": 1390054653,
         "url": "https://en.wikipedia.org/wiki/List_of_premiers_of_Saskatchewan",
-        "fetched": "2026-11-13T05:19:52Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-premiers-of-the-northwest-territories": {
         "title": "List of premiers of the Northwest Territories",
@@ -1156,18 +1156,18 @@
         "requested": "List of prime ministers of Canada",
         "topic": "executive",
         "pageid": 255823,
-        "revid": 1381462436,
+        "revid": 1391832233,
         "url": "https://en.wikipedia.org/wiki/List_of_prime_ministers_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "list-of-women-elected-to-canadian-parliament": {
         "title": "List of women elected to Canadian Parliament",
         "requested": "List of women elected to Canadian Parliament",
         "topic": "election-history",
         "pageid": 62062829,
-        "revid": 1383773807,
+        "revid": 1390285496,
         "url": "https://en.wikipedia.org/wiki/List_of_women_elected_to_Canadian_Parliament",
-        "fetched": "2026-11-13T05:07:15Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "local-government-in-canada": {
         "title": "Local government in Canada",
@@ -1183,18 +1183,18 @@
         "requested": "Manitoba",
         "topic": "provinces",
         "pageid": 18926,
-        "revid": 1383101141,
+        "revid": 1392204544,
         "url": "https://en.wikipedia.org/wiki/Manitoba",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "manitoba-act-1870": {
         "title": "Manitoba Act, 1870",
         "requested": "Manitoba Act, 1870",
         "topic": "provinces",
         "pageid": 626723,
-        "revid": 1377858524,
+        "revid": 1388008387,
         "url": "https://en.wikipedia.org/wiki/Manitoba_Act%2C_1870",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "meech-lake-accord": {
         "title": "Meech Lake Accord",
@@ -1210,90 +1210,90 @@
         "requested": "Métis in Canada",
         "topic": "indigenous",
         "pageid": 1236047,
-        "revid": 1383912779,
+        "revid": 1389284054,
         "url": "https://en.wikipedia.org/wiki/M%C3%A9tis",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "minority-government": {
         "title": "Minority government",
         "requested": "Minority government",
         "topic": "executive",
         "pageid": 271434,
-        "revid": 1384254643,
+        "revid": 1392208557,
         "url": "https://en.wikipedia.org/wiki/Minority_government",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "monarchy-of-canada": {
         "title": "Monarchy of Canada",
         "requested": "Monarchy of Canada",
         "topic": "crown",
         "pageid": 56504,
-        "revid": 1384659640,
+        "revid": 1391495252,
         "url": "https://en.wikipedia.org/wiki/Monarchy_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "motion-of-no-confidence": {
         "title": "Motion of no confidence",
         "requested": "Motion of no confidence",
         "topic": "parliament",
         "pageid": 208101,
-        "revid": 1384836312,
+        "revid": 1389940426,
         "url": "https://en.wikipedia.org/wiki/Motion_of_no_confidence",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "new-brunswick": {
         "title": "New Brunswick",
         "requested": "New Brunswick",
         "topic": "provinces",
         "pageid": 21182,
-        "revid": 1383072529,
+        "revid": 1392343788,
         "url": "https://en.wikipedia.org/wiki/New_Brunswick",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "new-democratic-party": {
         "title": "New Democratic Party",
         "requested": "New Democratic Party",
         "topic": "elections",
         "pageid": 19283982,
-        "revid": 1384578832,
+        "revid": 1391577765,
         "url": "https://en.wikipedia.org/wiki/New_Democratic_Party",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "newfoundland-and-labrador": {
         "title": "Newfoundland and Labrador",
         "requested": "Newfoundland and Labrador",
         "topic": "provinces",
         "pageid": 21980,
-        "revid": 1384416417,
+        "revid": 1392206232,
         "url": "https://en.wikipedia.org/wiki/Newfoundland_and_Labrador",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "nisga-a-final-agreement": {
         "title": "Nisgaʼa Final Agreement",
         "requested": "Nisga'a Final Agreement",
         "topic": "indigenous",
         "pageid": 15629078,
-        "revid": 1344915161,
+        "revid": 1392080950,
         "url": "https://en.wikipedia.org/wiki/Nisga%CA%BCa_Final_Agreement",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "northwest-territories": {
         "title": "Northwest Territories",
         "requested": "Northwest Territories",
         "topic": "provinces",
         "pageid": 21186,
-        "revid": 1384754416,
+        "revid": 1392206286,
         "url": "https://en.wikipedia.org/wiki/Northwest_Territories",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "nova-scotia": {
         "title": "Nova Scotia",
         "requested": "Nova Scotia",
         "topic": "provinces",
         "pageid": 21184,
-        "revid": 1384920123,
+        "revid": 1392204368,
         "url": "https://en.wikipedia.org/wiki/Nova_Scotia",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "numbered-treaties": {
         "title": "Numbered Treaties",
@@ -1309,63 +1309,63 @@
         "requested": "Nunavut",
         "topic": "provinces",
         "pageid": 7129693,
-        "revid": 1384754442,
+        "revid": 1392206377,
         "url": "https://en.wikipedia.org/wiki/Nunavut",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "nunavut-land-claims-agreement": {
         "title": "Nunavut Land Claims Agreement",
         "requested": "Nunavut Land Claims Agreement",
         "topic": "indigenous",
         "pageid": 12644168,
-        "revid": 1377296696,
+        "revid": 1388699063,
         "url": "https://en.wikipedia.org/wiki/Nunavut_Land_Claims_Agreement",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "office-of-the-prime-minister-canada": {
         "title": "Office of the Prime Minister (Canada)",
         "requested": "Prime Minister's Office (Canada)",
         "topic": "executive",
         "pageid": 3654615,
-        "revid": 1364008185,
+        "revid": 1389351983,
         "url": "https://en.wikipedia.org/wiki/Office_of_the_Prime_Minister_(Canada)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "official-bilingualism-in-canada": {
         "title": "Official bilingualism in Canada",
         "requested": "Official bilingualism in Canada",
         "topic": "canada",
         "pageid": 1555010,
-        "revid": 1384669604,
+        "revid": 1389187386,
         "url": "https://en.wikipedia.org/wiki/Official_bilingualism_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "ontario": {
         "title": "Ontario",
         "requested": "Ontario",
         "topic": "provinces",
         "pageid": 22218,
-        "revid": 1384907668,
+        "revid": 1392200242,
         "url": "https://en.wikipedia.org/wiki/Ontario",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "paramountcy-canada": {
         "title": "Paramountcy (Canada)",
         "requested": "Paramountcy (Canada)",
         "topic": "federalism",
         "pageid": 4166861,
-        "revid": 1334057268,
+        "revid": 1391616228,
         "url": "https://en.wikipedia.org/wiki/Paramountcy_(Canada)",
-        "fetched": "2026-11-13T03:54:46Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "parliament-of-canada": {
         "title": "Parliament of Canada",
         "requested": "Parliament of Canada",
         "topic": "parliament",
         "pageid": 87446,
-        "revid": 1377395502,
+        "revid": 1390372235,
         "url": "https://en.wikipedia.org/wiki/Parliament_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "parliamentary-budget-officer": {
         "title": "Parliamentary Budget Officer",
@@ -1381,9 +1381,9 @@
         "requested": "Patriation",
         "topic": "constitution",
         "pageid": 738613,
-        "revid": 1373610973,
+        "revid": 1387544974,
         "url": "https://en.wikipedia.org/wiki/Patriation",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "peace-order-and-good-government": {
         "title": "Peace, order, and good government",
@@ -1408,18 +1408,18 @@
         "requested": "Politics of British Columbia",
         "topic": "provinces",
         "pageid": 5157564,
-        "revid": 1382345679,
+        "revid": 1390573134,
         "url": "https://en.wikipedia.org/wiki/Politics_of_British_Columbia",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "politics-of-canada": {
         "title": "Politics of Canada",
         "requested": "Politics of Canada",
         "topic": "canada",
         "pageid": 5194,
-        "revid": 1385245559,
+        "revid": 1390306275,
         "url": "https://en.wikipedia.org/wiki/Politics_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "politics-of-manitoba": {
         "title": "Politics of Manitoba",
@@ -1462,18 +1462,18 @@
         "requested": "Politics of Nunavut",
         "topic": "provinces",
         "pageid": 20549034,
-        "revid": 1358912365,
+        "revid": 1388699302,
         "url": "https://en.wikipedia.org/wiki/Politics_of_Nunavut",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "politics-of-ontario": {
         "title": "Politics of Ontario",
         "requested": "Politics of Ontario",
         "topic": "provinces",
         "pageid": 1586335,
-        "revid": 1367647022,
+        "revid": 1392188709,
         "url": "https://en.wikipedia.org/wiki/Politics_of_Ontario",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "politics-of-prince-edward-island": {
         "title": "Politics of Prince Edward Island",
@@ -1489,9 +1489,9 @@
         "requested": "Politics of Quebec",
         "topic": "provinces",
         "pageid": 369616,
-        "revid": 1381636926,
+        "revid": 1387911675,
         "url": "https://en.wikipedia.org/wiki/Politics_of_Quebec",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "politics-of-saskatchewan": {
         "title": "Politics of Saskatchewan",
@@ -1507,45 +1507,45 @@
         "requested": "Politics of the Northwest Territories",
         "topic": "provinces",
         "pageid": 6299793,
-        "revid": 1364108588,
+        "revid": 1388231601,
         "url": "https://en.wikipedia.org/wiki/Politics_of_the_Northwest_Territories",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "prime-minister-of-canada": {
         "title": "Prime Minister of Canada",
         "requested": "Prime Minister of Canada",
         "topic": "executive",
         "pageid": 24135,
-        "revid": 1385172115,
+        "revid": 1391582753,
         "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "prince-edward-island": {
         "title": "Prince Edward Island",
         "requested": "Prince Edward Island",
         "topic": "provinces",
         "pageid": 23071,
-        "revid": 1385292726,
+        "revid": 1392205145,
         "url": "https://en.wikipedia.org/wiki/Prince_Edward_Island",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "privy-council-office-canada": {
         "title": "Privy Council Office (Canada)",
         "requested": "Privy Council Office (Canada)",
         "topic": "executive",
         "pageid": 737943,
-        "revid": 1375562207,
+        "revid": 1389352026,
         "url": "https://en.wikipedia.org/wiki/Privy_Council_Office_(Canada)",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "progressive-conservative-party-of-canada": {
         "title": "Progressive Conservative Party of Canada",
         "requested": "Progressive Conservative Party of Canada",
         "topic": "elections",
         "pageid": 123462,
-        "revid": 1381252598,
+        "revid": 1392093365,
         "url": "https://en.wikipedia.org/wiki/Progressive_Conservative_Party_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "prorogation-in-canada": {
         "title": "Prorogation in Canada",
@@ -1561,9 +1561,9 @@
         "requested": "Provinces and territories of Canada",
         "topic": "provinces",
         "pageid": 75763,
-        "revid": 1383788226,
+        "revid": 1391921274,
         "url": "https://en.wikipedia.org/wiki/Provinces_and_territories_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "public-service-of-canada": {
         "title": "Public Service of Canada",
@@ -1579,18 +1579,18 @@
         "requested": "Quebec",
         "topic": "provinces",
         "pageid": 7954867,
-        "revid": 1384009327,
+        "revid": 1392204283,
         "url": "https://en.wikipedia.org/wiki/Quebec",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "quebec-sovereignty-movement": {
         "title": "Quebec sovereignty movement",
         "requested": "Quebec sovereignty movement",
         "topic": "federalism",
         "pageid": 319505,
-        "revid": 1384624587,
+        "revid": 1391728044,
         "url": "https://en.wikipedia.org/wiki/Quebec_sovereignty_movement",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "question-period": {
         "title": "Question Period",
@@ -1651,9 +1651,9 @@
         "requested": "Republicanism in Canada",
         "topic": "crown",
         "pageid": 1283475,
-        "revid": 1382773323,
+        "revid": 1389450247,
         "url": "https://en.wikipedia.org/wiki/Republicanism_in_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "reserve-power": {
         "title": "Reserve power",
@@ -1669,54 +1669,54 @@
         "requested": "Responsible government",
         "topic": "executive",
         "pageid": 26329,
-        "revid": 1383557190,
+        "revid": 1391564495,
         "url": "https://en.wikipedia.org/wiki/Responsible_government",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "royal-assent": {
         "title": "Royal assent",
         "requested": "Royal assent",
         "topic": "parliament",
         "pageid": 153067,
-        "revid": 1374881895,
+        "revid": 1392142598,
         "url": "https://en.wikipedia.org/wiki/Royal_assent",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "royal-canadian-mint": {
         "title": "Royal Canadian Mint",
         "requested": "Royal Canadian Mint",
         "topic": "government",
         "pageid": 372810,
-        "revid": 1375778527,
+        "revid": 1390413537,
         "url": "https://en.wikipedia.org/wiki/Royal_Canadian_Mint",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "royal-canadian-mounted-police": {
         "title": "Royal Canadian Mounted Police",
         "requested": "Royal Canadian Mounted Police",
         "topic": "government",
         "pageid": 69080,
-        "revid": 1384413220,
+        "revid": 1390738461,
         "url": "https://en.wikipedia.org/wiki/Royal_Canadian_Mounted_Police",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "royal-proclamation-of-1763": {
         "title": "Royal Proclamation of 1763",
         "requested": "Royal Proclamation of 1763",
         "topic": "constitution",
         "pageid": 132989,
-        "revid": 1382109223,
+        "revid": 1390329451,
         "url": "https://en.wikipedia.org/wiki/Royal_Proclamation_of_1763",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "saskatchewan": {
         "title": "Saskatchewan",
         "requested": "Saskatchewan",
         "topic": "provinces",
         "pageid": 26840,
-        "revid": 1384458581,
+        "revid": 1392205336,
         "url": "https://en.wikipedia.org/wiki/Saskatchewan",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "section-1-of-the-canadian-charter-of-rights-and-freedoms": {
         "title": "Section 1 of the Canadian Charter of Rights and Freedoms",
@@ -1741,9 +1741,9 @@
         "requested": "Section 33 of the Canadian Charter of Rights and Freedoms",
         "topic": "charter",
         "pageid": 123500,
-        "revid": 1384864431,
+        "revid": 1389108047,
         "url": "https://en.wikipedia.org/wiki/Section_33_of_the_Canadian_Charter_of_Rights_and_Freedoms",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "section-35-of-the-constitution-act-1982": {
         "title": "Section 35 of the Constitution Act, 1982",
@@ -1777,81 +1777,81 @@
         "requested": "Senate of Canada",
         "topic": "parliament",
         "pageid": 123498,
-        "revid": 1385180115,
+        "revid": 1392316624,
         "url": "https://en.wikipedia.org/wiki/Senate_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "statute-of-westminster-1931": {
         "title": "Statute of Westminster 1931",
         "requested": "Statute of Westminster 1931",
         "topic": "constitution",
         "pageid": 29263,
-        "revid": 1385254137,
+        "revid": 1391946430,
         "url": "https://en.wikipedia.org/wiki/Statute_of_Westminster_1931",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "supreme-court-of-canada": {
         "title": "Supreme Court of Canada",
         "requested": "Supreme Court of Canada",
         "topic": "law",
         "pageid": 123468,
-        "revid": 1384083621,
+        "revid": 1392332521,
         "url": "https://en.wikipedia.org/wiki/Supreme_Court_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "treasury-board-of-canada": {
         "title": "Treasury Board of Canada",
         "requested": "Treasury Board of Canada",
         "topic": "executive",
         "pageid": 4094996,
-        "revid": 1383349311,
+        "revid": 1385583694,
         "url": "https://en.wikipedia.org/wiki/Treasury_Board_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "truth-and-reconciliation-commission-of-canada": {
         "title": "Truth and Reconciliation Commission of Canada",
         "requested": "Truth and Reconciliation Commission of Canada",
         "topic": "indigenous",
         "pageid": 15212557,
-        "revid": 1384016480,
+        "revid": 1391023566,
         "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_of_Canada",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "tsilhqot-in-nation-v-british-columbia": {
         "title": "Tsilhqotʼin Nation v British Columbia",
         "requested": "Tsilhqot'in Nation v British Columbia",
         "topic": "indigenous",
         "pageid": 43154925,
-        "revid": 1184394647,
+        "revid": 1387185242,
         "url": "https://en.wikipedia.org/wiki/Tsilhqot%CA%BCin_Nation_v_British_Columbia",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "united-nations-declaration-on-the-rights-of-indigenous-peoples-act-canada": {
         "title": "United Nations Declaration on the Rights of Indigenous Peoples Act (Canada)",
         "requested": "United Nations Declaration on the Rights of Indigenous Peoples Act (Canada)",
         "topic": "indigenous",
         "pageid": 66013644,
-        "revid": 1377685089,
+        "revid": 1387185676,
         "url": "https://en.wikipedia.org/wiki/United_Nations_Declaration_on_the_Rights_of_Indigenous_Peoples_Act_(Canada)",
-        "fetched": "2026-11-13T03:54:46Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "vriend-v-alberta": {
         "title": "Vriend v Alberta",
         "requested": "Vriend v Alberta",
         "topic": "charter",
         "pageid": 1572643,
-        "revid": 1368636097,
+        "revid": 1388615349,
         "url": "https://en.wikipedia.org/wiki/Vriend_v_Alberta",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       },
       "yukon": {
         "title": "Yukon",
         "requested": "Yukon",
         "topic": "provinces",
         "pageid": 34230,
-        "revid": 1384880661,
+        "revid": 1392206360,
         "url": "https://en.wikipedia.org/wiki/Yukon",
-        "fetched": "2026-11-13T03:54:21Z"
+        "fetched": "2026-12-19T05:47:07Z"
       }
     },
     "missing": []
@@ -1864,8 +1864,8 @@
     },
     "governors-general": {
       "file": "src/data/wikidata/governors-general.json",
-      "sha1": "f60bb3f41088cbc4225d7d4093f9795a3ab965c7",
-      "fetched": "2026-11-13T03:49:34Z"
+      "sha1": "1dd189927cec80caa078d5a3a595ef937852b47c",
+      "fetched": "2026-12-19T05:49:31Z"
     },
     "monarchs": {
       "file": "src/data/wikidata/monarchs.json",
@@ -1884,8 +1884,8 @@
     },
     "provinces": {
       "file": "src/data/wikidata/provinces.json",
-      "sha1": "495b706351efc92edd86ec17126cb07e36b892b8",
-      "fetched": "2026-11-13T03:52:30Z"
+      "sha1": "8d76f1bb9f63b2242a83cac3f2e6d7395f29601b",
+      "fetched": "2026-12-19T05:49:31Z"
     }
   },
   "flags": {

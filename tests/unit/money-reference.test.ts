@@ -179,3 +179,12 @@ describe("reference lookups", () => {
 		expect(provinceBySlug("atlantis")).toBeUndefined();
 	});
 });
+
+describe("provincePopulation after the latest estimate", () => {
+	it("uses the latest estimate for later years", () => {
+		const latest = provincePopulation("PE", 2026);
+		expect(latest).toBeGreaterThan(0);
+		expect(provincePopulation("PE", 2030)).toBe(latest);
+		expect(provincePopulation("PE", 1900)).toBeUndefined();
+	});
+});

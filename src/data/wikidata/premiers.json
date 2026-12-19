@@ -20,25 +20,25 @@
       "Newfoundland and Labrador, Richard Squires: no dates on Wikidata or Wikipedia; left out.",
       "Newfoundland and Labrador: Wikidata is behind; Tony Wakeham added as premier from 2025-10-29 (src/data/wikidata/provinces.json).",
       "Northwest Territories, Frederick W. A. G. Haultain: two overlapping records of one term, merged.",
-      "Nova Scotia, James William Johnston: no dates on Wikidata or Wikipedia; left out.",
-      "Nova Scotia, James Boyle Uniacke: no dates on Wikidata or Wikipedia; left out.",
       "Nova Scotia, William Young: no dates on Wikidata or Wikipedia; left out.",
+      "Nova Scotia, James Boyle Uniacke: no dates on Wikidata or Wikipedia; left out.",
+      "Nova Scotia, James William Johnston: no dates on Wikidata or Wikipedia; left out.",
       "Nova Scotia, Joseph Howe: no dates on Wikidata or Wikipedia; left out.",
       "Nunavut: Peter Taptuna's term started 2013-11-15 on record, before Eva Aariak's ended (2013-11-19); using 2013-11-19.",
       "Nunavut: Wikidata is behind; John Main added as premier from 2025-11-20 (src/data/wikidata/provinces.json).",
       "Prince Edward Island, Rob Lantz: Wikidata says the term began 2025-02-21, Wikipedia 2026-02-09. Using Wikidata.",
-      "Prince Edward Island, Joseph Hensley: no dates on Wikidata or Wikipedia; left out.",
-      "Prince Edward Island, George Coles: no dates on Wikidata or Wikipedia; left out.",
-      "Prince Edward Island, James Colledge Pope: no dates on Wikidata or Wikipedia; left out.",
       "Prince Edward Island, Robert Haythorne: no dates on Wikidata or Wikipedia; left out.",
       "Prince Edward Island, John Holl: no dates on Wikidata or Wikipedia; left out.",
+      "Prince Edward Island, James Colledge Pope: no dates on Wikidata or Wikipedia; left out.",
+      "Prince Edward Island, George Coles: no dates on Wikidata or Wikipedia; left out.",
+      "Prince Edward Island, Joseph Hensley: no dates on Wikidata or Wikipedia; left out.",
       "Prince Edward Island, Edward Palmer: no dates on Wikidata or Wikipedia; left out.",
       "Prince Edward Island: Alexander Warburton's term started 1897-10-01 on record, before Frederick Peters's ended (1897-10-27); using 1897-10-27.",
       "Prince Edward Island: Wikidata is behind; Rob Lantz added as premier from 2026-02-09 (src/data/wikidata/provinces.json).",
       "Yukon, Chris Pearson: two overlapping records of one term, merged.",
       "Yukon: Wikidata is behind; Currie Dixon added as premier from 2025-11-22 (src/data/wikidata/provinces.json)."
     ],
-    "fetched": "2026-11-13"
+    "fetched": "2026-12-19"
   },
   "provinces": [
     {
@@ -564,9 +564,18 @@
           "name": "David Eby",
           "qid": "Q5233252",
           "start": "2022-11-18",
-          "end": null,
+          "end": "2026-11-20",
           "party": "NDP",
           "family": "ndp",
+          "source": "Wikidata + Wikipedia"
+        },
+        {
+          "name": "Lorne Doerkson",
+          "qid": "Q100871151",
+          "start": "2026-11-20",
+          "end": null,
+          "party": "Conservative",
+          "family": "cpc",
           "source": "Wikidata"
         }
       ],

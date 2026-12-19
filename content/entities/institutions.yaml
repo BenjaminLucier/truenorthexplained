@@ -83,7 +83,7 @@
   short: the Mint
   summary: The Crown corporation that manufactures Canada's coins.
   page: /learn/government/bank-of-canada-vs-mint#what-the-mint-does
-  url: https://www.mint.ca/
+  url: https://www.mint.ca/en
 
 - id: elections-canada
   name: Elections Canada
@@ -95,7 +95,7 @@
   short: Auditor General
   summary: The officer of Parliament who audits the federal government's finances and programs.
   page: /learn/government/watchdogs#the-auditor-general
-  url: https://www.canada.ca/en/auditor-general/
+  url: https://www.canada.ca/en/auditor-general.html
 
 - id: parliamentary-budget-officer
   name: Parliamentary Budget Officer

@@ -182,4 +182,4 @@ meet a strict justification test.
 - [Information on the tax exemption under section 87 of the Indian Act](https://www.canada.ca/en/revenue-agency/services/indigenous-peoples/information-indians.html) (Canada Revenue Agency)
 - [United Nations Declaration on the Rights of Indigenous Peoples Act](https://laws-lois.justice.gc.ca/eng/acts/U-2.2/) (Justice Laws)
 - [2021 Census: Indigenous population](https://www150.statcan.gc.ca/n1/daily-quotidien/220921/dq220921a-eng.htm) (Statistics Canada, *The Daily*)
-- [Truth and Reconciliation Commission reports](https://nctr.ca/records/reports/) (National Centre for Truth and Reconciliation)
+- [Truth and Reconciliation Commission reports](https://nctr.ca/publications-and-reports/reports/) (National Centre for Truth and Reconciliation)

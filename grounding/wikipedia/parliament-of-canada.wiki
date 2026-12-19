@@ -2,11 +2,11 @@
 {{Use Canadian English|date=February 2020}}
 {{Use dmy dates|date=May 2018}}
 {{Infobox legislature
-| background_color = Maroon
+| header_color = Maroon
 | name = Parliament of Canada
 | native_name = {{nobold|{{lang|fr|Parlement du Canada}}}}
 | transcription_name = 
-| foundation = {{start date|1867|7|1}}
+| founded = {{start date|1867|7|1}}
 | preceded_by = Initially assumed some [[jurisdiction]] from:
 * [[Parliament of the Province of Canada]]
 * [[General Assembly of Nova Scotia]]
@@ -18,8 +18,8 @@ Later added some jurisdiction from:
 * [[General Assembly of Newfoundland]] ([[Commission of Government|then suspended]])
 * [[Parliament of the United Kingdom]]
 | legislature = [[45th Canadian Parliament|45th Parliament]]
-| coa_pic = Parliament of Canada Badge.png
-| coa_res = 150px
+| coat_of_arms = Parliament of Canada Badge.png
+| coat_of_arms_size = 150px
 | house_type = Bicameral
 | houses = {{ubl | [[Senate of Canada|Senate]] | [[House of Commons of Canada|House of Commons]]}}
 | leader1_type = [[Monarchy of Canada|Monarch]]
@@ -44,10 +44,10 @@ Later added some jurisdiction from:
 | party6 = [[Conservative Party of Canada|Conservative]]
 | leader6_type = [[Leader of the Official Opposition (Canada)|Leader of the Official Opposition]]
 | election6 = 18 August 2025
-| members = {{ubl | '''448''' | 105 senators | 343 [[members of Parliament]]}}
+| seats = {{ubl | '''448''' | 105 senators | 343 [[members of Parliament]]}}
 | house1 = [[Senate of Canada|Senate]]
-| structure1 = File:Senate of Canada - Seating Plan (45th Parliament).svg
-| structure1_res = 200px
+| structure1_image = File:Senate of Canada - Seating Plan (45th Parliament).svg
+| structure1_size = 200px
 | structure1_alt = Current Structure of the Canadian Senate
 | political_groups1 = {{unbulleted list
 | '''[[30th Canadian Ministry|His Majesty's Government]]'''
@@ -65,26 +65,26 @@ Later added some jurisdiction from:
 | voting_system1 = Appointment by the [[Governor General of Canada|governor general]] on [[advice (constitutional)|advice]] of the [[Prime Minister of Canada|prime minister]]
 | last_election1 = 
 | house2 = [[House of Commons of Canada|House of Commons]]
-| structure2 = File:45th Canadian Parliament.svg
-| structure2_res = 300px
+| structure2_image = File:45th Canadian Parliament.svg
+| structure2_size = 300px
 | structure2_alt = Current Structure of the Canadian House of Commons
 | political_groups2 = '''[[30th Canadian Ministry|His Majesty's Government]]'''
-*{{color box|{{Canadian party colour|CA|Liberal}}|border=silver}}  [[Liberal Party of Canada| Liberal]] (173)
+*{{color box|{{Canadian party colour|CA|Liberal}}|border=silver}}  [[Liberal Party of Canada| Liberal]] (176)
 {{nowrap|'''[[Official Opposition (Canada)|His Majesty’s Loyal Opposition]]'''}}
-*{{Color box| {{Canadian party colour|CA|Conservative}}|border=silver}} [[Conservative Party of Canada|Conservative]] (138)
+*{{Color box| {{Canadian party colour|CA|Conservative}}|border=silver}} [[Conservative Party of Canada|Conservative]] (137)
 '''[[Official party status|Parties with official status]]'''
 *{{Color box|{{Canadian party colour|CA|BQ}}|border=silver}} [[Bloc Québécois]] (21)
 '''Parties without official status'''
-*{{Color box|{{Canadian party colour|CA|NDP}}|border=silver}} [[New Democratic Party|New Democratic]] (5)
+*{{Color box|{{Canadian party colour|CA|NDP}}|border=silver}} [[New Democratic Party|New Democratic]] (7)
 *{{Color box|{{Canadian party colour|CA|Green}}|border=silver}} [[Green Party of Canada|Green]] (1)
-*{{Color box|{{Canadian party colour|CA|Vacant}}|border=silver}} [[By-elections to the 45th Canadian Parliament|Vacant]] (5)
+*{{Color box|{{Canadian party colour|CA|Vacant}}|border=silver}} [[By-elections to the 45th Canadian Parliament|Vacant]] (1)
 | voting_system2 = [[First-past-the-post voting|First-past-the-post]]
 | first_election2 = [[1867 Canadian federal election|August 7 – September 20, 1867]]
 | last_election2 = [[2025 Canadian federal election|April 28, 2025]]
 | next_election2 = [[46th Canadian federal election|On or before October 15, 2029]]
-| session_room = Centre Block - Parliament Hill.jpg
-| session_res = 200px
-| session_alt = House of Commons of Canada sits in the West Block in Ottawa until 2029
+| meeting_place_image = Centre Block - Parliament Hill.jpg
+| meeting_place_size = 200px
+| meeting_place_alt = House of Commons of Canada sits in the West Block in Ottawa until 2029
 | meeting_place = {{plainlist|
 * [[Centre Block]] – [[Parliament Hill]], Ottawa, Ontario (both houses, permanent)
 * [[Senate of Canada Building]], 2 Rideau Street, Ottawa, Ontario ([[Senate of Canada|Senate]] only – temporary during renovations)
