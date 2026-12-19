@@ -100,9 +100,15 @@ territory with a vacancy.
 Because this process is set by government policy, not by law or the Constitution, a future
 Prime Minister could change or end it.
 
-> **As of November 2024:** Most senators belonged to one of several parliamentary groups
-> that are not tied to a political party, and a smaller number sat in a party caucus,
-> according to House of Commons Procedure and Practice.
+> **As of 2026:** The Senate's standings list {{senate.sitting}} sitting senators and
+> {{senate.vacant}} vacant seats. Most senators belong to one of several parliamentary groups
+> that are not tied to a political party: the Senate Centrist Coalition
+> ({{senate.group.senate-centrist-coalition}}), the Canadian Senators Group
+> ({{senate.group.canadian-senators-group}}) and the Independent Senators Group
+> ({{senate.group.independent-senators-group}}). {{senate.group.conservative-party-of-canada}} sit
+> as Conservatives, {{senate.group.government-representative-s-office}} are in the Government
+> Representative's Office and {{senate.group.non-affiliated}} are non-affiliated. The Senate's
+> own standings page has the current count.
 
 ### Why reform is so hard
 
@@ -131,9 +137,10 @@ side.
 
 - [Constitution Act, 1867](https://laws-lois.justice.gc.ca/eng/const/page-1.html): ss. 21–22 (number and regional division of senators), s. 23 (qualifications), s. 24 (summoned by the Governor General), s. 26 (extra senators), s. 29 (retirement at 75); [s. 53](https://laws-lois.justice.gc.ca/eng/const/page-2.html) (money bills start in the Commons)
 - [Endnotes to the Constitution Acts](https://laws-lois.justice.gc.ca/eng/const/endNotes.html): note 18, retirement at 75 added by the Constitution Act, 1965, in force June 2, 1965
-- [House of Commons Procedure and Practice, 4th ed., ch. 1](https://www.ourcommons.ca/procedure-and-practice-4/ch01-3-e.html): s. 26 used only once, in 1990; the 2014 removal of Liberal senators from caucus; most senators not tied to a party (November 2024)
+- [House of Commons Procedure and Practice, 4th ed., ch. 1](https://www.ourcommons.ca/procedure-and-practice-4/ch01-3-e.html): s. 26 used only once, in 1990; the 2014 removal of Liberal senators from caucus
 - [Constitution Act, 1982](https://laws-lois.justice.gc.ca/eng/const/page-12.html): s. 47 (Senate's 180-day limit on constitutional amendments)
 - [Senate of Canada: About](https://sencanada.ca/en/about/)
+- [Senate of Canada: Senators, standings](https://sencanada.ca/en/senators/?v=standings) (group counts and vacancies, December 2026)
 - [Senate appointments](https://www.canada.ca/en/democratic-institutions/services/senate-appointment-process.html) (Government of Canada)
 - [Independent Advisory Board for Senate Appointments](https://www.canada.ca/en/campaign/independent-advisory-board-for-senate-appointments.html)
 - [Minister of Democratic Institutions announces establishment of the Independent Advisory Board for Senate Appointments](https://www.canada.ca/en/democratic-institutions/news/2016/1/minister-of-democratic-institutions-announces-establishment-of-the-independent-advisory-board-for-senate-appointments.html) (January 2016)

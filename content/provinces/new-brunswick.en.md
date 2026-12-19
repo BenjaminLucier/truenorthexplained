@@ -117,6 +117,6 @@ See [Municipalities](/learn/federalism/municipalities).
 - [Constitution Act, 1982, including the Charter](https://laws-lois.justice.gc.ca/eng/const/page-12.html): ss. 16(2), 16.1, 17(2), 18(2), 19(2), 20(2)
 - [Office of the Commissioner of Official Languages for New Brunswick](https://www.officiallanguages.nb.ca/)
 - [New Brunswick Courts](https://www.courtsnb-coursnb.ca/)
-- [Local Governance Act](https://laws.gnb.ca/en/showtdm/cs/2017-c.18) (New Brunswick laws), with the [Local Governments Establishment Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-50) (77 local governments) and the [Rural Districts Establishment Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-45) (12 rural districts)
+- [Local Governance Act](https://laws.gnb.ca/en/tdm/cs/2017-c.18) (New Brunswick laws), with the [Local Governments Establishment Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-50) (77 local governments) and the [Rural Districts Establishment Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-45) (12 rural districts)
 - [Regions Regulation](https://laws.gnb.ca/en/showfulldoc/cr/2022-46) under the Regional Service Delivery Act (12 regional service commissions)
 - [2021 Census language release](https://www150.statcan.gc.ca/n1/daily-quotidien/220817/dq220817a-eng.htm) (Statistics Canada, The Daily, August 17, 2022): French was the first official language spoken by 30.0% of New Brunswickers in 2021

@@ -119,7 +119,7 @@ See [Municipalities](/learn/federalism/municipalities).
 ## Sources
 
 - [Yukon Act (S.C. 2002, c. 7)](https://laws-lois.justice.gc.ca/eng/acts/Y-2.01/page-1.html): preamble (responsible government), s. 4 (Commissioner appointed by the Governor in Council), s. 8 (Executive Council), s. 17 (the Legislature)
-- [Yukon devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352470994098) (Crown-Indigenous Relations and Northern Affairs Canada)
+- [Yukon devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352470994098/1535467403471) (Crown-Indigenous Relations and Northern Affairs Canada)
 - [Yukon Courts](https://www.yukoncourts.ca/) and [Court of Appeal](https://www.yukoncourts.ca/en/court-appeal): justices of the BC Court of Appeal and from Yukon, the Northwest Territories and Nunavut
 - [About AYC](https://ayc-yk.ca/about-ayc/) (Association of Yukon Communities): the eight incorporated municipalities
 - [Languages Act, 1988](https://axl.cefan.ulaval.ca/amnord/Yukon-loi1988.htm) (text reproduced by Université Laval's CEFAN, French) and [Yukon language framework](https://cmfc-mccf.ca/micro/portrait-juridique-2025/en/yukon/) (Ministers' Council on the Canadian Francophonie, 2025): use of English and French in the Legislature, laws and courts, and of Yukon Indigenous languages in the Legislature

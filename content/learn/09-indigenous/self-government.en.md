@@ -53,9 +53,8 @@ cover differ:
 | **Sector-specific agreements** | Education agreements with Mi'kmaw communities in Nova Scotia and with the Anishinabek Nation in Ontario | Law-making in one area, such as schools |
 | **Federal law affirming jurisdiction** | The 2019 law on First Nations, Inuit and Métis child and family services | Recognizes Indigenous governments' power to make their own child welfare laws |
 
-> **As of 2026:** The federal government reports more than two dozen comprehensive
-> self-government agreements in effect, involving more than 40 Indigenous communities
-> (CIRNAC listed {{self-government.agreements}}).
+> **As of 2026:** The federal government reports {{self-government.agreements}} comprehensive
+> self-government agreements in effect, involving more than 40 Indigenous communities.
 
 Self-governing nations still sit within Canada. Their laws operate alongside federal and
 provincial law, and each agreement sets out which law wins if they conflict. Charter
@@ -107,7 +106,7 @@ governments are still working this out.
 - [Self-government](https://www.rcaanc-cirnac.gc.ca/eng/1100100032275/1529354547314) (CIRNAC): models, number of agreements
 - [The Government of Canada's Approach to Implementation of the Inherent Right and the Negotiation of Aboriginal Self-Government](https://www.rcaanc-cirnac.gc.ca/eng/1100100031843/1539869205136) (CIRNAC, 1995 policy)
 - [An Act respecting First Nations, Inuit and Métis children, youth and families](https://laws-lois.justice.gc.ca/eng/acts/F-11.73/) (Justice Laws)
-- [*Reference re An Act respecting First Nations, Inuit and Métis children, youth and families*, 2024 SCC 5: case in brief](https://www.scc-csc.ca/case-dossier/cb/2024/40061-eng.aspx) (Supreme Court of Canada): the Act upheld as a whole, February 9, 2024
+- [*Reference re An Act respecting First Nations, Inuit and Métis children, youth and families*, 2024 SCC 5: case in brief](https://www.scc-csc.ca/judgments-jugements/cb/2024/40061/) (Supreme Court of Canada): the Act upheld as a whole, February 9, 2024
 - [shíshálh Nation Self-Government Act, S.C. 1986, c. 27](https://laws-lois.justice.gc.ca/eng/acts/S-6.6/) (Justice Laws)
 - [Labrador Inuit Land Claims Agreement Act](https://laws-lois.justice.gc.ca/eng/acts/L-4.3/) (Justice Laws): the Nunatsiavut Government
 - [Métis](https://www.thecanadianencyclopedia.ca/en/article/metis) (The Canadian Encyclopedia): the 2019 self-government agreements with the Métis Nation of Alberta, Métis Nation of Ontario and Métis Nation-Saskatchewan

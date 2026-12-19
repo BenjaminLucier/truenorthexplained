@@ -85,7 +85,7 @@ Provinces use the same tool, often for big utilities and services:
 
 Governments can also **privatize** Crown corporations, selling them to private
 investors. Federal examples include Air Canada (late 1980s), Petro-Canada (starting in
-1991) and Canadian National Railway (1995, according to Wikipedia).
+1991) and Canadian National Railway (1995, with the public share offering in November).
 
 > **People disagree about this.** Whether a service should be a Crown corporation is a
 > recurring political question. Supporters argue public ownership protects services that
@@ -104,4 +104,4 @@ investors. Federal examples include Air Canada (late 1980s), Petro-Canada (start
 - [Petro-Canada](https://www.thecanadianencyclopedia.ca/en/article/petro-canada) (The Canadian Encyclopedia): privatization began in 1991
 - [About the Bank of Canada](https://www.bankofcanada.ca/about/)
 - [Crown corporations](https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/crown-corporations) (Government of British Columbia): ICBC; [Who we are](https://www.mpi.mb.ca/who-we-are/) (Manitoba Public Insurance)
-- [Canadian National Railway](https://en.wikipedia.org/wiki/Canadian_National_Railway) (Wikipedia, as of November 2026): privatized in 1995 (commercialization act in July, share offering in November)
+- [CN Proudly Celebrates the 30th Anniversary of its Privatization](https://www.cn.ca/en/newsroom/news/2025/11/cn-proudly-celebrates-the-30th-anniversary-of-its-privatization) (CN, 2025): initial public offering November 17, 1995 (from a search summary; page not opened directly)

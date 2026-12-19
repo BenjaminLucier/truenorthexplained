@@ -78,7 +78,7 @@ a confidence vote in early December.
 
 **The request.** On **December 4, 2008**, before the vote could happen, Harper asked
 Governor General [](person:michaelle-jean) to **[prorogue](term:prorogation)** Parliament: to end the session, which
-also cancels all pending votes. She agreed, but only after several hours.
+also cancels all pending votes. She agreed after a meeting of about two hours.
 Parliament didn't return until **January 26, 2009**.
 
 **What happened next.** The coalition fell apart over the break. The government
@@ -97,8 +97,10 @@ Pacific Scandal. People still disagree about whether the Governor General was ri
   right to decide who governs. Proroguing to avoid a vote undercut exactly that.
 
 Later prorogations have also drawn criticism. A court challenge to a federal
-prorogation in early 2025 was dismissed by the [Federal Court](org:federal-court) in March 2025, according to
-Wikipedia's article on prorogation in Canada (*MacKinnon v. Canada*, 2025 FC 422).
+prorogation in early 2025 was dismissed by the [Federal Court](org:federal-court) in March 2025
+(*MacKinnon v. Canada*, 2025 FC 422). The challengers appealed. As of December 2026, the
+Federal Court of Appeal (file A-131-25) has agreed to hear the appeal even though that
+prorogation has ended, and has not yet ruled, according to the appellants' website.
 
 ### Provincial cases
 
@@ -134,7 +136,9 @@ and [Majority, minority, confidence votes](/learn/parliament/confidence).
 - [Report 18 on the August 2020 prorogation](https://www.ourcommons.ca/documentviewer/en/43-2/PROC/report-18/page-72) (House of Commons Standing Committee on Procedure and House Affairs): the 1873 and 2008 prorogations
 - [House of Commons Debates, January 26, 2009](https://www.ourcommons.ca/DocumentViewer/en/40-2/house/sitting-1/hansard): Parliament, prorogued on December 4, 2008, meets again
 - [Letellier de Saint-Just, Luc](http://www.biographi.ca/en/bio/letellier_de_saint_just_luc_11E.html) (Dictionary of Canadian Biography): dismissal of the Boucher de Boucherville government, March 2, 1878
-- [Bastedo, Frank Lindsay](https://esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.html) (Encyclopedia of Saskatchewan): the 1961 reservation of Bill 56, the last in Canada
+- [Bastedo, Frank Lindsay](https://esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.php) (Encyclopedia of Saskatchewan): the 1961 reservation of Bill 56, the last in Canada
 - [House of Commons: "Our Procedure"](https://www.ourcommons.ca/procedure/our-procedure/): prorogation and dissolution
 - [House of Commons Procedure and Practice, 4th ed., ch. 1](https://www.ourcommons.ca/procedure-and-practice-4/ch01-3-e.html): 1926 as its example of a refused dissolution
 - [Prorogation in Canada](https://en.wikipedia.org/wiki/Prorogation_in_Canada) (Wikipedia, as of November 2026): *MacKinnon v. Canada*, 2025 FC 422, decided by Chief Justice Crampton in March 2025
+- [Canadians challenge Prime Minister's decision to prorogue Parliament](https://www.jccf.ca/court_cases/canadians-challenge-prime-ministers-decision-to-prorogue-parliament/) (Justice Centre for Constitutional Freedoms, the appellants' counsel; as of December 2026): appeal A-131-25 to proceed despite mootness (April 2026), awaiting a hearing
+- [PM gave Jean pledges in prorogation crisis](https://www.cbc.ca/news/politics/pm-gave-jean-pledges-in-prorogation-crisis-1.969491) (CBC News): the two-hour meeting at Rideau Hall on December 4, 2008

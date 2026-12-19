@@ -112,7 +112,7 @@ Because they're unwritten, conventions evolve:
 - *Re: Resolution to amend the Constitution*, [1981] 1 S.C.R. 753 (the Patriation Reference)
 - W.R. Lederman, ["The Supreme Court of Canada and Basic Constitutional Amendment"](https://lawjournal.mcgill.ca/wp-content/uploads/pdf/2257741-lederman.pdf) (1982) 27 McGill L.J.: quotes the Court's use of the Jennings test and its "substantial measure of provincial consent" passage
 - ["Senate Representation: The Political Dimension"](https://revparl.ca/english/issue_param_134_art_869.html), *Canadian Parliamentary Review* (1990): Abbott and Bowell, Prime Ministers from the Senate
-- [Explainer on whether a non-MP can be prime minister](https://globalnews.ca/news/10962362/can-mark-carney-be-prime-minister/amp) (Global News, January 16, 2025): Turner had no seat when he became Prime Minister in 1984
+- [Explainer on whether a non-MP can be prime minister](https://globalnews.ca/news/10962362/can-mark-carney-be-prime-minister/) (Global News, January 16, 2025): Turner had no seat when he became Prime Minister in 1984
 - ["Some highlights from the life and career of former prime minister John Turner"](https://cfjctoday.com/2020/09/19/some-highlights-from-the-life-and-career-of-former-prime-minister-john-turner/) (The Canadian Press, 2020): Turner won Vancouver Quadra in the September 4, 1984 election
 - [Constitutional duties of the Governor General](https://www.gg.ca/en/governor-general/role-and-responsibilities/constitutional-duties): ensuring Canada always has a government with the confidence of Parliament
 - [House of Commons: "Our Procedure"](https://www.ourcommons.ca/procedure/our-procedure/)

@@ -310,3 +310,17 @@
   holding: The 2019 federal law on First Nations, Inuit and Métis child and family services was upheld as constitutional
   page: /learn/indigenous/self-government#the-child-welfare-law-and-the-supreme-court
   entities: [term:self-government, org:supreme-court]
+
+- id: bill-21-case-2026
+  name: English Montreal School Board v. Quebec (Attorney General)
+  aliases: [Bill 21 case]
+  year: 2026
+  # The neutral citation is reported as 2026 SCC 41; left out until it's read in the judgment
+  # (decisions.scc-csc.ca shows a CAPTCHA to automated requests).
+  url: https://www.scc-csc.ca/cases-dossiers/search-recherche/41231/
+  sections: [doc:charter/s3, doc:charter/s33]
+  tag: s. 33
+  topic: the notwithstanding clause
+  holding: Quebec's state secularism law was largely upheld; its face-covering rule can't apply to members of the National Assembly (s. 3)
+  page: /learn/charter/notwithstanding-clause#what-courts-have-said-about-how-its-used
+  entities: [term:bill-21, term:notwithstanding-clause, org:supreme-court]

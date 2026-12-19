@@ -132,13 +132,13 @@ See [Municipalities](/learn/federalism/municipalities).
 
 ## Sources
 
-- [What is Consensus Government?](https://www.ntlegislativeassembly.ca/node/2966) (Legislative Assembly of the Northwest Territories)
+- [What is Consensus Government?](https://www.ntlegislativeassembly.ca/legislative-business/how-legislative-assembly-works/consensus-government) (Legislative Assembly of the Northwest Territories)
 - [Legislative Assembly of the Northwest Territories](https://www.ntlegislativeassembly.ca/)
 - [Northwest Territories Act (S.C. 2014, c. 2, s. 2)](https://laws-lois.justice.gc.ca/eng/acts/N-27.05/): s. 2 (public lands "belong to Her Majesty in right of Canada"), s. 4 (Commissioner appointed by the Governor in Council), s. 17 (the Legislature), s. 51 (Commissioner has "the administration and control of public lands")
-- [Northwest Territories devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352398433161) (Crown-Indigenous Relations and Northern Affairs Canada)
-- [Official Languages](https://www.ece.gov.nt.ca/en/services/official-languages) (GNWT Education, Culture and Employment)
-- [Courts of the Northwest Territories](https://www.nwtcourts.ca/) and [Court of Appeal](https://www.nwtcourts.ca/en/courts/court-of-appeal/): judges drawn from Alberta, Saskatchewan, the NWT, Yukon and Nunavut
+- [Northwest Territories devolution](https://www.rcaanc-cirnac.gc.ca/eng/1352398433161/1539625360223) (Crown-Indigenous Relations and Northern Affairs Canada)
+- [Official Languages](https://gnwt.ca/arts-culture-and-languages/indigenous-languages/official-languages) (GNWT Education, Culture and Employment)
+- [Courts of the Northwest Territories](https://www.nwtcourts.ca/en/) and [Court of Appeal](https://www.nwtcourts.ca/en/courts/court-of-appeal/): judges drawn from Alberta, Saskatchewan, the NWT, Yukon and Nunavut
 - [Indigenous population continues to grow](https://www150.statcan.gc.ca/n1/daily-quotidien/220921/dq220921a-eng.htm) (Statistics Canada, The Daily, September 21, 2022): Indigenous people are 49.6% of the NWT population (2021 census)
-- [Communities](https://www.maca.gov.nt.ca/en/communitylist) (GNWT Municipal and Community Affairs): 33 communities; 1 city, 4 towns, 1 village, 12 hamlets, 1 charter community, 9 designated authorities, 5 self-government communities
-- [Government of the Northwest Territories](https://www.gov.nt.ca/)
+- [Communities](https://gnwt.ca/communities/community-governments/profiles-and-contacts) (GNWT Municipal and Community Affairs): 33 communities; 1 city, 4 towns, 1 village, 12 hamlets, 1 charter community, 9 designated authorities, 5 self-government communities
+- [Government of the Northwest Territories](https://gnwt.ca/)
 - [The judicial structure](https://www.justice.gc.ca/eng/csj-sjc/just/07.html) (Department of Justice)

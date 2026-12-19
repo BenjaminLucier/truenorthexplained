@@ -122,4 +122,4 @@ standard approach to the Constitution in Canada.
 - *Edwards v. Canada (Attorney General)*, [1930] A.C. 124 (P.C.), the Persons Case; citation and "living tree" passage as given in [Living Tree Doctrine](https://www.constitutionalstudies.ca/2019/07/living-tree-doctrine/) (Centre for Constitutional Studies)
 - [Reservation and Disallowance](https://www.constitutionalstudies.ca/2019/07/reservation-and-disallowance/) (Centre for Constitutional Studies): last disallowance 1943 (Alberta), reservation in Saskatchewan in 1961
 - [Disallowance](https://www.thecanadianencyclopedia.ca/en/article/disallowance) (The Canadian Encyclopedia): 112 provincial Acts disallowed, the last in 1943
-- [Bastedo, Frank Lindsay](https://www.esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.html) (Encyclopedia of Saskatchewan): the 1961 reservation, "the last in the country"
+- [Bastedo, Frank Lindsay](https://www.esask.uregina.ca/entry/bastedo_frank_lindsay_1886-1973.php) (Encyclopedia of Saskatchewan): the 1961 reservation, "the last in the country"

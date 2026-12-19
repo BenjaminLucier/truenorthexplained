@@ -123,11 +123,10 @@ their own. See [the division of powers](/learn/federalism/division-of-powers).
 ## Sources
 
 - [About the Bank of Canada](https://www.bankofcanada.ca/about/): history, five areas of work, governance
-- [Inflation targeting](https://www.bankofcanada.ca/core-functions/monetary-policy/inflation-targeting/) (Bank of Canada): 2% target, five-year renewal, 2027–2031 framework
-- [Joint statement on the renewal of the monetary policy framework](https://www.bankofcanada.ca/2026/11/joint-statement-of-the-government-of-canada-and-the-bank-of-canada-on-the-renewal-of-the-monetary-policy-framework-2026/) (Bank of Canada and Government of Canada, November 5, 2026): 2% target, midpoint of the 1% to 3% range
+- [Joint statement on the renewal of the monetary policy framework](https://www.bankofcanada.ca/2026/11/joint-statement-of-the-government-of-canada-and-the-bank-of-canada-on-the-renewal-of-the-monetary-policy-framework-2026/) (Bank of Canada and Government of Canada, November 5, 2026): 2% target, midpoint of the 1% to 3% range, renewed for January 2027 to December 2031 (five-year renewals)
 - [Inflation Targeting in Canada: Experience and Lessons](https://www.bankofcanada.ca/2002/01/inflation-targeting-canada-experience-lessons/) and [The Canadian Experience with Targets for Inflation Control](https://www.bankofcanada.ca/1998/10/canadian-experience-targets-inflation-control/) (Bank of Canada): targets announced February 1991, reaching 2% by the end of 1995
 - [Earning the trust of Canadians](https://www.bankofcanada.ca/2022/05/earning-the-trust-of-canadians/) (Bank of Canada, 2022): the directive power has never been used
 - [Bank of Canada Act](https://laws-lois.justice.gc.ca/eng/acts/B-2/): s. 14 (government directive)
-- [Royal Canadian Mint](https://www.mint.ca/) (home) and [Our company](https://www.mint.ca/en/company)
+- [Royal Canadian Mint](https://www.mint.ca/en) (home) and [Our company](https://www.mint.ca/en/company)
 - [Royal Canadian Mint](https://www.thecanadianencyclopedia.ca/en/article/royal-canadian-mint) (The Canadian Encyclopedia): opened 1908, Canadian control 1931, Crown corporation 1969
 - [Constitution Act, 1867, s. 91](https://laws-lois.justice.gc.ca/eng/const/page-3.html)

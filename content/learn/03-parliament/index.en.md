@@ -162,4 +162,4 @@ support from other parties to pass bills and survive confidence votes.
 - [Our Procedure: The Canadian Parliamentary System](https://www.ourcommons.ca/procedure/our-procedure/ParliamentaryFramework/c_g_parliamentaryframework-e.html) (confidence, Official Opposition, recognized parties)
 - [Our Procedure: Parliamentary Cycle](https://www.ourcommons.ca/procedure/our-procedure/ParliamentaryCycle/c_g_parliamentarycycle-e.html) (sessions, prorogation, dissolution)
 - [Senate of Canada: About](https://sencanada.ca/en/about/)
-- [LEGISinfo](https://www.parl.ca/legisinfo/en/index): track any bill in Parliament
+- [LEGISinfo](https://www.parl.ca/legisinfo/en/overview): track any bill in Parliament

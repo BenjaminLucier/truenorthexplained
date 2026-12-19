@@ -55,9 +55,9 @@ Some key points:
 
 > **As of 2026:** The federal government moved to a **fall budget** starting with Budget
 > 2025, presented on November 4, 2025, with an **economic and fiscal update** in the
-> spring. Before that, budgets were usually presented in the spring. The government said
-> the change puts the budget ahead of the Main Estimates, so more budget measures can
-> be included in them.
+> spring. Budget 2026 followed on November 5, 2026. Before that, budgets were usually
+> presented in the spring. The government said the change puts the budget ahead of the
+> Main Estimates, so more budget measures can be included in them.
 
 ### What the numbers look like
 
@@ -162,4 +162,5 @@ See [officers of Parliament](/learn/government/watchdogs).
 - [Constitution Act, 1867, s. 102](https://laws-lois.justice.gc.ca/eng/const/page-3.html): the Consolidated Revenue Fund
 - [The Business of Supply](https://www.ourcommons.ca/procedure/procedure-and-practice-3/ch_18_1-e.html) (*House of Commons Procedure and Practice*, 3rd ed., 2017): estimates, interim supply, allotted days, royal recommendation
 - [Modernizing Canada's Budgeting Approach](https://www.canada.ca/en/department-finance/news/2025/10/modernizing-canadas-budgeting-approach.html) (Finance Canada, October 2025): move to fall budgets; Main Estimates tabled by March 1
+- [Budget 2026](https://budget.canada.ca/2026/) (Finance Canada) and [CP24 report, November 5, 2026](https://www.cp24.com/news/canada/2026/11/05/heres-what-you-need-to-know-as-the-liberals-prepare-to-table-budget-2026/): Budget 2026 tabled November 5, 2026 (date from the news report; the budget site doesn't state it)
 - [House of Commons: "Our Procedure"](https://www.ourcommons.ca/procedure/our-procedure/)

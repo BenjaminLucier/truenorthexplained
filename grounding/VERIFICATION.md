@@ -1597,3 +1597,62 @@ Ottawa and the provinces disagreed on how else to amend them. patriation-1982 an
 Westminster glossary entry now say that, and the page lists the Wikipedia article as a source. The
 Privy Council Office page is only in the web archive, which could not be read. The Canada Act 1982
 "at Canada's request" wording elsewhere is unchanged; that Act's preamble records Canada's request.
+
+## Maintenance pass and link check (2026-12-19)
+
+All generated datasets refreshed first (`pnpm data:*`, `pnpm grounding`). Then a link check
+(558 links: 392 ok, 34 moved, 4 broken, 2 TLS errors, 126 blocked) and a fact-check by module,
+prioritising time-sensitive claims. Stable history got a lighter spot-check. Only changed,
+disputed and unresolved claims are listed; about 400 claims were confirmed without change.
+
+### Corrections
+
+| File:line | Claim | Verdict | Source (accessed 2026-12-19) | Before → after |
+|---|---|---|---|---|
+| learn/02-crown/reserve-powers | 2025 prorogation challenge | corrected (outdated) | JCCF case page (appellants' counsel; attributed in text) | "dismissed in March 2025" → dismissed, appealed; FCA (A-131-25) agreed in April 2026 to hear it, no ruling yet |
+| learn/02-crown/reserve-powers | Jean agreed to prorogue "only after several hours" | corrected | CBC News, "PM gave Jean pledges in prorogation crisis" | → "after a meeting of about two hours" |
+| learn/03-parliament/senate:103 | Senate groups "as of November 2024" | corrected | Senate standings; src/data/parliament/senate.json | literal → `{{senate.sitting}}`, `{{senate.vacant}}`, `{{senate.group.*}}` (new derived facts) |
+| learn/06-government/the-budget | Fall-budget box ends at Budget 2025 | corrected (outdated) | budget.canada.ca/2026; CP24 2026-11-05 (date from reporting) | added "Budget 2026 followed on November 5, 2026" |
+| learn/06-government/crown-corporations | CN privatized 1995 "according to Wikipedia" | corrected (source) | CN newsroom, 30th anniversary release (page returned 429; from search summary) | Wikipedia → CN; "with the public share offering in November" |
+| learn/07-law/judges | Advisory board shortlist of three to five | corrected | Advisory Board report on the 2026 process; PMO release 2026-06-30 | "normally three to five (two for the 2026 vacancy)"; Joyal replaced Martin |
+| learn/07-law/supreme-court | "judges considered 474 applications" | corrected | SCC statistics 2025 | "considered" → "the Court received" |
+| learn/08-charter/notwithstanding-clause:63 | Bill 21 appeal "had not yet ruled" | corrected (outdated) | SCC case 41231 (appeal closed 2026-11-27, appeals dismissed); Canadian Lawyer; HR Reporter; The Hub | decided 2026-11-27; holdings attributed to reporting, with the reports' disagreements stated |
+| learn/09-indigenous/indian-act | Bill S-2 "at committee stage in 2026" | made precise | LEGISinfo 45-1 S-2 | referred to committee 2026-02-27, still there in December 2026 |
+| learn/09-indigenous/self-government | "more than two dozen" agreements | corrected | CIRNAC Self-government | → `{{self-government.agreements}}` (24) |
+| learn/09-indigenous/treaties | "roughly two dozen" modern treaties | corrected | CIRNAC Modern treaties | → `{{modern-treaties.count}}` (27) |
+| provinces/alberta, provinces/index | 2027 seat count "not settled" (Bill 32) | corrected (outdated) | alberta.ca, Making updates to Alberta's electoral boundaries | Bill 40, royal assent 2026-12-03: 91 divisions from the October 2027 election |
+| glossary/bill-21 | Override renewed; no ruling | corrected | as for the notwithstanding-clause page | added the November 2026 decision |
+| facts.yaml legislature.seats.nova-scotia | source URL | corrected | nslegislature.ca/members/current | 404 profile URL replaced |
+| facts.yaml (19 entries) | values | confirmed | each entry's source | asOf 2026-11-13 → 2026-12-19 |
+
+New entities: event `doerkson-premier-2026` (BC Gov News 2026PREM0069-001142; CTV),
+event `bill-21-decision-2026`, case `bill-21-case-2026` (citation reported as 2026 SCC 41,
+left out until read in the judgment). Watchlist: BC premier and Bill 21 resolved; S-2 moved to
+2027-03-31; Alberta seats reworded for Bill 40; prorogation appeal added.
+
+### Unresolved (for a person, in a browser)
+
+| Item | Why |
+|---|---|
+| Parliament of Canada Act caucus rules (learn/04-elections/party-leaders, `check` marker) | Justice Laws returned 403 |
+| Constitution Act, 1867 endnotes (amendments after 2023) | Justice Laws bot check |
+| Bill 21 neutral citation (2026 SCC 41) and vote splits | decisions.scc-csc.ca CAPTCHA; reports disagree |
+| PEI premier Lantz's start date (2026-02-09) | princeedwardisland.ca bot check; CTV supports it |
+| Yukon 21 seats | yukonassembly.ca 403; Canadian Press supports it |
+| CN privatization release | cn.ca returned 429 |
+| Prorogation appeal status | only the appellants' website; check the FCA docket |
+| Doerkson's oath (who administered it) | not in sources read |
+| Quebec's Bill 9 (S.Q. 2026, c. 6): does it invoke s. 33? | statute PDF unreadable |
+
+### Link check
+
+Broken, re-cited: esask.uregina.ca entries (now `.php`); HillNotes 2018 officers post (404) →
+HillNotes 2021 "Executive Summary: Appointment of Officers of Parliament". Moved, re-cited after
+reading the new page: 25 URLs (CIRNAC, SCC case pages, NWT government and courts, Nunavut
+communities, Tax Court, NCTR, Mint, Auditor General, LEGISinfo, assnat.qc.ca, gov.bc.ca,
+laws.gnb.ca, Global News). Bank of Canada inflation-targeting page → the November 5, 2026 joint
+statement. 7 canada.ca "moved" links load normally (checker false positive), unchanged.
+
+Blocked, for a person: 126 links on hosts that refuse automated checks (`pnpm sources --check`),
+plus electionspei.ca (two links, Radware bot check), publications.saskatchewan.ca (incomplete
+certificate chain) and revparl.ca (certificate name mismatch).

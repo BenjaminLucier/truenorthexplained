@@ -56,8 +56,9 @@ prompted by court cases, followed in 2011 and 2017.
 
 > **As of 2026:** Further reforms to registration (including the "second-generation
 > cut-off," which can stop status passing to grandchildren) are under discussion. A bill
-> on remaining inequities in registration and band membership (Bill S-2) was at the
-> committee stage in the House of Commons in 2026.
+> on remaining inequities in registration and band membership (Bill S-2) passed second
+> reading in the House of Commons on February 27, 2026, and was still at committee in
+> December 2026.
 
 ### Reserves
 
@@ -136,5 +137,5 @@ laws that let First Nations take over areas such as land management.
 - [First Nations Elections Act, S.C. 2014, c. 5](https://laws-lois.justice.gc.ca/eng/acts/F-11.65/) (Justice Laws)
 - [Indian Act](https://www.thecanadianencyclopedia.ca/en/article/indian-act), [Residential Schools in Canada](https://www.thecanadianencyclopedia.ca/en/article/residential-schools), [Truth and Reconciliation Commission](https://www.thecanadianencyclopedia.ca/en/article/truth-and-reconciliation-commission) and [The White Paper, 1969](https://www.thecanadianencyclopedia.ca/en/article/the-white-paper-1969) (The Canadian Encyclopedia): amendment history, the ceremony and land-claim bans, the last school's closing in 1996, the TRC and NCTR
 - [Constitution Act, 1867](https://laws-lois.justice.gc.ca/eng/const/page-1.html): s. 91(24)
-- [Truth and Reconciliation Commission reports](https://nctr.ca/records/reports/) (NCTR)
-- [Delivering on Truth and Reconciliation Commission Calls to Action](https://www.rcaanc-cirnac.gc.ca/eng/1450124405592/1529106060525) (CIRNAC)
+- [Truth and Reconciliation Commission reports](https://nctr.ca/publications-and-reports/reports/) (NCTR)
+- [Delivering on Truth and Reconciliation Commission Calls to Action](https://www.rcaanc-cirnac.gc.ca/eng/1524494530110/1557511412801) (CIRNAC)

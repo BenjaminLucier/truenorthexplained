@@ -153,10 +153,10 @@ section headings.
 | Constitution Act, 1982, ss. 36–61 (amending formula, s. 52) | https://laws-lois.justice.gc.ca/eng/const/page-13.html |
 | Canada Elections Act | https://laws-lois.justice.gc.ca/eng/acts/E-2.01/ |
 | Parliament of Canada Act | https://laws-lois.justice.gc.ca/eng/acts/P-1/ |
-| LEGISinfo (bill tracker) | https://www.parl.ca/legisinfo/en/index |
+| LEGISinfo (bill tracker) | https://www.parl.ca/legisinfo/en/overview |
 | Senate: about | https://sencanada.ca/en/about/ |
 | Privy Council Office | https://www.canada.ca/en/privy-council.html |
-| Auditor General (oag-bvg.gc.ca now redirects here) | https://www.canada.ca/en/auditor-general/ |
+| Auditor General (oag-bvg.gc.ca now redirects here) | https://www.canada.ca/en/auditor-general.html |
 | The Crown in Canada (Canadian Heritage) | https://www.canada.ca/en/canadian-heritage/services/crown-canada.html |
 | Governor General: role | https://www.gg.ca/en/governor-general/role-and-responsibilities |
 | House of Commons: "Our Procedure" | https://www.ourcommons.ca/procedure/our-procedure/ |

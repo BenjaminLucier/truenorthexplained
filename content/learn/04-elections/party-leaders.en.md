@@ -76,7 +76,7 @@ four separate recorded votes on whether to adopt these rules:
 | Interim leader | If the leader is removed or leaves, the caucus elects an interim leader until the party picks a permanent one. |
 
 Each rule applies only if a majority of the caucus votes for it, and the result lasts until
-the next dissolution of Parliament. Caucuses have voted different ways on these questions.
+the next dissolution of Parliament. Caucuses have voted different ways on these questions. <!-- check: confirm 12-member threshold, 20% requests and rule details against Parliament of Canada Act ss. 49.1-49.8; unresolved 2026-12-19: laws-lois.justice.gc.ca returned 403 to automated fetch -->
 
 ### Changing the Prime Minister between elections
 
