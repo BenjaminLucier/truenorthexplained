@@ -255,4 +255,5 @@ For `type: true-false`, leave out `options` and set `answer: true` or `answer: f
 - **Translation:** `crown.fr.yaml` keeps the same IDs and option order. Only the text
   changes.
 - **Progress** is saved in localStorage by question ID, so a question you answered on a
-  page also counts in the module quiz and the everything quiz.
+  page also counts in the module quiz and the everything quiz. The quizzes page opens on
+  "Due for review": due questions first, then new ones, then the least likely remembered.

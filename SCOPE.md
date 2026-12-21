@@ -7,7 +7,7 @@
 
 Someone with zero background can visit and, in about **10 minutes**, get a correct mental
 model of how Canada is governed. Anyone who wants more can **go deeper** on any piece.
-Short quizzes (saved in localStorage) help them remember it.
+Short quizzes, scheduled by spaced repetition (saved in localStorage), help them remember it.
 
 ## Non-goals (for now)
 

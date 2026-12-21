@@ -112,11 +112,30 @@ A widget is a normal Astro component:
 - Its styles go in the component's `<style>` block or in Tailwind classes, not in
   `global.css`.
 - It doesn't use `localStorage`, apart from quiz progress through
-  `src/scripts/progress.ts`.
+  `src/scripts/progress.ts` (the answer log and the spaced-repetition memory; see "Quiz
+  progress").
 - Its visible text lives in the widget for now. It moves to `src/i18n` when French
   arrives.
 
 Widgets can also be imported directly by `.astro` pages.
+
+## Quiz progress
+
+Quizzes follow the spaced-repetition standard (`logos-srs`, basic level), all in the browser.
+
+- **The log is the truth.** Every answer is saved once (id, question, grade, time) under
+  `tne-answers-v1` in `localStorage` (`src/lib/answer-log.ts`). The id is made once per
+  answer, so a double submit is one answer and "Try again" is a new one. The log keeps the
+  newest 3,000 answers, about 330 KB of the roughly 5 MB a site gets. The old
+  `tne-quiz-v1` key is converted into log entries on first load, then removed.
+- **Memory is a cache.** `src/lib/srs.ts` wraps `ts-fsrs` (FSRS-7, default parameters,
+  90% target recall) behind `review(itemId, grade, now)`. It knows ids only. Wrong is Again
+  and right is Good; there is no hint or timer, so no Hard or Easy. Replaying the log
+  rebuilds it.
+- **The picker is separate.** `src/lib/study-picker.ts` orders questions: due, then new, then
+  least likely remembered. It is the default mode of `/quizzes`; the other scopes stay.
+- **Progress is the chance of recall now**, 0 to 100%, never a count of right answers.
+  `src/scripts/progress.ts` joins these for the page scripts.
 
 ## Charts
 
