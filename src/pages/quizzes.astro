@@ -29,7 +29,8 @@ const selectClass =
           <label class="grid gap-1.5 text-sm font-medium text-primary">
             {t.hub.scope}
             <select name="scope" class={selectClass}>
-              <option value="">{t.hub.everything}</option>
+              <option value="due">{t.hub.due}</option>
+              <option value="all">{t.hub.everything}</option>
               <optgroup label={t.hub.modules}>
                 {mods.map((m) => <option value={m.page.id}>{m.page.data.title}</option>)}
               </optgroup>
@@ -82,7 +83,7 @@ const selectClass =
 
 <script>
   import "../scripts/quiz";
-  import { onProgress, readProgress } from "../scripts/progress";
+  import { countDue, onProgress, studyOrder, wasAnswered, wasMissed } from "../scripts/progress";
   import { t } from "../i18n/en";
 
   class QuizHub extends HTMLElement {
@@ -96,7 +97,9 @@ const selectClass =
         const select = form.elements.namedItem(name) as HTMLSelectElement;
         if (value && [...select.options].some((o) => o.value === value)) select.value = value;
       }
-      form.addEventListener("change", () => this.apply(true));
+      // The page's own order, to restore when the due order no longer applies.
+      this.order = [...list.children];
+      form.addEventListener("change", () => this.apply(true, true));
       this.querySelector("[data-shuffle]")!.addEventListener("click", () => {
         const items = [...list.children];
         for (let i = items.length - 1; i > 0; i--) {
@@ -105,30 +108,48 @@ const selectClass =
         }
         list.replaceChildren(...items);
       });
-      onProgress(() => this.apply(false));
-      this.apply(false);
+      // An answer changes what is visible, but never re-sorts: the question you just answered
+      // stays where it is.
+      onProgress(() => this.apply(false, false));
+      this.apply(false, true);
     }
 
-    apply(updateUrl: boolean) {
+    order: Element[] = [];
+
+    apply(updateUrl: boolean, reorder: boolean) {
       const form = this.querySelector<HTMLFormElement>("[data-filters]")!;
       const scope = (form.elements.namedItem("scope") as HTMLSelectElement).value;
       const show = (form.elements.namedItem("show") as HTMLSelectElement).value;
-      const progress = readProgress();
-      let visible = 0;
-      for (const el of this.querySelectorAll<HTMLElement>("quiz-question")) {
-        const pages = (el.dataset["pages"] ?? "").split(" ");
-        const attempt = progress[el.dataset["id"] ?? ""];
-        const inScope = !scope || pages.some((p) => p === scope || p.startsWith(`${scope}/`));
-        const passes =
-          show === "all" || (show === "unanswered" && !attempt) || (show === "missed" && attempt && !attempt.correct);
-        el.hidden = !(inScope && passes);
-        if (!el.hidden) visible++;
+      const everything = scope === "all" || scope === "due";
+      const list = this.querySelector<HTMLElement>("[data-list]")!;
+      const ids = this.order.map((el) => (el as HTMLElement).dataset["id"] ?? "");
+      if (reorder) {
+        const byId = new Map(this.order.map((el, i) => [ids[i]!, el]));
+        const sorted = scope === "due" ? studyOrder(ids) : ids;
+        list.replaceChildren(...sorted.map((id) => byId.get(id)!));
       }
-      this.querySelector("[data-count]")!.textContent = t.hub.count(visible);
+      let visible = 0;
+      const shown: string[] = [];
+      for (const el of this.querySelectorAll<HTMLElement>("quiz-question")) {
+        const id = el.dataset["id"] ?? "";
+        const pages = (el.dataset["pages"] ?? "").split(" ");
+        const inScope = everything || pages.some((p) => p === scope || p.startsWith(`${scope}/`));
+        const passes =
+          show === "all" ||
+          (show === "unanswered" && !wasAnswered(id)) ||
+          (show === "missed" && wasMissed(id));
+        el.hidden = !(inScope && passes);
+        if (!el.hidden) {
+          visible++;
+          shown.push(id);
+        }
+      }
+      this.querySelector("[data-count]")!.textContent =
+        scope === "due" ? t.hub.countDue(countDue(shown), visible) : t.hub.count(visible);
       this.querySelector<HTMLElement>("[data-empty]")!.hidden = visible > 0;
       if (updateUrl) {
         const params = new URLSearchParams();
-        if (scope) params.set("scope", scope);
+        if (scope !== "due") params.set("scope", scope);
         if (show !== "all") params.set("show", show);
         history.replaceState(null, "", params.size ? `?${params}` : location.pathname);
       }

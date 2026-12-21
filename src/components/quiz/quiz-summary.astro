@@ -16,7 +16,7 @@ const { ids, label, showReset = false } = Astro.props;
       <div data-bar class="h-full w-0 rounded-full bg-success transition-[width] duration-500"></div>
     </div>
   </div>
-  <p data-text class="mt-1.5 text-xs text-muted">{t.quiz.progress(0, ids.length)}</p>
+  <p data-text class="mt-1.5 text-xs text-muted">{t.quiz.recall(0)}</p>
   {
     showReset && (
       <button type="button" data-reset class="mt-2 text-xs text-muted underline underline-offset-2 hover:text-accent">

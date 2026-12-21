@@ -1,7 +1,7 @@
 ---
 /**
- * A small ring showing quiz progress for a set of questions (correct out of
- * total). Rendered at build time with 0 progress; src/scripts/ring.ts fills it
+ * A small ring showing the chance of recall for a set of questions (the
+ * average over them; a question never answered counts as 0). Rendered at build time with 0 progress; src/scripts/ring.ts fills it
  * in from saved progress and keeps it updated on `tne:progress`.
  *
  * The ring uses the module colour, so put it inside an element with
@@ -12,14 +12,14 @@ import { t } from "~/i18n/en";
 interface Props {
 	ids: string[];
 	module?: string;
-	/** Text beside the ring: "short" is "2/5", "long" is "2 of 5 answered correctly". */
+	/** Text beside the ring: "short" is "40%", "long" is "40% chance of recall". */
 	count?: "short" | "long" | "none";
 	size?: "sm" | "md";
 	class?: string;
 }
 
 const { ids, module, count = "short", size = "sm", class: className = "" } = Astro.props;
-const label = t.quiz.progress(0, ids.length);
+const label = t.quiz.recall(0);
 const box = size === "sm" ? "size-5" : "size-7";
 ---
 
@@ -52,7 +52,7 @@ const box = size === "sm" ? "size-5" : "size-7";
           aria-hidden="true"
           class:list={["text-muted tabular-nums", count === "short" ? "text-xs font-medium" : "text-sm"]}
         >
-          {count === "short" ? `0/${ids.length}` : label}
+          {count === "short" ? "0%" : label}
         </span>
       )}
     </quiz-ring>

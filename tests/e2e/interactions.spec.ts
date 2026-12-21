@@ -194,15 +194,45 @@ test("quiz: answering shows feedback and the attempt is remembered", async ({ pa
 
 	const stored = await page.evaluate(
 		() =>
-			JSON.parse(localStorage.getItem("tne-quiz-v1") ?? "{}") as Record<
-				string,
-				{ correct: boolean }
-			>,
+			JSON.parse(localStorage.getItem("tne-answers-v1") ?? "[]") as {
+				item: string;
+				grade: string;
+			}[],
 	);
-	expect(stored[id]?.correct).toBe(result === "correct");
+	expect(stored).toHaveLength(1);
+	expect(stored[0]).toMatchObject({ item: id, grade: result === "correct" ? "good" : "again" });
 
 	await page.reload();
 	const badge = page.locator(`quiz-question[data-id="${id}"] [data-history]`);
 	await expect(badge).toBeVisible();
-	await expect(badge).toHaveText(result === "correct" ? /✓/ : /.+/);
+	await expect(badge).toHaveText(/\d+% chance you recall this/);
+});
+
+test("quiz hub: opens on due review, new questions first, and keeps the old progress", async ({
+	page,
+}) => {
+	// Progress saved by the old format: one answered question, converted on first load.
+	await page.addInitScript(() => {
+		if (localStorage.getItem("seeded")) return;
+		localStorage.setItem("seeded", "1");
+		localStorage.setItem(
+			"tne-quiz-v1",
+			JSON.stringify({
+				"crown-uk-government-role": { correct: false, at: "2026-01-01T00:00:00.000Z" },
+			}),
+		);
+	});
+	await page.goto("/quizzes/");
+	await expect(page.locator("select[name=scope]")).toHaveValue("due");
+	await expect(page.locator("[data-count]")).toContainText("due now");
+	expect(await page.evaluate(() => localStorage.getItem("tne-quiz-v1"))).toBeNull();
+	const log = await page.evaluate(() => localStorage.getItem("tne-answers-v1"));
+	expect(JSON.parse(log ?? "[]")).toMatchObject([
+		{ item: "crown-uk-government-role", grade: "again" },
+	]);
+	// The one answered question is overdue, so it comes first.
+	await expect(page.locator("quiz-question:visible").first()).toHaveAttribute(
+		"data-id",
+		"crown-uk-government-role",
+	);
 });

@@ -1,16 +1,16 @@
 import { t } from "../i18n/en";
-import { clearProgress, onProgress, readProgress, recordAttempt, scoreFor } from "./progress";
+import { clearProgress, onProgress, recallAverage, recallOf, recordAnswer } from "./progress";
 
 const strings = {
 	correct: `${t.quiz.correct}.`,
 	incorrect: `${t.quiz.incorrect}.`,
-	gotBefore: `✓ ${t.quiz.gotBefore}`,
-	missedBefore: t.quiz.missedBefore,
 };
 
-/** One question: checks the answer, shows feedback, records the attempt. */
+/** One question: checks the answer, shows feedback, records the answer. */
 export class QuizQuestion extends HTMLElement {
 	private form!: HTMLFormElement;
+	// Made once per answer: the same submit handled twice is one answer, Try again starts a new one.
+	private answerId: string | undefined;
 
 	connectedCallback() {
 		this.form = this.querySelector("form")!;
@@ -32,7 +32,8 @@ export class QuizQuestion extends HTMLElement {
 		const chosen = [...this.form.querySelectorAll<HTMLInputElement>("input:checked")].map((i) =>
 			Number(i.value),
 		);
-		if (chosen.length === 0) return;
+		if (chosen.length === 0 || this.answerId) return;
+		this.answerId = crypto.randomUUID();
 		const correct = chosen.length === answer.length && chosen.every((c) => answer.includes(c));
 
 		for (const label of this.form.querySelectorAll<HTMLElement>("[data-option]")) {
@@ -53,10 +54,11 @@ export class QuizQuestion extends HTMLElement {
 		this.querySelector<HTMLButtonElement>("[data-check]")!.hidden = true;
 		const retry = this.querySelector<HTMLButtonElement>("[data-retry]")!;
 		retry.hidden = false;
-		recordAttempt(this.id, correct);
+		recordAnswer(this.id, correct, this.answerId);
 	}
 
 	reset() {
+		this.answerId = undefined;
 		this.form.reset();
 		for (const label of this.form.querySelectorAll<HTMLElement>("[data-option]")) {
 			delete label.dataset["state"];
@@ -69,13 +71,13 @@ export class QuizQuestion extends HTMLElement {
 
 	private showHistory() {
 		const badge = this.querySelector<HTMLElement>("[data-history]")!;
-		const attempt = readProgress()[this.id];
-		badge.hidden = !attempt;
-		if (attempt) badge.textContent = attempt.correct ? strings.gotBefore : strings.missedBefore;
+		const recall = recallOf(this.id);
+		badge.hidden = recall === undefined;
+		if (recall !== undefined) badge.textContent = t.quiz.recallBadge(Math.round(recall * 100));
 	}
 }
 
-/** "3 of 5 answered correctly", for a set of question ids. */
+/** "40% chance of recall", for a set of question ids. */
 export class QuizSummary extends HTMLElement {
 	connectedCallback() {
 		this.render();
@@ -86,11 +88,13 @@ export class QuizSummary extends HTMLElement {
 	}
 
 	render() {
-		const { right, total } = scoreFor((this.dataset["ids"] ?? "").split(" ").filter(Boolean));
+		const percent = Math.round(
+			recallAverage((this.dataset["ids"] ?? "").split(" ").filter(Boolean)) * 100,
+		);
 		const text = this.querySelector("[data-text]");
-		if (text) text.textContent = t.quiz.progress(right, total);
+		if (text) text.textContent = t.quiz.recall(percent);
 		const bar = this.querySelector<HTMLElement>("[data-bar]");
-		if (bar) bar.style.width = `${total ? (right / total) * 100 : 0}%`;
+		if (bar) bar.style.width = `${percent}%`;
 	}
 }
 
