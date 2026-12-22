@@ -1,60 +1,101 @@
 /**
- * Quiz progress, stored only in this browser. Every access is guarded: private windows or blocked
- * storage just mean progress isn't remembered.
+ * Quiz progress, stored only in this browser: the answer log (lib/answer-log.ts) and the memory
+ * rebuilt from it (lib/srs.ts). Private windows or blocked storage just mean progress isn't
+ * remembered.
  */
 import "./temporal";
+import { type Answer, appendAnswer, clearLog, LOG_KEY, loadLog, replay } from "../lib/answer-log";
+import type { Grade, Memory } from "../lib/srs";
+import { dueCount, dueOrder } from "../lib/study-picker";
 
-export interface Attempt {
-	correct: boolean;
-	at: string;
-}
-export type Progress = Record<string, Attempt>;
-
-const KEY = "tne-quiz-v1";
 const EVENT = "tne:progress";
 
-export function readProgress(): Progress {
+function store(): Storage | undefined {
 	try {
-		const raw = localStorage.getItem(KEY);
-		const parsed = raw ? (JSON.parse(raw) as unknown) : {};
-		return parsed && typeof parsed === "object" ? (parsed as Progress) : {};
+		return localStorage;
 	} catch {
-		return {};
+		return undefined;
 	}
 }
 
-/** How many of these questions were last answered correctly. */
-export function scoreFor(
-	ids: string[],
-	progress: Progress = readProgress(),
-): { right: number; total: number } {
-	return { right: ids.filter((id) => progress[id]?.correct).length, total: ids.length };
+interface Snapshot {
+	memory: Memory;
+	last: Map<string, Grade>;
 }
 
-export function recordAttempt(id: string, correct: boolean): void {
-	const progress = readProgress();
-	progress[id] = { correct, at: Temporal.Now.instant().toString({ smallestUnit: "millisecond" }) };
-	try {
-		localStorage.setItem(KEY, JSON.stringify(progress));
-	} catch {
-		/* storage unavailable */
+// Replaying the log is cheap but not free, and every question asks: rebuild it only after a change.
+let snapshot: Snapshot | undefined;
+
+function current(): Snapshot {
+	if (!snapshot) {
+		const answers = loadLog(store());
+		snapshot = {
+			memory: replay(answers),
+			last: new Map(answers.map((a: Answer) => [a.item, a.grade])),
+		};
 	}
+	return snapshot;
+}
+
+function changed() {
+	snapshot = undefined;
 	window.dispatchEvent(new CustomEvent(EVENT));
+}
+
+/** The chance, 0 to 1, that the question is recalled now; undefined if it was never answered. */
+export function recallOf(id: string): number | undefined {
+	return current().memory.recall(id, new Date());
+}
+
+/** The average chance of recall over these questions; a question never answered counts as 0. */
+export function recallAverage(ids: string[]): number {
+	if (ids.length === 0) return 0;
+	const now = new Date();
+	const { memory } = current();
+	return ids.reduce((sum, id) => sum + (memory.recall(id, now) ?? 0), 0) / ids.length;
+}
+
+export function wasMissed(id: string): boolean {
+	return current().last.get(id) === "again";
+}
+
+export function wasAnswered(id: string): boolean {
+	return current().last.has(id);
+}
+
+/** Due first, then new, then the least likely remembered. */
+export function studyOrder(ids: string[]): string[] {
+	return dueOrder(ids, current().memory, new Date());
+}
+
+export function countDue(ids: string[]): number {
+	return dueCount(ids, current().memory, new Date());
+}
+
+/** Logs one answer; the same `answerId` twice is still one answer. */
+export function recordAnswer(id: string, correct: boolean, answerId: string): void {
+	const answer: Answer = {
+		id: answerId,
+		item: id,
+		grade: correct ? "good" : "again",
+		at: Date.now(),
+	};
+	appendAnswer(store(), answer);
+	changed();
 }
 
 export function clearProgress(): void {
-	try {
-		localStorage.removeItem(KEY);
-	} catch {
-		/* storage unavailable */
-	}
-	window.dispatchEvent(new CustomEvent(EVENT));
+	clearLog(store());
+	changed();
 }
 
 export function onProgress(callback: () => void): void {
 	window.addEventListener(EVENT, callback);
 	// Keep other open tabs in sync too.
 	window.addEventListener("storage", (e) => {
-		if (e.key === KEY || e.key === null) callback();
+		if (e.key === LOG_KEY || e.key === null) {
+			snapshot = undefined;
+			callback();
+		}
 	});
 }

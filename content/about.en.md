@@ -29,7 +29,8 @@ go as deep as they want after that.
 
 ## Quizzes and your data
 
-Quiz progress is saved only in your own browser (localStorage). Nothing is sent
+Quiz progress is saved only in your own browser (localStorage): each answer and when you
+gave it, which the quizzes use to work out when to ask a question again. Nothing is sent
 anywhere, and there are no accounts or tracking.
 
 ## Languages
