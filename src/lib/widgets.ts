@@ -25,8 +25,7 @@
  */
 
 export type Chunk =
-	| { kind: "html"; html: string }
-	| { kind: "widget"; name: string; props: Record<string, string> };
+	{ kind: "html"; html: string } | { kind: "widget"; name: string; props: Record<string, string> };
 
 const PLACEHOLDER = /<tn-widget\b([^>]*)>([\s\S]*?)<\/tn-widget>/g;
 const ATTR = /([\w-]+)\s*=\s*"([^"]*)"/g;
